@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 13 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 9 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (GLM/Groq 实时推理在线)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -25,56 +25,108 @@
     {
       "keyword": "#Reality Ecosystem",
       "word": "#Reality Ecosystem",
-      "heat": 98,
-      "reason": "结合AR/VR技术，市场潜力巨大，近期资金流入明显"
+      "heat": 92,
+      "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Yield Farming",
-      "word": "#Yield Farming",
-      "heat": 97,
-      "reason": "DeFi热潮持续，收益农场模式创新，吸引大量投资者"
+      "keyword": "#Neobank",
+      "word": "#Neobank",
+      "heat": 90,
+      "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Gaming Platform",
-      "word": "#Gaming Platform",
-      "heat": 96,
-      "reason": "游戏行业与区块链结合，市场接受度高，潜力巨大"
+      "keyword": "#Binance Wallet IDO",
+      "word": "#Binance Wallet IDO",
+      "heat": 88,
+      "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Synthetic Dollar",
-      "word": "#Synthetic Dollar",
-      "heat": 95,
-      "reason": "稳定币概念持续发酵，合成美元有望成为下一个热点"
+      "keyword": "#Real World Assets ",
+      "word": "#Real World Assets ",
+      "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Binance Alpha Spotlight",
-      "word": "#Binance Alpha Spotlight",
-      "heat": 94,
-      "reason": "Binance平台影响力大，Alpha Spotlight项目有望获得关注"
+      "keyword": "#Privacy Blockchain",
+      "word": "#Privacy Blockchain",
+      "heat": 84,
+      "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Robinhood Chain Stocks Ecosystem",
-      "word": "#Robinhood Chain Stocks Ecosystem",
-      "heat": 93,
-      "reason": "Robinhood影响力持续，股票生态系统有望获得市场认可"
+      "keyword": "#Privacy Coins",
+      "word": "#Privacy Coins",
+      "heat": 82,
+      "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] World Liberty Financial($WLFI), Centrifuge($CFG), Montra($MONTRA), Hyperliquid($HYPE), XRP($XRP), Official Trump($TRUMP), Solana($SOL), USD1($USD1)",
+    "🔥 [全网热搜飙升] World Liberty Financial($WLFI), Variational X($VAR), USD1($USD1), Zylo Ecosystem($ZYLO), PumpChan($PUMPCHAN), Official Trump($TRUMP), Zcash($ZEC), Bitcoin($BTC)",
     "🌊 [链上TVL异动] Theo Network thBill (RWA) TVL 7日激增 +287.3% 至 $45.8M",
-    "🌊 [链上TVL异动] Revert Lend (Lending) TVL 7日激增 +211.4% 至 $13.4M",
-    "🌊 [链上TVL异动] Stellar DeFi Hub (Farm) TVL 7日激增 +69.8% 至 $78.5M",
-    "🌊 [链上TVL异动] Hyperliquid Spot Orderbook (Dexs) TVL 7日激增 +60.8% 至 $127.8M",
-    "📰 [媒体快讯] 《AIGC内容生产行业自律公约》发布",
-    "📰 [媒体快讯] Chiliz：ChainPort跨链桥将于12月1日关闭，持有USDC的用户需尽快转出",
-    "📰 [媒体快讯] 以太坊现货 ETF 昨日净流出 6927.1 万美元，持续 10 日净流出",
-    "📰 [媒体快讯] 比特币现货 ETF 昨日净流出 3.89 亿美元，持续 8 日净流出",
+    "🌊 [链上TVL异动] Revert Lend (Lending) TVL 7日激增 +197.5% 至 $13.3M",
+    "🌊 [链上TVL异动] Accountable (Uncollateralized Lending) TVL 7日激增 +146.7% 至 $5.4M",
+    "🌊 [链上TVL异动] Wildcat Protocol (Uncollateralized Lending) TVL 7日激增 +141.6% 至 $12.7M",
+    "📰 [媒体快讯] 赵长鹏考虑就Netflix剧集《The Altruists》对其形象刻画采取法律行动",
     "📰 [媒体快讯] Franklin Templeton makes room for HYPE in crypto index ETF",
     "📰 [媒体快讯] China sets March 2027 rollout for blockchain identity regulations",
-    "📰 [媒体快讯] Binance to launch tokenized IPO program after regulatory approval: Yi He",
-    "📰 [媒体快讯] Brazil’s stock exchange pushes stablecoin launch back to 2027"
+    "📰 [媒体快讯] Binance to launch tokenized IPO program after regulatory approval: Yi He"
   ],
   "tracks": [
+    {
+      "id": "reality-ecosystem",
+      "name": "Reality Ecosystem",
+      "source": "🔥早期资金点火",
+      "change_24h": 4.9,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "reality-ecosystem",
+      "赛道名称": "Reality Ecosystem",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 4.9,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "neobank",
+      "name": "Neobank",
+      "source": "🔥早期资金点火",
+      "change_24h": 3.51,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "neobank",
+      "赛道名称": "Neobank",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 3.51,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "binance-wallet-ido",
+      "name": "Binance Wallet IDO",
+      "source": "🔥早期资金点火",
+      "change_24h": 1.59,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "binance-wallet-ido",
+      "赛道名称": "Binance Wallet IDO",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 1.59,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "real-world-assets-rwa",
+      "name": "Real World Assets (RWA)",
+      "source": "🔥早期资金点火",
+      "change_24h": 1.2,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "real-world-assets-rwa",
+      "赛道名称": "Real World Assets (RWA)",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 1.2,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
     {
       "id": "robinhood-chain-meme",
       "name": "Robinhood Chain Meme",
@@ -87,20 +139,6 @@
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 12.01,
       "AI赛道简评": "社区活跃，市场关注度提升，具备潜在爆发力",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "reality-ecosystem",
-      "name": "Reality Ecosystem",
-      "source": "💰一二级共振",
-      "change_24h": 4.47,
-      "reason": "技术成熟，市场潜力巨大，资金流入活跃",
-      "status": "已批准",
-      "赛道ID": "reality-ecosystem",
-      "赛道名称": "Reality Ecosystem",
-      "发现来源": "💰一二级共振",
-      "24h涨幅(%)": 4.47,
-      "AI赛道简评": "技术成熟，市场潜力巨大，资金流入活跃",
       "人工状态": "允许深挖"
     },
     {
@@ -142,48 +180,6 @@
       "赛道名称": "bStocks Ecosystem",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 6.49,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "decentralized-derivatives",
-      "name": "Derivatives",
-      "source": "🔥早期资金点火",
-      "change_24h": 7.54,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "decentralized-derivatives",
-      "赛道名称": "Derivatives",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 7.54,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "decentralized-perpetuals",
-      "name": "Perpetuals",
-      "source": "🔥早期资金点火",
-      "change_24h": 6.94,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "decentralized-perpetuals",
-      "赛道名称": "Perpetuals",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 6.94,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "timefi",
-      "name": "TimeFi",
-      "source": "🔥早期资金点火",
-      "change_24h": 8.74,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "timefi",
-      "赛道名称": "TimeFi",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 8.74,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -3286,13 +3282,13 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：Robinhood Chain Meme, Reality Ecosystem, Yield Farming",
-    "time": "2026-11-28 14:22"
+    "content": "最新捕获赛道：Reality Ecosystem, Neobank, Binance Wallet IDO",
+    "time": "2026-11-29 03:34"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: World Liberty Financial($WLFI), Centrifuge($CFG), Montra($MONTRA), Hyperliquid($HYPE), XRP($XRP), Official Trump($TRUMP), Solana($SOL), USD1($USD1)"
+      "title": "全网热搜飙升: World Liberty Financial($WLFI), Variational X($VAR), USD1($USD1), Zylo Ecosystem($ZYLO), PumpChan($PUMPCHAN), Official Trump($TRUMP), Zcash($ZEC), Bitcoin($BTC)"
     },
     {
       "type": "🌊 TVL异动",
@@ -3300,31 +3296,19 @@
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Revert Lend (Lending) TVL 7日激增 +211.4% 至 $13.4M"
+      "title": "Revert Lend (Lending) TVL 7日激增 +197.5% 至 $13.3M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Stellar DeFi Hub (Farm) TVL 7日激增 +69.8% 至 $78.5M"
+      "title": "Accountable (Uncollateralized Lending) TVL 7日激增 +146.7% 至 $5.4M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Hyperliquid Spot Orderbook (Dexs) TVL 7日激增 +60.8% 至 $127.8M"
+      "title": "Wildcat Protocol (Uncollateralized Lending) TVL 7日激增 +141.6% 至 $12.7M"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "《AIGC内容生产行业自律公约》发布"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Chiliz：ChainPort跨链桥将于12月1日关闭，持有USDC的用户需尽快转出"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "以太坊现货 ETF 昨日净流出 6927.1 万美元，持续 10 日净流出"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "比特币现货 ETF 昨日净流出 3.89 亿美元，持续 8 日净流出"
+      "title": "赵长鹏考虑就Netflix剧集《The Altruists》对其形象刻画采取法律行动"
     },
     {
       "type": "📰 媒体快讯",
@@ -3337,51 +3321,47 @@
     {
       "type": "📰 媒体快讯",
       "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Brazil’s stock exchange pushes stablecoin launch back to 2027"
     }
   ],
   "hot_keywords": [
     {
       "keyword": "#Reality Ecosystem",
       "word": "#Reality Ecosystem",
-      "heat": 98,
-      "reason": "结合AR/VR技术，市场潜力巨大，近期资金流入明显"
+      "heat": 92,
+      "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Yield Farming",
-      "word": "#Yield Farming",
-      "heat": 97,
-      "reason": "DeFi热潮持续，收益农场模式创新，吸引大量投资者"
+      "keyword": "#Neobank",
+      "word": "#Neobank",
+      "heat": 90,
+      "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Gaming Platform",
-      "word": "#Gaming Platform",
-      "heat": 96,
-      "reason": "游戏行业与区块链结合，市场接受度高，潜力巨大"
+      "keyword": "#Binance Wallet IDO",
+      "word": "#Binance Wallet IDO",
+      "heat": 88,
+      "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Synthetic Dollar",
-      "word": "#Synthetic Dollar",
-      "heat": 95,
-      "reason": "稳定币概念持续发酵，合成美元有望成为下一个热点"
+      "keyword": "#Real World Assets ",
+      "word": "#Real World Assets ",
+      "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Binance Alpha Spotlight",
-      "word": "#Binance Alpha Spotlight",
-      "heat": 94,
-      "reason": "Binance平台影响力大，Alpha Spotlight项目有望获得关注"
+      "keyword": "#Privacy Blockchain",
+      "word": "#Privacy Blockchain",
+      "heat": 84,
+      "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Robinhood Chain Stocks Ecosystem",
-      "word": "#Robinhood Chain Stocks Ecosystem",
-      "heat": 93,
-      "reason": "Robinhood影响力持续，股票生态系统有望获得市场认可"
+      "keyword": "#Privacy Coins",
+      "word": "#Privacy Coins",
+      "heat": 82,
+      "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-11-29 00:46",
+  "updated_at": "2026-11-29 03:34:41 (UTC+8)",
   "evolution_state": {
     "generation": 14,
     "last_evolved_at": "2026-11-29 00:46",
@@ -3418,43 +3398,43 @@
   },
   "trending_symbols": [
     "WLFI",
-    "CFG",
-    "MONTRA",
-    "HYPE",
-    "XRP",
+    "VAR",
+    "USD1",
+    "ZYLO",
+    "PUMPCHAN",
     "TRUMP",
-    "SOL",
-    "USD1"
+    "ZEC",
+    "BTC"
   ],
   "vc_entities": [],
   "allocation_matrix": [
     {
-      "track": "Robinhood Chain Meme",
-      "trend_thesis": "社区驱动，市场关注度提升，有望实现爆发式增长",
-      "leader": "Robinhood Chain Meme 项目代币",
-      "dark_horse": "市值较低的新兴社区项目",
-      "ratio_hint": "龙头 60% / 黑马 40%"
-    },
-    {
       "track": "Reality Ecosystem",
-      "trend_thesis": "AR/VR技术成熟，市场潜力巨大，有望引领下一波科技浪潮",
-      "leader": "AR/VR相关项目代币",
-      "dark_horse": "市值较低的新兴AR/VR项目",
-      "ratio_hint": "龙头 60% / 黑马 40%"
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Reality Ecosystem 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Yield Farming",
-      "trend_thesis": "DeFi概念持续发酵，收益农场模式创新，吸引大量投资者",
-      "leader": "主流收益农场平台代币",
-      "dark_horse": "市值较低的新兴收益农场项目",
-      "ratio_hint": "龙头 60% / 黑马 40%"
+      "track": "Neobank",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Neobank 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Gaming Platform",
-      "trend_thesis": "游戏行业与区块链结合，市场接受度高，潜力巨大",
-      "leader": "主流游戏平台代币",
-      "dark_horse": "市值较低的新兴游戏项目",
-      "ratio_hint": "龙头 60% / 黑马 40%"
+      "track": "Binance Wallet IDO",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Binance Wallet IDO 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
+      "track": "Real World Assets (RWA)",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Real World Assets (RWA) 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
     }
   ]
 }
