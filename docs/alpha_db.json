@@ -186,6 +186,67 @@
   ],
   "projects": [
     {
+      "name": "XRP1000",
+      "symbol": "XRP1000",
+      "chain": "solana",
+      "contract": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+      "price": 9.065e-05,
+      "mc_usd": 90658.0,
+      "mc_fdv_ratio": 100.0,
+      "liq_usd": 20476.62,
+      "vol_24h": 260746.6,
+      "vol_1h": 3365.35,
+      "chg_1h": 3.92,
+      "chg_6h": 2.49,
+      "chg_24h": 207.0,
+      "buys_24h": 4508,
+      "sells_24h": 3452,
+      "buy_ratio": 56.6,
+      "pool_age_hours": 7.784673624171151,
+      "age_label": "7.8小时(首日新盘)",
+      "matched_kw": "",
+      "source": "DexScreener",
+      "dex_url": "https://dexscreener.com/solana/56yztoed2fafuakup6pcytvyw6quucngjerpcr9jxvfy",
+      "project_type": "🌪️ 高波Meme",
+      "track": "Solana 早期新盘",
+      "entry_timing": "⚡ 强势接力加速",
+      "timing_score": 77.0,
+      "mc_wan": 9.07,
+      "liq_wan": 2.05,
+      "vol_wan": 26.07,
+      "turnover_24h": 287.6,
+      "quant_score": 83.3,
+      "vc_hits": [],
+      "security_status": "未覆盖链放行",
+      "news_context": "XRP1000 | XRPL Launchpad & XRP Token Trading | XRP on Solana ($XRP) Price $0.000001556 | Live Chart & Info | Top100Token",
+      "cv_score": 80.0,
+      "cv_signals": [
+        "链上真实放量买盘",
+        "多平台热点共振",
+        "外部催化/开发活跃"
+      ],
+      "cv_confidence": "高置信度(3维交叉)",
+      "position_tier": "重仓狙击(3-5%)",
+      "stop_loss_pct": -18.0,
+      "take_profit_pct": 80.0,
+      "score": 83.7,
+      "report": "XRP1000在Solana新盘，链上放量买盘，多平台热点共振，但需警惕高位派发风险，建议重仓狙击，止盈止损位明确。",
+      "catalyst": "XRP生态支持，链上放量买盘",
+      "found_at": "2026-11-29 11:38",
+      "recommended_price": 9.065e-05,
+      "live_price": 9.065e-05,
+      "peak_price": 9.065e-05,
+      "peak_roi_pct": 0.0,
+      "live_roi_pct": 0.0,
+      "max_drawdown_pct": 0.0,
+      "roi_history": [
+        0.0
+      ],
+      "trend_status": "新入选",
+      "ath_drop": 0.0,
+      "commits_4w": 0
+    },
+    {
       "name": "Staked POL",
       "symbol": "SPOL",
       "chain": "polygon",
@@ -238,17 +299,18 @@
       "catalyst": "Polygon推出sPOL liquid staking token",
       "found_at": "2026-11-28 15:27",
       "recommended_price": 0.07813,
-      "live_price": 0.0771442159,
+      "live_price": 0.07750113677,
       "peak_price": 0.07813,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -1.26,
+      "live_roi_pct": -0.8,
       "max_drawdown_pct": -1.26,
       "roi_history": [
         0.0,
         -1.26,
-        -1.26
+        -1.26,
+        -0.8
       ],
-      "trend_status": "窄幅震荡"
+      "trend_status": "企稳反弹"
     },
     {
       "name": "Fireball",
@@ -300,15 +362,16 @@
       "catalyst": "Solana新盘链上放量，多平台热点共振",
       "found_at": "2026-11-28 15:27",
       "recommended_price": 0.0004706,
-      "live_price": 0.0001084,
+      "live_price": 1.983777466e-06,
       "peak_price": 0.0004706,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -76.97,
-      "max_drawdown_pct": -76.97,
+      "live_roi_pct": -99.58,
+      "max_drawdown_pct": -99.58,
       "roi_history": [
         0.0,
         -25.1,
-        -76.97
+        -76.97,
+        -99.58
       ],
       "trend_status": "破位回撤",
       "ath_drop": 0.0,
@@ -488,10 +551,10 @@
       "catalyst": "链上真实放量，多平台热点共振",
       "found_at": "2026-11-26 20:11",
       "recommended_price": 4.971e-09,
-      "live_price": 7.568919762e-09,
-      "peak_price": 7.568919762e-09,
-      "peak_roi_pct": 52.26,
-      "live_roi_pct": 52.26,
+      "live_price": 1.321054809e-08,
+      "peak_price": 1.321054809e-08,
+      "peak_roi_pct": 165.75,
+      "live_roi_pct": 165.75,
       "max_drawdown_pct": -30.73,
       "roi_history": [
         0.0,
@@ -501,7 +564,8 @@
         -24.26,
         -12.68,
         10.76,
-        52.26
+        52.26,
+        165.75
       ],
       "trend_status": "主升浪",
       "ath_drop": 0.0,
@@ -556,10 +620,10 @@
       "catalyst": "Robinhood背书，链上真实买盘",
       "found_at": "2026-11-26 20:11",
       "recommended_price": 0.00259862608915605,
-      "live_price": 0.001636,
+      "live_price": 0.001647,
       "peak_price": 0.00259862608915605,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -37.04,
+      "live_roi_pct": -36.62,
       "max_drawdown_pct": -45.16,
       "roi_history": [
         0.0,
@@ -569,7 +633,8 @@
         -44.51,
         -23.34,
         -39.24,
-        -37.04
+        -37.04,
+        -36.62
       ],
       "trend_status": "破位回撤"
     },
@@ -687,10 +752,10 @@
       "catalyst": "共识强，链上真实放量，多平台共振",
       "found_at": "2026-11-26 03:07",
       "recommended_price": 0.0001351,
-      "live_price": 0.0001152,
+      "live_price": 0.0001326,
       "peak_price": 0.0002117,
       "peak_roi_pct": 56.7,
-      "live_roi_pct": -14.73,
+      "live_roi_pct": -1.85,
       "max_drawdown_pct": -14.73,
       "roi_history": [
         0.0,
@@ -702,9 +767,10 @@
         33.6,
         56.7,
         15.1,
-        -14.73
+        -14.73,
+        -1.85
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "企稳反弹",
       "ath_drop": 0.0,
       "commits_4w": 0
     },
@@ -757,10 +823,10 @@
       "catalyst": "ROBINHOOD公链背书，合成美元概念共振",
       "found_at": "2026-11-26 03:07",
       "recommended_price": 0.0007791,
-      "live_price": 0.000893,
+      "live_price": 0.0008882,
       "peak_price": 0.0009129,
       "peak_roi_pct": 17.17,
-      "live_roi_pct": 14.62,
+      "live_roi_pct": 14.0,
       "max_drawdown_pct": -3.09,
       "roi_history": [
         0.0,
@@ -772,7 +838,8 @@
         12.33,
         14.81,
         17.17,
-        14.62
+        14.62,
+        14.0
       ],
       "trend_status": "稳步走强",
       "ath_drop": 0.0,
@@ -831,10 +898,10 @@
       "catalyst": "Robinhood公链背书，#FAN TOKEN热点",
       "found_at": "2026-11-26 03:07",
       "recommended_price": 0.003071,
-      "live_price": 0.003158,
+      "live_price": 0.003146,
       "peak_price": 0.00344,
       "peak_roi_pct": 12.02,
-      "live_roi_pct": 2.83,
+      "live_roi_pct": 2.44,
       "max_drawdown_pct": 0.0,
       "roi_history": [
         0.0,
@@ -846,7 +913,8 @@
         5.08,
         4.88,
         4.01,
-        2.83
+        2.83,
+        2.44
       ],
       "trend_status": "窄幅震荡"
     },
@@ -899,10 +967,10 @@
       "catalyst": "公链Robinhood背书，FAN TOKEN热点助力",
       "found_at": "2026-11-25 16:07",
       "recommended_price": 0.0004028,
-      "live_price": 0.0004402,
+      "live_price": 0.0004269,
       "peak_price": 0.0005043,
       "peak_roi_pct": 25.2,
-      "live_roi_pct": 9.29,
+      "live_roi_pct": 5.98,
       "max_drawdown_pct": 0.0,
       "roi_history": [
         0.0,
@@ -915,7 +983,8 @@
         16.31,
         14.45,
         13.75,
-        9.29
+        9.29,
+        5.98
       ],
       "trend_status": "稳步走强",
       "ath_drop": 0.0,
@@ -972,13 +1041,12 @@
       "catalyst": "Solana新盘，资金共识强，链上真实放量",
       "found_at": "2026-11-24 14:18",
       "recommended_price": 0.004239185940793864,
-      "live_price": 0.0007647,
+      "live_price": 0.0008264,
       "peak_price": 0.004239185940793864,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -81.96,
+      "live_roi_pct": -80.51,
       "max_drawdown_pct": -81.96,
       "roi_history": [
-        -22.52,
         -38.49,
         -41.88,
         -48.43,
@@ -989,7 +1057,8 @@
         -71.57,
         -69.31,
         -73.37,
-        -81.96
+        -81.96,
+        -80.51
       ],
       "trend_status": "破位回撤"
     },
@@ -1159,13 +1228,12 @@
       "catalyst": "Solana Compass 推荐及温和放量突破",
       "found_at": "2026-11-22 20:34",
       "recommended_price": 0.0028476049332956978,
-      "live_price": 0.0007866,
-      "live_roi_pct": -72.38,
+      "live_price": 0.0007107,
+      "live_roi_pct": -75.04,
       "peak_price": 0.0028476049332956978,
       "peak_roi_pct": 0.0,
-      "max_drawdown_pct": -73.09,
+      "max_drawdown_pct": -75.04,
       "roi_history": [
-        -55.26,
         -58.56,
         -60.77,
         -58.6,
@@ -1176,7 +1244,8 @@
         -66.98,
         -70.23,
         -73.09,
-        -72.38
+        -72.38,
+        -75.04
       ],
       "trend_status": "破位回撤",
       "turnover_24h": 68.2,
@@ -1225,13 +1294,12 @@
       "catalyst": "Base公链新盘，NVIDIA关联，温和放量",
       "found_at": "2026-11-22 06:45",
       "recommended_price": 129.777275335408,
-      "live_price": 148.18,
-      "live_roi_pct": 14.18,
+      "live_price": 148.76,
+      "live_roi_pct": 14.63,
       "peak_price": 163.28,
       "peak_roi_pct": 25.82,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        18.33,
         15.38,
         14.42,
         17.4,
@@ -1242,7 +1310,8 @@
         14.43,
         14.45,
         13.84,
-        14.18
+        14.18,
+        14.63
       ],
       "trend_status": "稳步走强",
       "turnover_24h": 174.1,
@@ -1346,13 +1415,12 @@
       "catalyst": "早期温和放量，买盘占比高",
       "found_at": "2026-11-21 21:38",
       "recommended_price": 0.002457,
-      "live_price": 0.001634,
-      "live_roi_pct": -33.5,
+      "live_price": 0.001635,
+      "live_roi_pct": -33.46,
       "peak_price": 0.002457,
       "peak_roi_pct": 0.0,
       "max_drawdown_pct": -49.25,
       "roi_history": [
-        -46.97,
         -49.25,
         -48.92,
         -32.56,
@@ -1363,7 +1431,8 @@
         -33.66,
         -33.13,
         -32.76,
-        -33.5
+        -33.5,
+        -33.46
       ],
       "trend_status": "破位回撤",
       "turnover_24h": 16.0,
@@ -1412,13 +1481,12 @@
       "catalyst": "Solana Compass 上线，市场关注度提升",
       "found_at": "2026-11-21 12:38",
       "recommended_price": 0.001797990732075786,
-      "live_price": 0.001035,
-      "live_roi_pct": -42.44,
+      "live_price": 0.001036,
+      "live_roi_pct": -42.38,
       "peak_price": 0.001797990732075786,
       "peak_roi_pct": 0.0,
       "max_drawdown_pct": -43.44,
       "roi_history": [
-        -25.47,
         -29.42,
         -32.7,
         -33.7,
@@ -1429,7 +1497,8 @@
         -40.54,
         -43.44,
         -42.49,
-        -42.44
+        -42.44,
+        -42.38
       ],
       "trend_status": "破位回撤",
       "turnover_24h": 48.5,
@@ -1542,13 +1611,12 @@
       "catalyst": "AI Agent概念，早期温和上涨，买盘强劲",
       "found_at": "2026-11-20 07:13",
       "recommended_price": 0.0008115,
-      "live_price": 0.000965,
-      "live_roi_pct": 18.92,
+      "live_price": 0.0009339,
+      "live_roi_pct": 15.08,
       "peak_price": 0.0009703,
       "peak_roi_pct": 19.57,
       "max_drawdown_pct": -2.96,
       "roi_history": [
-        -2.96,
         0.36,
         1.73,
         10.17,
@@ -1559,7 +1627,8 @@
         18.35,
         19.57,
         15.13,
-        18.92
+        18.92,
+        15.08
       ],
       "trend_status": "稳步走强",
       "turnover_24h": 6.5,
@@ -1608,13 +1677,12 @@
       "catalyst": "Solana Compass & KCEX 推荐及 #Crypto101 热议",
       "found_at": "2026-11-19 23:03",
       "recommended_price": 0.00854772390285298,
-      "live_price": 0.006696,
-      "live_roi_pct": -21.66,
+      "live_price": 0.006201,
+      "live_roi_pct": -27.45,
       "peak_price": 0.00854772390285298,
       "peak_roi_pct": 0.0,
       "max_drawdown_pct": -48.08,
       "roi_history": [
-        -37.4,
         -43.14,
         -41.72,
         -48.08,
@@ -1625,7 +1693,8 @@
         -36.6,
         -29.38,
         -33.18,
-        -21.66
+        -21.66,
+        -27.45
       ],
       "trend_status": "破位回撤",
       "turnover_24h": 107.4,
@@ -1799,13 +1868,12 @@
       "catalyst": "AI Agent 2025趋势，Virtuals生态深度解析",
       "found_at": "2026-11-19 13:02",
       "recommended_price": 0.0001475,
-      "live_price": 2.313e-05,
-      "live_roi_pct": -84.32,
+      "live_price": 2.098e-05,
+      "live_roi_pct": -85.78,
       "peak_price": 0.0001475,
       "peak_roi_pct": 0.0,
       "max_drawdown_pct": -87.8,
       "roi_history": [
-        -67.57,
         -71.56,
         -78.46,
         -77.03,
@@ -1816,7 +1884,8 @@
         -87.8,
         -87.37,
         -86.7,
-        -84.32
+        -84.32,
+        -85.78
       ],
       "trend_status": "破位回撤",
       "turnover_24h": 37.1,
@@ -1990,13 +2059,12 @@
       "catalyst": "Dr Nishant Kumar 推荐及 Solana Explore 新币空投",
       "found_at": "2026-11-19 01:52",
       "recommended_price": 0.003431,
-      "live_price": 0.007256,
-      "live_roi_pct": 111.48,
+      "live_price": 0.007137,
+      "live_roi_pct": 108.02,
       "peak_price": 0.007491,
       "peak_roi_pct": 118.33,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        34.04,
         57.13,
         68.58,
         80.73,
@@ -2007,7 +2075,8 @@
         88.11,
         88.02,
         100.26,
-        111.48
+        111.48,
+        108.02
       ],
       "trend_status": "主升浪",
       "turnover_24h": 8.6,
@@ -2057,13 +2126,12 @@
       "catalyst": "AI Agent概念升温，市场关注度提升",
       "found_at": "2026-11-17 23:30",
       "recommended_price": 0.0002809,
-      "live_price": 0.0002228,
-      "live_roi_pct": -20.68,
+      "live_price": 0.0002122,
+      "live_roi_pct": -24.46,
       "peak_price": 0.0002865,
       "peak_roi_pct": 1.99,
       "max_drawdown_pct": -33.14,
       "roi_history": [
-        -33.14,
         -10.68,
         1.99,
         1.99,
@@ -2074,7 +2142,8 @@
         -14.85,
         -14.35,
         -16.02,
-        -20.68
+        -20.68,
+        -24.46
       ],
       "trend_status": "破位回撤",
       "turnover_24h": 326.7,
@@ -2123,8 +2192,8 @@
       "catalyst": "新币上线，叙事潜力强",
       "found_at": "2026-11-16 18:31",
       "recommended_price": 0.000303182708043264,
-      "live_price": 0.0001938,
-      "live_roi_pct": -36.08,
+      "live_price": 0.0001817,
+      "live_roi_pct": -40.07,
       "peak_price": 0.000303182708043264,
       "peak_roi_pct": 0.0,
       "max_drawdown_pct": -94.35,
@@ -2135,7 +2204,8 @@
         -40.6,
         -42.58,
         -38.88,
-        -36.08
+        -36.08,
+        -40.07
       ],
       "trend_status": "破位回撤",
       "turnover_24h": 1050.4,
@@ -2241,13 +2311,12 @@
       "catalyst": "AI Debt Relief Tool Launch",
       "found_at": "2026-11-16 06:26",
       "recommended_price": 8.15969463872887e-05,
-      "live_price": 8.627e-05,
-      "live_roi_pct": 5.73,
+      "live_price": 8.842e-05,
+      "live_roi_pct": 8.36,
       "peak_price": 9.575e-05,
       "peak_roi_pct": 17.35,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        12.0,
         7.5,
         3.67,
         7.92,
@@ -2258,7 +2327,8 @@
         4.53,
         4.69,
         5.75,
-        5.73
+        5.73,
+        8.36
       ],
       "trend_status": "稳步走强",
       "turnover_24h": 1.2,
@@ -2363,8 +2433,8 @@
       "catalyst": "Solana 早期新盘，温和放量上涨",
       "found_at": "2026-11-15 21:02",
       "recommended_price": 0.00039683354322626733,
-      "live_price": 2.702e-05,
-      "live_roi_pct": -93.19,
+      "live_price": 2.674e-05,
+      "live_roi_pct": -93.26,
       "peak_price": 0.00039683354322626733,
       "peak_roi_pct": 0.0,
       "max_drawdown_pct": -93.77,
@@ -2374,7 +2444,8 @@
         -93.77,
         -93.28,
         -93.64,
-        -93.19
+        -93.19,
+        -93.26
       ],
       "trend_status": "破位回撤",
       "turnover_24h": 1078.1,
@@ -2476,11 +2547,11 @@
       "catalyst": "新币叙事，温和放量突破",
       "found_at": "2026-11-14 23:55",
       "recommended_price": 0.002455716797514274,
-      "live_price": 0.0001085,
-      "live_roi_pct": -95.58,
+      "live_price": 9.886e-05,
+      "live_roi_pct": -95.97,
       "peak_price": 0.002455716797514274,
       "peak_roi_pct": 0.0,
-      "max_drawdown_pct": -95.95,
+      "max_drawdown_pct": -95.97,
       "roi_history": [
         -95.57,
         -95.59,
@@ -2488,7 +2559,8 @@
         -95.4,
         -95.53,
         -95.72,
-        -95.58
+        -95.58,
+        -95.97
       ],
       "trend_status": "破位回撤",
       "turnover_24h": 21.9,
@@ -2537,8 +2609,8 @@
       "catalyst": "早期温和放量，买盘强劲",
       "found_at": "2026-11-14 11:27",
       "recommended_price": 0.0010824948623174102,
-      "live_price": 4.067e-05,
-      "live_roi_pct": -96.24,
+      "live_price": 4.234e-05,
+      "live_roi_pct": -96.09,
       "peak_price": 0.0010824948623174102,
       "peak_roi_pct": 0.0,
       "max_drawdown_pct": -96.24,
@@ -2553,7 +2625,8 @@
         -95.79,
         -95.04,
         -96.06,
-        -96.24
+        -96.24,
+        -96.09
       ],
       "trend_status": "破位回撤",
       "turnover_24h": 347.3,
@@ -2602,8 +2675,8 @@
       "catalyst": "新币极早期点火，叙事潜力强",
       "found_at": "2026-11-14 00:53",
       "recommended_price": 0.00158924079528065,
-      "live_price": 0.0007413,
-      "live_roi_pct": -53.36,
+      "live_price": 0.0007704,
+      "live_roi_pct": -51.52,
       "peak_price": 0.00158924079528065,
       "peak_roi_pct": 0.0,
       "max_drawdown_pct": -53.74,
@@ -2616,7 +2689,8 @@
         -32.86,
         -40.2,
         -53.74,
-        -53.36
+        -53.36,
+        -51.52
       ],
       "trend_status": "破位回撤",
       "turnover_24h": 0.9,
@@ -2665,13 +2739,12 @@
       "catalyst": "Solana 新币热度，DexTrading 流动性提升",
       "found_at": "2026-11-14 00:53",
       "recommended_price": 0.0010333894231471588,
-      "live_price": 0.0002567,
-      "live_roi_pct": -75.16,
+      "live_price": 0.0002616,
+      "live_roi_pct": -74.69,
       "peak_price": 0.0010333894231471588,
       "peak_roi_pct": 0.0,
       "max_drawdown_pct": -75.16,
       "roi_history": [
-        -69.78,
         -62.43,
         -64.18,
         -64.22,
@@ -2682,7 +2755,8 @@
         -70.07,
         -69.97,
         -73.65,
-        -75.16
+        -75.16,
+        -74.69
       ],
       "trend_status": "破位回撤",
       "turnover_24h": 62.5,
@@ -2731,13 +2805,12 @@
       "catalyst": "Solana生态新项目，Phantom钱包支持",
       "found_at": "2026-11-14 00:53",
       "recommended_price": 0.019579518624442162,
-      "live_price": 0.01312,
-      "live_roi_pct": -32.99,
+      "live_price": 0.01216,
+      "live_roi_pct": -37.89,
       "peak_price": 0.019579518624442162,
       "peak_roi_pct": 0.0,
-      "max_drawdown_pct": -36.06,
+      "max_drawdown_pct": -37.89,
       "roi_history": [
-        -18.38,
         -16.65,
         -25.69,
         -35.09,
@@ -2748,7 +2821,8 @@
         -32.28,
         -33.86,
         -30.69,
-        -32.99
+        -32.99,
+        -37.89
       ],
       "trend_status": "破位回撤",
       "turnover_24h": 1.7,
@@ -2797,13 +2871,12 @@
       "catalyst": "新Solana Meme Token，初筛信息积极",
       "found_at": "2026-11-13 16:21",
       "recommended_price": 0.0018816462693285313,
-      "live_price": 0.0003603,
-      "live_roi_pct": -80.85,
+      "live_price": 0.0003495,
+      "live_roi_pct": -81.43,
       "peak_price": 0.0018816462693285313,
       "peak_roi_pct": 0.0,
-      "max_drawdown_pct": -80.85,
+      "max_drawdown_pct": -81.43,
       "roi_history": [
-        -80.18,
         -80.3,
         -78.49,
         -76.53,
@@ -2814,7 +2887,8 @@
         -79.51,
         -79.2,
         -80.12,
-        -80.85
+        -80.85,
+        -81.43
       ],
       "trend_status": "破位回撤",
       "turnover_24h": 142.6,
@@ -2923,13 +2997,12 @@
       "catalyst": "AI Agent概念新币，市场关注度提升",
       "found_at": "2026-11-12 12:42",
       "recommended_price": 0.0001143,
-      "live_price": 3.947e-05,
-      "live_roi_pct": -65.47,
+      "live_price": 5.054e-05,
+      "live_roi_pct": -55.78,
       "peak_price": 0.0001143,
       "peak_roi_pct": 0.0,
       "max_drawdown_pct": -87.26,
       "roi_history": [
-        -87.26,
         -81.55,
         -75.7,
         -76.78,
@@ -2940,7 +3013,8 @@
         -50.56,
         -46.96,
         -61.82,
-        -65.47
+        -65.47,
+        -55.78
       ],
       "trend_status": "破位回撤",
       "turnover_24h": 84.3,
@@ -2985,13 +3059,12 @@
       "discovered_at": "2026-11-12 06:43",
       "contract": "DKYcjobF7HPtL9RyQBRdeRQ2iWvizpfbgWwPWNXdpump",
       "recommended_price": 0.006119104297913503,
-      "live_price": 0.0001111,
+      "live_price": 0.0001114,
       "peak_price": 0.006119104297913503,
       "peak_roi_pct": 0.0,
       "live_roi_pct": -98.18,
       "max_drawdown_pct": -98.18,
       "roi_history": [
-        -97.68,
         -97.65,
         -97.94,
         -97.91,
@@ -3002,6 +3075,7 @@
         -97.66,
         -97.59,
         -98.01,
+        -98.18,
         -98.18
       ],
       "trend_status": "破位回撤",
@@ -3178,13 +3252,12 @@
       "discovered_at": "2026-11-12 06:43",
       "contract": "0xe8ffd7e24187f72afb08d75b1bb13088a989a791",
       "recommended_price": 0.00473679172750509,
-      "live_price": 0.002106,
+      "live_price": 0.002139,
       "peak_price": 0.00473679172750509,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -55.54,
+      "live_roi_pct": -54.84,
       "max_drawdown_pct": -55.54,
       "roi_history": [
-        -52.39,
         -53.96,
         -54.78,
         -54.21,
@@ -3195,7 +3268,8 @@
         -51.34,
         -50.37,
         -52.44,
-        -55.54
+        -55.54,
+        -54.84
       ],
       "trend_status": "破位回撤",
       "mc_usd": 4223500.0,
@@ -3251,13 +3325,12 @@
       "discovered_at": "2026-11-12 06:43",
       "contract": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
       "recommended_price": 0.0608090111757044,
-      "live_price": 0.01775,
+      "live_price": 0.01688,
       "peak_price": 0.0608090111757044,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -70.81,
-      "max_drawdown_pct": -71.12,
+      "live_roi_pct": -72.24,
+      "max_drawdown_pct": -72.24,
       "roi_history": [
-        -64.89,
         -66.01,
         -68.84,
         -65.99,
@@ -3268,7 +3341,8 @@
         -69.69,
         -69.89,
         -71.12,
-        -70.81
+        -70.81,
+        -72.24
       ],
       "trend_status": "破位回撤",
       "mc_usd": 61094300.0,
@@ -3376,39 +3450,39 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-11-29 06:44",
+  "updated_at": "2026-11-29 11:38",
   "evolution_state": {
-    "generation": 15,
-    "last_evolved_at": "2026-11-29 06:43",
-    "win_rate_pct": 20.6,
-    "avg_roi_pct": -35.98,
-    "payoff_ratio": 0.56,
-    "expectancy_pct": -36.15,
-    "total_tested": 34,
-    "best_pick": "$CBUCKS (+111.5%)",
-    "worst_pick": "$DACITYCOIN (-98.2%)",
-    "attribution_summary": "🏛️ 叙事价值: 26笔, 胜率19.2%, 中位-39.3%, 盈亏比0.59 | 🌪️ 高波Meme: 5笔, 胜率40.0%, 中位+2.8%, 盈亏比0.52 | 🐶 链上早期Meme/金狗: 2笔, 胜率0.0%, 中位-84.5%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-55.5%, 盈亏比0.5",
+    "generation": 16,
+    "last_evolved_at": "2026-11-29 11:37",
+    "win_rate_pct": 22.6,
+    "avg_roi_pct": -33.07,
+    "payoff_ratio": 0.8,
+    "expectancy_pct": -33.14,
+    "total_tested": 31,
+    "best_pick": "$AI (+165.8%)",
+    "worst_pick": "$FIREBALL (-99.6%)",
+    "attribution_summary": "🏛️ 叙事价值: 23笔, 胜率21.7%, 中位-40.1%, 盈亏比0.57 | 🌪️ 高波Meme: 5笔, 胜率40.0%, 中位+2.4%, 盈亏比1.47 | 🐶 链上早期Meme/金狗: 2笔, 胜率0.0%, 中位-85.2%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-54.8%, 盈亏比0.5",
     "guardrails": {
-      "min_mc_wan": 10.0,
-      "max_meme_mc_wan": 800.0,
-      "max_narrative_mc_wan": 600.0,
-      "max_24h_pump_limit": 150.0,
-      "sweet_spot_24h_max": 55.0,
-      "min_buy_ratio_pct": 55.0,
-      "min_score_threshold": 70.0
+      "min_mc_wan": 5.0,
+      "max_meme_mc_wan": 500.0,
+      "max_narrative_mc_wan": 500.0,
+      "max_24h_pump_limit": 120.0,
+      "sweet_spot_24h_max": 48.0,
+      "min_buy_ratio_pct": 53.0,
+      "min_score_threshold": 68.0
     },
     "weights": {
-      "early_timing": 0.35,
-      "buy_pressure": 0.2,
-      "mc_odds": 0.25,
+      "early_timing": 0.3,
+      "buy_pressure": 0.25,
+      "mc_odds": 0.2,
       "track_heat": 0.15,
-      "fundamentals": 0.05
+      "fundamentals": 0.1
     },
-    "evolution_reason": "策略归因：高波动Meme项目胜率提升，但亏损幅度大。调整逻辑：降低市值上限，提高动量上限，增加早期时机权重。",
+    "evolution_reason": "策略归因：高波Meme胜率提升，叙事价值亏损较大。调整逻辑：降低市值区间，提高动量上限，优化权重以增强早期时机和买盘压力。",
     "tactical_rules": [
-      "铁律1：优先考虑早期参与潜力项目，降低市值风险。",
-      "铁律2：严格控制24小时内涨幅上限，避免追高。",
-      "铁律3：强化基本面分析，提高盈亏比稳定性。"
+      "铁律1：优先考虑高波Meme的早期时机和买盘压力。",
+      "铁律2：严格控制市值区间，避免高风险资产。",
+      "铁律3：动态调整市值和动量参数，以适应市场变化。"
     ]
   },
   "trending_symbols": [
