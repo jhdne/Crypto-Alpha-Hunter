@@ -6,7 +6,7 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 9 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 12 条热搜、TVL与融资情报)"
     },
     "llm": {
       "ok": false,
@@ -23,20 +23,20 @@
   },
   "keywords": [
     {
-      "keyword": "#Reality Ecosystem",
-      "word": "#Reality Ecosystem",
+      "keyword": "#Binance Wallet IDO",
+      "word": "#Binance Wallet IDO",
       "heat": 92,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Entertainment",
+      "word": "#Entertainment",
+      "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Neobank",
       "word": "#Neobank",
-      "heat": 90,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Binance Wallet IDO",
-      "word": "#Binance Wallet IDO",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -47,30 +47,89 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Privacy Blockchain",
-      "word": "#Privacy Blockchain",
+      "keyword": "#bStocks Ecosystem",
+      "word": "#bStocks Ecosystem",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Privacy Coins",
-      "word": "#Privacy Coins",
+      "keyword": "#Layer 2 (L2)",
+      "word": "#Layer 2 (L2)",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] World Liberty Financial($WLFI), Variational X($VAR), USD1($USD1), Zylo Ecosystem($ZYLO), PumpChan($PUMPCHAN), Official Trump($TRUMP), Zcash($ZEC), Bitcoin($BTC)",
-    "🌊 [链上TVL异动] Theo Network thBill (RWA) TVL 7日激增 +287.3% 至 $45.8M",
-    "🌊 [链上TVL异动] Revert Lend (Lending) TVL 7日激增 +197.5% 至 $13.3M",
-    "🌊 [链上TVL异动] Accountable (Uncollateralized Lending) TVL 7日激增 +146.7% 至 $5.4M",
-    "🌊 [链上TVL异动] Wildcat Protocol (Uncollateralized Lending) TVL 7日激增 +141.6% 至 $12.7M",
-    "📰 [媒体快讯] 赵长鹏考虑就Netflix剧集《The Altruists》对其形象刻画采取法律行动",
+    "🔥 [全网热搜飙升] World Liberty Financial($WLFI), Official Trump($TRUMP), USD1($USD1), Bitcoin($BTC), Solana($SOL), Pudgy Penguins($PENGU), Sui($SUI), Hyperliquid($HYPE)",
+    "🌊 [链上TVL异动] Theo Network thBill (RWA) TVL 7日激增 +287.4% 至 $45.8M",
+    "🌊 [链上TVL异动] Revert Lend (Lending) TVL 7日激增 +198.9% 至 $13.3M",
+    "🌊 [链上TVL异动] Accountable (Uncollateralized Lending) TVL 7日激增 +144.9% 至 $5.4M",
+    "🌊 [链上TVL异动] Wildcat Protocol (Uncollateralized Lending) TVL 7日激增 +139.2% 至 $12.3M",
+    "📰 [媒体快讯] 币安计划于12月1日提供在香港上市的股票及ETF的交易服务",
+    "📰 [媒体快讯] Coinbase：目前未见AI对现行密码学构成实际威胁",
+    "📰 [媒体快讯] 彭博ETF分析师：在美国持有比特币的人数是持有比特币ETF人数的2.5倍",
+    "📰 [媒体快讯] OpenAI正式反诉苹果，指控其获取未发布硬件机密、施压供应商限制合作",
     "📰 [媒体快讯] Franklin Templeton makes room for HYPE in crypto index ETF",
     "📰 [媒体快讯] China sets March 2027 rollout for blockchain identity regulations",
     "📰 [媒体快讯] Binance to launch tokenized IPO program after regulatory approval: Yi He"
   ],
   "tracks": [
+    {
+      "id": "binance-wallet-ido",
+      "name": "Binance Wallet IDO",
+      "source": "🔥早期资金点火",
+      "change_24h": 6.14,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "binance-wallet-ido",
+      "赛道名称": "Binance Wallet IDO",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 6.14,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "entertainment",
+      "name": "Entertainment",
+      "source": "🔥早期资金点火",
+      "change_24h": 5.13,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "entertainment",
+      "赛道名称": "Entertainment",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 5.13,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "neobank",
+      "name": "Neobank",
+      "source": "🔥早期资金点火",
+      "change_24h": 2.86,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "neobank",
+      "赛道名称": "Neobank",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 2.86,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "real-world-assets-rwa",
+      "name": "Real World Assets (RWA)",
+      "source": "🔥早期资金点火",
+      "change_24h": 2.25,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "real-world-assets-rwa",
+      "赛道名称": "Real World Assets (RWA)",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 2.25,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
     {
       "id": "reality-ecosystem",
       "name": "Reality Ecosystem",
@@ -82,48 +141,6 @@
       "赛道名称": "Reality Ecosystem",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 4.9,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "neobank",
-      "name": "Neobank",
-      "source": "🔥早期资金点火",
-      "change_24h": 3.51,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "neobank",
-      "赛道名称": "Neobank",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 3.51,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "binance-wallet-ido",
-      "name": "Binance Wallet IDO",
-      "source": "🔥早期资金点火",
-      "change_24h": 1.59,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "binance-wallet-ido",
-      "赛道名称": "Binance Wallet IDO",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 1.59,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "real-world-assets-rwa",
-      "name": "Real World Assets (RWA)",
-      "source": "🔥早期资金点火",
-      "change_24h": 1.2,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "real-world-assets-rwa",
-      "赛道名称": "Real World Assets (RWA)",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 1.2,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -167,20 +184,6 @@
       "发现来源": "💰行业融合",
       "24h涨幅(%)": 2.14,
       "AI赛道简评": "游戏行业与区块链结合，市场接受度高，潜力巨大",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "bstocks-ecosystem",
-      "name": "bStocks Ecosystem",
-      "source": "🔥早期资金点火",
-      "change_24h": 6.49,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "bstocks-ecosystem",
-      "赛道名称": "bStocks Ecosystem",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 6.49,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
   ],
@@ -3371,33 +3374,45 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：Reality Ecosystem, Neobank, Binance Wallet IDO",
-    "time": "2026-11-29 03:34"
+    "content": "最新捕获赛道：Binance Wallet IDO, Entertainment, Neobank",
+    "time": "2026-11-29 13:41"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: World Liberty Financial($WLFI), Variational X($VAR), USD1($USD1), Zylo Ecosystem($ZYLO), PumpChan($PUMPCHAN), Official Trump($TRUMP), Zcash($ZEC), Bitcoin($BTC)"
+      "title": "全网热搜飙升: World Liberty Financial($WLFI), Official Trump($TRUMP), USD1($USD1), Bitcoin($BTC), Solana($SOL), Pudgy Penguins($PENGU), Sui($SUI), Hyperliquid($HYPE)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Theo Network thBill (RWA) TVL 7日激增 +287.3% 至 $45.8M"
+      "title": "Theo Network thBill (RWA) TVL 7日激增 +287.4% 至 $45.8M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Revert Lend (Lending) TVL 7日激增 +197.5% 至 $13.3M"
+      "title": "Revert Lend (Lending) TVL 7日激增 +198.9% 至 $13.3M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Accountable (Uncollateralized Lending) TVL 7日激增 +146.7% 至 $5.4M"
+      "title": "Accountable (Uncollateralized Lending) TVL 7日激增 +144.9% 至 $5.4M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Wildcat Protocol (Uncollateralized Lending) TVL 7日激增 +141.6% 至 $12.7M"
+      "title": "Wildcat Protocol (Uncollateralized Lending) TVL 7日激增 +139.2% 至 $12.3M"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "赵长鹏考虑就Netflix剧集《The Altruists》对其形象刻画采取法律行动"
+      "title": "币安计划于12月1日提供在香港上市的股票及ETF的交易服务"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "Coinbase：目前未见AI对现行密码学构成实际威胁"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "彭博ETF分析师：在美国持有比特币的人数是持有比特币ETF人数的2.5倍"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "OpenAI正式反诉苹果，指控其获取未发布硬件机密、施压供应商限制合作"
     },
     {
       "type": "📰 媒体快讯",
@@ -3414,20 +3429,20 @@
   ],
   "hot_keywords": [
     {
-      "keyword": "#Reality Ecosystem",
-      "word": "#Reality Ecosystem",
+      "keyword": "#Binance Wallet IDO",
+      "word": "#Binance Wallet IDO",
       "heat": 92,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Entertainment",
+      "word": "#Entertainment",
+      "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Neobank",
       "word": "#Neobank",
-      "heat": 90,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Binance Wallet IDO",
-      "word": "#Binance Wallet IDO",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -3438,19 +3453,19 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Privacy Blockchain",
-      "word": "#Privacy Blockchain",
+      "keyword": "#bStocks Ecosystem",
+      "word": "#bStocks Ecosystem",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Privacy Coins",
-      "word": "#Privacy Coins",
+      "keyword": "#Layer 2 (L2)",
+      "word": "#Layer 2 (L2)",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-11-29 11:38",
+  "updated_at": "2026-11-29 13:41:53 (UTC+8)",
   "evolution_state": {
     "generation": 16,
     "last_evolved_at": "2026-11-29 11:37",
@@ -3487,20 +3502,27 @@
   },
   "trending_symbols": [
     "WLFI",
-    "VAR",
-    "USD1",
-    "ZYLO",
-    "PUMPCHAN",
     "TRUMP",
-    "ZEC",
-    "BTC"
+    "USD1",
+    "BTC",
+    "SOL",
+    "PENGU",
+    "SUI",
+    "HYPE"
   ],
   "vc_entities": [],
   "allocation_matrix": [
     {
-      "track": "Reality Ecosystem",
+      "track": "Binance Wallet IDO",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Reality Ecosystem 头部高流动性核心协议",
+      "leader": "Binance Wallet IDO 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
+      "track": "Entertainment",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Entertainment 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
@@ -3508,13 +3530,6 @@
       "track": "Neobank",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
       "leader": "Neobank 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
-      "track": "Binance Wallet IDO",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Binance Wallet IDO 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
