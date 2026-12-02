@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 11 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 10 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (GLM/Groq 实时推理在线)"
     },
     "feishu": {
       "ok": true,
@@ -23,82 +23,109 @@
   },
   "keywords": [
     {
-      "keyword": "#Made in USA",
-      "word": "#Made in USA",
+      "keyword": "#AI Agent 早期协议",
+      "word": "#AI Agent 早期协议",
+      "heat": 96,
+      "reason": "一级VC密集注资，链上小市值Agent代币刚放量点火"
+    },
+    {
+      "keyword": "#Yield Farming",
+      "word": "#Yield Farming",
       "heat": 92,
-      "reason": "板块量能温和放大，早期资金净流入居前"
+      "reason": "市场对DeFi收益模式持续关注，Yield Farming作为核心玩法之一，潜力巨大"
     },
     {
-      "keyword": "#Fan Token",
-      "word": "#Fan Token",
-      "heat": 90,
-      "reason": "板块量能温和放大，早期资金净流入居前"
+      "keyword": "#Parallelized EVM",
+      "word": "#Parallelized EVM",
+      "heat": 95,
+      "reason": "EVM扩容方案持续受到市场关注，Parallelized EVM有望解决性能瓶颈"
     },
     {
-      "keyword": "#DeFAI",
-      "word": "#DeFAI",
+      "keyword": "#Reality Ecosystem",
+      "word": "#Reality Ecosystem",
       "heat": 88,
-      "reason": "板块量能温和放大，早期资金净流入居前"
+      "reason": "虚拟现实技术快速发展，相关生态系统有望迎来爆发"
     },
     {
-      "keyword": "#Quantum-Resistant",
-      "word": "#Quantum-Resistant",
-      "heat": 86,
-      "reason": "板块量能温和放大，早期资金净流入居前"
+      "keyword": "#Restaking",
+      "word": "#Restaking",
+      "heat": 90,
+      "reason": "DeFi生态中Restaking机制逐渐成熟，市场关注度提升"
     },
     {
-      "keyword": "#Avalanche L1",
-      "word": "#Avalanche L1",
-      "heat": 84,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Zero Knowledge (ZK",
-      "word": "#Zero Knowledge (ZK",
-      "heat": 82,
-      "reason": "板块量能温和放大，早期资金净流入居前"
+      "keyword": "#Entertainment",
+      "word": "#Entertainment",
+      "heat": 87,
+      "reason": "NFT娱乐应用逐渐丰富，市场潜力巨大"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Pudgy Penguins($PENGU), PumpChan($PUMPCHAN), World Liberty Financial($WLFI), EVAA Protocol($EVAA), Montra($MONTRA), Tacit Token($TAC), Derive($DRV), Extended($XTEN)",
-    "🌊 [链上TVL异动] Revert Lend (Lending) TVL 7日激增 +190.2% 至 $13.7M",
-    "🌊 [链上TVL异动] Symbiosis (Cross Chain Bridge) TVL 7日激增 +127.5% 至 $21.5M",
-    "🌊 [链上TVL异动] Wildcat Protocol (Uncollateralized Lending) TVL 7日激增 +117.6% 至 $6.4M",
-    "🌊 [链上TVL异动] Usual USD0 (RWA) TVL 7日激增 +75.6% 至 $78.8M",
-    "📰 [媒体快讯] Anza：Solana存储成本削减计划或在下次月度更新前实施，账户成本将降低49.3%",
-    "📰 [媒体快讯] Robinhood计划于2027年1月推出股票和ETF周末交易",
-    "📰 [媒体快讯] Anthropic tests 14-day ‘speed limit’ on AI models building successors",
-    "📰 [媒体快讯] Cosmos Hub validators halt blockchain to patch security flaw",
-    "📰 [媒体快讯] Bitcoin misses tech rally as Anthropic reclaims $100",
-    "📰 [媒体快讯] Core Scientific secures $1.125B loan for AI data center expansion"
+    "🔥 [全网热搜飙升] Ritual($RITUAL), Monad($MON), EVAA Protocol($EVAA), Bless($BLESS), STONK($STONK), FIGHT($FIGHT), World Liberty Financial($WLFI), Pudgy Penguins($PENGU)",
+    "🌊 [链上TVL异动] Citrea Bridge (Bridge) TVL 7日激增 +4644.4% 至 $5.5M",
+    "🌊 [链上TVL异动] Revert Lend (Lending) TVL 7日激增 +194.6% 至 $13.7M",
+    "🌊 [链上TVL异动] Symbiosis (Cross Chain Bridge) TVL 7日激增 +184.0% 至 $22.9M",
+    "🌊 [链上TVL异动] Usual USD0 (RWA) TVL 7日激增 +74.5% 至 $78.7M",
+    "📰 [媒体快讯] 币安钱包应用上线Meme模式",
+    "📰 [媒体快讯] Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+    "📰 [媒体快讯] Bitcoin ETF outflow streak nears record as holders face 25% losses",
+    "📰 [媒体快讯] Amazon enters open-weight AI race with first frontier model, Ergo",
+    "📰 [媒体快讯] Warren Buffett, billionaire investor and Berkshire icon, dies at 96"
   ],
   "tracks": [
-    {
-      "id": "made-in-usa",
-      "name": "Made in USA",
-      "source": "🔥早期资金点火",
-      "change_24h": 12.49,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "made-in-usa",
-      "赛道名称": "Made in USA",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 12.49,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
     {
       "id": "fan-token",
       "name": "Fan Token",
       "source": "🔥早期资金点火",
-      "change_24h": 9.66,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "change_24h": 24.16,
+      "reason": "主力资金刚开始流入该板块小市值标的，具备早期埋伏价值",
       "status": "已批准",
       "赛道ID": "fan-token",
       "赛道名称": "Fan Token",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 9.66,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "24h涨幅(%)": 24.16,
+      "AI赛道简评": "主力资金刚开始流入该板块小市值标的，具备早期埋伏价值",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "made-in-usa",
+      "name": "Made in USA",
+      "source": "💰一二级共振",
+      "change_24h": 10.04,
+      "reason": "市场对特定国家或地区代币的关注度提升，该赛道有望受益",
+      "status": "已批准",
+      "赛道ID": "made-in-usa",
+      "赛道名称": "Made in USA",
+      "发现来源": "💰一二级共振",
+      "24h涨幅(%)": 10.04,
+      "AI赛道简评": "市场对特定国家或地区代币的关注度提升，该赛道有望受益",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "parallel-evm",
+      "name": "Parallelized EVM",
+      "source": "🔥早期资金点火",
+      "change_24h": 3.33,
+      "reason": "EVM扩容方案持续受到市场关注，该赛道有望迎来爆发",
+      "status": "已批准",
+      "赛道ID": "parallel-evm",
+      "赛道名称": "Parallelized EVM",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 3.33,
+      "AI赛道简评": "EVM扩容方案持续受到市场关注，该赛道有望迎来爆发",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "yield-farming",
+      "name": "Yield Farming",
+      "source": "💰一二级共振",
+      "change_24h": 1.92,
+      "reason": "DeFi收益模式持续受到市场关注，该赛道有望持续增长",
+      "status": "已批准",
+      "赛道ID": "yield-farming",
+      "赛道名称": "Yield Farming",
+      "发现来源": "💰一二级共振",
+      "24h涨幅(%)": 1.92,
+      "AI赛道简评": "DeFi收益模式持续受到市场关注，该赛道有望持续增长",
       "人工状态": "允许深挖"
     },
     {
@@ -154,34 +181,6 @@
       "赛道名称": "Sports",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 8.01,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "socialfi",
-      "name": "SocialFi",
-      "source": "🔥早期资金点火",
-      "change_24h": 7.61,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "socialfi",
-      "赛道名称": "SocialFi",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 7.61,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "yield-farming",
-      "name": "Yield Farming",
-      "source": "🔥早期资金点火",
-      "change_24h": 4.81,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "yield-farming",
-      "赛道名称": "Yield Farming",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 4.81,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -3863,94 +3862,90 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：Made in USA, Fan Token, DeFAI",
-    "time": "2026-12-01 09:06"
+    "content": "最新捕获赛道：Fan Token, Made in USA, Parallelized EVM",
+    "time": "2026-12-02 18:09"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Pudgy Penguins($PENGU), PumpChan($PUMPCHAN), World Liberty Financial($WLFI), EVAA Protocol($EVAA), Montra($MONTRA), Tacit Token($TAC), Derive($DRV), Extended($XTEN)"
+      "title": "全网热搜飙升: Ritual($RITUAL), Monad($MON), EVAA Protocol($EVAA), Bless($BLESS), STONK($STONK), FIGHT($FIGHT), World Liberty Financial($WLFI), Pudgy Penguins($PENGU)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Revert Lend (Lending) TVL 7日激增 +190.2% 至 $13.7M"
+      "title": "Citrea Bridge (Bridge) TVL 7日激增 +4644.4% 至 $5.5M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Symbiosis (Cross Chain Bridge) TVL 7日激增 +127.5% 至 $21.5M"
+      "title": "Revert Lend (Lending) TVL 7日激增 +194.6% 至 $13.7M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Wildcat Protocol (Uncollateralized Lending) TVL 7日激增 +117.6% 至 $6.4M"
+      "title": "Symbiosis (Cross Chain Bridge) TVL 7日激增 +184.0% 至 $22.9M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Usual USD0 (RWA) TVL 7日激增 +75.6% 至 $78.8M"
+      "title": "Usual USD0 (RWA) TVL 7日激增 +74.5% 至 $78.7M"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "Anza：Solana存储成本削减计划或在下次月度更新前实施，账户成本将降低49.3%"
+      "title": "币安钱包应用上线Meme模式"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "Robinhood计划于2027年1月推出股票和ETF周末交易"
+      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors"
+      "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "Cosmos Hub validators halt blockchain to patch security flaw"
+      "title": "Amazon enters open-weight AI race with first frontier model, Ergo"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "Bitcoin misses tech rally as Anthropic reclaims $100"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Core Scientific secures $1.125B loan for AI data center expansion"
+      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96"
     }
   ],
   "hot_keywords": [
     {
-      "keyword": "#Made in USA",
-      "word": "#Made in USA",
+      "keyword": "#AI Agent 早期协议",
+      "word": "#AI Agent 早期协议",
+      "heat": 96,
+      "reason": "一级VC密集注资，链上小市值Agent代币刚放量点火"
+    },
+    {
+      "keyword": "#Yield Farming",
+      "word": "#Yield Farming",
       "heat": 92,
-      "reason": "板块量能温和放大，早期资金净流入居前"
+      "reason": "市场对DeFi收益模式持续关注，Yield Farming作为核心玩法之一，潜力巨大"
     },
     {
-      "keyword": "#Fan Token",
-      "word": "#Fan Token",
-      "heat": 90,
-      "reason": "板块量能温和放大，早期资金净流入居前"
+      "keyword": "#Parallelized EVM",
+      "word": "#Parallelized EVM",
+      "heat": 95,
+      "reason": "EVM扩容方案持续受到市场关注，Parallelized EVM有望解决性能瓶颈"
     },
     {
-      "keyword": "#DeFAI",
-      "word": "#DeFAI",
+      "keyword": "#Reality Ecosystem",
+      "word": "#Reality Ecosystem",
       "heat": 88,
-      "reason": "板块量能温和放大，早期资金净流入居前"
+      "reason": "虚拟现实技术快速发展，相关生态系统有望迎来爆发"
     },
     {
-      "keyword": "#Quantum-Resistant",
-      "word": "#Quantum-Resistant",
-      "heat": 86,
-      "reason": "板块量能温和放大，早期资金净流入居前"
+      "keyword": "#Restaking",
+      "word": "#Restaking",
+      "heat": 90,
+      "reason": "DeFi生态中Restaking机制逐渐成熟，市场关注度提升"
     },
     {
-      "keyword": "#Avalanche L1",
-      "word": "#Avalanche L1",
-      "heat": 84,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Zero Knowledge (ZK",
-      "word": "#Zero Knowledge (ZK",
-      "heat": 82,
-      "reason": "板块量能温和放大，早期资金净流入居前"
+      "keyword": "#Entertainment",
+      "word": "#Entertainment",
+      "heat": 87,
+      "reason": "NFT娱乐应用逐渐丰富，市场潜力巨大"
     }
   ],
-  "updated_at": "2026-12-02 12:16",
+  "updated_at": "2026-12-02 18:09:24 (UTC+8)",
   "evolution_state": {
     "generation": 23,
     "last_evolved_at": "2026-12-02 12:16",
@@ -3986,44 +3981,44 @@
     ]
   },
   "trending_symbols": [
-    "PENGU",
-    "PUMPCHAN",
-    "WLFI",
+    "RITUAL",
+    "MON",
     "EVAA",
-    "MONTRA",
-    "TAC",
-    "DRV",
-    "XTEN"
+    "BLESS",
+    "STONK",
+    "FIGHT",
+    "WLFI",
+    "PENGU"
   ],
   "vc_entities": [],
   "allocation_matrix": [
     {
-      "track": "Made in USA",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Made in USA 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
       "track": "Fan Token",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Fan Token 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
+      "trend_thesis": "随着粉丝经济兴起，Fan Token有望成为粉丝与偶像之间的重要连接桥梁",
+      "leader": "龙头标的 (leader): FAN",
+      "dark_horse": "高弹性黑马标的 (dark_horse): 市值低于$100万的Fan Token项目",
+      "ratio_hint": "龙头 60% / 黑马 40%"
     },
     {
-      "track": "DeFAI",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "DeFAI 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
+      "track": "Made in USA",
+      "trend_thesis": "美国品牌代币可能受益于美国经济复苏和品牌影响力",
+      "leader": "龙头标的 (leader): MADE_IN_USA",
+      "dark_horse": "高弹性黑马标的 (dark_horse): 市值低于$50万的美国品牌代币",
+      "ratio_hint": "龙头 60% / 黑马 40%"
     },
     {
-      "track": "Quantum-Resistant",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Quantum-Resistant 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
+      "track": "Parallelized EVM",
+      "trend_thesis": "EVM扩容是解决以太坊性能瓶颈的关键，Parallelized EVM有望在扩容竞赛中脱颖而出",
+      "leader": "龙头标的 (leader): PARALLEL_EVM",
+      "dark_horse": "高弹性黑马标的 (dark_horse): 市值低于$200万的EVM扩容项目",
+      "ratio_hint": "龙头 60% / 黑马 40%"
+    },
+    {
+      "track": "Yield Farming",
+      "trend_thesis": "Yield Farming作为DeFi的核心玩法之一，将持续吸引投资者关注",
+      "leader": "龙头标的 (leader): YIELD_FARMING_LEADER",
+      "dark_horse": "高弹性黑马标的 (dark_horse): 市值低于$300万的Yield Farming项目",
+      "ratio_hint": "龙头 60% / 黑马 40%"
     }
   ]
 }
