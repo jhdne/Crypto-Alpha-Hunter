@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 10 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 8 条热搜、TVL与融资情报)"
     },
     "llm": {
       "ok": true,
-      "msg": "正常 (GLM/Groq 实时推理在线)"
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": true,
@@ -23,55 +23,109 @@
   },
   "keywords": [
     {
-      "keyword": "#AI Agent 早期协议",
-      "word": "#AI Agent 早期协议",
-      "heat": 96,
-      "reason": "一级VC密集注资，链上小市值Agent代币刚放量点火"
-    },
-    {
-      "keyword": "#Yield Farming",
-      "word": "#Yield Farming",
+      "keyword": "#Binance Buildkey T",
+      "word": "#Binance Buildkey T",
       "heat": 92,
-      "reason": "市场对DeFi收益模式持续关注，Yield Farming作为核心玩法之一，潜力巨大"
+      "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Parallelized EVM",
-      "word": "#Parallelized EVM",
-      "heat": 95,
-      "reason": "EVM扩容方案持续受到市场关注，Parallelized EVM有望解决性能瓶颈"
+      "keyword": "#Robinhood Chain Me",
+      "word": "#Robinhood Chain Me",
+      "heat": 90,
+      "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Reality Ecosystem",
       "word": "#Reality Ecosystem",
       "heat": 88,
-      "reason": "虚拟现实技术快速发展，相关生态系统有望迎来爆发"
+      "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Restaking",
-      "word": "#Restaking",
-      "heat": 90,
-      "reason": "DeFi生态中Restaking机制逐渐成熟，市场关注度提升"
+      "keyword": "#Masternodes",
+      "word": "#Masternodes",
+      "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Entertainment",
-      "word": "#Entertainment",
-      "heat": 87,
-      "reason": "NFT娱乐应用逐渐丰富，市场潜力巨大"
+      "keyword": "#Parallelized EVM",
+      "word": "#Parallelized EVM",
+      "heat": 84,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Cat-Themed",
+      "word": "#Cat-Themed",
+      "heat": 82,
+      "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Ritual($RITUAL), Monad($MON), EVAA Protocol($EVAA), Bless($BLESS), STONK($STONK), FIGHT($FIGHT), World Liberty Financial($WLFI), Pudgy Penguins($PENGU)",
-    "🌊 [链上TVL异动] Citrea Bridge (Bridge) TVL 7日激增 +4644.4% 至 $5.5M",
-    "🌊 [链上TVL异动] Revert Lend (Lending) TVL 7日激增 +194.6% 至 $13.7M",
-    "🌊 [链上TVL异动] Symbiosis (Cross Chain Bridge) TVL 7日激增 +184.0% 至 $22.9M",
-    "🌊 [链上TVL异动] Usual USD0 (RWA) TVL 7日激增 +74.5% 至 $78.7M",
-    "📰 [媒体快讯] 币安钱包应用上线Meme模式",
-    "📰 [媒体快讯] Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
-    "📰 [媒体快讯] Bitcoin ETF outflow streak nears record as holders face 25% losses",
-    "📰 [媒体快讯] Amazon enters open-weight AI race with first frontier model, Ergo",
-    "📰 [媒体快讯] Warren Buffett, billionaire investor and Berkshire icon, dies at 96"
+    "🔥 [全网热搜飙升] Ritual($RITUAL), Pudgy Penguins($PENGU), ApeCoin($APE), EVAA Protocol($EVAA), Bitcoin($BTC), Monad($MON), Billions Network($BILL), River($RIVER)",
+    "🌊 [链上TVL异动] Revert Lend (Lending) TVL 7日激增 +177.6% 至 $13.2M",
+    "🌊 [链上TVL异动] Symbiosis (Cross Chain Bridge) TVL 7日激增 +129.6% 至 $19.0M",
+    "🌊 [链上TVL异动] Wildcat Protocol (Uncollateralized Lending) TVL 7日激增 +100.0% 至 $8.6M",
+    "🌊 [链上TVL异动] Defa By InvoiceMate (RWA) TVL 7日激增 +71.6% 至 $12.3M",
+    "📰 [媒体快讯] OpenAI与SpaceX达成协议，允许Grok Build使用其模型",
+    "📰 [媒体快讯] 贵金属P2P交易市场Pure完成1250万美元A轮融资，a16z领投",
+    "📰 [媒体快讯] NSA urges immediate shift to quantum-resistant security after AI breakthroughs"
   ],
   "tracks": [
+    {
+      "id": "binance-buildkey-tge",
+      "name": "Binance Buildkey TGE",
+      "source": "🔥早期资金点火",
+      "change_24h": 16.92,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "binance-buildkey-tge",
+      "赛道名称": "Binance Buildkey TGE",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 16.92,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "robinhood-chain-meme",
+      "name": "Robinhood Chain Meme",
+      "source": "🔥早期资金点火",
+      "change_24h": 7.08,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "robinhood-chain-meme",
+      "赛道名称": "Robinhood Chain Meme",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 7.08,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "reality-ecosystem",
+      "name": "Reality Ecosystem",
+      "source": "🔥早期资金点火",
+      "change_24h": 6.26,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "reality-ecosystem",
+      "赛道名称": "Reality Ecosystem",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 6.26,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "masternodes",
+      "name": "Masternodes",
+      "source": "🔥早期资金点火",
+      "change_24h": 3.99,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "masternodes",
+      "赛道名称": "Masternodes",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 3.99,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
     {
       "id": "fan-token",
       "name": "Fan Token",
@@ -127,65 +181,79 @@
       "24h涨幅(%)": 1.92,
       "AI赛道简评": "DeFi收益模式持续受到市场关注，该赛道有望持续增长",
       "人工状态": "允许深挖"
-    },
-    {
-      "id": "defai",
-      "name": "DeFAI",
-      "source": "🔥早期资金点火",
-      "change_24h": 9.47,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "defai",
-      "赛道名称": "DeFAI",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 9.47,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "quantum-resistant",
-      "name": "Quantum-Resistant",
-      "source": "🔥早期资金点火",
-      "change_24h": 7.25,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "quantum-resistant",
-      "赛道名称": "Quantum-Resistant",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 7.25,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "reality-ecosystem",
-      "name": "Reality Ecosystem",
-      "source": "🔥早期资金点火",
-      "change_24h": 16.34,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "reality-ecosystem",
-      "赛道名称": "Reality Ecosystem",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 16.34,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "sports",
-      "name": "Sports",
-      "source": "🔥早期资金点火",
-      "change_24h": 8.01,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "sports",
-      "赛道名称": "Sports",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 8.01,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
     }
   ],
   "projects": [
+    {
+      "name": "Santa Ai",
+      "symbol": "SANTA",
+      "chain": "robinhood",
+      "contract": "0xbD45e923DD225BCb1865557d92f08D0a51637F56",
+      "price": 0.0004172,
+      "mc_usd": 417211.0,
+      "mc_fdv_ratio": 100.0,
+      "liq_usd": 48705.79,
+      "vol_24h": 203778.13,
+      "vol_1h": 12817.27,
+      "chg_1h": 4.48,
+      "chg_6h": 73.66,
+      "chg_24h": 236.0,
+      "buys_24h": 801,
+      "sells_24h": 512,
+      "buy_ratio": 61.0,
+      "pool_age_hours": 145.87541203392877,
+      "age_label": "6.1天(次新轮动)",
+      "matched_kw": "",
+      "source": "DexScreener",
+      "dex_url": "https://dexscreener.com/robinhood/0xe304e2dbd6a2819560ae382d448ef88d4b0a2d38e0f975658e38a8ba5bac894c",
+      "project_type": "🌪️ 高波Meme",
+      "track": "Robinhood 早期新盘",
+      "mc_wan": 41.72,
+      "liq_wan": 4.87,
+      "vol_wan": 20.38,
+      "entry_timing": "🚀 二波洗盘突破",
+      "timing_score": 77.0,
+      "turnover_24h": 48.8,
+      "memory_summary": "相似历史案例：$MOSTO(相似度0.98, 市值$5.05万, 收益-12.3%, 止损/亏损); $LEONIDA(相似度0.96, 市值$63.62万, 收益-98.3%, 止损/亏损); $FORTNITE2(相似度0.94, 市值$63.95万, 收益-91.9%, 止损/亏损) | 命中Playbook：[offense] 二波洗盘突破豁免(exempt_deadcat)",
+      "memory_score_adj": 5.0,
+      "quant_score": 84.0,
+      "vc_hits": [],
+      "security_status": "未覆盖链放行",
+      "news_context": "$SANTACOIN - SANTAHOOD TOKEN CRYPTO COIN HOW TO BUY SANTA MEMECOIN ROBINHOOD BLOCKCHAIN UNISWAP DEX | SANTAHOOD on X: \"E",
+      "cv_score": 80.0,
+      "cv_signals": [
+        "链上真实放量买盘",
+        "多平台热点共振",
+        "外部催化/开发活跃"
+      ],
+      "cv_confidence": "高置信度(3维交叉)",
+      "position_tier": "重仓狙击(3-5%)",
+      "stop_loss_pct": -18.0,
+      "take_profit_pct": 80.0,
+      "score": 83.9,
+      "report": "历史相似案例收益可观，但需注意高位派发风险，谨慎操作。",
+      "catalyst": "Robinhood新盘，强动量，链上真实放量",
+      "found_at": "2026-12-03 10:37",
+      "recommended_price": 0.0004172,
+      "live_price": 0.0004172,
+      "peak_price": 0.0004172,
+      "peak_roi_pct": 0.0,
+      "live_roi_pct": 0.0,
+      "max_drawdown_pct": 0.0,
+      "roi_history": [
+        0.0
+      ],
+      "trend_status": "新入选",
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": 0.0,
+      "chg_7d": 0.0,
+      "ath_drop": 0.0,
+      "commits_4w": 0
+    },
     {
       "name": "microduck",
       "symbol": "MICRODUCK",
@@ -239,15 +307,23 @@
       "catalyst": "公链Robinhood背书，FAN TOKEN热点助力",
       "found_at": "2026-12-02 12:16",
       "recommended_price": 0.004093,
-      "live_price": 0.004093,
+      "live_price": 0.004,
       "peak_price": 0.004093,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": 0.0,
-      "max_drawdown_pct": 0.0,
+      "live_roi_pct": -2.27,
+      "max_drawdown_pct": -2.27,
       "roi_history": [
-        0.0
+        0.0,
+        -2.27
       ],
-      "trend_status": "新入选"
+      "trend_status": "窄幅震荡",
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": -2.27,
+      "chg_7d": 0.0
     },
     {
       "name": "SI Claudia",
@@ -309,7 +385,14 @@
       ],
       "trend_status": "新入选",
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": 0.0,
+      "chg_7d": 0.0
     },
     {
       "name": "LONGCAT",
@@ -360,19 +443,27 @@
       "catalyst": "早期点火，资金共识强，链上真实放量",
       "found_at": "2026-11-30 23:09",
       "recommended_price": 0.000312,
-      "live_price": 0.0008454,
-      "peak_price": 0.0008454,
-      "peak_roi_pct": 170.96,
-      "live_roi_pct": 170.96,
+      "live_price": 0.001302,
+      "peak_price": 0.001302,
+      "peak_roi_pct": 317.31,
+      "live_roi_pct": 317.31,
       "max_drawdown_pct": 0.0,
       "roi_history": [
         0.0,
         56.73,
-        170.96
+        170.96,
+        317.31
       ],
-      "trend_status": "主升浪",
+      "trend_status": "✅ 止盈落袋",
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.001302,
+      "closed_roi_pct": 317.31,
+      "close_reason": "take_profit",
+      "effective_roi_pct": 317.31,
+      "chg_7d": 0.0
     },
     {
       "name": "Cartoon Money",
@@ -427,17 +518,25 @@
       "catalyst": "链上真实放量，多平台热点共振",
       "found_at": "2026-11-30 23:09",
       "recommended_price": 0.006049,
-      "live_price": 0.00518,
+      "live_price": 0.0037,
       "peak_price": 0.006527,
       "peak_roi_pct": 7.9,
-      "live_roi_pct": -14.37,
-      "max_drawdown_pct": -14.37,
+      "live_roi_pct": -38.83,
+      "max_drawdown_pct": -38.83,
       "roi_history": [
         0.0,
         7.9,
-        -14.37
+        -14.37,
+        -38.83
       ],
-      "trend_status": "破位回撤"
+      "trend_status": "🛑 触发止损",
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.0037,
+      "closed_roi_pct": -38.83,
+      "close_reason": "stop_loss",
+      "effective_roi_pct": -38.83,
+      "chg_7d": 0.0
     },
     {
       "name": "Fortnite 2",
@@ -486,20 +585,28 @@
       "catalyst": "Fortnite Crypto-Themed Storyline",
       "found_at": "2026-11-30 11:17",
       "recommended_price": 0.0006331860594391472,
-      "live_price": 4.264883809e-05,
+      "live_price": 5.139537471e-05,
       "peak_price": 0.0006331860594391472,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -93.26,
+      "live_roi_pct": -91.88,
       "max_drawdown_pct": -93.26,
       "roi_history": [
         0.0,
         -54.61,
         -89.52,
-        -93.26
+        -93.26,
+        -91.88
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "🛑 触发止损",
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 5.139537471e-05,
+      "closed_roi_pct": -91.88,
+      "close_reason": "stop_loss",
+      "effective_roi_pct": -91.88,
+      "chg_7d": 0.0
     },
     {
       "name": "Melyon",
@@ -565,7 +672,14 @@
       ],
       "trend_status": "破位回撤",
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": -88.65,
+      "chg_7d": 0.0
     },
     {
       "name": "MOSTO",
@@ -615,22 +729,30 @@
       "catalyst": "Solana meme市场热潮，潜在市场爆发力",
       "found_at": "2026-11-30 05:35",
       "recommended_price": 5.048e-05,
-      "live_price": 4.800003037e-05,
+      "live_price": 4.425256319e-05,
       "peak_price": 8.551e-05,
       "peak_roi_pct": 69.39,
-      "live_roi_pct": -4.91,
-      "max_drawdown_pct": -4.91,
+      "live_roi_pct": -12.34,
+      "max_drawdown_pct": -12.34,
       "roi_history": [
         0.0,
         -1.04,
         69.39,
         19.65,
         20.78,
-        -4.91
+        -4.91,
+        -12.34
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "⏱️ 到期结算",
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 4.425256319e-05,
+      "closed_roi_pct": -12.34,
+      "close_reason": "time_expiry",
+      "effective_roi_pct": -12.34,
+      "chg_7d": 0.0
     },
     {
       "name": "Longbow",
@@ -684,10 +806,10 @@
       "catalyst": "FAN TOKEN 热度高，多平台共振",
       "found_at": "2026-11-30 05:35",
       "recommended_price": 0.002258,
-      "live_price": 0.003268,
-      "peak_price": 0.003268,
-      "peak_roi_pct": 44.73,
-      "live_roi_pct": 44.73,
+      "live_price": 0.003326,
+      "peak_price": 0.003326,
+      "peak_roi_pct": 47.3,
+      "live_roi_pct": 47.3,
       "max_drawdown_pct": -8.06,
       "roi_history": [
         0.0,
@@ -695,9 +817,17 @@
         -4.65,
         -8.06,
         -2.04,
-        44.73
+        44.73,
+        47.3
       ],
-      "trend_status": "主升浪"
+      "trend_status": "⏱️ 到期结算",
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.003326,
+      "closed_roi_pct": 47.3,
+      "close_reason": "time_expiry",
+      "effective_roi_pct": 47.3,
+      "chg_7d": 0.0
     },
     {
       "name": "XRP1000",
@@ -748,11 +878,11 @@
       "catalyst": "XRP生态支持，链上放量买盘",
       "found_at": "2026-11-29 11:38",
       "recommended_price": 9.065e-05,
-      "live_price": 6.51582657e-05,
+      "live_price": 4.792264649e-06,
       "peak_price": 0.0002107,
       "peak_roi_pct": 132.43,
-      "live_roi_pct": -28.12,
-      "max_drawdown_pct": -28.12,
+      "live_roi_pct": -94.71,
+      "max_drawdown_pct": -94.71,
       "roi_history": [
         0.0,
         20.57,
@@ -761,11 +891,19 @@
         123.83,
         132.43,
         50.14,
-        -28.12
+        -28.12,
+        -94.71
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "🛑 触发止损",
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 4.792264649e-06,
+      "closed_roi_pct": -94.71,
+      "close_reason": "stop_loss",
+      "effective_roi_pct": -94.71,
+      "chg_7d": 0.0
     },
     {
       "name": "Staked POL",
@@ -820,10 +958,10 @@
       "catalyst": "Polygon推出sPOL liquid staking token",
       "found_at": "2026-11-28 15:27",
       "recommended_price": 0.07813,
-      "live_price": 0.07821791786,
+      "live_price": 0.07627066335,
       "peak_price": 0.07821791786,
       "peak_roi_pct": 0.11,
-      "live_roi_pct": 0.11,
+      "live_roi_pct": -2.38,
       "max_drawdown_pct": -2.53,
       "roi_history": [
         0.0,
@@ -835,9 +973,17 @@
         -0.86,
         -1.53,
         -2.53,
-        0.11
+        0.11,
+        -2.38
       ],
-      "trend_status": "企稳反弹"
+      "trend_status": "⏱️ 到期结算",
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.07627066335,
+      "closed_roi_pct": -2.38,
+      "close_reason": "time_expiry",
+      "effective_roi_pct": -2.38,
+      "chg_7d": 0.0
     },
     {
       "name": "Fireball",
@@ -889,10 +1035,10 @@
       "catalyst": "Solana新盘链上放量，多平台热点共振",
       "found_at": "2026-11-28 15:27",
       "recommended_price": 0.0004706,
-      "live_price": 1.929778412e-06,
+      "live_price": 1.901029147e-06,
       "peak_price": 0.0004706,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -99.59,
+      "live_roi_pct": -99.6,
       "max_drawdown_pct": -99.61,
       "roi_history": [
         0.0,
@@ -905,11 +1051,19 @@
         -99.61,
         -99.61,
         -99.59,
-        -99.59
+        -99.59,
+        -99.6
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "🛑 触发止损",
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 1.901029147e-06,
+      "closed_roi_pct": -99.6,
+      "close_reason": "stop_loss",
+      "effective_roi_pct": -99.6,
+      "chg_7d": 0.0
     },
     {
       "name": "Bitcoin Inu",
@@ -973,7 +1127,14 @@
       ],
       "trend_status": "破位回撤",
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": -69.9,
+      "chg_7d": 0.0
     },
     {
       "name": "Fiona the Hippo",
@@ -1033,7 +1194,14 @@
       "roi_history": [
         0.0
       ],
-      "trend_status": "新入选"
+      "trend_status": "新入选",
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": 0.0,
+      "chg_7d": 0.0
     },
     {
       "name": "Agent ID",
@@ -1106,7 +1274,14 @@
       ],
       "trend_status": "主升浪",
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": 124.45,
+      "chg_7d": 0.0
     },
     {
       "name": "Texel",
@@ -1157,13 +1332,12 @@
       "catalyst": "Robinhood背书，链上真实买盘",
       "found_at": "2026-11-26 20:11",
       "recommended_price": 0.00259862608915605,
-      "live_price": 0.0003666,
+      "live_price": 0.0005433,
       "peak_price": 0.00259862608915605,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -85.89,
+      "live_roi_pct": -79.09,
       "max_drawdown_pct": -85.89,
       "roi_history": [
-        -44.51,
         -23.34,
         -39.24,
         -37.04,
@@ -1174,9 +1348,17 @@
         -51.4,
         -55.55,
         -79.1,
-        -85.89
+        -85.89,
+        -79.09
       ],
-      "trend_status": "破位回撤"
+      "trend_status": "🛑 触发止损",
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.0005433,
+      "closed_roi_pct": -79.09,
+      "close_reason": "stop_loss",
+      "effective_roi_pct": -79.09,
+      "chg_7d": 0.0
     },
     {
       "name": "Universal High Income",
@@ -1240,7 +1422,14 @@
         0.0,
         48.5
       ],
-      "trend_status": "主升浪"
+      "trend_status": "主升浪",
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": 48.5,
+      "chg_7d": 0.0
     },
     {
       "name": "Santa Coin",
@@ -1313,7 +1502,14 @@
       ],
       "trend_status": "稳步走强",
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": 14.43,
+      "chg_7d": 0.0
     },
     {
       "name": "ROBINCAT",
@@ -1364,13 +1560,12 @@
       "catalyst": "ROBINHOOD公链背书，合成美元概念共振",
       "found_at": "2026-11-26 03:07",
       "recommended_price": 0.0007791,
-      "live_price": 0.0008553,
+      "live_price": 0.0007851,
       "peak_price": 0.0009402,
       "peak_roi_pct": 20.68,
-      "live_roi_pct": 9.78,
+      "live_roi_pct": 0.77,
       "max_drawdown_pct": -3.09,
       "roi_history": [
-        12.33,
         14.81,
         17.17,
         14.62,
@@ -1381,11 +1576,19 @@
         12.99,
         12.07,
         20.68,
-        9.78
+        9.78,
+        0.77
       ],
-      "trend_status": "稳步走强",
+      "trend_status": "⏱️ 到期结算",
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.0007851,
+      "closed_roi_pct": 0.77,
+      "close_reason": "time_expiry",
+      "effective_roi_pct": 0.77,
+      "chg_7d": 0.0
     },
     {
       "name": "A Meme Coin",
@@ -1440,13 +1643,12 @@
       "catalyst": "Robinhood公链背书，#FAN TOKEN热点",
       "found_at": "2026-11-26 03:07",
       "recommended_price": 0.003071,
-      "live_price": 0.003793,
-      "peak_price": 0.003793,
-      "peak_roi_pct": 23.51,
-      "live_roi_pct": 23.51,
+      "live_price": 0.005111,
+      "peak_price": 0.005111,
+      "peak_roi_pct": 66.43,
+      "live_roi_pct": 66.43,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        5.08,
         4.88,
         4.01,
         2.83,
@@ -1457,9 +1659,17 @@
         12.99,
         21.69,
         15.5,
-        23.51
+        23.51,
+        66.43
       ],
-      "trend_status": "稳步走强"
+      "trend_status": "⏱️ 到期结算",
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.005111,
+      "closed_roi_pct": 66.43,
+      "close_reason": "time_expiry",
+      "effective_roi_pct": 66.43,
+      "chg_7d": 0.0
     },
     {
       "name": "Greatest Meme Ever",
@@ -1510,13 +1720,12 @@
       "catalyst": "公链Robinhood背书，FAN TOKEN热点助力",
       "found_at": "2026-11-25 16:07",
       "recommended_price": 0.0004028,
-      "live_price": 0.0004262,
+      "live_price": 0.000423,
       "peak_price": 0.0005557,
       "peak_roi_pct": 37.96,
-      "live_roi_pct": 5.81,
+      "live_roi_pct": 5.01,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        16.31,
         14.45,
         13.75,
         9.29,
@@ -1527,11 +1736,19 @@
         37.96,
         36.47,
         12.21,
-        5.81
+        5.81,
+        5.01
       ],
-      "trend_status": "稳步走强",
+      "trend_status": "⏱️ 到期结算",
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.000423,
+      "closed_roi_pct": 5.01,
+      "close_reason": "time_expiry",
+      "effective_roi_pct": 5.01,
+      "chg_7d": 0.0
     },
     {
       "name": "Fiona the Hippo",
@@ -1584,13 +1801,12 @@
       "catalyst": "Solana新盘，资金共识强，链上真实放量",
       "found_at": "2026-11-24 14:18",
       "recommended_price": 0.004239185940793864,
-      "live_price": 0.0003326,
+      "live_price": 0.0004851,
       "peak_price": 0.004239185940793864,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -92.15,
+      "live_roi_pct": -88.56,
       "max_drawdown_pct": -92.15,
       "roi_history": [
-        -71.57,
         -69.31,
         -73.37,
         -81.96,
@@ -1601,9 +1817,17 @@
         -86.69,
         -88.44,
         -90.76,
-        -92.15
+        -92.15,
+        -88.56
       ],
-      "trend_status": "破位回撤"
+      "trend_status": "🛑 触发止损",
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.0004851,
+      "closed_roi_pct": -88.56,
+      "close_reason": "stop_loss",
+      "effective_roi_pct": -88.56,
+      "chg_7d": 0.0
     },
     {
       "name": "SpaceX Inu",
@@ -1669,7 +1893,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": -45.32,
+      "chg_7d": 0.0
     },
     {
       "name": "Singularity",
@@ -1735,7 +1966,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": -93.91,
+      "chg_7d": 0.0
     },
     {
       "name": "DacityCoin",
@@ -1771,13 +2009,12 @@
       "catalyst": "Solana Compass 推荐及温和放量突破",
       "found_at": "2026-11-22 20:34",
       "recommended_price": 0.0028476049332956978,
-      "live_price": 0.001002,
-      "live_roi_pct": -64.81,
+      "live_price": 0.001302,
+      "live_roi_pct": -54.28,
       "peak_price": 0.0028476049332956978,
       "peak_roi_pct": 0.0,
       "max_drawdown_pct": -77.78,
       "roi_history": [
-        -66.98,
         -70.23,
         -73.09,
         -72.38,
@@ -1788,9 +2025,10 @@
         -77.78,
         -75.65,
         -64.39,
-        -64.81
+        -64.81,
+        -54.28
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "🛑 触发止损",
       "turnover_24h": 68.2,
       "cv_score": 65.0,
       "cv_signals": [],
@@ -1801,7 +2039,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.001302,
+      "closed_roi_pct": -54.28,
+      "close_reason": "stop_loss",
+      "effective_roi_pct": -54.28,
+      "chg_7d": 0.0
     },
     {
       "name": "NVIDIA Corporation",
@@ -1837,13 +2082,12 @@
       "catalyst": "Base公链新盘，NVIDIA关联，温和放量",
       "found_at": "2026-11-22 06:45",
       "recommended_price": 129.777275335408,
-      "live_price": 154.19,
-      "live_roi_pct": 18.81,
+      "live_price": 151.45,
+      "live_roi_pct": 16.7,
       "peak_price": 163.28,
       "peak_roi_pct": 25.82,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        14.43,
         14.45,
         13.84,
         14.18,
@@ -1854,9 +2098,10 @@
         15.82,
         14.7,
         16.96,
-        18.81
+        18.81,
+        16.7
       ],
-      "trend_status": "稳步走强",
+      "trend_status": "⏱️ 到期结算",
       "turnover_24h": 174.1,
       "cv_score": 65.0,
       "cv_signals": [],
@@ -1867,7 +2112,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 151.45,
+      "closed_roi_pct": 16.7,
+      "close_reason": "time_expiry",
+      "effective_roi_pct": 16.7,
+      "chg_7d": 0.0
     },
     {
       "name": "Ah Shit, Here We Go Again",
@@ -1921,7 +2173,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": 0.0,
+      "chg_7d": 0.0
     },
     {
       "name": "GTA6CAT",
@@ -1958,13 +2217,12 @@
       "catalyst": "早期温和放量，买盘占比高",
       "found_at": "2026-11-21 21:38",
       "recommended_price": 0.002457,
-      "live_price": 0.001291,
-      "live_roi_pct": -47.46,
+      "live_price": 0.000853,
+      "live_roi_pct": -65.28,
       "peak_price": 0.002457,
       "peak_roi_pct": 0.0,
-      "max_drawdown_pct": -49.25,
+      "max_drawdown_pct": -65.28,
       "roi_history": [
-        -33.66,
         -33.13,
         -32.76,
         -33.5,
@@ -1975,9 +2233,10 @@
         -35.98,
         -41.8,
         -44.04,
-        -47.46
+        -47.46,
+        -65.28
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "🛑 触发止损",
       "turnover_24h": 16.0,
       "cv_score": 65.0,
       "cv_signals": [],
@@ -1988,7 +2247,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.000853,
+      "closed_roi_pct": -65.28,
+      "close_reason": "stop_loss",
+      "effective_roi_pct": -65.28,
+      "chg_7d": 0.0
     },
     {
       "name": "CyberLeek",
@@ -2024,13 +2290,12 @@
       "catalyst": "Solana Compass 上线，市场关注度提升",
       "found_at": "2026-11-21 12:38",
       "recommended_price": 0.001797990732075786,
-      "live_price": 0.000889,
-      "live_roi_pct": -50.56,
+      "live_price": 0.0008851,
+      "live_roi_pct": -50.77,
       "peak_price": 0.001797990732075786,
       "peak_roi_pct": 0.0,
-      "max_drawdown_pct": -50.56,
+      "max_drawdown_pct": -50.77,
       "roi_history": [
-        -40.54,
         -43.44,
         -42.49,
         -42.44,
@@ -2041,9 +2306,10 @@
         -41.43,
         -42.94,
         -50.19,
-        -50.56
+        -50.56,
+        -50.77
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "🛑 触发止损",
       "turnover_24h": 48.5,
       "cv_score": 65.0,
       "cv_signals": [],
@@ -2054,7 +2320,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.0008851,
+      "closed_roi_pct": -50.77,
+      "close_reason": "stop_loss",
+      "effective_roi_pct": -50.77,
+      "chg_7d": 0.0
     },
     {
       "name": "OFFICIALGTA",
@@ -2117,7 +2390,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": -98.56,
+      "chg_7d": 0.0
     },
     {
       "name": "Harmonic Agent",
@@ -2154,13 +2434,12 @@
       "catalyst": "AI Agent概念，早期温和上涨，买盘强劲",
       "found_at": "2026-11-20 07:13",
       "recommended_price": 0.0008115,
-      "live_price": 0.0007818,
-      "live_roi_pct": -3.66,
+      "live_price": 0.0008749,
+      "live_roi_pct": 7.81,
       "peak_price": 0.0009914,
       "peak_roi_pct": 22.17,
       "max_drawdown_pct": -3.66,
       "roi_history": [
-        18.35,
         19.57,
         15.13,
         18.92,
@@ -2171,9 +2450,10 @@
         22.17,
         6.42,
         6.91,
-        -3.66
+        -3.66,
+        7.81
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "⏱️ 到期结算",
       "turnover_24h": 6.5,
       "cv_score": 65.0,
       "cv_signals": [],
@@ -2184,7 +2464,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.0008749,
+      "closed_roi_pct": 7.81,
+      "close_reason": "time_expiry",
+      "effective_roi_pct": 7.81,
+      "chg_7d": 0.0
     },
     {
       "name": "ni hao cat",
@@ -2220,13 +2507,12 @@
       "catalyst": "Solana Compass & KCEX 推荐及 #Crypto101 热议",
       "found_at": "2026-11-19 23:03",
       "recommended_price": 0.00854772390285298,
-      "live_price": 0.004817,
-      "live_roi_pct": -43.65,
+      "live_price": 0.004202,
+      "live_roi_pct": -50.84,
       "peak_price": 0.00854772390285298,
       "peak_roi_pct": 0.0,
-      "max_drawdown_pct": -48.08,
+      "max_drawdown_pct": -50.84,
       "roi_history": [
-        -36.6,
         -29.38,
         -33.18,
         -21.66,
@@ -2237,9 +2523,10 @@
         -39.24,
         -40.04,
         -43.31,
-        -43.65
+        -43.65,
+        -50.84
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "🛑 触发止损",
       "turnover_24h": 107.4,
       "cv_score": 65.0,
       "cv_signals": [],
@@ -2250,7 +2537,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.004202,
+      "closed_roi_pct": -50.84,
+      "close_reason": "stop_loss",
+      "effective_roi_pct": -50.84,
+      "chg_7d": 0.0
     },
     {
       "name": "Take-Two Interactive Software - Backpack Securities",
@@ -2316,7 +2610,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": 9.52,
+      "chg_7d": 0.0
     },
     {
       "name": "Priors Agents",
@@ -2353,8 +2654,8 @@
       "catalyst": "早期AI赛道潜力，温和放量上涨",
       "found_at": "2026-11-19 23:03",
       "recommended_price": 0.004871,
-      "live_price": 0.002877,
-      "live_roi_pct": -40.94,
+      "live_price": 0.002325,
+      "live_roi_pct": -52.27,
       "peak_price": 0.004871,
       "peak_roi_pct": 0.0,
       "max_drawdown_pct": -56.44,
@@ -2363,9 +2664,10 @@
         -56.44,
         -49.83,
         -46.23,
-        -40.94
+        -40.94,
+        -52.27
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "🛑 触发止损",
       "turnover_24h": 0.7,
       "cv_score": 65.0,
       "cv_signals": [],
@@ -2376,7 +2678,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.002325,
+      "closed_roi_pct": -52.27,
+      "close_reason": "stop_loss",
+      "effective_roi_pct": -52.27,
+      "chg_7d": 0.0
     },
     {
       "name": "Agentic Cat",
@@ -2413,13 +2722,12 @@
       "catalyst": "AI Agent 2025趋势，Virtuals生态深度解析",
       "found_at": "2026-11-19 13:02",
       "recommended_price": 0.0001475,
-      "live_price": 1.729e-05,
-      "live_roi_pct": -88.28,
+      "live_price": 1.067e-05,
+      "live_roi_pct": -92.77,
       "peak_price": 0.0001475,
       "peak_roi_pct": 0.0,
-      "max_drawdown_pct": -88.28,
+      "max_drawdown_pct": -92.77,
       "roi_history": [
-        -83.29,
         -84.14,
         -86.89,
         -87.8,
@@ -2430,9 +2738,10 @@
         -85.36,
         -86.45,
         -86.64,
-        -88.28
+        -88.28,
+        -92.77
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "🛑 触发止损",
       "turnover_24h": 37.1,
       "cv_score": 65.0,
       "cv_signals": [],
@@ -2443,7 +2752,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 1.067e-05,
+      "closed_roi_pct": -92.77,
+      "close_reason": "stop_loss",
+      "effective_roi_pct": -92.77,
+      "chg_7d": 0.0
     },
     {
       "name": "THUG LIFE INC",
@@ -2505,7 +2821,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": -97.01,
+      "chg_7d": 0.0
     },
     {
       "name": "Claudia",
@@ -2541,8 +2864,8 @@
       "catalyst": "Solana AI Agent 新币上线，社区热度高",
       "found_at": "2026-11-19 01:52",
       "recommended_price": 0.006881567337829071,
-      "live_price": 0.01679,
-      "live_roi_pct": 143.99,
+      "live_price": 0.01223,
+      "live_roi_pct": 77.72,
       "peak_price": 0.01679,
       "peak_roi_pct": 143.99,
       "max_drawdown_pct": 0.0,
@@ -2556,9 +2879,10 @@
         34.59,
         3.06,
         3.15,
-        143.99
+        143.99,
+        77.72
       ],
-      "trend_status": "主升浪",
+      "trend_status": "✅ 止盈落袋",
       "turnover_24h": 26.9,
       "cv_score": 65.0,
       "cv_signals": [],
@@ -2569,7 +2893,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.01223,
+      "closed_roi_pct": 77.72,
+      "close_reason": "take_profit",
+      "effective_roi_pct": 77.72,
+      "chg_7d": 0.0
     },
     {
       "name": "AiDiglet",
@@ -2606,13 +2937,12 @@
       "catalyst": "AI Agent概念升温，市场关注度提升",
       "found_at": "2026-11-17 23:30",
       "recommended_price": 0.0002809,
-      "live_price": 0.0003223,
-      "live_roi_pct": 14.74,
-      "peak_price": 0.0003223,
-      "peak_roi_pct": 14.74,
+      "live_price": 0.0003457,
+      "live_roi_pct": 23.07,
+      "peak_price": 0.0003457,
+      "peak_roi_pct": 23.07,
       "max_drawdown_pct": -33.14,
       "roi_history": [
-        -14.85,
         -14.35,
         -16.02,
         -20.68,
@@ -2623,9 +2953,10 @@
         -3.2,
         -0.21,
         12.03,
-        14.74
+        14.74,
+        23.07
       ],
-      "trend_status": "稳步走强",
+      "trend_status": "⏱️ 到期结算",
       "turnover_24h": 326.7,
       "cv_score": 65.0,
       "cv_signals": [],
@@ -2636,7 +2967,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.0003457,
+      "closed_roi_pct": 23.07,
+      "close_reason": "time_expiry",
+      "effective_roi_pct": 23.07,
+      "chg_7d": 0.0
     },
     {
       "name": "Marvin The Martian",
@@ -2672,13 +3010,12 @@
       "catalyst": "新币上线，叙事潜力强",
       "found_at": "2026-11-16 18:31",
       "recommended_price": 0.000303182708043264,
-      "live_price": 0.0002146,
-      "live_roi_pct": -29.22,
+      "live_price": 0.0002196,
+      "live_roi_pct": -27.57,
       "peak_price": 0.000303182708043264,
       "peak_roi_pct": 0.0,
       "max_drawdown_pct": -94.35,
       "roi_history": [
-        -40.6,
         -42.58,
         -38.88,
         -36.08,
@@ -2689,9 +3026,10 @@
         -29.38,
         -47.0,
         -31.92,
-        -29.22
+        -29.22,
+        -27.57
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "🛑 触发止损",
       "turnover_24h": 1050.4,
       "cv_score": 65.0,
       "cv_signals": [],
@@ -2702,7 +3040,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.0002196,
+      "closed_roi_pct": -27.57,
+      "close_reason": "stop_loss",
+      "effective_roi_pct": -27.57,
+      "chg_7d": 0.0
     },
     {
       "name": "Popo The Turtle",
@@ -2759,7 +3104,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": -87.6,
+      "chg_7d": 0.0
     },
     {
       "name": "DebtReliefBot",
@@ -2795,13 +3147,12 @@
       "catalyst": "AI Debt Relief Tool Launch",
       "found_at": "2026-11-16 06:26",
       "recommended_price": 8.15969463872887e-05,
-      "live_price": 8.37e-05,
-      "live_roi_pct": 2.58,
+      "live_price": 8.338e-05,
+      "live_roi_pct": 2.19,
       "peak_price": 9.575e-05,
       "peak_roi_pct": 17.35,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        4.53,
         4.69,
         5.75,
         5.73,
@@ -2812,9 +3163,10 @@
         10.29,
         6.33,
         6.95,
-        2.58
+        2.58,
+        2.19
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "⏱️ 到期结算",
       "turnover_24h": 1.2,
       "cv_score": 65.0,
       "cv_signals": [],
@@ -2825,7 +3177,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 8.338e-05,
+      "closed_roi_pct": 2.19,
+      "close_reason": "time_expiry",
+      "effective_roi_pct": 2.19,
+      "chg_7d": 0.0
     },
     {
       "name": "gtacoin",
@@ -2881,7 +3240,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": -98.45,
+      "chg_7d": 0.0
     },
     {
       "name": "bill",
@@ -2943,7 +3309,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": -94.83,
+      "chg_7d": 0.0
     },
     {
       "name": "WASTED",
@@ -2996,7 +3369,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": 0.0,
+      "chg_7d": 0.0
     },
     {
       "name": "Macca The Gator",
@@ -3062,7 +3442,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": -97.05,
+      "chg_7d": 0.0
     },
     {
       "name": "Foodcoin",
@@ -3128,7 +3515,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": -96.3,
+      "chg_7d": 0.0
     },
     {
       "name": "Victors Company",
@@ -3194,7 +3588,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": -46.62,
+      "chg_7d": 0.0
     },
     {
       "name": "paws at you",
@@ -3230,13 +3631,12 @@
       "catalyst": "Solana 新币热度，DexTrading 流动性提升",
       "found_at": "2026-11-14 00:53",
       "recommended_price": 0.0010333894231471588,
-      "live_price": 0.0002868,
-      "live_roi_pct": -72.25,
+      "live_price": 0.0002404,
+      "live_roi_pct": -76.74,
       "peak_price": 0.0010333894231471588,
       "peak_roi_pct": 0.0,
       "max_drawdown_pct": -78.26,
       "roi_history": [
-        -70.07,
         -69.97,
         -73.65,
         -75.16,
@@ -3247,9 +3647,10 @@
         -70.2,
         -78.26,
         -77.09,
-        -72.25
+        -72.25,
+        -76.74
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "🛑 触发止损",
       "turnover_24h": 62.5,
       "cv_score": 65.0,
       "cv_signals": [],
@@ -3260,7 +3661,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.0002404,
+      "closed_roi_pct": -76.74,
+      "close_reason": "stop_loss",
+      "effective_roi_pct": -76.74,
+      "chg_7d": 0.0
     },
     {
       "name": "Nullmask",
@@ -3296,13 +3704,12 @@
       "catalyst": "Solana生态新项目，Phantom钱包支持",
       "found_at": "2026-11-14 00:53",
       "recommended_price": 0.019579518624442162,
-      "live_price": 0.01439,
-      "live_roi_pct": -26.5,
+      "live_price": 0.01634,
+      "live_roi_pct": -16.55,
       "peak_price": 0.019579518624442162,
       "peak_roi_pct": 0.0,
       "max_drawdown_pct": -44.74,
       "roi_history": [
-        -32.28,
         -33.86,
         -30.69,
         -32.99,
@@ -3313,9 +3720,10 @@
         -30.34,
         -44.74,
         -35.7,
-        -26.5
+        -26.5,
+        -16.55
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "⏱️ 到期结算",
       "turnover_24h": 1.7,
       "cv_score": 65.0,
       "cv_signals": [],
@@ -3326,7 +3734,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.01634,
+      "closed_roi_pct": -16.55,
+      "close_reason": "time_expiry",
+      "effective_roi_pct": -16.55,
+      "chg_7d": 0.0
     },
     {
       "name": "Max coin",
@@ -3362,13 +3777,12 @@
       "catalyst": "新Solana Meme Token，初筛信息积极",
       "found_at": "2026-11-13 16:21",
       "recommended_price": 0.0018816462693285313,
-      "live_price": 0.0003282,
-      "live_roi_pct": -82.56,
+      "live_price": 0.0002885,
+      "live_roi_pct": -84.67,
       "peak_price": 0.0018816462693285313,
       "peak_roi_pct": 0.0,
-      "max_drawdown_pct": -83.29,
+      "max_drawdown_pct": -84.67,
       "roi_history": [
-        -79.51,
         -79.2,
         -80.12,
         -80.85,
@@ -3379,9 +3793,10 @@
         -80.41,
         -81.95,
         -78.41,
-        -82.56
+        -82.56,
+        -84.67
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "🛑 触发止损",
       "turnover_24h": 142.6,
       "cv_score": 65.0,
       "cv_signals": [],
@@ -3392,7 +3807,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.0002885,
+      "closed_roi_pct": -84.67,
+      "close_reason": "stop_loss",
+      "effective_roi_pct": -84.67,
+      "chg_7d": 0.0
     },
     {
       "name": "State of Leonida",
@@ -3451,7 +3873,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": -98.32,
+      "chg_7d": 0.0
     },
     {
       "name": "Zolva Agent",
@@ -3488,13 +3917,12 @@
       "catalyst": "AI Agent概念新币，市场关注度提升",
       "found_at": "2026-11-12 12:42",
       "recommended_price": 0.0001143,
-      "live_price": 3.313e-05,
-      "live_roi_pct": -71.01,
+      "live_price": 3.083e-05,
+      "live_roi_pct": -73.03,
       "peak_price": 0.0001143,
       "peak_roi_pct": 0.0,
       "max_drawdown_pct": -87.26,
       "roi_history": [
-        -50.56,
         -46.96,
         -61.82,
         -65.47,
@@ -3505,9 +3933,10 @@
         -63.66,
         -75.79,
         -69.07,
-        -71.01
+        -71.01,
+        -73.03
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "🛑 触发止损",
       "turnover_24h": 84.3,
       "cv_score": 65.0,
       "cv_signals": [],
@@ -3518,7 +3947,14 @@
       "vc_hits": [],
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 3.083e-05,
+      "closed_roi_pct": -73.03,
+      "close_reason": "stop_loss",
+      "effective_roi_pct": -73.03,
+      "chg_7d": 0.0
     },
     {
       "id": "audacity",
@@ -3591,7 +4027,14 @@
       "cv_confidence": "中置信度",
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": -98.21,
+      "chg_7d": 114.06
     },
     {
       "id": "dex_eth_gta6",
@@ -3651,7 +4094,14 @@
       "cv_confidence": "中置信度",
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": 0.0,
+      "chg_7d": 471667.08
     },
     {
       "id": "seppuku",
@@ -3711,7 +4161,14 @@
       "cv_confidence": "中置信度",
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": 0.0,
+      "chg_7d": 27.86
     },
     {
       "id": "delta",
@@ -3743,13 +4200,12 @@
       "discovered_at": "2026-11-12 06:43",
       "contract": "0xe8ffd7e24187f72afb08d75b1bb13088a989a791",
       "recommended_price": 0.00473679172750509,
-      "live_price": 0.003244,
+      "live_price": 0.002869,
       "peak_price": 0.00473679172750509,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -31.51,
+      "live_roi_pct": -39.43,
       "max_drawdown_pct": -56.85,
       "roi_history": [
-        -51.34,
         -50.37,
         -52.44,
         -55.54,
@@ -3760,9 +4216,10 @@
         -51.97,
         -29.07,
         -31.6,
-        -31.51
+        -31.51,
+        -39.43
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "🛑 触发止损",
       "mc_usd": 4223500.0,
       "mc_wan": 422.35,
       "liq_usd": 0.0,
@@ -3784,7 +4241,14 @@
       "cv_confidence": "中置信度",
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.002869,
+      "closed_roi_pct": -39.43,
+      "close_reason": "stop_loss",
+      "effective_roi_pct": -39.43,
+      "chg_7d": 39.15
     },
     {
       "id": "the-black-bull",
@@ -3816,13 +4280,12 @@
       "discovered_at": "2026-11-12 06:43",
       "contract": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
       "recommended_price": 0.0608090111757044,
-      "live_price": 0.01808,
+      "live_price": 0.01879,
       "peak_price": 0.0608090111757044,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -70.27,
+      "live_roi_pct": -69.1,
       "max_drawdown_pct": -73.59,
       "roi_history": [
-        -69.69,
         -69.89,
         -71.12,
         -70.81,
@@ -3833,9 +4296,10 @@
         -73.49,
         -70.99,
         -72.92,
-        -70.27
+        -70.27,
+        -69.1
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "🛑 触发止损",
       "mc_usd": 61094300.0,
       "mc_wan": 6109.43,
       "liq_usd": 0.0,
@@ -3857,107 +4321,127 @@
       "cv_confidence": "中置信度",
       "position_tier": "轻仓试错(1-2%)",
       "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0
+      "take_profit_pct": 60.0,
+      "status": "closed",
+      "closed_at": "2026-12-03 10:35",
+      "closed_price": 0.01879,
+      "closed_roi_pct": -69.1,
+      "close_reason": "stop_loss",
+      "effective_roi_pct": -69.1,
+      "chg_7d": 24.42
     }
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：Fan Token, Made in USA, Parallelized EVM",
-    "time": "2026-12-02 18:09"
+    "content": "最新捕获赛道：Binance Buildkey TGE, Robinhood Chain Meme, Reality Ecosystem",
+    "time": "2026-12-03 10:37"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Ritual($RITUAL), Monad($MON), EVAA Protocol($EVAA), Bless($BLESS), STONK($STONK), FIGHT($FIGHT), World Liberty Financial($WLFI), Pudgy Penguins($PENGU)"
+      "title": "全网热搜飙升: Ritual($RITUAL), Pudgy Penguins($PENGU), ApeCoin($APE), EVAA Protocol($EVAA), Bitcoin($BTC), Monad($MON), Billions Network($BILL), River($RIVER)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Citrea Bridge (Bridge) TVL 7日激增 +4644.4% 至 $5.5M"
+      "title": "Revert Lend (Lending) TVL 7日激增 +177.6% 至 $13.2M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Revert Lend (Lending) TVL 7日激增 +194.6% 至 $13.7M"
+      "title": "Symbiosis (Cross Chain Bridge) TVL 7日激增 +129.6% 至 $19.0M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Symbiosis (Cross Chain Bridge) TVL 7日激增 +184.0% 至 $22.9M"
+      "title": "Wildcat Protocol (Uncollateralized Lending) TVL 7日激增 +100.0% 至 $8.6M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Usual USD0 (RWA) TVL 7日激增 +74.5% 至 $78.7M"
+      "title": "Defa By InvoiceMate (RWA) TVL 7日激增 +71.6% 至 $12.3M"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "币安钱包应用上线Meme模式"
+      "title": "OpenAI与SpaceX达成协议，允许Grok Build使用其模型"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs"
+      "title": "贵金属P2P交易市场Pure完成1250万美元A轮融资，a16z领投"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Amazon enters open-weight AI race with first frontier model, Ergo"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96"
+      "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs"
     }
   ],
   "hot_keywords": [
     {
-      "keyword": "#AI Agent 早期协议",
-      "word": "#AI Agent 早期协议",
-      "heat": 96,
-      "reason": "一级VC密集注资，链上小市值Agent代币刚放量点火"
-    },
-    {
-      "keyword": "#Yield Farming",
-      "word": "#Yield Farming",
+      "keyword": "#Binance Buildkey T",
+      "word": "#Binance Buildkey T",
       "heat": 92,
-      "reason": "市场对DeFi收益模式持续关注，Yield Farming作为核心玩法之一，潜力巨大"
+      "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Parallelized EVM",
-      "word": "#Parallelized EVM",
-      "heat": 95,
-      "reason": "EVM扩容方案持续受到市场关注，Parallelized EVM有望解决性能瓶颈"
+      "keyword": "#Robinhood Chain Me",
+      "word": "#Robinhood Chain Me",
+      "heat": 90,
+      "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Reality Ecosystem",
       "word": "#Reality Ecosystem",
       "heat": 88,
-      "reason": "虚拟现实技术快速发展，相关生态系统有望迎来爆发"
+      "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Restaking",
-      "word": "#Restaking",
-      "heat": 90,
-      "reason": "DeFi生态中Restaking机制逐渐成熟，市场关注度提升"
+      "keyword": "#Masternodes",
+      "word": "#Masternodes",
+      "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Entertainment",
-      "word": "#Entertainment",
-      "heat": 87,
-      "reason": "NFT娱乐应用逐渐丰富，市场潜力巨大"
+      "keyword": "#Parallelized EVM",
+      "word": "#Parallelized EVM",
+      "heat": 84,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Cat-Themed",
+      "word": "#Cat-Themed",
+      "heat": 82,
+      "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-02 18:09:24 (UTC+8)",
+  "updated_at": "2026-12-03 10:37",
   "evolution_state": {
-    "generation": 23,
-    "last_evolved_at": "2026-12-02 12:16",
-    "win_rate_pct": 25.0,
-    "avg_roi_pct": -26.27,
-    "payoff_ratio": 0.97,
-    "expectancy_pct": -26.35,
-    "total_tested": 32,
-    "best_pick": "$LONGCAT (+171.0%)",
+    "generation": 24,
+    "last_evolved_at": "2026-12-03 10:35",
+    "win_rate_pct": 23.1,
+    "avg_roi_pct": -32.92,
+    "payoff_ratio": 0.92,
+    "expectancy_pct": -32.98,
+    "total_tested": 52,
+    "closed_count": 31,
+    "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$FIREBALL (-99.6%)",
-    "attribution_summary": "🌪️ 高波Meme: 10笔, 胜率40.0%, 中位-9.6%, 盈亏比1.17 | 🏛️ 叙事价值: 20笔, 胜率20.0%, 中位-45.1%, 盈亏比0.82 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-31.5%, 盈亏比0.5 | 🐶 链上早期Meme/金狗: 1笔, 胜率0.0%, 中位-70.3%, 盈亏比0.5",
+    "attribution_summary": "🏛️ 叙事价值: 37笔, 胜率18.9%, 中位-52.3%, 盈亏比0.41 | 🌪️ 高波Meme: 12笔, 胜率41.7%, 中位-6.2%, 盈亏比1.67 | 🐶 链上早期Meme/金狗: 2笔, 胜率0.0%, 中位-83.7%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-39.4%, 盈亏比0.5",
+    "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: mc_above_guardrail:2个） | 错失$FIGHT和$RIVER主要因市值上限限制，建议优化市值评估模型和调整豁免条件。",
+    "best_generation": 23,
+    "best_expectancy_pct": -32.98,
+    "consecutive_degradations": 0,
     "guardrails": {
+      "min_mc_wan": 12.0,
+      "max_meme_mc_wan": 720.0,
+      "max_narrative_mc_wan": 1000.0,
+      "max_24h_pump_limit": 138.0,
+      "sweet_spot_24h_max": 53.0,
+      "min_buy_ratio_pct": 55.5,
+      "min_score_threshold": 70.8
+    },
+    "weights": {
+      "early_timing": 0.343,
+      "buy_pressure": 0.196,
+      "mc_odds": 0.167,
+      "track_heat": 0.098,
+      "fundamentals": 0.196
+    },
+    "best_guardrails": {
       "min_mc_wan": 10.0,
       "max_meme_mc_wan": 800.0,
       "max_narrative_mc_wan": 1000.0,
@@ -3966,59 +4450,69 @@
       "min_buy_ratio_pct": 55.0,
       "min_score_threshold": 70.0
     },
-    "weights": {
+    "best_weights": {
       "early_timing": 0.35,
       "buy_pressure": 0.2,
       "mc_odds": 0.15,
       "track_heat": 0.1,
       "fundamentals": 0.2
     },
-    "evolution_reason": "策略归因：高波Meme胜率低，调整市值区间和动量上限。盈亏比下降，需加强基本面分析。调整参数以降低风险。",
+    "history": [
+      {
+        "generation": 24,
+        "at": "2026-12-03 10:35",
+        "win_rate_pct": 23.1,
+        "expectancy_pct": -32.98,
+        "payoff_ratio": 0.92,
+        "rolled_back": false
+      }
+    ],
+    "evolution_reason": "叙事价值类项目胜率低，高波Meme类项目表现较好，但需注意追高风险。",
     "tactical_rules": [
-      "铁律1：优先考虑早期信号和买盘压力。",
-      "铁律2：严格限制市值和动量上限。",
-      "铁律3：加强基本面分析，提高胜率和盈亏比。"
+      "铁律1（含明确量化条件）：降低叙事价值类项目仓位，胜率低于20%时，减少持仓。",
+      "铁律2（含明确量化条件）：高波Meme类项目持仓时，24小时涨幅超过50%则谨慎操作。",
+      "铁律3（含明确量化条件）：对于早期Meme/金狗类项目，单笔市值低于100万时，胜率为0%则避免投资。"
     ]
   },
   "trending_symbols": [
     "RITUAL",
-    "MON",
+    "PENGU",
+    "APE",
     "EVAA",
-    "BLESS",
-    "STONK",
-    "FIGHT",
-    "WLFI",
-    "PENGU"
+    "BTC",
+    "MON",
+    "BILL",
+    "RIVER"
   ],
   "vc_entities": [],
   "allocation_matrix": [
     {
-      "track": "Fan Token",
-      "trend_thesis": "随着粉丝经济兴起，Fan Token有望成为粉丝与偶像之间的重要连接桥梁",
-      "leader": "龙头标的 (leader): FAN",
-      "dark_horse": "高弹性黑马标的 (dark_horse): 市值低于$100万的Fan Token项目",
-      "ratio_hint": "龙头 60% / 黑马 40%"
+      "track": "Binance Buildkey TGE",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Binance Buildkey TGE 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Made in USA",
-      "trend_thesis": "美国品牌代币可能受益于美国经济复苏和品牌影响力",
-      "leader": "龙头标的 (leader): MADE_IN_USA",
-      "dark_horse": "高弹性黑马标的 (dark_horse): 市值低于$50万的美国品牌代币",
-      "ratio_hint": "龙头 60% / 黑马 40%"
+      "track": "Robinhood Chain Meme",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Robinhood Chain Meme 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Parallelized EVM",
-      "trend_thesis": "EVM扩容是解决以太坊性能瓶颈的关键，Parallelized EVM有望在扩容竞赛中脱颖而出",
-      "leader": "龙头标的 (leader): PARALLEL_EVM",
-      "dark_horse": "高弹性黑马标的 (dark_horse): 市值低于$200万的EVM扩容项目",
-      "ratio_hint": "龙头 60% / 黑马 40%"
+      "track": "Reality Ecosystem",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Reality Ecosystem 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Yield Farming",
-      "trend_thesis": "Yield Farming作为DeFi的核心玩法之一，将持续吸引投资者关注",
-      "leader": "龙头标的 (leader): YIELD_FARMING_LEADER",
-      "dark_horse": "高弹性黑马标的 (dark_horse): 市值低于$300万的Yield Farming项目",
-      "ratio_hint": "龙头 60% / 黑马 40%"
+      "track": "Masternodes",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Masternodes 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
     }
   ]
 }
