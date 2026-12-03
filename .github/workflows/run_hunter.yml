@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       job_type:
-        description: '手动运行哪个任务？(all / track / project / evolve / dashboard)'
+        description: '手动运行哪个任务？(all / track / project / evolve / missed_alpha / dashboard)'
         required: true
         default: 'all'
         type: choice
@@ -13,16 +13,16 @@ on:
           - track
           - project
           - evolve
+          - missed_alpha
           - dashboard
   schedule:
-    - cron: '0 0,12 * * *'   # 每天北京时间 08:00、20:00 嗅探宏观赛道与配置清单
-    - cron: '5 * * * *'      # 每 1 小时：高频自我进化回测 + 极早期项目狙击
-    - cron: '0 14 * * 0'     # 每周日北京时间 22:00：深度全量复盘
+    - cron: '0 0,6,12,18 * * *'   # 每 6 小时更新宏观赛道与漏网翻倍热点复盘
+    - cron: '5 * * * *'            # 每 1 小时保底运行：进化回测 + 项目狙击（高频建议改用 daemon_runner.py）
+    - cron: '0 14 * * 0'           # 每周日北京时间 22:00：全量深度复盘
 
 permissions:
   contents: write
 
-# 防止定时任务与手动任务并发写入 docs/alpha_db.json 导致冲突
 concurrency:
   group: crypto-alpha-hunter
   cancel-in-progress: false
@@ -48,6 +48,22 @@ jobs:
         env:
           GLM_API_KEY: ${{ secrets.GLM_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SILICONFLOW_API_KEY: ${{ secrets.SILICONFLOW_API_KEY }}
+          QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          CUSTOM_LLM_API_KEY: ${{ secrets.CUSTOM_LLM_API_KEY }}
+          CUSTOM_LLM_BASE_URL: ${{ secrets.CUSTOM_LLM_BASE_URL }}
+          CUSTOM_LLM_MODEL: ${{ secrets.CUSTOM_LLM_MODEL }}
+          FAST_LLM_MODEL: ${{ secrets.FAST_LLM_MODEL }}
+          STRONG_LLM_MODEL: ${{ secrets.STRONG_LLM_MODEL }}
+          EVOLVER_MODEL: ${{ secrets.EVOLVER_MODEL }}
+          CIO_JUDGE_MODEL: ${{ secrets.CIO_JUDGE_MODEL }}
+          MISSED_ALPHA_MODEL: ${{ secrets.MISSED_ALPHA_MODEL }}
           FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
           FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
           FEISHU_APP_TOKEN: ${{ secrets.FEISHU_APP_TOKEN }}
@@ -73,6 +89,20 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SILICONFLOW_API_KEY: ${{ secrets.SILICONFLOW_API_KEY }}
+          QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          CUSTOM_LLM_API_KEY: ${{ secrets.CUSTOM_LLM_API_KEY }}
+          CUSTOM_LLM_BASE_URL: ${{ secrets.CUSTOM_LLM_BASE_URL }}
+          CUSTOM_LLM_MODEL: ${{ secrets.CUSTOM_LLM_MODEL }}
+          FAST_LLM_MODEL: ${{ secrets.FAST_LLM_MODEL }}
+          STRONG_LLM_MODEL: ${{ secrets.STRONG_LLM_MODEL }}
+          EVOLVER_MODEL: ${{ secrets.EVOLVER_MODEL }}
+          CIO_JUDGE_MODEL: ${{ secrets.CIO_JUDGE_MODEL }}
+          MISSED_ALPHA_MODEL: ${{ secrets.MISSED_ALPHA_MODEL }}
           FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
           FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
           FEISHU_APP_TOKEN: ${{ secrets.FEISHU_APP_TOKEN }}
@@ -89,9 +119,9 @@ jobs:
         run: |
           MODE="${JOB_TYPE:-all}"
           case "$SCHEDULE_CRON" in
-            "0 0,12 * * *") MODE="track" ;;
-            "5 * * * *")    MODE="project" ;;
-            "0 14 * * 0")   MODE="evolve" ;;
+            "0 0,6,12,18 * * *") MODE="track" ;;
+            "5 * * * *")          MODE="project" ;;
+            "0 14 * * 0")         MODE="evolve" ;;
           esac
           echo "▶ 本次运行模式: $MODE"
 
@@ -106,13 +136,18 @@ jobs:
           case "$MODE" in
             track)
               soft_run "赛道雷达" job1_track_finder.py
+              soft_run "漏网热点复盘" missed_alpha_retro.py
               ;;
             project)
               soft_run "进化回测" job3_self_evolver.py
               python job2_project_hunter.py
               ;;
+            missed_alpha)
+              python missed_alpha_retro.py
+              ;;
             evolve)
               soft_run "进化回测" job3_self_evolver.py
+              soft_run "漏网热点复盘" missed_alpha_retro.py
               soft_run "赛道雷达" job1_track_finder.py
               python job2_project_hunter.py
               ;;
@@ -120,6 +155,7 @@ jobs:
               ;;
             *)
               soft_run "进化回测" job3_self_evolver.py
+              soft_run "漏网热点复盘" missed_alpha_retro.py
               soft_run "赛道雷达" job1_track_finder.py
               python job2_project_hunter.py
               ;;
