@@ -1,4 +1,4 @@
-# job3_self_evolver.py - V7.2 多源交叉验真查价、异常值熔断与科学统计进化引擎
+# job3_self_evolver.py - V8.0 虚拟平仓结算 + 确定性优化器(带精英回滚) + 记忆库协同进化引擎
 from concurrent.futures import ThreadPoolExecutor
 import copy
 from datetime import datetime, timezone, timedelta
@@ -7,12 +7,14 @@ import requests
 import config
 import feishu_db
 import llm_engine
+import memory_store
 import notifier
 from logger import get_logger
 from models import normalize_project
 
 log = get_logger("job3_self_evolver")
 _SESSION = requests.Session()
+TZ_BJ = timezone(timedelta(hours=8))
 
 GECKO_NETWORK_MAP = {
     "solana": "solana",
@@ -48,11 +50,6 @@ def _safe_str(val, default=""):
 
 
 def _batch_fetch_dexscreener_prices(items: list) -> dict:
-    """
-    批量查询 DexScreener 合约实时价格。
-    严格按 (chain, contract.lower()) 精确匹配，并过滤掉流动性 < $1,000 的幽灵池/假池。
-    返回: {(chain, contract_lower): (price_usd, liquidity_usd)}
-    """
     price_map = {}
     targets = {}
     for it in items:
@@ -94,10 +91,6 @@ def _batch_fetch_dexscreener_prices(items: list) -> dict:
 
 
 def _fetch_geckoterminal_token_price(chain: str, contract: str):
-    """
-    第二独立数据源：通过 GeckoTerminal Token API 查询链上实时价格，用于多方交叉验证或兜底。
-    返回: (price_usd, reserve_usd) 或 None
-    """
     net = GECKO_NETWORK_MAP.get(chain.lower().strip())
     if not net or not contract:
         return None
@@ -120,7 +113,6 @@ def _fetch_geckoterminal_token_price(chain: str, contract: str):
 
 
 def _fetch_coingecko_price(coin_id: str):
-    """仅当标的没有合约地址时，使用 CoinGecko ID 兜底查价（严禁按 symbol 跨链模糊搜索）"""
     if not coin_id or str(coin_id).startswith("dex_"):
         return None
     headers = {"Accept": "application/json", "User-Agent": "Mozilla/5.0"}
@@ -149,12 +141,6 @@ def verify_and_resolve_price(
     dex_quote: tuple = None,
     gecko_quote: tuple = None,
 ) -> float:
-    """
-    多源价格交叉验真与异常值熔断：
-    1. 优先比对 DexScreener 与 GeckoTerminal 双源报价；
-    2. 若双源偏差 <= 25%，采信高流动性数据源；
-    3. 若单源报价相对参考价出现 > 50倍暴涨或 > 99%暴跌的极端异常，必须有第二数据源交叉确认，否则拒收异常报价。
-    """
     candidates = []
     if dex_quote and dex_quote[0] > 0:
         candidates.append(("DexScreener", dex_quote[0], dex_quote[1]))
@@ -166,7 +152,6 @@ def verify_and_resolve_price(
         diff_ratio = abs(p1 - p2) / max(min(p1, p2), 1e-12)
         if diff_ratio <= 0.25:
             return p1 if l1 >= l2 else p2
-        # 双源分歧较大时，优先采信与参考价量级更合理且流动性更高的一方
         if ref_price > 0:
             d1 = abs(p1 - ref_price) / ref_price
             d2 = abs(p2 - ref_price) / ref_price
@@ -186,7 +171,6 @@ def verify_and_resolve_price(
                 return None
         return p_val
 
-    # 仅在完全无合约地址时尝试 CoinGecko ID
     if not contract and coin_id:
         cg_p = _fetch_coingecko_price(coin_id)
         if cg_p and ref_price > 0 and 0.01 <= (cg_p / ref_price) <= 50.0:
@@ -200,22 +184,23 @@ def _clamp(val, low, high):
     return round(max(low, min(high, float(val))), 2)
 
 
-def _age_bucket(found_at_str: str) -> str:
+def _hours_since_found(found_at_str: str) -> float:
     if not found_at_str:
-        return "未知窗口"
+        return 24.0  # 历史无时间戳测试样本视为已成熟
     try:
-        dt = datetime.strptime(found_at_str[:16], "%Y-%m-%d %H:%M")
-        hours = (datetime.now() - dt).total_seconds() / 3600.0
-        if hours <= 24:
-            return "24h内"
-        if hours <= 72:
-            return "24h~72h"
-        return "72h+"
+        dt = datetime.strptime(found_at_str[:16], "%Y-%m-%d %H:%M").replace(tzinfo=TZ_BJ)
+        return max(0.0, (datetime.now(TZ_BJ) - dt).total_seconds() / 3600.0)
     except Exception:
-        return "未知窗口"
+        return 24.0
 
 
-def _classify_trend_status(roi: float, roi_history: list) -> str:
+def _classify_trend_status(roi: float, roi_history: list, status: str = "open", close_reason: str = "") -> str:
+    if status == "closed":
+        if close_reason == "take_profit":
+            return "✅ 止盈落袋"
+        if close_reason == "stop_loss":
+            return "🛑 触发止损"
+        return "⏱️ 到期结算"
     if roi >= 25.0:
         return "主升浪"
     if roi >= 5.0:
@@ -228,7 +213,6 @@ def _classify_trend_status(roi: float, roi_history: list) -> str:
 
 
 def compute_portfolio_metrics(rois: list) -> dict:
-    """科学统计：使用缩尾保护避免极端异常值扭曲均值，并同时计算中位数与合理盈亏比"""
     if not rois:
         return {
             "win_rate_pct": 0.0,
@@ -257,16 +241,101 @@ def compute_portfolio_metrics(rois: list) -> dict:
     }
 
 
-def run():
-    log.info("[Job3 V7.2] 启动多源交叉验真回测、异常值熔断与自主进化引擎...")
+def optimize_parameters_deterministic(
+    mature_samples: list,
+    curr_guardrails: dict,
+    curr_weights: dict,
+    metrics: dict,
+) -> tuple:
+    """
+    V8.0 确定性统计参数优化器（替代 LLM 拍脑袋改数字）：
+    1. 按市值、买盘、24h涨幅、项目类型做分桶期望收益归因；
+    2. 在信任域步长内单调微调 guardrails（当总体期望收益为负时严禁放宽市值/涨幅上限）；
+    3. 根据各维度对胜负的区分度微调 5 维权重并归一化。
+    """
+    g = dict(curr_guardrails)
+    w = dict(curr_weights)
+    if len(mature_samples) < 3:
+        return g, w, ["样本不足3条，保持参数稳定"]
+
+    expectancy = metrics.get("expectancy_pct", 0.0)
+    win_rate = metrics.get("win_rate_pct", 0.0)
+    notes = []
+
+    # 1. 分类型市值上限微调（Meme vs 叙事价值）
+    for p_key, g_key, lo, hi in [
+        ("Meme", "max_meme_mc_wan", 200.0, 1500.0),
+        ("叙事价值", "max_narrative_mc_wan", 300.0, 2000.0),
+    ]:
+        sub = [s for s in mature_samples if p_key in s.get("project_type", "")]
+        if len(sub) >= 3:
+            large_sub = [s["roi"] for s in sub if s["mc_wan"] >= g[g_key] * 0.65]
+            small_sub = [s["roi"] for s in sub if s["mc_wan"] < g[g_key] * 0.65]
+            if large_sub and (sum(large_sub) / len(large_sub)) < -10.0:
+                g[g_key] = _clamp(g[g_key] * 0.90, lo, hi)
+                notes.append(f"{p_key}高市值段均值亏损，收紧{g_key}至{g[g_key]}")
+            elif expectancy > 10.0 and small_sub and large_sub and (sum(large_sub) / len(large_sub)) > 15.0:
+                g[g_key] = _clamp(g[g_key] * 1.08, lo, hi)
+                notes.append(f"{p_key}大市值段正期望，适度放宽{g_key}至{g[g_key]}")
+
+    # 2. 底部市值与买盘门槛微调
+    ultra_micro = [s["roi"] for s in mature_samples if s["mc_wan"] < 15.0]
+    if len(ultra_micro) >= 3 and (sum(ultra_micro) / len(ultra_micro)) < -15.0:
+        g["min_mc_wan"] = _clamp(g["min_mc_wan"] + 2.0, 3.0, 25.0)
+        notes.append(f"极微盘(<15W)表现不佳，提高min_mc_wan至{g['min_mc_wan']}")
+
+    if expectancy < 0.0 or win_rate < 35.0:
+        # 负期望时严格收紧买盘占比、入场分数与24h涨幅上限（禁止放宽上限）
+        g["min_buy_ratio_pct"] = _clamp(g["min_buy_ratio_pct"] + 0.5, 51.0, 58.0)
+        g["min_score_threshold"] = _clamp(g["min_score_threshold"] + 0.8, 65.0, 75.0)
+        high_pump = [s["roi"] for s in mature_samples if s["chg_24h"] > g["sweet_spot_24h_max"]]
+        if high_pump and (sum(high_pump) / len(high_pump)) < -8.0:
+            g["max_24h_pump_limit"] = _clamp(g["max_24h_pump_limit"] * 0.92, 50.0, 250.0)
+            g["sweet_spot_24h_max"] = _clamp(g["sweet_spot_24h_max"] - 2.0, 25.0, 65.0)
+            notes.append("高追样本亏损，收紧24h涨幅上限")
+    elif expectancy > 12.0 and win_rate >= 50.0:
+        g["min_score_threshold"] = _clamp(g["min_score_threshold"] - 0.5, 65.0, 75.0)
+        notes.append("整体正期望健康，微降门槛扩大捕获")
+
+    # 3. 5维权重基于赢家/输家特征差异做小步长更新
+    winners = [s for s in mature_samples if s["roi"] >= 5.0]
+    losers = [s for s in mature_samples if s["roi"] < 0.0]
+    if winners and losers:
+        avg_buy_w = sum(s["buy_ratio"] for s in winners) / len(winners)
+        avg_buy_l = sum(s["buy_ratio"] for s in losers) / len(losers)
+        if avg_buy_w - avg_buy_l >= 2.0:
+            w["buy_pressure"] = w.get("buy_pressure", 0.25) + 0.02
+
+        avg_mc_w = sum(s["mc_wan"] for s in winners) / len(winners)
+        avg_mc_l = sum(s["mc_wan"] for s in losers) / len(losers)
+        if avg_mc_w < avg_mc_l * 0.8:
+            w["mc_odds"] = w.get("mc_odds", 0.20) + 0.02
+
+        # 归一化并限制单维权重在 [0.08, 0.45]
+        keys = ["early_timing", "buy_pressure", "mc_odds", "track_heat", "fundamentals"]
+        clamped = {k: max(0.08, min(0.45, float(w.get(k, 0.2)))) for k in keys}
+        total = sum(clamped.values())
+        w = {k: round(clamped[k] / total, 3) for k in keys}
+
+    if not notes:
+        notes.append("分桶绩效平稳，仅做小幅权重校准")
+    return g, w, notes
+
+
+def run(skip_llm: bool = False):
+    log.info("[Job3 V8.0] 启动多源交叉验真、虚拟止盈止损结算与双轨进化引擎...")
     local_data = notifier.load_local_db()
-    evo_state = local_data.get("evolution_state") or copy.deepcopy(config.DEFAULT_EVOLUTION_STATE)
+    mem = memory_store.load_memory()
+    evo_state = copy.deepcopy(config.DEFAULT_EVOLUTION_STATE)
+    if isinstance(local_data.get("evolution_state"), dict):
+        evo_state.update(local_data["evolution_state"])
     projects = [normalize_project(p) for p in (local_data.get("projects") or [])]
 
     alpha_records = feishu_db.get_records(config.TABLE_ID_ALPHA) if config.TABLE_ID_ALPHA else []
 
-    # 1. 批量从 DexScreener 获取精准 (chain, contract) 报价
-    batch_items = [{"chain": p["chain"], "contract": p["contract"]} for p in projects if p["contract"]]
+    # 1. 仅对 status == "open" 的标的批量拉取 DexScreener 实时报价
+    open_projects = [p for p in projects if p.get("status", "open") == "open" and p["contract"]]
+    batch_items = [{"chain": p["chain"], "contract": p["contract"]} for p in open_projects]
     for r in alpha_records[:15]:
         f = r.get("fields") or {}
         c_addr = _safe_str(f.get("合约地址"))
@@ -276,16 +345,15 @@ def run():
 
     dex_quotes = _batch_fetch_dexscreener_prices(batch_items)
 
-    # 2. 对未命中 DexScreener 或相对参考价波动 > 2倍的标的，并发拉取 GeckoTerminal 进行双源交叉验证
+    # 2. 对未命中 DexScreener 或偏离 > 3倍的 open 标的并发拉取 GeckoTerminal 交叉验真
     gecko_targets = []
-    for p in projects:
+    for p in open_projects:
         key = (p["chain"].lower(), p["contract"].lower())
         entry_p = p["recommended_price"] or p["price"]
-        if not p["contract"] or entry_p <= 0:
+        if entry_p <= 0:
             continue
         dq = dex_quotes.get(key)
-        needs_cross_check = (dq is None) or (dq[0] / entry_p > 3.0) or (dq[0] / entry_p < 0.33)
-        if needs_cross_check:
+        if (dq is None) or (dq[0] / entry_p > 3.0) or (dq[0] / entry_p < 0.33):
             gecko_targets.append((key, p["chain"], p["contract"]))
 
     gecko_quotes = {}
@@ -296,9 +364,11 @@ def run():
                 if gq:
                     gecko_quotes[key] = gq
 
-    performance_summary = []
-    rois = []
+    now_str = datetime.now(TZ_BJ).strftime("%Y-%m-%d %H:%M")
+    mature_samples = []
+    mature_rois = []
     type_buckets = {}
+    closed_count = 0
     best_pick = ("暂无", -999.0)
     worst_pick = ("暂无", 999.0)
 
@@ -308,56 +378,98 @@ def run():
         if entry_price <= 0 or not sym:
             continue
 
-        # 清理历史遗留的异常脏极值（例如曾经被错价污染的 >50000% 记录）
+        # 清理历史异常脏极值
         if p.get("peak_roi_pct", 0.0) > 5000.0 or (p["peak_price"] / entry_price) > 50.0:
             p["peak_price"] = entry_price
             p["peak_roi_pct"] = 0.0
             p["roi_history"] = [0.0]
 
+        hold_hours = _hours_since_found(p.get("found_at", ""))
         key = (p["chain"].lower(), p["contract"].lower())
         cid = _safe_str(p.get("coingecko_id") or p.get("id"))
-        ref_p = p["live_price"] if (p["live_price"] > 0 and p["live_price"] / entry_price <= 50.0) else entry_price
 
-        live_price = verify_and_resolve_price(
-            symbol=sym,
-            chain=p["chain"],
-            contract=p["contract"],
-            coin_id=cid,
-            ref_price=ref_p,
-            dex_quote=dex_quotes.get(key),
-            gecko_quote=gecko_quotes.get(key),
-        )
-
-        if live_price and live_price > 0:
-            roi = round((live_price - entry_price) / entry_price * 100, 2)
-            p["live_price"] = live_price
-            p["live_roi_pct"] = roi
-
-            peak_price = max(p["peak_price"], live_price, entry_price)
-            p["peak_price"] = peak_price
-            peak_roi = round((peak_price - entry_price) / entry_price * 100, 2)
-            p["peak_roi_pct"] = peak_roi
-            p["max_drawdown_pct"] = round(min(p["max_drawdown_pct"], min(0.0, roi)), 2)
-
-            hist = [x for x in (p.get("roi_history") or []) if isinstance(x, (int, float)) and abs(x) <= 5000.0]
-            hist.append(roi)
-            p["roi_history"] = hist[-12:]
-            p["trend_status"] = _classify_trend_status(roi, p["roi_history"])
-
-            rois.append(roi)
-            type_buckets.setdefault(p["project_type"], []).append(roi)
-
-            if roi > best_pick[1]:
-                best_pick = (f"${sym} ({roi:+.1f}%)", roi)
-            if roi < worst_pick[1]:
-                worst_pick = (f"${sym} ({roi:+.1f}%)", roi)
-
-            bucket = _age_bucket(p["found_at"])
-            outcome_tag = "🏆盈利金狗" if roi >= 10 else ("🩸回撤亏损" if roi <= -6 else "⏳震荡蓄势")
-            performance_summary.append(
-                f"- [{outcome_tag}|{bucket}] ${sym} ({p['project_type']}): 当前 {roi:+.2f}% (峰值 {peak_roi:+.1f}% / 回撤 {p['max_drawdown_pct']:+.1f}%) | "
-                f"入选24h涨幅: {p['chg_24h']:+.1f}% | 市值: ${p['mc_wan']:.1f}万 | 买盘: {p['buy_ratio']:.1f}%"
+        if p.get("status", "open") == "open":
+            ref_p = p["live_price"] if (p["live_price"] > 0 and p["live_price"] / entry_price <= 50.0) else entry_price
+            live_price = verify_and_resolve_price(
+                symbol=sym,
+                chain=p["chain"],
+                contract=p["contract"],
+                coin_id=cid,
+                ref_price=ref_p,
+                dex_quote=dex_quotes.get(key),
+                gecko_quote=gecko_quotes.get(key),
             )
+
+            if live_price and live_price > 0:
+                roi = round((live_price - entry_price) / entry_price * 100, 2)
+                p["live_price"] = live_price
+                p["live_roi_pct"] = roi
+
+                peak_price = max(p["peak_price"], live_price, entry_price)
+                p["peak_price"] = peak_price
+                p["peak_roi_pct"] = round((peak_price - entry_price) / entry_price * 100, 2)
+                p["max_drawdown_pct"] = round(min(p["max_drawdown_pct"], min(0.0, roi)), 2)
+
+                hist = [x for x in (p.get("roi_history") or []) if isinstance(x, (int, float)) and abs(x) <= 5000.0]
+                hist.append(roi)
+                p["roi_history"] = hist[-12:]
+
+                # 虚拟止盈 / 止损 / 超期自动平仓结算
+                tp = float(p.get("take_profit_pct") or 60.0)
+                sl = float(p.get("stop_loss_pct") or -18.0)
+                if roi >= tp:
+                    p["status"] = "closed"
+                    p["close_reason"] = "take_profit"
+                    p["closed_at"] = now_str
+                    p["closed_price"] = live_price
+                    p["closed_roi_pct"] = roi
+                elif roi <= sl:
+                    p["status"] = "closed"
+                    p["close_reason"] = "stop_loss"
+                    p["closed_at"] = now_str
+                    p["closed_price"] = live_price
+                    p["closed_roi_pct"] = roi
+                elif hold_hours >= config.MAX_HOLD_HOURS:
+                    p["status"] = "closed"
+                    p["close_reason"] = "time_expiry"
+                    p["closed_at"] = now_str
+                    p["closed_price"] = live_price
+                    p["closed_roi_pct"] = roi
+
+                p["trend_status"] = _classify_trend_status(
+                    roi, p["roi_history"], p.get("status", "open"), p.get("close_reason", "")
+                )
+
+        if p.get("status") == "closed":
+            closed_count += 1
+            eff_roi = float(p.get("closed_roi_pct", p.get("live_roi_pct", 0.0)))
+        else:
+            eff_roi = float(p.get("live_roi_pct", 0.0))
+        p["effective_roi_pct"] = eff_roi
+
+        # 仅当已平仓，或持仓时间 >= MIN_MATURITY_HOURS 且已有报价更新时，纳入回测进化统计
+        is_priced = p.get("status") == "closed" or len(p.get("roi_history") or []) >= 1 and p.get("live_price", 0) > 0
+        if is_priced and (p.get("status") == "closed" or hold_hours >= config.MIN_MATURITY_HOURS):
+            mature_rois.append(eff_roi)
+            type_buckets.setdefault(p["project_type"], []).append(eff_roi)
+            mature_samples.append({
+                "symbol": sym,
+                "project_type": p["project_type"],
+                "mc_wan": p["mc_wan"],
+                "buy_ratio": p["buy_ratio"],
+                "chg_24h": p["chg_24h"],
+                "roi": eff_roi,
+                "status": p.get("status", "open"),
+            })
+
+            if eff_roi > best_pick[1]:
+                best_pick = (f"${sym} ({eff_roi:+.1f}%)", eff_roi)
+            if eff_roi < worst_pick[1]:
+                worst_pick = (f"${sym} ({eff_roi:+.1f}%)", eff_roi)
+
+            if p.get("status") == "closed" or hold_hours >= 12.0:
+                outcome = "止盈/盈利" if eff_roi >= 5.0 else ("止损/亏损" if eff_roi < 0.0 else "震荡平盘")
+                memory_store.record_case(mem, p, eff_roi, outcome)
 
     for r in alpha_records[:15]:
         fields = r.get("fields", {})
@@ -393,106 +505,114 @@ def run():
                 },
             )
 
-    tz_bj = timezone(timedelta(hours=8))
-    now_str = datetime.now(tz_bj).strftime("%Y-%m-%d %H:%M")
-
-    if not performance_summary:
-        log.info("尚无有效回测样本，初始化 V7.2 进化参数。")
+    if not mature_rois:
+        log.info("尚无成熟回测样本，仅保存最新价格与状态。")
         local_data["projects"] = projects
         local_data["evolution_state"] = evo_state
         notifier.save_local_db(local_data)
+        memory_store.save_memory(mem)
         return
 
-    metrics = compute_portfolio_metrics(rois)
+    metrics = compute_portfolio_metrics(mature_rois)
     attribution_lines = []
     for p_type, vals in type_buckets.items():
         m = compute_portfolio_metrics(vals)
-        attribution_lines.append(f"{p_type}: {len(vals)}笔, 胜率{m['win_rate_pct']}%, 中位{m['median_roi_pct']:+.1f}%, 盈亏比{m['payoff_ratio']}")
+        attribution_lines.append(
+            f"{p_type}: {len(vals)}笔, 胜率{m['win_rate_pct']}%, 中位{m['median_roi_pct']:+.1f}%, 盈亏比{m['payoff_ratio']}"
+        )
     attribution_summary = " | ".join(attribution_lines)
 
     curr_guardrails = evo_state.get("guardrails") or config.DEFAULT_EVOLUTION_STATE["guardrails"]
     curr_weights = evo_state.get("weights") or config.DEFAULT_EVOLUTION_STATE["weights"]
 
-    prompt = f"""
-你是加密量化基金的首席进化架构师 (Self-Evolver Agent)。
-目标：在实战中持续进行策略归因与自我迭代，动态调整市值区间（初始 5万~500万）与弹性动量上限，追求**高胜率与高盈亏比（赔率）的完美平衡**！
+    # 1. 确定性统计优化器计算新参数 + 精英保留与回滚检查
+    new_guardrails, new_weights, opt_notes = optimize_parameters_deterministic(
+        mature_samples, curr_guardrails, curr_weights, metrics
+    )
 
-【实盘回测核心指标】
-- 回测样本：{len(rois)} 个 | 胜率：{metrics['win_rate_pct']}% | 均益：{metrics['avg_roi_pct']:+.2f}% | 中位数：{metrics['median_roi_pct']:+.2f}%
-- 盈亏比 (Payoff Ratio)：{metrics['payoff_ratio']} | 单笔期望收益：{metrics['expectancy_pct']:+.2f}%
+    best_exp = float(evo_state.get("best_expectancy_pct", -999.0) or -999.0)
+    rolled_back = False
+    if len(mature_rois) >= 5:
+        if metrics["expectancy_pct"] >= best_exp:
+            evo_state["best_expectancy_pct"] = metrics["expectancy_pct"]
+            evo_state["best_generation"] = evo_state.get("generation", 1)
+            evo_state["best_guardrails"] = copy.deepcopy(curr_guardrails)
+            evo_state["best_weights"] = copy.deepcopy(curr_weights)
+            evo_state["consecutive_degradations"] = 0
+        elif metrics["expectancy_pct"] < best_exp - 5.0:
+            degradations = int(evo_state.get("consecutive_degradations", 0)) + 1
+            evo_state["consecutive_degradations"] = degradations
+            if degradations >= 3 and isinstance(evo_state.get("best_guardrails"), dict):
+                new_guardrails = copy.deepcopy(evo_state["best_guardrails"])
+                new_weights = copy.deepcopy(evo_state["best_weights"])
+                evo_state["consecutive_degradations"] = 0
+                rolled_back = True
+                opt_notes.append(f"连续3代绩效恶化，已自动回滚至最优代 Gen #{evo_state.get('best_generation', 1)}")
+
+    evo_state["guardrails"] = new_guardrails
+    evo_state["weights"] = new_weights
+
+    # 2. LLM 仅负责基于全量真实统计提炼归因说明与可执行 Defense Playbook（不再乱改数值）
+    if not skip_llm:
+        history_tail = evo_state.get("history", [])[-5:]
+        history_str = "\n".join(
+            f"- Gen #{h.get('generation')}: 胜率{h.get('win_rate_pct')}%, 期望{h.get('expectancy_pct'):+.1f}%"
+            for h in history_tail
+        ) or "暂无历史轨迹"
+        sample_digest = "\n".join(
+            f"- ${s['symbol']} ({s['project_type']}, {s['status']}): 市值${s['mc_wan']:.1f}万, 买盘{s['buy_ratio']:.1f}%, 24h{s['chg_24h']:+.1f}% -> 结算{s['roi']:+.1f}%"
+            for s in sorted(mature_samples, key=lambda x: x["roi"])[:12]
+        )
+
+        prompt = f"""你是加密量化基金的首席复盘与规则架构师。
+系统数值参数已由确定性优化器完成调整（调整摘要：{'; '.join(opt_notes)}）。
+你的任务是基于**全量真实结算数据**，提炼客观归因与可执行的风控 Playbook（禁止与数据事实矛盾）。
+
+【全量成熟样本统计（共 {len(mature_rois)} 笔，其中已止盈/止损结算 {closed_count} 笔）】
+- 胜率：{metrics['win_rate_pct']}% | 均益：{metrics['avg_roi_pct']:+.2f}% | 中位数：{metrics['median_roi_pct']:+.2f}%
+- 盈亏比：{metrics['payoff_ratio']} | 单笔期望收益：{metrics['expectancy_pct']:+.2f}%
 - 分类型归因：{attribution_summary}
-- 最佳捕获：{best_pick[0]} | 最大回撤：{worst_pick[0]}
+- 最佳：{best_pick[0]} | 最差：{worst_pick[0]}
 
-明细数据：
-{chr(10).join(performance_summary[:18])}
+【历代绩效趋势】
+{history_str}
 
-当前风控闸门：{curr_guardrails}
-当前五维权重：{curr_weights}
+【主要亏损与样本明细】
+{sample_digest}
 
-请深度归因并输出纯 JSON 格式：
-1. 动态调整 `guardrails`（边界：min_mc_wan 3~25，max_meme_mc_wan 200~1500，max_narrative_mc_wan 300~2000，max_24h_pump_limit 50~250，sweet_spot_24h_max 25~65，min_buy_ratio_pct 51.0~58.0，min_score_threshold 65.0~75.0）。
-2. 微调 5 项评分权重（之和必须为 1.00）。
-3. 提炼 3 条一针见血的 `tactical_rules`。
-
+请严格输出 JSON：
 {{
-  "guardrails": {{
-    "min_mc_wan": 5.0,
-    "max_meme_mc_wan": 500.0,
-    "max_narrative_mc_wan": 500.0,
-    "max_24h_pump_limit": 120.0,
-    "sweet_spot_24h_max": 48.0,
-    "min_buy_ratio_pct": 53.0,
-    "min_score_threshold": 68.0
-  }},
-  "weights": {{
-    "early_timing": 0.30,
-    "buy_pressure": 0.25,
-    "mc_odds": 0.20,
-    "track_heat": 0.15,
-    "fundamentals": 0.10
-  }},
-  "evolution_reason": "用90字以内总结本轮策略归因、盈亏比变化及市值/动量参数自我反思调整逻辑",
+  "evolution_reason": "90字以内客观归因（必须准确引用分类型胜率与期望变化，不得编造）",
   "tactical_rules": [
-    "铁律1：...",
-    "铁律2：...",
-    "铁律3：..."
+    "铁律1（含明确量化条件）：...",
+    "铁律2（含明确量化条件）：...",
+    "铁律3（含明确量化条件）：..."
+  ],
+  "defense_playbooks": [
+    {{
+      "title": "短规则名",
+      "condition_desc": "何时触发降权/避坑",
+      "conditions": {{"min_mc_wan": 200.0, "max_buy_ratio": 55.0}},
+      "action": "penalize",
+      "score_delta": -6.0
+    }}
   ]
-}}
-"""
-    raw_resp = llm_engine.ask_ai(prompt, role="evolver_agent", temperature=0.25, json_mode=True)
-    parsed = llm_engine.extract_json(raw_resp)
-
-    evolved_successfully = False
-    if isinstance(parsed, dict) and isinstance(parsed.get("guardrails"), dict):
-        g = parsed["guardrails"]
-        evo_state["guardrails"] = {
-            "min_mc_wan": _clamp(g.get("min_mc_wan", 5.0), 3.0, 25.0),
-            "max_meme_mc_wan": _clamp(g.get("max_meme_mc_wan", 500.0), 200.0, 1500.0),
-            "max_narrative_mc_wan": _clamp(g.get("max_narrative_mc_wan", 500.0), 300.0, 2000.0),
-            "max_24h_pump_limit": _clamp(g.get("max_24h_pump_limit", 120.0), 50.0, 250.0),
-            "sweet_spot_24h_max": _clamp(g.get("sweet_spot_24h_max", 48.0), 25.0, 65.0),
-            "min_buy_ratio_pct": _clamp(g.get("min_buy_ratio_pct", 53.0), 51.0, 58.0),
-            "min_score_threshold": _clamp(g.get("min_score_threshold", 68.0), 65.0, 75.0),
-        }
-
-        if isinstance(parsed.get("weights"), dict):
-            w = parsed["weights"]
-            keys = ["early_timing", "buy_pressure", "mc_odds", "track_heat", "fundamentals"]
-            w_sum = sum(max(float(w.get(k, 0.2)), 0.0) for k in keys)
-            if w_sum > 0:
-                evo_state["weights"] = {
-                    k: round(max(float(w.get(k, 0.2)), 0.0) / w_sum, 3) for k in keys
-                }
-
-        if parsed.get("evolution_reason"):
-            evo_state["evolution_reason"] = str(parsed["evolution_reason"]).strip()
-        if isinstance(parsed.get("tactical_rules"), list) and parsed["tactical_rules"]:
-            evo_state["tactical_rules"] = [str(r) for r in parsed["tactical_rules"][:4]]
-
-        evo_state["generation"] = int(evo_state.get("generation", 1)) + 1
-        evolved_successfully = True
+}}"""
+        raw_resp = llm_engine.ask_ai(prompt, role="evolver_agent", temperature=0.2, json_mode=True)
+        parsed = llm_engine.extract_json(raw_resp)
+        if isinstance(parsed, dict):
+            if parsed.get("evolution_reason"):
+                evo_state["evolution_reason"] = str(parsed["evolution_reason"]).strip()
+            if isinstance(parsed.get("tactical_rules"), list) and parsed["tactical_rules"]:
+                evo_state["tactical_rules"] = [str(r) for r in parsed["tactical_rules"][:4]]
+            if isinstance(parsed.get("defense_playbooks"), list):
+                memory_store.upsert_playbooks(mem, parsed["defense_playbooks"], mode="defense")
+            evo_state["generation"] = int(evo_state.get("generation", 1)) + 1
+        else:
+            evo_state["evolution_reason"] = f"[统计优化] {'; '.join(opt_notes)}"
+            log.warning("LLM 规则提炼未返回有效 JSON，已完成确定性参数进化。")
     else:
-        log.warning("LLM 进化参数解析失败或未配置 API Key，保留当前 Gen #%s 参数，仅更新走势与回测归因。", evo_state.get("generation", 1))
+        evo_state["evolution_reason"] = f"[统计优化] {'; '.join(opt_notes)}"
 
     evo_state["last_evolved_at"] = now_str
     evo_state["win_rate_pct"] = metrics["win_rate_pct"]
@@ -500,11 +620,23 @@ def run():
     evo_state["payoff_ratio"] = metrics["payoff_ratio"]
     evo_state["expectancy_pct"] = metrics["expectancy_pct"]
     evo_state["attribution_summary"] = attribution_summary
-    evo_state["total_tested"] = len(rois)
+    evo_state["total_tested"] = len(mature_rois)
+    evo_state["closed_count"] = closed_count
     evo_state["best_pick"] = best_pick[0]
     evo_state["worst_pick"] = worst_pick[0]
 
-    if evolved_successfully and config.TABLE_ID_CONFIG:
+    hist_list = evo_state.get("history") if isinstance(evo_state.get("history"), list) else []
+    hist_list.append({
+        "generation": evo_state["generation"],
+        "at": now_str,
+        "win_rate_pct": metrics["win_rate_pct"],
+        "expectancy_pct": metrics["expectancy_pct"],
+        "payoff_ratio": metrics["payoff_ratio"],
+        "rolled_back": rolled_back,
+    })
+    evo_state["history"] = hist_list[-15:]
+
+    if config.TABLE_ID_CONFIG:
         cfg_records = feishu_db.get_records(config.TABLE_ID_CONFIG)
         if cfg_records:
             w_now = evo_state["weights"]
@@ -520,9 +652,11 @@ def run():
     local_data["projects"] = projects
     local_data["evolution_state"] = evo_state
     notifier.save_local_db(local_data)
+    memory_store.save_memory(mem)
     log.info(
-        "[进化完成 -> Gen #%s] 胜率:%s%% | 中位:%+.1f%% | 盈亏比:%s",
-        evo_state["generation"], metrics["win_rate_pct"], metrics["median_roi_pct"], metrics["payoff_ratio"],
+        "[进化完成 -> Gen #%s] 成熟样本:%d (已结算:%d) | 胜率:%s%% | 中位:%+.1f%% | 盈亏比:%s | 期望:%+.1f%%",
+        evo_state["generation"], len(mature_rois), closed_count,
+        metrics["win_rate_pct"], metrics["median_roi_pct"], metrics["payoff_ratio"], metrics["expectancy_pct"],
     )
 
 

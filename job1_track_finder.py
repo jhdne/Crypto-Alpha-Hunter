@@ -1,7 +1,10 @@
 # job1_track_finder.py - V7.0 趋势推演、多维资金面嗅探与龙头/黑马配置清单
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
-import feedparser
+try:
+    import feedparser
+except ImportError:
+    feedparser = None
 import requests
 import config
 import feishu_db
@@ -155,6 +158,8 @@ def _fetch_rss(rss_url, headers):
     ]
     try:
         resp = _SESSION.get(rss_url, headers=headers, timeout=10)
+        if feedparser is None:
+            return buzz, structured, []
         feed = feedparser.parse(resp.content)
         for entry in feed.entries[:10]:
             title = entry.get("title", "").strip()

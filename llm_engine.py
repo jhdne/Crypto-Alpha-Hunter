@@ -1,3 +1,4 @@
+# llm_engine.py - V8.0 多协议大模型引擎（多厂商/网关/自定义接口 + 推理模型适配 + 节点熔断）
 from concurrent.futures import ThreadPoolExecutor
 import json
 import re
@@ -6,6 +7,7 @@ import requests
 from config import (
     LLM_API_KEYS,
     LLM_ENDPOINTS,
+    LLM_DEFAULT_MODELS,
     AGENT_MODEL_ROUTING,
     DEFAULT_EVOLUTION_STATE,
 )
@@ -14,9 +16,185 @@ from logger import get_logger
 log = get_logger("llm_engine")
 _SESSION = requests.Session()
 
+# 节点级健康度熔断（单轮连续失败 >= 2 次则本轮跳过，避免重复卡死超时）
+_FAILED_NODE_COUNTS = {}
+_LAST_LLM_META = {"provider": "", "model": ""}
+
+
+def reset_circuit_breaker():
+    _FAILED_NODE_COUNTS.clear()
+
+
+def get_last_llm_meta() -> dict:
+    return dict(_LAST_LLM_META)
+
 
 def has_any_llm_key() -> bool:
-    return any(bool(v) for v in LLM_API_KEYS.values())
+    if any(bool(v) for v in LLM_API_KEYS.values()):
+        return True
+    if LLM_ENDPOINTS.get("custom"):
+        return True
+    return False
+
+
+def _is_reasoning_model(model_name: str) -> bool:
+    m = (model_name or "").lower()
+    return any(tok in m for tok in ("reasoner", "o1", "o3", "o4", "r1", "thinking"))
+
+
+def _build_candidate_chain(agent_role: str) -> list:
+    route = AGENT_MODEL_ROUTING.get(
+        agent_role,
+        AGENT_MODEL_ROUTING.get("default", {"provider": "glm", "model": "glm-4-flash"}),
+    )
+    fallback_route = AGENT_MODEL_ROUTING.get(
+        "fallback", {"provider": "groq", "model": "llama-3.3-70b-versatile"}
+    )
+
+    raw_candidates = [
+        (route.get("provider"), route.get("model")),
+        (
+            route.get("fallback_provider", fallback_route.get("provider", "groq")),
+            route.get("fallback_model", fallback_route.get("model", "llama-3.3-70b-versatile")),
+        ),
+        ("deepseek", LLM_DEFAULT_MODELS.get("deepseek", "deepseek-chat")),
+        ("openrouter", LLM_DEFAULT_MODELS.get("openrouter", "deepseek/deepseek-chat")),
+        ("gemini", LLM_DEFAULT_MODELS.get("gemini", "gemini-2.5-flash")),
+        ("anthropic", LLM_DEFAULT_MODELS.get("anthropic", "claude-3-5-sonnet-latest")),
+        ("openai", LLM_DEFAULT_MODELS.get("openai", "gpt-4o-mini")),
+        ("glm", LLM_DEFAULT_MODELS.get("glm", "glm-4-flash")),
+        ("groq", LLM_DEFAULT_MODELS.get("groq", "llama-3.3-70b-versatile")),
+        ("siliconflow", LLM_DEFAULT_MODELS.get("siliconflow", "deepseek-ai/DeepSeek-V3")),
+        ("qwen", LLM_DEFAULT_MODELS.get("qwen", "qwen-plus")),
+        ("xai", LLM_DEFAULT_MODELS.get("xai", "grok-2-latest")),
+        ("custom", LLM_DEFAULT_MODELS.get("custom", "gpt-4o-mini")),
+    ]
+
+    seen = set()
+    ordered = []
+    for prov, mod in raw_candidates:
+        if not prov or not mod or (prov, mod) in seen:
+            continue
+        seen.add((prov, mod))
+        endpoint = LLM_ENDPOINTS.get(prov)
+        api_key = LLM_API_KEYS.get(prov)
+        # custom 本地 Ollama/vLLM 可能不需要 api_key，只要配了 endpoint 即可
+        if prov == "custom":
+            if endpoint:
+                ordered.append((prov, mod))
+        elif api_key and endpoint:
+            ordered.append((prov, mod))
+    return ordered
+
+
+def _invoke_openai_compatible(
+    provider: str,
+    endpoint: str,
+    api_key: str,
+    model: str,
+    system_prompt: str,
+    user_prompt: str,
+    temperature: float,
+    json_mode: bool,
+    timeout_s: int,
+):
+    url = endpoint.rstrip("/")
+    if provider == "custom" and not url.endswith("/chat/completions"):
+        url = f"{url}/chat/completions"
+
+    headers = {"Content-Type": "application/json"}
+    if api_key:
+        headers["Authorization"] = f"Bearer {api_key}"
+    if provider == "openrouter":
+        headers["HTTP-Referer"] = "https://github.com/Crypto-Alpha-Hunter"
+        headers["X-Title"] = "Crypto-Alpha-Hunter"
+
+    reasoning = _is_reasoning_model(model)
+    payload = {
+        "model": model,
+        "messages": [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_prompt},
+        ],
+        "max_tokens": 4096 if reasoning else 1500,
+    }
+    if not reasoning:
+        payload["temperature"] = temperature
+    if json_mode and not reasoning:
+        payload["response_format"] = {"type": "json_object"}
+
+    resp = _SESSION.post(url, headers=headers, json=payload, timeout=timeout_s)
+    if resp.status_code == 400 and "response_format" in payload:
+        payload.pop("response_format", None)
+        resp = _SESSION.post(url, headers=headers, json=payload, timeout=timeout_s)
+    return resp
+
+
+def _invoke_gemini_native(
+    endpoint: str,
+    api_key: str,
+    model: str,
+    system_prompt: str,
+    user_prompt: str,
+    temperature: float,
+    json_mode: bool,
+    timeout_s: int,
+):
+    base = endpoint.rstrip("/")
+    url = f"{base}/models/{model}:generateContent?key={api_key}"
+    gen_cfg = {
+        "temperature": temperature,
+        "maxOutputTokens": 4096 if _is_reasoning_model(model) else 1500,
+    }
+    if json_mode:
+        gen_cfg["responseMimeType"] = "application/json"
+
+    payload = {
+        "systemInstruction": {"parts": [{"text": system_prompt}]},
+        "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
+        "generationConfig": gen_cfg,
+    }
+    resp = _SESSION.post(url, headers={"Content-Type": "application/json"}, json=payload, timeout=timeout_s)
+    return resp
+
+
+def _invoke_anthropic_native(
+    endpoint: str,
+    api_key: str,
+    model: str,
+    system_prompt: str,
+    user_prompt: str,
+    temperature: float,
+    timeout_s: int,
+):
+    headers = {
+        "x-api-key": api_key,
+        "anthropic-version": "2023-06-01",
+        "Content-Type": "application/json",
+    }
+    payload = {
+        "model": model,
+        "system": system_prompt,
+        "messages": [{"role": "user", "content": user_prompt}],
+        "max_tokens": 2048,
+        "temperature": temperature,
+    }
+    return _SESSION.post(endpoint, headers=headers, json=payload, timeout=timeout_s)
+
+
+def _extract_response_text(provider: str, resp_json: dict) -> str:
+    if provider == "gemini":
+        cands = resp_json.get("candidates") or []
+        if cands:
+            parts = ((cands[0].get("content") or {}).get("parts")) or []
+            texts = [str(p.get("text") or "") for p in parts if isinstance(p, dict)]
+            return "\n".join(t for t in texts if t).strip()
+        return ""
+    if provider == "anthropic":
+        blocks = resp_json.get("content") or []
+        texts = [str(b.get("text") or "") for b in blocks if isinstance(b, dict) and b.get("type") == "text"]
+        return "\n".join(t for t in texts if t).strip()
+    return str(resp_json.get("choices", [{}])[0].get("message", {}).get("content") or "").strip()
 
 
 def call_llm(
@@ -28,86 +206,55 @@ def call_llm(
     json_mode: bool = False,
 ) -> str:
     """
-    通用多模型调用与自动故障转移引擎。
-    根据 agent_role 自动选择主模型，若限流/报错则无缝切换到备选大模型。
+    通用多模型调用与自动故障转移引擎（支持 OpenAI 兼容协议 + Gemini/Anthropic 原生协议 + 节点熔断）。
     """
-    route = AGENT_MODEL_ROUTING.get(
-        agent_role,
-        AGENT_MODEL_ROUTING.get(
-            "default",
-            {"provider": "glm", "model": "glm-4-flash"},
-        ),
-    )
-    fallback_route = AGENT_MODEL_ROUTING.get(
-        "fallback", {"provider": "groq", "model": "llama-3.3-70b-versatile"}
-    )
-
-    candidates = [
-        (route.get("provider"), route.get("model")),
-        (
-            route.get("fallback_provider", fallback_route.get("provider", "groq")),
-            route.get("fallback_model", fallback_route.get("model", "llama-3.3-70b-versatile")),
-        ),
-        ("glm", "glm-4-flash"),
-        ("deepseek", "deepseek-chat"),
-        ("openai", "gpt-4o-mini"),
-    ]
-
-    seen = set()
-    ordered_candidates = []
-    for prov, mod in candidates:
-        if not prov or not mod or (prov, mod) in seen:
-            continue
-        seen.add((prov, mod))
-        if LLM_API_KEYS.get(prov):
-            ordered_candidates.append((prov, mod))
-
+    ordered_candidates = _build_candidate_chain(agent_role)
     if not ordered_candidates:
         log.warning("[%s] 未检测到任何已配置的 LLM API Key，启用本地量化兜底。", agent_role)
         return ""
 
     for provider, model in ordered_candidates:
-        api_key = LLM_API_KEYS.get(provider)
-        endpoint = LLM_ENDPOINTS.get(provider)
-        if not api_key or not endpoint:
+        node_key = (provider, model)
+        if _FAILED_NODE_COUNTS.get(node_key, 0) >= 2:
             continue
 
-        headers = {
-            "Authorization": f"Bearer {api_key}",
-            "Content-Type": "application/json",
-        }
-        payload = {
-            "model": model,
-            "messages": [
-                {"role": "system", "content": system_prompt},
-                {"role": "user", "content": user_prompt},
-            ],
-            "temperature": temperature,
-            "max_tokens": 1200,
-        }
-        if json_mode:
-            payload["response_format"] = {"type": "json_object"}
+        api_key = LLM_API_KEYS.get(provider, "")
+        endpoint = LLM_ENDPOINTS.get(provider, "")
+        if not endpoint:
+            continue
 
+        timeout_s = 40 if _is_reasoning_model(model) else 25
         for attempt in range(max_retries):
             try:
-                resp = _SESSION.post(endpoint, headers=headers, json=payload, timeout=28)
+                if provider == "gemini":
+                    resp = _invoke_gemini_native(endpoint, api_key, model, system_prompt, user_prompt, temperature, json_mode, timeout_s)
+                elif provider == "anthropic":
+                    resp = _invoke_anthropic_native(endpoint, api_key, model, system_prompt, user_prompt, temperature, timeout_s)
+                else:
+                    resp = _invoke_openai_compatible(provider, endpoint, api_key, model, system_prompt, user_prompt, temperature, json_mode, timeout_s)
+
                 if resp.status_code == 200:
-                    data = resp.json()
-                    content = data.get("choices", [{}])[0].get("message", {}).get("content", "")
+                    content = _extract_response_text(provider, resp.json())
                     if content:
-                        return content.strip()
-                elif resp.status_code == 400 and json_mode and "response_format" in payload:
-                    payload.pop("response_format", None)
-                    continue
+                        _FAILED_NODE_COUNTS[node_key] = 0
+                        _LAST_LLM_META["provider"] = provider
+                        _LAST_LLM_META["model"] = model
+                        return content
                 elif resp.status_code == 429:
                     wait_s = 1.5 * (attempt + 1)
                     log.warning("[%s] %s/%s 触发限流(429)，%.1fs 后重试", agent_role, provider, model, wait_s)
                     time.sleep(wait_s)
+                elif resp.status_code in (401, 403):
+                    log.warning("[%s] %s/%s 鉴权失败(%s)，已熔断", agent_role, provider, model, resp.status_code)
+                    _FAILED_NODE_COUNTS[node_key] = 99
+                    break
                 else:
                     log.warning("[%s] %s/%s 返回状态码 %s", agent_role, provider, model, resp.status_code)
+                    _FAILED_NODE_COUNTS[node_key] = _FAILED_NODE_COUNTS.get(node_key, 0) + 1
                     break
             except Exception as e:
                 log.warning("[%s] 调用 %s/%s 异常 (第%d次): %s", agent_role, provider, model, attempt + 1, e)
+                _FAILED_NODE_COUNTS[node_key] = _FAILED_NODE_COUNTS.get(node_key, 0) + 1
                 time.sleep(1)
 
     return ""
@@ -157,7 +304,7 @@ def extract_json(text: str):
 
 def _run_bull_bear_debate(project_summary: str) -> tuple:
     """
-    V7.0 多智能体并行辩论：Bull Agent（多头进攻视角）与 Bear Agent（空头排雷视角）并行推演
+    V8.0 多智能体并行辩论：Bull Agent（多头进攻视角）与 Bear Agent（空头排雷视角）并行推演
     """
     if not has_any_llm_key():
         return "", ""
@@ -173,9 +320,8 @@ def _run_bull_bear_debate(project_summary: str) -> tuple:
 
 def multi_agent_evaluate(project_data: dict, evolution_state: dict = None, *args, **kwargs) -> tuple:
     """
-    V7.0 类脑多智能体投研委员会（Bull/Bear 并行辩论 -> CIO 终审官决策）：
+    V8.0 类脑多智能体投研委员会（记忆召回 + Bull/Bear 并行辩论 -> CIO 终审官决策）：
     返回: (ai_score, report, verified_type, verified_track, catalyst, entry_timing)
-    并就地补充 position_tier / stop_loss_pct / take_profit_pct 到 project_data（兼容 6 元组返回契约）。
     """
     evo = evolution_state or DEFAULT_EVOLUTION_STATE
     guardrails = evo.get("guardrails", DEFAULT_EVOLUTION_STATE["guardrails"])
@@ -203,6 +349,7 @@ def multi_agent_evaluate(project_data: dict, evolution_state: dict = None, *args
     mc_fdv = float(project_data.get("mc_fdv_ratio", 0.0) or 0.0)
     commits_4w = int(project_data.get("commits_4w", 0) or 0)
     vc_hits = ", ".join(project_data.get("vc_hits") or []) or "暂无"
+    memory_summary = str(project_data.get("memory_summary") or "").strip()
 
     project_summary = f"""标的：{name} ({symbol}) | 公链：{chain} | 初判赛道：{track}
 上线时长：{pool_age_h:.1f}h ({age_label}) | 买点阶段：{quant_timing}
@@ -212,28 +359,31 @@ def multi_agent_evaluate(project_data: dict, evolution_state: dict = None, *args
 基本面穿透：MC/FDV={mc_fdv:.1f}% | GitHub月提交={commits_4w}次 | VC背书={vc_hits}
 外部情报：{news_context}"""
 
+    if memory_summary:
+        project_summary += f"\n历史记忆与Playbook召回：{memory_summary}"
+
     bull_view, bear_view = _run_bull_bear_debate(project_summary)
 
     system_prompt = f"""你是顶级 Web3 全周期 Alpha 基金的投资总监（CIO）。
-你的核心目标是：**结合多空辩论与多维交叉验证，在极早期高赔率位置或价值击球区介入，追求胜率与盈亏比的极致平衡！**
+你的核心目标是：**结合多空辩论、历史记忆召回与多维交叉验证，在极早期高赔率位置或二波启动点介入，追求胜率与盈亏比的极致平衡！**
 
 【系统第 #{evo.get('generation', 1)} 代实盘进化记忆与强制纪律】
-当前实盘统计：胜率 {evo.get('win_rate_pct', 0)}% | 盈亏比 {evo.get('payoff_ratio', 1.0)} | 进化复盘：{evo_reason}
+当前实盘统计：胜率 {evo.get('win_rate_pct', 0)}% | 盈亏比 {evo.get('payoff_ratio', 1.0)} | 期望收益 {evo.get('expectancy_pct', 0):+.1f}% | 进化复盘：{evo_reason}
 强制铁律（违反任意一条必须将 ai_score 打到 55 分以下直接否决）：
 {rules_text}
-- 风控阈值：Meme市值上限 ${guardrails.get('max_meme_mc_wan', 1500)}万，价值币市值上限 ${guardrails.get('max_narrative_mc_wan', 5000)}万，24h最大允许涨幅 +{guardrails.get('max_24h_pump_limit', 68)}%。
+- 风控阈值：Meme市值上限 ${guardrails.get('max_meme_mc_wan', 500)}万，价值币市值上限 ${guardrails.get('max_narrative_mc_wan', 500)}万，24h最大允许涨幅 +{guardrails.get('max_24h_pump_limit', 120)}%。
 
 请严格输出 JSON 格式：
 {{
   "ai_score": 0到100之间的数字,
   "verified_type": "🏛️ 叙事价值" 或 "🌪️ 高波Meme",
   "verified_track": "精准细分赛道名称",
-  "entry_timing": "精准买点定性（如：🟢 刚开盘极早期点火 / 💎 价值击球区 / 💎 缩量回调企稳 / ⚠️ 高位追涨风险）",
+  "entry_timing": "精准买点定性（如：🟢 刚开盘极早期点火 / 💎 价值击球区 / 💎 缩量回调企稳 / 🚀 二波洗盘突破 / ⚠️ 高位追涨风险）",
   "catalyst": "核心上涨催化剂（28字以内）",
   "position_tier": "建议仓位（如：重仓狙击(3-5%) / 标准建仓(2-3%) / 轻仓试错(1%)）",
   "stop_loss_pct": -18.0,
   "take_profit_pct": 80.0,
-  "report": "综合多空辩论的犀利投研简评：明确买点逻辑、赔率空间与止盈止损位（100字以内）"
+  "report": "综合多空辩论与历史相似案例的投研简评：明确买点逻辑、赔率空间与止盈止损位（100字以内）"
 }}"""
 
     debate_block = ""
@@ -274,10 +424,11 @@ def multi_agent_evaluate(project_data: dict, evolution_state: dict = None, *args
         )
 
     # 本地量化兜底评分（当所有 LLM API 不可用时保证流水线正常产出）
-    fallback_score = 70.0 + (cv_score - 65.0) * 0.2
+    mem_adj = float(project_data.get("memory_score_adj") or 0.0)
+    fallback_score = 70.0 + (cv_score - 65.0) * 0.2 + mem_adj * 0.5
     if pool_age_h <= 48 and mc_wan <= 500 and buy_ratio >= 56:
         fallback_score += 8.0
-    if chg_24h > guardrails.get("max_24h_pump_limit", 68.0):
+    if chg_24h > guardrails.get("max_24h_pump_limit", 120.0):
         fallback_score -= 20.0
     fallback_score = min(max(fallback_score, 0.0), 96.0)
     fallback_type = project_data.get("project_type", "🌪️ 高波Meme")

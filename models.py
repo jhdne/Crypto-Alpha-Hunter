@@ -31,7 +31,7 @@ def project_unique_key(item: Dict[str, Any]) -> str:
 
 def normalize_project(raw: Dict[str, Any]) -> Dict[str, Any]:
     """
-    Normalize a project dictionary across V5/V6/V7 schemas into a single canonical format.
+    Normalize a project dictionary across V5/V6/V7/V8 schemas into a single canonical format.
     """
     p = dict(raw or {})
 
@@ -72,6 +72,7 @@ def normalize_project(raw: Dict[str, Any]) -> Dict[str, Any]:
     chg_1h = _to_float(p.get("chg_1h"), _to_float(p.get("change_1h"), 0.0))
     chg_6h = _to_float(p.get("chg_6h"), _to_float(p.get("change_6h"), 0.0))
     chg_24h = _to_float(p.get("chg_24h"), _to_float(p.get("change_24h"), 0.0))
+    chg_7d = _to_float(p.get("chg_7d"), _to_float(p.get("change_7d"), 0.0))
 
     buys_24h = _to_int(p.get("buys_24h"), 0)
     sells_24h = _to_int(p.get("sells_24h"), 0)
@@ -95,6 +96,16 @@ def normalize_project(raw: Dict[str, Any]) -> Dict[str, Any]:
     max_drawdown_pct = _to_float(p.get("max_drawdown_pct"), 0.0)
     roi_history = p.get("roi_history") if isinstance(p.get("roi_history"), list) else []
     trend_status = str(p.get("trend_status") or ("待跟踪" if live_roi_pct == 0 else ("走强" if live_roi_pct > 0 else "回撤")))
+
+    # V8.0 虚拟平仓结算字段
+    status = str(p.get("status") or "open").strip().lower()
+    if status not in ("open", "closed"):
+        status = "open"
+    closed_at = str(p.get("closed_at") or "")
+    closed_price = _to_float(p.get("closed_price"), 0.0)
+    closed_roi_pct = _to_float(p.get("closed_roi_pct"), 0.0)
+    close_reason = str(p.get("close_reason") or "")
+    effective_roi_pct = closed_roi_pct if status == "closed" else live_roi_pct
 
     cv_score = _to_float(p.get("cv_score"), 65.0)
     cv_signals = p.get("cv_signals") if isinstance(p.get("cv_signals"), list) else []
@@ -129,6 +140,12 @@ def normalize_project(raw: Dict[str, Any]) -> Dict[str, Any]:
         "max_drawdown_pct": max_drawdown_pct,
         "roi_history": roi_history,
         "trend_status": trend_status,
+        "status": status,
+        "closed_at": closed_at,
+        "closed_price": closed_price,
+        "closed_roi_pct": closed_roi_pct,
+        "close_reason": close_reason,
+        "effective_roi_pct": effective_roi_pct,
         "mc_usd": mc_usd,
         "mc_wan": mc_wan,
         "liq_usd": liq_usd,
@@ -139,6 +156,7 @@ def normalize_project(raw: Dict[str, Any]) -> Dict[str, Any]:
         "chg_1h": chg_1h,
         "chg_6h": chg_6h,
         "chg_24h": chg_24h,
+        "chg_7d": chg_7d,
         "buys_24h": buys_24h,
         "sells_24h": sells_24h,
         "buy_ratio": buy_ratio,

@@ -1,0 +1,239 @@
+# missed_alpha_retro.py - V8.0 漏网翻倍热点独立反思进化引擎（>24h 币龄 & 24h/7d 涨幅 >= 100%）
+from datetime import datetime, timezone, timedelta
+import requests
+import config
+import job2_project_hunter as job2
+import llm_engine
+import memory_store
+import notifier
+from logger import get_logger
+from models import normalize_project, project_unique_key
+
+log = get_logger("missed_alpha_retro")
+_SESSION = requests.Session()
+TZ_BJ = timezone(timedelta(hours=8))
+
+
+def _fetch_coingecko_7d_double_ups() -> list:
+    """从 CoinGecko 市场行情抓取 24h 或 7d 涨幅 >= 100% 的活跃标的"""
+    results = []
+    headers = {"Accept": "application/json", "User-Agent": "Mozilla/5.0"}
+    if config.COINGECKO_API_KEY:
+        headers["x-cg-demo-api-key"] = config.COINGECKO_API_KEY
+    try:
+        resp = _SESSION.get(
+            "https://api.coingecko.com/api/v3/coins/markets",
+            params={
+                "vs_currency": "usd",
+                "order": "volume_desc",
+                "per_page": 100,
+                "page": 1,
+                "sparkline": "false",
+                "price_change_percentage": "24h,7d",
+            },
+            headers=headers,
+            timeout=12,
+        )
+        if resp.status_code != 200:
+            return results
+        for c in resp.json() or []:
+            chg_24h = float(c.get("price_change_percentage_24h") or 0.0)
+            chg_7d = float(c.get("price_change_percentage_7d_in_currency") or 0.0)
+            mc = float(c.get("market_cap") or 0.0)
+            vol = float(c.get("total_volume") or 0.0)
+            sym = str(c.get("symbol") or "").upper()
+            if not sym or sym.lower() in job2.MEGA_CAP_BLACKLIST:
+                continue
+            if (chg_24h >= 100.0 or chg_7d >= 100.0) and 50_000.0 <= mc <= 50_000_000.0 and vol >= 20_000.0:
+                results.append({
+                    "name": c.get("name") or sym,
+                    "symbol": sym,
+                    "chain": "coingecko",
+                    "contract": str(c.get("id") or sym.lower()),
+                    "price": float(c.get("current_price") or 0.0),
+                    "mc_usd": mc,
+                    "mc_wan": round(mc / 10000.0, 2),
+                    "liq_usd": vol * 0.25,
+                    "liq_wan": round((vol * 0.25) / 10000.0, 2),
+                    "vol_24h": vol,
+                    "chg_1h": 0.0,
+                    "chg_6h": 0.0,
+                    "chg_24h": round(chg_24h, 2),
+                    "chg_7d": round(chg_7d, 2),
+                    "buy_ratio": 55.0,
+                    "pool_age_hours": 48.0,  # CoinGecko 收录标的默认已超过 24h
+                    "source": "CoinGecko_7d_Gainer",
+                })
+    except Exception as e:
+        log.debug("CoinGecko 7d 翻倍榜抓取异常: %s", e)
+    return results
+
+
+def filter_missed_double_ups(candidates: list, existing_projects: list) -> list:
+    """
+    严格过滤漏网翻倍热点：
+    1. 排除 24 小时内发币（pool_age_hours > 24.0）
+    2. 24h 或 7d 涨幅 >= 100%
+    3. 排除已在库标的、黑名单、以及流动性 < $10,000 的假池
+    """
+    existing_keys = {project_unique_key(normalize_project(p)) for p in existing_projects}
+    existing_syms = {str(p.get("symbol") or "").upper() for p in existing_projects}
+
+    missed = []
+    seen = set()
+    for it in candidates:
+        sym = str(it.get("symbol") or "").upper().strip()
+        if not sym or sym.lower() in job2.MEGA_CAP_BLACKLIST:
+            continue
+        k = project_unique_key(it)
+        if k in seen or k in existing_keys or sym in existing_syms:
+            continue
+
+        pool_age_h = float(it.get("pool_age_hours") or 0.0)
+        chg_24h = float(it.get("chg_24h") or 0.0)
+        chg_7d = float(it.get("chg_7d") or 0.0)
+        liq_usd = float(it.get("liq_usd") or 0.0)
+        mc_usd = float(it.get("mc_usd") or 0.0)
+
+        # 硬性条件：排除24小时内发币；24h或7d翻倍；具备真实可交易流动性
+        if pool_age_h <= 24.0:
+            continue
+        if chg_24h < 100.0 and chg_7d < 100.0:
+            continue
+        if liq_usd < 10_000.0 or mc_usd < 50_000.0 or mc_usd > 80_000_000.0:
+            continue
+
+        seen.add(k)
+        missed.append(it)
+
+    missed.sort(key=lambda x: max(float(x.get("chg_24h") or 0.0), float(x.get("chg_7d") or 0.0)), reverse=True)
+    return missed[:15]
+
+
+def diagnose_missed_reason(item: dict, mem: dict, guardrails: dict) -> dict:
+    """结合 7 天拒绝快照做断点溯源"""
+    snap = memory_store.find_rejection_snapshot(mem, item)
+    if snap:
+        return {
+            "stage": snap.get("reject_stage", "filtered"),
+            "detail": snap.get("reject_reason", "被规则过滤"),
+            "had_snapshot": True,
+            "snap_mc_wan": snap.get("mc_wan", 0.0),
+            "snap_chg_6h": snap.get("chg_6h", 0.0),
+            "snap_quant_score": snap.get("quant_score", 0.0),
+        }
+
+    mc_wan = float(item.get("mc_wan") or (float(item.get("mc_usd") or 0.0) / 10000.0))
+    max_mc = max(float(guardrails.get("max_meme_mc_wan", 500.0)), float(guardrails.get("max_narrative_mc_wan", 500.0)))
+    if mc_wan > max_mc:
+        return {
+            "stage": "mc_above_guardrail",
+            "detail": f"市值 ${mc_wan:.1f}万 已超出当前上限 ${max_mc:.0f}万",
+            "had_snapshot": False,
+        }
+    return {
+        "stage": "discovery_gap",
+        "detail": "未出现在当前扫描源浅层分页或热词列表中",
+        "had_snapshot": False,
+    }
+
+
+def run(skip_llm: bool = False):
+    log.info("[Missed Alpha Retro] 启动 >24h 币龄翻倍热点独立反思进化...")
+    local_db = notifier.load_local_db()
+    mem = memory_store.load_memory()
+    evo_state = local_db.get("evolution_state") or config.DEFAULT_EVOLUTION_STATE
+    guardrails = evo_state.get("guardrails") or config.DEFAULT_EVOLUTION_STATE["guardrails"]
+    existing_projects = local_db.get("projects") or []
+
+    hot_keywords = [
+        k.get("keyword", "")
+        for k in local_db.get("hot_keywords", [])
+        if isinstance(k, dict) and k.get("keyword")
+    ]
+
+    gecko_trend = job2.scan_gecko_pools("trending_pools", pages=2)
+    dex_hot = job2.scan_dexscreener_early_gems(hot_keywords)
+    cg_7d = _fetch_coingecko_7d_double_ups()
+
+    missed = filter_missed_double_ups(gecko_trend + dex_hot + cg_7d, existing_projects)
+    if not missed:
+        summary = "本轮全网未发现满足（币龄>24h 且 24h/7d涨幅>=100%）的漏网热点。"
+        evo_state["missed_alpha_summary"] = summary
+        local_db["evolution_state"] = evo_state
+        notifier.save_local_db(local_db)
+        log.info(summary)
+        return
+
+    stage_counts = {}
+    diagnosed_rows = []
+    now_str = datetime.now(TZ_BJ).strftime("%Y-%m-%d %H:%M")
+
+    for m in missed:
+        diag = diagnose_missed_reason(m, mem, guardrails)
+        st = diag["stage"]
+        stage_counts[st] = stage_counts.get(st, 0) + 1
+        mc_wan = float(m.get("mc_wan") or (float(m.get("mc_usd") or 0.0) / 10000.0))
+        diagnosed_rows.append(
+            f"- ${m['symbol']} (币龄{m.get('pool_age_hours', 48):.0f}h | 24h {m.get('chg_24h', 0):+.1f}% / 7d {m.get('chg_7d', 0):+.1f}% | 市值${mc_wan:.1f}万): 断点=[{st}] {diag['detail']}"
+        )
+        mem.setdefault("missed_alpha", []).append({
+            "symbol": m["symbol"],
+            "chain": m.get("chain", ""),
+            "chg_24h": m.get("chg_24h", 0.0),
+            "chg_7d": m.get("chg_7d", 0.0),
+            "pool_age_hours": m.get("pool_age_hours", 48.0),
+            "stage": st,
+            "detail": diag["detail"],
+            "recorded_at": now_str,
+        })
+
+    stage_stat_str = ", ".join(f"{k}:{v}个" for k, v in stage_counts.items())
+    offense_note = f"捕获 {len(missed)} 个>24h币龄翻倍漏网热点（断点分布: {stage_stat_str}）"
+
+    if not skip_llm:
+        prompt = f"""你是加密量化基金的“进攻与召回率复盘专家”。
+以下标的均满足【上线超过24小时（排除首日土狗）】且【24小时或7天内涨幅 >= 100%】，但系统未能抓住：
+
+【断点统计】{stage_stat_str}
+【漏网翻倍标的明细】
+{chr(10).join(diagnosed_rows[:12])}
+
+请独立分析为什么错失这些标的，并输出 1~2 条可执行的“进攻型 Playbook”（例如：针对洗盘后二波突破的豁免条件），严格返回 JSON：
+{{
+  "missed_alpha_summary": "80字以内总结主要漏网断点与改进方向",
+  "offense_playbooks": [
+    {{
+      "title": "二波洗盘突破豁免",
+      "condition_desc": "币龄>24h、买盘>=55%且流动性>=3万时，豁免6h深洗盘拦截",
+      "conditions": {{"min_pool_age_hours": 24.0, "min_liq_wan": 3.0, "min_buy_ratio": 55.0, "min_chg_1h": 1.0}},
+      "action": "exempt_deadcat",
+      "score_delta": 5.0
+    }}
+  ]
+}}"""
+        raw = llm_engine.ask_ai(prompt, role="missed_alpha_agent", temperature=0.2, json_mode=True)
+        parsed = llm_engine.extract_json(raw)
+        if isinstance(parsed, dict):
+            if parsed.get("missed_alpha_summary"):
+                offense_note = f"{offense_note} | {str(parsed['missed_alpha_summary']).strip()}"
+            if isinstance(parsed.get("offense_playbooks"), list):
+                memory_store.upsert_playbooks(mem, parsed["offense_playbooks"], mode="offense")
+    elif stage_counts.get("entry_timing", 0) > 0:
+        memory_store.upsert_playbooks(mem, [{
+            "title": "二波洗盘突破豁免",
+            "condition_desc": "币龄>24h、买盘>=55%且流动性>=3万时，豁免6h深洗盘拦截",
+            "conditions": {"min_pool_age_hours": 24.0, "min_liq_wan": 3.0, "min_buy_ratio": 55.0, "min_chg_1h": 1.0},
+            "action": "exempt_deadcat",
+            "score_delta": 5.0,
+        }], mode="offense")
+
+    evo_state["missed_alpha_summary"] = offense_note
+    local_db["evolution_state"] = evo_state
+    notifier.save_local_db(local_db)
+    memory_store.save_memory(mem)
+    log.info("[Missed Alpha Retro 完成] %s", offense_note)
+
+
+if __name__ == "__main__":
+    run()
