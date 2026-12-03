@@ -3,12 +3,15 @@ import json
 import os
 import tempfile
 import unittest
-from unittest.mock import patch
+from unittest.mock import patch, MagicMock
 
 import config
+import daemon_runner
 import job2_project_hunter as job2
 import job3_self_evolver as job3
 import llm_engine
+import memory_store
+import missed_alpha_retro
 import models
 import notifier
 
@@ -48,7 +51,6 @@ class TestCorePipelineV72(unittest.TestCase):
         self.assertGreater(score, 70.0)
 
     def test_price_cross_verification_blocks_single_source_90_dollar_outlier(self):
-        # 模拟 $CLAUDIA 原价 $0.006882，单源错误返回 $90.5000（>50倍偏离且无第二源确认）-> 必须熔断拒收！
         resolved = job3.verify_and_resolve_price(
             symbol="CLAUDIA",
             chain="solana",
@@ -60,7 +62,6 @@ class TestCorePipelineV72(unittest.TestCase):
         )
         self.assertIsNone(resolved)
 
-        # 双源一致（Dex $0.0092 vs Gecko $0.0091）-> 正常采信高流动性报价！
         resolved_ok = job3.verify_and_resolve_price(
             symbol="CLAUDIA",
             chain="solana",
@@ -179,6 +180,217 @@ class TestCorePipelineV72(unittest.TestCase):
                 self.assertIn("主升浪", html_out)
             finally:
                 os.chdir(orig_cwd)
+
+
+class TestV8UpgradePipeline(unittest.TestCase):
+    def test_multi_model_routing_and_gemini_native_protocol(self):
+        spec = config._parse_model_spec("openrouter:anthropic/claude-3.5-sonnet", "glm", "glm-4-flash")
+        self.assertEqual(spec, {"provider": "openrouter", "model": "anthropic/claude-3.5-sonnet"})
+        self.assertTrue(llm_engine._is_reasoning_model("deepseek-reasoner"))
+
+        llm_engine.reset_circuit_breaker()
+        mock_resp = MagicMock()
+        mock_resp.status_code = 200
+        mock_resp.json.return_value = {
+            "candidates": [{"content": {"parts": [{"text": '{"ok": "gemini"}'}]}}]
+        }
+        with patch.dict(config.LLM_API_KEYS, {"gemini": "fake-key"}, clear=True), \
+             patch.dict(llm_engine.LLM_API_KEYS, {"gemini": "fake-key"}, clear=True), \
+             patch.dict(llm_engine.AGENT_MODEL_ROUTING, {
+                 "evolver_agent": {"provider": "gemini", "model": "gemini-2.5-flash"},
+                 "fallback": {"provider": "gemini", "model": "gemini-2.5-flash"},
+             }), \
+             patch.object(llm_engine._SESSION, "post", return_value=mock_resp) as mock_post:
+            out = llm_engine.call_llm("evolver_agent", "sys", "usr", json_mode=True)
+            self.assertEqual(out, '{"ok": "gemini"}')
+            self.assertIn("generateContent", mock_post.call_args[0][0])
+            self.assertEqual(llm_engine.get_last_llm_meta()["provider"], "gemini")
+
+    def test_circuit_breaker_skips_dead_provider(self):
+        llm_engine.reset_circuit_breaker()
+        auth_fail = MagicMock(status_code=401)
+        ok_resp = MagicMock(status_code=200)
+        ok_resp.json.return_value = {"choices": [{"message": {"content": "ok-fallback"}}]}
+
+        with patch.dict(llm_engine.LLM_API_KEYS, {"deepseek": "bad", "openai": "good"}, clear=True), \
+             patch.dict(llm_engine.AGENT_MODEL_ROUTING, {
+                 "cio_judge": {"provider": "deepseek", "model": "deepseek-chat"},
+                 "fallback": {"provider": "openai", "model": "gpt-4o-mini"},
+             }), \
+             patch.object(llm_engine._SESSION, "post", side_effect=[auth_fail, ok_resp]) as mock_post:
+            res1 = llm_engine.call_llm("cio_judge", "sys", "usr")
+            self.assertEqual(res1, "ok-fallback")
+            self.assertEqual(mock_post.call_count, 2)
+
+            mock_post.reset_mock()
+            mock_post.side_effect = [ok_resp]
+            res2 = llm_engine.call_llm("cio_judge", "sys", "usr")
+            self.assertEqual(res2, "ok-fallback")
+            # deepseek 已熔断，第二次调用直接命中 openai（仅1次请求）
+            self.assertEqual(mock_post.call_count, 1)
+
+    def test_word_boundary_classifier_prevents_meme_misclassification(self):
+        fake_ai_meme = {
+            "name": "BRAINROT",
+            "symbol": "BROT",
+            "mc_usd": 300_000.0,
+            "liq_usd": 25_000.0,
+            "pool_age_hours": 5.0,
+        }
+        p_type, _ = job2.classify_project_and_track(fake_ai_meme, ["AI Agent"], ["ai"])
+        self.assertEqual(p_type, "🌪️ 高波Meme")
+
+    def test_memory_store_playbook_and_deadcat_exemption(self):
+        mem = memory_store._default_memory()
+        memory_store.upsert_playbooks(mem, [{
+            "title": "二波洗盘突破豁免",
+            "condition_desc": "币龄>24h、买盘>=55%且流动性>=3万时豁免6h深洗盘",
+            "conditions": {"min_pool_age_hours": 24.0, "min_liq_wan": 3.0, "min_buy_ratio": 55.0},
+            "action": "exempt_deadcat",
+            "score_delta": 5.0,
+        }], mode="offense")
+
+        candidate = {
+            "symbol": "WAVE2",
+            "chain": "solana",
+            "contract": "0xwave2",
+            "mc_wan": 120.0,
+            "liq_wan": 6.0,
+            "liq_usd": 60_000.0,
+            "mc_usd": 1_200_000.0,
+            "vol_24h": 300_000.0,
+            "vol_1h": 25_000.0,
+            "buys_24h": 400,
+            "sells_24h": 250,
+            "buy_ratio": 58.0,
+            "chg_1h": 4.5,
+            "chg_6h": -16.0,
+            "chg_24h": 12.0,
+            "pool_age_hours": 40.0,
+        }
+        ctx = memory_store.retrieve_relevant_context(mem, candidate)
+        self.assertTrue(ctx["exempt_deadcat"])
+
+        guard = config.DEFAULT_EVOLUTION_STATE["guardrails"]
+        ok_default, _, _, _ = job2.assess_entry_position(candidate, guard, True, exempt_deadcat=False)
+        self.assertFalse(ok_default)
+
+        ok_exempt, label, _, _ = job2.assess_entry_position(candidate, guard, True, exempt_deadcat=True)
+        self.assertTrue(ok_exempt)
+        self.assertIn("二波", label)
+
+    def test_job3_virtual_settlement_and_deterministic_rollback(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            orig_cwd = os.getcwd()
+            try:
+                os.chdir(tmpdir)
+                os.makedirs("docs", exist_ok=True)
+                sample_db = {
+                    "evolution_state": {
+                        **config.DEFAULT_EVOLUTION_STATE,
+                        "generation": 5,
+                        "best_generation": 2,
+                        "best_expectancy_pct": 25.0,
+                        "consecutive_degradations": 2,
+                        "best_guardrails": {**config.DEFAULT_EVOLUTION_STATE["guardrails"], "max_meme_mc_wan": 350.0},
+                        "best_weights": dict(config.DEFAULT_EVOLUTION_STATE["weights"]),
+                    },
+                    "projects": [
+                        # 触发止盈 (+70% >= 60%)
+                        {
+                            "symbol": "WIN1", "chain": "solana", "contract": "0xwin1",
+                            "price": 1.0, "recommended_price": 1.0, "take_profit_pct": 60.0,
+                            "stop_loss_pct": -18.0, "mc_wan": 80.0, "buy_ratio": 58.0, "chg_24h": 20.0,
+                            "found_at": "2026-11-30 10:00",
+                        },
+                        # 4个止损样本拉低期望触发第3次恶化 -> 自动回滚到 best_guardrails (350.0)
+                        *[
+                            {
+                                "symbol": f"LOSS{i}", "chain": "solana", "contract": f"0xloss{i}",
+                                "price": 1.0, "recommended_price": 1.0, "take_profit_pct": 60.0,
+                                "stop_loss_pct": -18.0, "mc_wan": 450.0, "buy_ratio": 54.0, "chg_24h": 70.0,
+                                "found_at": "2026-11-30 10:00",
+                            }
+                            for i in range(4)
+                        ],
+                    ],
+                }
+                with open("docs/alpha_db.json", "w", encoding="utf-8") as f:
+                    json.dump(sample_db, f)
+
+                quotes = {("solana", "0xwin1"): (1.70, 100000.0)}
+                for i in range(4):
+                    quotes[("solana", f"0xloss{i}")] = (0.75, 100000.0)
+
+                with patch.object(job3, "_batch_fetch_dexscreener_prices", return_value=quotes), \
+                     patch.object(config, "TABLE_ID_ALPHA", ""), \
+                     patch.object(config, "TABLE_ID_CONFIG", ""):
+                    job3.run(skip_llm=True)
+
+                with open("docs/alpha_db.json", "r", encoding="utf-8") as f:
+                    out = json.load(f)
+
+                p_win = next(p for p in out["projects"] if p["symbol"] == "WIN1")
+                self.assertEqual(p_win["status"], "closed")
+                self.assertEqual(p_win["close_reason"], "take_profit")
+                self.assertAlmostEqual(p_win["closed_roi_pct"], 70.0, places=1)
+                # 验证已自动回滚至最优代 Gen #2 的 max_meme_mc_wan=350.0
+                self.assertEqual(out["evolution_state"]["guardrails"]["max_meme_mc_wan"], 350.0)
+                self.assertEqual(out["evolution_state"]["closed_count"], 5)
+            finally:
+                os.chdir(orig_cwd)
+
+    def test_missed_alpha_excludes_24h_new_launches_and_diagnoses_snapshot(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            orig_cwd = os.getcwd()
+            try:
+                os.chdir(tmpdir)
+                os.makedirs("docs", exist_ok=True)
+                with open("docs/alpha_db.json", "w", encoding="utf-8") as f:
+                    json.dump({"evolution_state": config.DEFAULT_EVOLUTION_STATE, "projects": [], "hot_keywords": []}, f)
+
+                mem = memory_store._default_memory()
+                memory_store.record_rejections(mem, [{
+                    "symbol": "OLD2X",
+                    "chain": "solana",
+                    "contract": "0xold2x",
+                    "mc_wan": 150.0,
+                    "liq_wan": 8.0,
+                    "chg_6h": -18.0,
+                    "reject_stage": "entry_timing",
+                    "reject_reason": "6h暴跌崩盘走势(-18.0%)",
+                }])
+                memory_store.save_memory(mem)
+
+                fake_market = [
+                    # 24h 内新币，即使涨 300% 也必须排除！
+                    {"symbol": "NEW24H", "chain": "solana", "contract": "0xnew24", "pool_age_hours": 12.0, "chg_24h": 300.0, "chg_7d": 300.0, "liq_usd": 50000.0, "mc_usd": 500000.0},
+                    # >24h 币龄且 7d 涨幅 140% -> 必须纳入并命中 entry_timing 快照！
+                    {"symbol": "OLD2X", "chain": "solana", "contract": "0xold2x", "pool_age_hours": 60.0, "chg_24h": 45.0, "chg_7d": 140.0, "liq_usd": 80000.0, "mc_usd": 1500000.0},
+                ]
+                with patch.object(job2, "scan_gecko_pools", return_value=fake_market), \
+                     patch.object(job2, "scan_dexscreener_early_gems", return_value=[]), \
+                     patch.object(missed_alpha_retro, "_fetch_coingecko_7d_double_ups", return_value=[]):
+                    missed_alpha_retro.run(skip_llm=True)
+
+                updated_mem = memory_store.load_memory()
+                self.assertEqual(len(updated_mem["missed_alpha"]), 1)
+                self.assertEqual(updated_mem["missed_alpha"][0]["symbol"], "OLD2X")
+                self.assertEqual(updated_mem["missed_alpha"][0]["stage"], "entry_timing")
+                self.assertTrue(any(pb["mode"] == "offense" for pb in updated_mem["playbooks"]))
+            finally:
+                os.chdir(orig_cwd)
+
+    def test_daemon_runner_once_executes_all_jobs(self):
+        with patch("job1_track_finder.run") as m1, \
+             patch("job3_self_evolver.run") as m3, \
+             patch("job2_project_hunter.run_job2") as m2, \
+             patch("missed_alpha_retro.run") as m4:
+            daemon_runner.run_forever(once=True)
+            m1.assert_called_once()
+            m3.assert_called_once()
+            m2.assert_called_once()
+            m4.assert_called_once()
 
 
 if __name__ == "__main__":
