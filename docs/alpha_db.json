@@ -236,13 +236,12 @@
       "catalyst": "公链Robinhood背书，FAN TOKEN热点",
       "found_at": "2026-12-05 00:11",
       "recommended_price": 0.001201,
-      "live_price": 0.001223,
+      "live_price": 0.001214,
       "peak_price": 0.001225,
       "peak_roi_pct": 2.0,
-      "live_roi_pct": 1.83,
+      "live_roi_pct": 1.08,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        1.58,
         1.58,
         2.0,
         2.0,
@@ -253,7 +252,8 @@
         1.83,
         1.83,
         1.83,
-        1.83
+        1.83,
+        1.08
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -261,7 +261,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 1.83,
+      "effective_roi_pct": 1.08,
       "chg_7d": 0.0
     },
     {
@@ -794,13 +794,12 @@
       "catalyst": "量子加密+Tokenomics",
       "found_at": "2026-12-04 09:43",
       "recommended_price": 0.0001874,
-      "live_price": 0.0001825,
+      "live_price": 0.000181,
       "peak_price": 0.0002839,
       "peak_roi_pct": 51.49,
-      "live_roi_pct": -2.61,
+      "live_roi_pct": -3.42,
       "max_drawdown_pct": -8.54,
       "roi_history": [
-        5.02,
         5.02,
         5.66,
         5.12,
@@ -811,7 +810,8 @@
         -2.51,
         -2.51,
         -2.51,
-        -2.61
+        -2.61,
+        -3.42
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -819,7 +819,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -2.61,
+      "effective_roi_pct": -3.42,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -5140,19 +5140,19 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-05 03:01",
+  "updated_at": "2026-12-05 03:11",
   "evolution_state": {
-    "generation": 131,
-    "last_evolved_at": "2026-12-05 03:00",
+    "generation": 132,
+    "last_evolved_at": "2026-12-05 03:10",
     "win_rate_pct": 17.2,
-    "avg_roi_pct": -36.69,
+    "avg_roi_pct": -36.72,
     "payoff_ratio": 1.31,
-    "expectancy_pct": -36.77,
+    "expectancy_pct": -36.78,
     "total_tested": 64,
     "closed_count": 61,
     "best_pick": "$AI (+317.6%)",
     "worst_pick": "$SEPPUKU (-100.0%)",
-    "attribution_summary": "🌪️ 高波Meme: 22笔, 胜率27.3%, 中位-18.6%, 盈亏比2.68 | 🏛️ 叙事价值: 38笔, 胜率13.2%, 中位-70.2%, 盈亏比0.37 | 🐶 链上早期Meme/金狗: 3笔, 胜率0.0%, 中位-98.3%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-39.4%, 盈亏比0.5",
+    "attribution_summary": "🌪️ 高波Meme: 22笔, 胜率27.3%, 中位-18.6%, 盈亏比2.67 | 🏛️ 叙事价值: 38笔, 胜率13.2%, 中位-70.2%, 盈亏比0.37 | 🐶 链上早期Meme/金狗: 3笔, 胜率0.0%, 中位-98.3%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-39.4%, 盈亏比0.5",
     "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个） | 错失$FIGHT和$POIS主要因市值或流动性超出闸门，建议优化闸门设置和加强流动性监控。",
     "best_generation": 23,
     "best_expectancy_pct": -32.98,
@@ -5190,14 +5190,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 117,
-        "at": "2026-12-05 00:40",
-        "win_rate_pct": 19.0,
-        "expectancy_pct": -37.17,
-        "payoff_ratio": 1.19,
-        "rolled_back": false
-      },
       {
         "generation": 118,
         "at": "2026-12-05 00:50",
@@ -5309,13 +5301,21 @@
         "expectancy_pct": -36.77,
         "payoff_ratio": 1.31,
         "rolled_back": false
+      },
+      {
+        "generation": 132,
+        "at": "2026-12-05 03:10",
+        "win_rate_pct": 17.2,
+        "expectancy_pct": -36.78,
+        "payoff_ratio": 1.31,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme和叙事价值类样本胜率低，期望收益负，导致整体表现不佳。",
+    "evolution_reason": "高波Meme和叙事价值类样本胜率低，导致整体胜率和期望收益下降。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于高波Meme类样本，胜率低于20%时，收紧max_meme_mc_wan至200.0。",
-      "铁律2（含明确量化条件）：对于叙事价值类样本，胜率低于15%时，提高min_mc_wan至25.0。",
-      "铁律3（含明确量化条件）：对于24小时内涨幅超过1000%的样本，收紧24h涨幅上限至500%以内。"
+      "铁律1（含明确量化条件）：对于高波Meme类样本，若24小时涨幅超过100%，则拒绝入场。",
+      "铁律2（含明确量化条件）：对于叙事价值类样本，若市值低于100万，则拒绝入场。",
+      "铁律3（含明确量化条件）：对于所有样本，若买盘比例超过70%，则拒绝入场。"
     ]
   },
   "trending_symbols": [
