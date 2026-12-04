@@ -477,13 +477,12 @@
       "catalyst": "Robinhood背书，高买盘占比，链上真实放量",
       "found_at": "2026-12-04 10:21",
       "recommended_price": 0.000588006111742318,
-      "live_price": 0.0007353,
+      "live_price": 0.0007219,
       "peak_price": 0.0009875,
       "peak_roi_pct": 67.94,
-      "live_roi_pct": 25.05,
+      "live_roi_pct": 22.77,
       "max_drawdown_pct": -10.48,
       "roi_history": [
-        2.35,
         -0.26,
         -1.74,
         -1.8,
@@ -494,15 +493,16 @@
         11.33,
         19.91,
         19.15,
-        25.05
+        25.05,
+        22.77
       ],
-      "trend_status": "主升浪",
+      "trend_status": "稳步走强",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 25.05,
+      "effective_roi_pct": 22.77,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -714,13 +714,12 @@
       "catalyst": "量子加密+Tokenomics",
       "found_at": "2026-12-04 09:43",
       "recommended_price": 0.0001874,
-      "live_price": 0.0002112,
+      "live_price": 0.0002204,
       "peak_price": 0.0002839,
       "peak_roi_pct": 51.49,
-      "live_roi_pct": 12.7,
+      "live_roi_pct": 17.61,
       "max_drawdown_pct": -8.54,
       "roi_history": [
-        28.66,
         28.82,
         22.36,
         22.36,
@@ -731,7 +730,8 @@
         5.02,
         5.02,
         5.18,
-        12.7
+        12.7,
+        17.61
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -739,7 +739,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 12.7,
+      "effective_roi_pct": 17.61,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -5068,14 +5068,14 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-04 19:11",
+  "updated_at": "2026-12-04 19:21",
   "evolution_state": {
-    "generation": 83,
-    "last_evolved_at": "2026-12-04 19:10",
+    "generation": 84,
+    "last_evolved_at": "2026-12-04 19:20",
     "win_rate_pct": 20.6,
-    "avg_roi_pct": -36.32,
+    "avg_roi_pct": -36.28,
     "payoff_ratio": 1.11,
-    "expectancy_pct": -36.37,
+    "expectancy_pct": -36.33,
     "total_tested": 63,
     "closed_count": 60,
     "best_pick": "$AI (+317.6%)",
@@ -5118,14 +5118,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 69,
-        "at": "2026-12-04 16:50",
-        "win_rate_pct": 20.6,
-        "expectancy_pct": -36.55,
-        "payoff_ratio": 1.1,
-        "rolled_back": false
-      },
       {
         "generation": 70,
         "at": "2026-12-04 17:00",
@@ -5237,13 +5229,21 @@
         "expectancy_pct": -36.37,
         "payoff_ratio": 1.11,
         "rolled_back": false
+      },
+      {
+        "generation": 84,
+        "at": "2026-12-04 19:20",
+        "win_rate_pct": 20.6,
+        "expectancy_pct": -36.33,
+        "payoff_ratio": 1.11,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme和叙事价值类样本胜率低，期望收益负，需调整策略。",
+    "evolution_reason": "高波Meme胜率提升但均益下降，叙事价值类亏损严重；早期Meme/金狗类样本亏损显著。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：高波Meme类样本胜率低于30%，则降低仓位至20%。",
-      "铁律2（含明确量化条件）：叙事价值类样本盈亏比低于0.5，则避免投资。",
-      "铁律3（含明确量化条件）：单笔交易亏损超过-50%，则立即止损。"
+      "铁律1（含明确量化条件）：高波Meme胜率低于30%时，降低仓位至20%。",
+      "铁律2（含明确量化条件）：叙事价值类投资胜率低于10%时，暂停该类别投资。",
+      "铁律3（含明确量化条件）：早期Meme/金狗类投资胜率为0时，立即止损并退出该类别投资。"
     ]
   },
   "trending_symbols": [
