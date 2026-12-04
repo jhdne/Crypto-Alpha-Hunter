@@ -235,14 +235,15 @@
       "catalyst": "Swap SEG to SOLANA, Coinbase listing",
       "found_at": "2026-12-05 06:21",
       "recommended_price": 0.0002587,
-      "live_price": 0.0002383,
+      "live_price": 0.0002423,
       "peak_price": 0.0002587,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -7.89,
+      "live_roi_pct": -6.34,
       "max_drawdown_pct": -7.89,
       "roi_history": [
         0.0,
-        -7.89
+        -7.89,
+        -6.34
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -250,7 +251,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -7.89,
+      "effective_roi_pct": -6.34,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -317,9 +318,9 @@
       "roi_history": [
         2.33,
         2.33,
-        2.33,
         2.75,
         2.75,
+        3.5,
         3.5,
         3.5,
         3.5,
@@ -873,13 +874,13 @@
       "live_roi_pct": 2.19,
       "max_drawdown_pct": -8.54,
       "roi_history": [
-        5.71,
         3.58,
         3.58,
         5.07,
         5.07,
         5.07,
         3.79,
+        2.19,
         2.19,
         2.19,
         2.19,
@@ -5217,10 +5218,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-05 06:26",
+  "updated_at": "2026-12-05 06:31",
   "evolution_state": {
-    "generation": 152,
-    "last_evolved_at": "2026-12-05 06:26",
+    "generation": 153,
+    "last_evolved_at": "2026-12-05 06:30",
     "win_rate_pct": 17.2,
     "avg_roi_pct": -36.59,
     "payoff_ratio": 1.28,
@@ -5267,14 +5268,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 138,
-        "at": "2026-12-05 04:10",
-        "win_rate_pct": 18.8,
-        "expectancy_pct": -36.63,
-        "payoff_ratio": 1.18,
-        "rolled_back": false
-      },
       {
         "generation": 139,
         "at": "2026-12-05 04:20",
@@ -5386,13 +5379,21 @@
         "expectancy_pct": -36.73,
         "payoff_ratio": 1.28,
         "rolled_back": false
+      },
+      {
+        "generation": 153,
+        "at": "2026-12-05 06:30",
+        "win_rate_pct": 17.2,
+        "expectancy_pct": -36.73,
+        "payoff_ratio": 1.28,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme和叙事价值类样本胜率低，期望收益负，需调整策略。",
+    "evolution_reason": "高波Meme和叙事价值类样本胜率低，且期望收益为负，导致整体表现不佳。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：高波Meme类样本胜率低于20%，则降低仓位至10%。",
-      "铁律2（含明确量化条件）：叙事价值类样本盈亏比低于1.0，则停止买入。",
-      "铁律3（含明确量化条件）：24小时内涨幅超过100%的样本，提高止损点至-50%。"
+      "铁律1（含明确量化条件）：对于高波Meme类样本，若24小时涨幅超过100%，则拒绝入场。",
+      "铁律2（含明确量化条件）：对于叙事价值类样本，若市值低于100万，则拒绝入场。",
+      "铁律3（含明确量化条件）：对于所有样本，若买盘比例超过70%，则降低持仓比例至50%。"
     ]
   },
   "trending_symbols": [
