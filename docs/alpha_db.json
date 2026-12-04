@@ -242,7 +242,6 @@
       "live_roi_pct": 1.83,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        0.0,
         1.08,
         1.58,
         1.58,
@@ -251,6 +250,7 @@
         2.0,
         2.0,
         1.67,
+        1.83,
         1.83,
         1.83,
         1.83
@@ -800,7 +800,6 @@
       "live_roi_pct": -2.51,
       "max_drawdown_pct": -8.54,
       "roi_history": [
-        5.98,
         5.55,
         5.02,
         5.02,
@@ -810,6 +809,7 @@
         -1.44,
         -3.09,
         -2.19,
+        -2.51,
         -2.51,
         -2.51
       ],
@@ -5140,10 +5140,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-05 02:41",
+  "updated_at": "2026-12-05 02:51",
   "evolution_state": {
-    "generation": 129,
-    "last_evolved_at": "2026-12-05 02:40",
+    "generation": 130,
+    "last_evolved_at": "2026-12-05 02:50",
     "win_rate_pct": 17.2,
     "avg_roi_pct": -36.69,
     "payoff_ratio": 1.31,
@@ -5190,14 +5190,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 115,
-        "at": "2026-12-05 00:20",
-        "win_rate_pct": 19.0,
-        "expectancy_pct": -37.11,
-        "payoff_ratio": 1.19,
-        "rolled_back": false
-      },
       {
         "generation": 116,
         "at": "2026-12-05 00:30",
@@ -5309,14 +5301,21 @@
         "expectancy_pct": -36.77,
         "payoff_ratio": 1.31,
         "rolled_back": false
+      },
+      {
+        "generation": 130,
+        "at": "2026-12-05 02:50",
+        "win_rate_pct": 17.2,
+        "expectancy_pct": -36.77,
+        "payoff_ratio": 1.31,
+        "rolled_back": false
       }
     ],
     "evolution_reason": "高波Meme和叙事价值类样本胜率低，期望收益负，导致整体表现不佳。",
     "tactical_rules": [
       "铁律1（含明确量化条件）：高波Meme类样本胜率低于20%，则降低其权重。",
       "铁律2（含明确量化条件）：叙事价值类样本盈亏比低于1.0，则限制其投资额。",
-      "铁律3（含明确量化条件）：24小时内涨幅超过1000%的样本，直接排除。",
-      "铁律4（含明确量化条件）：链上早期Meme/金狗类样本胜率为0，则停止投资。"
+      "铁律3（含明确量化条件）：24小时内涨幅超过100%的样本，限制其投资额至平均市值的一定比例，如25%。"
     ]
   },
   "trending_symbols": [
