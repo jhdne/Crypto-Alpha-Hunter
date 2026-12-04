@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 6 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": true,
@@ -182,6 +182,77 @@
     }
   ],
   "projects": [
+    {
+      "name": "SCHIFFY",
+      "symbol": "SCHIFFY",
+      "chain": "robinhood",
+      "contract": "0x42aFA2124ca5a2B83898E46B2dA9a190995b1E18",
+      "price": 0.001201,
+      "mc_usd": 1151296.0,
+      "mc_fdv_ratio": 99.5,
+      "liq_usd": 275633.01,
+      "vol_24h": 18838.69,
+      "vol_1h": 640.91,
+      "chg_1h": 0.85,
+      "chg_6h": 3.46,
+      "chg_24h": 5.98,
+      "buys_24h": 238,
+      "sells_24h": 158,
+      "buy_ratio": 60.1,
+      "pool_age_hours": 2325.782825434738,
+      "age_label": "96天",
+      "matched_kw": "#Fan Token",
+      "source": "DexScreener",
+      "dex_url": "https://dexscreener.com/robinhood/0xc749412e31087a6e6f9210af575bc9100159fbc9f45da3ca8b26b31f3bf5777e",
+      "project_type": "🌪️ 高波Meme",
+      "track": "#FAN TOKEN热点",
+      "mc_wan": 115.13,
+      "liq_wan": 27.56,
+      "vol_wan": 1.88,
+      "entry_timing": "💎 价值击球区",
+      "timing_score": 94.0,
+      "turnover_24h": 1.6,
+      "memory_summary": "相似历史案例：$ROBINCAT(相似度0.99, 市值$77.91万, 收益+0.8%, 震荡平盘); $MEME(相似度0.99, 市值$307.18万, 收益+66.4%, 止盈/盈利); $MICRODUCK(相似度0.98, 市值$409.32万, 收益-18.1%, 止损/亏损) | 命中Playbook：[defense] 高买盘风险规避(penalize); [defense] 极微盘表现不佳规避(tighten); [defense] 买盘比例限制(penalize); [defense] 市值门槛提升(penalize)",
+      "memory_score_adj": -12.0,
+      "quant_score": 80.8,
+      "vc_hits": [],
+      "coingecko_id": "schiffy",
+      "ath_drop": -90.6,
+      "commits_4w": 0,
+      "security_status": "未覆盖链放行",
+      "news_context": "What Is SCHIFFY Token? How SCHIFFY Works | SCHIFFY (SCHIFFY) Price Today & AI Analysis | Unhosted AI",
+      "cv_score": 77.0,
+      "cv_signals": [
+        "多平台热点共振",
+        "赛道/VC资金面对齐",
+        "外部催化/开发活跃"
+      ],
+      "cv_confidence": "高置信度(3维交叉)",
+      "position_tier": "轻仓试错(1%)",
+      "stop_loss_pct": -18.0,
+      "take_profit_pct": 80.0,
+      "score": 77.3,
+      "report": "历史案例相似度高，风险规避策略，但需警惕高位派发和流动性风险。",
+      "catalyst": "公链Robinhood背书，FAN TOKEN热点",
+      "found_at": "2026-12-05 00:11",
+      "recommended_price": 0.001201,
+      "live_price": 0.001201,
+      "peak_price": 0.001201,
+      "peak_roi_pct": 0.0,
+      "live_roi_pct": 0.0,
+      "max_drawdown_pct": 0.0,
+      "roi_history": [
+        0.0
+      ],
+      "trend_status": "新入选",
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": 0.0,
+      "chg_7d": 0.0
+    },
     {
       "name": "Emmy the QuantumDog",
       "symbol": "EMMY",
@@ -718,7 +789,6 @@
       "live_roi_pct": 12.75,
       "max_drawdown_pct": -8.54,
       "roi_history": [
-        28.66,
         26.09,
         24.23,
         24.23,
@@ -728,6 +798,7 @@
         19.21,
         15.1,
         12.33,
+        12.75,
         12.75,
         12.75
       ],
@@ -5058,10 +5129,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-05 00:03",
+  "updated_at": "2026-12-05 00:11",
   "evolution_state": {
-    "generation": 113,
-    "last_evolved_at": "2026-12-05 00:02",
+    "generation": 114,
+    "last_evolved_at": "2026-12-05 00:10",
     "win_rate_pct": 19.0,
     "avg_roi_pct": -37.06,
     "payoff_ratio": 1.19,
@@ -5108,14 +5179,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 99,
-        "at": "2026-12-04 21:50",
-        "win_rate_pct": 19.0,
-        "expectancy_pct": -37.08,
-        "payoff_ratio": 1.19,
-        "rolled_back": false
-      },
       {
         "generation": 100,
         "at": "2026-12-04 22:00",
@@ -5227,13 +5290,22 @@
         "expectancy_pct": -37.11,
         "payoff_ratio": 1.19,
         "rolled_back": false
+      },
+      {
+        "generation": 114,
+        "at": "2026-12-05 00:10",
+        "win_rate_pct": 19.0,
+        "expectancy_pct": -37.11,
+        "payoff_ratio": 1.19,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme和叙事价值类样本胜率低，且期望收益持续下降，导致整体表现不佳。",
+    "evolution_reason": "高波Meme胜率提升但均益下降，叙事价值类亏损严重，链上早期Meme/金狗表现最差。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于高波Meme类样本，若24小时涨幅超过15%，则拒绝入场。",
-      "铁律2（含明确量化条件）：对于叙事价值类样本，若24小时涨幅超过20%，则拒绝入场。",
-      "铁律3（含明确量化条件）：对于所有样本，若市值低于25万，则拒绝入场。"
+      "铁律1（含明确量化条件）：高波Meme胜率低于30%时，暂停投资。",
+      "铁律2（含明确量化条件）：叙事价值类投资盈亏比低于1.0时，限制投资规模。",
+      "铁律3（含明确量化条件）：链上早期Meme/金狗胜率为0时，立即止损。",
+      "铁律4（含明确量化条件）：24小时涨幅超过100%的项目，限制投资比例至50%。"
     ]
   },
   "trending_symbols": [
