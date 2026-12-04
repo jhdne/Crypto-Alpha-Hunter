@@ -314,13 +314,12 @@
       "catalyst": "公链Robinhood背书，FAN TOKEN热点",
       "found_at": "2026-12-05 00:11",
       "recommended_price": 0.001201,
-      "live_price": 0.001251,
+      "live_price": 0.001205,
       "peak_price": 0.001262,
       "peak_roi_pct": 5.08,
-      "live_roi_pct": 4.16,
+      "live_roi_pct": 0.33,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        3.5,
         3.5,
         3.5,
         3.5,
@@ -331,7 +330,8 @@
         5.08,
         4.41,
         4.41,
-        4.16
+        4.16,
+        0.33
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -339,7 +339,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 4.16,
+      "effective_roi_pct": 0.33,
       "chg_7d": 0.0
     },
     {
@@ -872,13 +872,12 @@
       "catalyst": "量子加密+Tokenomics",
       "found_at": "2026-12-04 09:43",
       "recommended_price": 0.0001874,
-      "live_price": 0.0001794,
+      "live_price": 0.000174,
       "peak_price": 0.0002839,
       "peak_roi_pct": 51.49,
-      "live_roi_pct": -4.27,
+      "live_roi_pct": -7.15,
       "max_drawdown_pct": -8.54,
       "roi_history": [
-        5.07,
         3.79,
         2.19,
         2.19,
@@ -889,15 +888,16 @@
         1.92,
         0.8,
         -5.44,
-        -4.27
+        -4.27,
+        -7.15
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -4.27,
+      "effective_roi_pct": -7.15,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -5222,19 +5222,19 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-05 07:11",
+  "updated_at": "2026-12-05 07:21",
   "evolution_state": {
-    "generation": 157,
-    "last_evolved_at": "2026-12-05 07:10",
+    "generation": 158,
+    "last_evolved_at": "2026-12-05 07:20",
     "win_rate_pct": 16.9,
-    "avg_roi_pct": -36.48,
+    "avg_roi_pct": -36.59,
     "payoff_ratio": 1.32,
-    "expectancy_pct": -36.59,
+    "expectancy_pct": -36.64,
     "total_tested": 65,
     "closed_count": 62,
     "best_pick": "$AI (+317.6%)",
     "worst_pick": "$SEPPUKU (-100.0%)",
-    "attribution_summary": "🌪️ 高波Meme: 23笔, 胜率26.1%, 中位-18.7%, 盈亏比2.77 | 🏛️ 叙事价值: 38笔, 胜率13.2%, 中位-70.2%, 盈亏比0.37 | 🐶 链上早期Meme/金狗: 3笔, 胜率0.0%, 中位-98.3%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-39.4%, 盈亏比0.5",
+    "attribution_summary": "🌪️ 高波Meme: 23笔, 胜率26.1%, 中位-18.7%, 盈亏比2.76 | 🏛️ 叙事价值: 38笔, 胜率13.2%, 中位-70.2%, 盈亏比0.37 | 🐶 链上早期Meme/金狗: 3笔, 胜率0.0%, 中位-98.3%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-39.4%, 盈亏比0.5",
     "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个） | 错失$FIGHT和$POIS主要因市值或流动性超出闸门，建议优化闸门设置和加强流动性监控。",
     "best_generation": 23,
     "best_expectancy_pct": -32.98,
@@ -5272,14 +5272,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 143,
-        "at": "2026-12-05 05:01",
-        "win_rate_pct": 17.2,
-        "expectancy_pct": -36.73,
-        "payoff_ratio": 1.28,
-        "rolled_back": false
-      },
       {
         "generation": 144,
         "at": "2026-12-05 05:10",
@@ -5391,13 +5383,21 @@
         "expectancy_pct": -36.59,
         "payoff_ratio": 1.32,
         "rolled_back": false
+      },
+      {
+        "generation": 158,
+        "at": "2026-12-05 07:20",
+        "win_rate_pct": 16.9,
+        "expectancy_pct": -36.64,
+        "payoff_ratio": 1.32,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme和叙事价值类样本胜率低，期望收益负，导致整体表现不佳。",
+    "evolution_reason": "高波Meme胜率提升但均益下降，叙事价值类亏损严重，链上早期Meme/金狗表现最差。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于高波Meme类样本，若24小时涨幅超过20%，则拒绝入场。",
-      "铁律2（含明确量化条件）：对于叙事价值类样本，若市值低于100万，则拒绝入场。",
-      "铁律3（含明确量化条件）：对于所有样本，若买盘比例超过70%，则降低仓位至50%。"
+      "铁律1（含明确量化条件）：将max_meme_mc_wan收紧至200.0，以减少高市值Meme的亏损。",
+      "铁律2（含明确量化条件）：将min_mc_wan提高至25.0，以改善极微盘的表现。",
+      "铁律3（含明确量化条件）：收紧24h涨幅上限，以降低高追样本的亏损风险。"
     ]
   },
   "trending_symbols": [
