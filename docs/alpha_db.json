@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 8 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -23,53 +23,109 @@
   },
   "keywords": [
     {
-      "keyword": "#Binance Buildkey T",
-      "word": "#Binance Buildkey T",
+      "keyword": "#Quantum-Resistant",
+      "word": "#Quantum-Resistant",
       "heat": 92,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Robinhood Chain Me",
-      "word": "#Robinhood Chain Me",
+      "keyword": "#Zero Knowledge (ZK",
+      "word": "#Zero Knowledge (ZK",
       "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Reality Ecosystem",
-      "word": "#Reality Ecosystem",
+      "keyword": "#Privacy Coins",
+      "word": "#Privacy Coins",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Masternodes",
-      "word": "#Masternodes",
+      "keyword": "#Data Availability",
+      "word": "#Data Availability",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Parallelized EVM",
-      "word": "#Parallelized EVM",
+      "keyword": "#Privacy",
+      "word": "#Privacy",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Cat-Themed",
-      "word": "#Cat-Themed",
+      "keyword": "#Yield Aggregator",
+      "word": "#Yield Aggregator",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Ritual($RITUAL), Pudgy Penguins($PENGU), ApeCoin($APE), EVAA Protocol($EVAA), Bitcoin($BTC), Monad($MON), Billions Network($BILL), River($RIVER)",
-    "🌊 [链上TVL异动] Revert Lend (Lending) TVL 7日激增 +177.6% 至 $13.2M",
-    "🌊 [链上TVL异动] Symbiosis (Cross Chain Bridge) TVL 7日激增 +129.6% 至 $19.0M",
-    "🌊 [链上TVL异动] Wildcat Protocol (Uncollateralized Lending) TVL 7日激增 +100.0% 至 $8.6M",
+    "🔥 [全网热搜飙升] Bitcoin($BTC), Algorand($ALGO), Zcash($ZEC), Starknet($STRK), EVAA Protocol($EVAA), Quantum Resistant Ledger($QRL), Hyperliquid($HYPE), Solana($SOL)",
     "🌊 [链上TVL异动] Defa By InvoiceMate (RWA) TVL 7日激增 +71.6% 至 $12.3M",
-    "📰 [媒体快讯] OpenAI与SpaceX达成协议，允许Grok Build使用其模型",
-    "📰 [媒体快讯] 贵金属P2P交易市场Pure完成1250万美元A轮融资，a16z领投",
-    "📰 [媒体快讯] NSA urges immediate shift to quantum-resistant security after AI breakthroughs"
+    "🌊 [链上TVL异动] Wildcat Protocol (Uncollateralized Lending) TVL 7日激增 +62.8% 至 $9.6M",
+    "🌊 [链上TVL异动] Kinetiq Elysium Bridge (Canonical Bridge) TVL 7日激增 +44.0% 至 $47.9M",
+    "🌊 [链上TVL异动] Temple (Dexs) TVL 7日激增 +43.5% 至 $8.6M",
+    "📰 [媒体快讯] Hashdex多资产现货ETF新增BNB、LTC等5种资产，持仓种类增至14个",
+    "📰 [媒体快讯] Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+    "📰 [媒体快讯] Who gets paid when stablecoins reach Jamaica?"
   ],
   "tracks": [
+    {
+      "id": "quantum-resistant",
+      "name": "Quantum-Resistant",
+      "source": "🔥早期资金点火",
+      "change_24h": 22.61,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "quantum-resistant",
+      "赛道名称": "Quantum-Resistant",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 22.61,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "zero-knowledge-zk",
+      "name": "Zero Knowledge (ZK)",
+      "source": "🔥早期资金点火",
+      "change_24h": 19.15,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "zero-knowledge-zk",
+      "赛道名称": "Zero Knowledge (ZK)",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 19.15,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "privacy-coins",
+      "name": "Privacy Coins",
+      "source": "🔥早期资金点火",
+      "change_24h": 11.73,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "privacy-coins",
+      "赛道名称": "Privacy Coins",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 11.73,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "data-availability",
+      "name": "Data Availability",
+      "source": "🔥早期资金点火",
+      "change_24h": 7.45,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "data-availability",
+      "赛道名称": "Data Availability",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 7.45,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
     {
       "id": "binance-buildkey-tge",
       "name": "Binance Buildkey TGE",
@@ -124,62 +180,6 @@
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 3.99,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "fan-token",
-      "name": "Fan Token",
-      "source": "🔥早期资金点火",
-      "change_24h": 24.16,
-      "reason": "主力资金刚开始流入该板块小市值标的，具备早期埋伏价值",
-      "status": "已批准",
-      "赛道ID": "fan-token",
-      "赛道名称": "Fan Token",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 24.16,
-      "AI赛道简评": "主力资金刚开始流入该板块小市值标的，具备早期埋伏价值",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "made-in-usa",
-      "name": "Made in USA",
-      "source": "💰一二级共振",
-      "change_24h": 10.04,
-      "reason": "市场对特定国家或地区代币的关注度提升，该赛道有望受益",
-      "status": "已批准",
-      "赛道ID": "made-in-usa",
-      "赛道名称": "Made in USA",
-      "发现来源": "💰一二级共振",
-      "24h涨幅(%)": 10.04,
-      "AI赛道简评": "市场对特定国家或地区代币的关注度提升，该赛道有望受益",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "parallel-evm",
-      "name": "Parallelized EVM",
-      "source": "🔥早期资金点火",
-      "change_24h": 3.33,
-      "reason": "EVM扩容方案持续受到市场关注，该赛道有望迎来爆发",
-      "status": "已批准",
-      "赛道ID": "parallel-evm",
-      "赛道名称": "Parallelized EVM",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 3.33,
-      "AI赛道简评": "EVM扩容方案持续受到市场关注，该赛道有望迎来爆发",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "yield-farming",
-      "name": "Yield Farming",
-      "source": "💰一二级共振",
-      "change_24h": 1.92,
-      "reason": "DeFi收益模式持续受到市场关注，该赛道有望持续增长",
-      "status": "已批准",
-      "赛道ID": "yield-farming",
-      "赛道名称": "Yield Farming",
-      "发现来源": "💰一二级共振",
-      "24h涨幅(%)": 1.92,
-      "AI赛道简评": "DeFi收益模式持续受到市场关注，该赛道有望持续增长",
       "人工状态": "允许深挖"
     }
   ],
@@ -4489,82 +4489,82 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：Binance Buildkey TGE, Robinhood Chain Meme, Reality Ecosystem",
-    "time": "2026-12-03 10:37"
+    "content": "最新捕获赛道：Quantum-Resistant, Zero Knowledge (ZK), Privacy Coins",
+    "time": "2026-12-04 09:48"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Ritual($RITUAL), Pudgy Penguins($PENGU), ApeCoin($APE), EVAA Protocol($EVAA), Bitcoin($BTC), Monad($MON), Billions Network($BILL), River($RIVER)"
-    },
-    {
-      "type": "🌊 TVL异动",
-      "title": "Revert Lend (Lending) TVL 7日激增 +177.6% 至 $13.2M"
-    },
-    {
-      "type": "🌊 TVL异动",
-      "title": "Symbiosis (Cross Chain Bridge) TVL 7日激增 +129.6% 至 $19.0M"
-    },
-    {
-      "type": "🌊 TVL异动",
-      "title": "Wildcat Protocol (Uncollateralized Lending) TVL 7日激增 +100.0% 至 $8.6M"
+      "title": "全网热搜飙升: Bitcoin($BTC), Algorand($ALGO), Zcash($ZEC), Starknet($STRK), EVAA Protocol($EVAA), Quantum Resistant Ledger($QRL), Hyperliquid($HYPE), Solana($SOL)"
     },
     {
       "type": "🌊 TVL异动",
       "title": "Defa By InvoiceMate (RWA) TVL 7日激增 +71.6% 至 $12.3M"
     },
     {
-      "type": "📰 媒体快讯",
-      "title": "OpenAI与SpaceX达成协议，允许Grok Build使用其模型"
+      "type": "🌊 TVL异动",
+      "title": "Wildcat Protocol (Uncollateralized Lending) TVL 7日激增 +62.8% 至 $9.6M"
+    },
+    {
+      "type": "🌊 TVL异动",
+      "title": "Kinetiq Elysium Bridge (Canonical Bridge) TVL 7日激增 +44.0% 至 $47.9M"
+    },
+    {
+      "type": "🌊 TVL异动",
+      "title": "Temple (Dexs) TVL 7日激增 +43.5% 至 $8.6M"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "贵金属P2P交易市场Pure完成1250万美元A轮融资，a16z领投"
+      "title": "Hashdex多资产现货ETF新增BNB、LTC等5种资产，持仓种类增至14个"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs"
+      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "Who gets paid when stablecoins reach Jamaica?"
     }
   ],
   "hot_keywords": [
     {
-      "keyword": "#Binance Buildkey T",
-      "word": "#Binance Buildkey T",
+      "keyword": "#Quantum-Resistant",
+      "word": "#Quantum-Resistant",
       "heat": 92,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Robinhood Chain Me",
-      "word": "#Robinhood Chain Me",
+      "keyword": "#Zero Knowledge (ZK",
+      "word": "#Zero Knowledge (ZK",
       "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Reality Ecosystem",
-      "word": "#Reality Ecosystem",
+      "keyword": "#Privacy Coins",
+      "word": "#Privacy Coins",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Masternodes",
-      "word": "#Masternodes",
+      "keyword": "#Data Availability",
+      "word": "#Data Availability",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Parallelized EVM",
-      "word": "#Parallelized EVM",
+      "keyword": "#Privacy",
+      "word": "#Privacy",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Cat-Themed",
-      "word": "#Cat-Themed",
+      "keyword": "#Yield Aggregator",
+      "word": "#Yield Aggregator",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-04 09:43",
+  "updated_at": "2026-12-04 09:49:01 (UTC+8)",
   "evolution_state": {
     "generation": 26,
     "last_evolved_at": "2026-12-04 09:42",
@@ -4577,7 +4577,7 @@
     "best_pick": "$AI (+317.6%)",
     "worst_pick": "$SICLA (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 13笔, 胜率38.5%, 中位-38.8%, 盈亏比2.07 | 🏛️ 叙事价值: 38笔, 胜率13.2%, 中位-70.2%, 盈亏比0.37 | 🐶 链上早期Meme/金狗: 2笔, 胜率0.0%, 中位-83.7%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-39.4%, 盈亏比0.5",
-    "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: mc_above_guardrail:2个） | 错失$FIGHT和$RIVER主要因市值上限限制，建议优化市值评估模型和调整豁免条件。",
+    "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: entry_timing:1个, mc_liq:2个） | 错失标的主要因断点在买盘占比和市值流动性上，需优化阈值和监控。",
     "best_generation": 23,
     "best_expectancy_pct": -32.98,
     "consecutive_degradations": 1,
@@ -4647,42 +4647,42 @@
     ]
   },
   "trending_symbols": [
-    "RITUAL",
-    "PENGU",
-    "APE",
-    "EVAA",
     "BTC",
-    "MON",
-    "BILL",
-    "RIVER"
+    "ALGO",
+    "ZEC",
+    "STRK",
+    "EVAA",
+    "QRL",
+    "HYPE",
+    "SOL"
   ],
   "vc_entities": [],
   "allocation_matrix": [
     {
-      "track": "Binance Buildkey TGE",
+      "track": "Quantum-Resistant",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Binance Buildkey TGE 头部高流动性核心协议",
+      "leader": "Quantum-Resistant 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Robinhood Chain Meme",
+      "track": "Zero Knowledge (ZK)",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Robinhood Chain Meme 头部高流动性核心协议",
+      "leader": "Zero Knowledge (ZK) 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Reality Ecosystem",
+      "track": "Privacy Coins",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Reality Ecosystem 头部高流动性核心协议",
+      "leader": "Privacy Coins 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Masternodes",
+      "track": "Data Availability",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Masternodes 头部高流动性核心协议",
+      "leader": "Data Availability 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
