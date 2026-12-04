@@ -314,13 +314,12 @@
       "catalyst": "公链Robinhood背书，FAN TOKEN热点",
       "found_at": "2026-12-05 00:11",
       "recommended_price": 0.001201,
-      "live_price": 0.001123,
+      "live_price": 0.00112,
       "peak_price": 0.001262,
       "peak_roi_pct": 5.08,
-      "live_roi_pct": -6.49,
-      "max_drawdown_pct": -6.49,
+      "live_roi_pct": -6.74,
+      "max_drawdown_pct": -6.74,
       "roi_history": [
-        3.5,
         3.5,
         3.5,
         3.5,
@@ -331,7 +330,8 @@
         4.16,
         0.33,
         -2.75,
-        -6.49
+        -6.49,
+        -6.74
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -339,7 +339,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -6.49,
+      "effective_roi_pct": -6.74,
       "chg_7d": 0.0
     },
     {
@@ -5222,12 +5222,12 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-05 07:41",
+  "updated_at": "2026-12-05 07:51",
   "evolution_state": {
-    "generation": 160,
-    "last_evolved_at": "2026-12-05 07:40",
+    "generation": 161,
+    "last_evolved_at": "2026-12-05 07:50",
     "win_rate_pct": 16.9,
-    "avg_roi_pct": -37.05,
+    "avg_roi_pct": -37.06,
     "payoff_ratio": 1.34,
     "expectancy_pct": -37.1,
     "total_tested": 65,
@@ -5272,14 +5272,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 146,
-        "at": "2026-12-05 05:30",
-        "win_rate_pct": 18.8,
-        "expectancy_pct": -36.65,
-        "payoff_ratio": 1.18,
-        "rolled_back": false
-      },
       {
         "generation": 147,
         "at": "2026-12-05 05:40",
@@ -5391,13 +5383,21 @@
         "expectancy_pct": -37.1,
         "payoff_ratio": 1.34,
         "rolled_back": false
+      },
+      {
+        "generation": 161,
+        "at": "2026-12-05 07:50",
+        "win_rate_pct": 16.9,
+        "expectancy_pct": -37.1,
+        "payoff_ratio": 1.34,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme和叙事价值类样本胜率低，期望收益持续为负，导致整体表现不佳。",
+    "evolution_reason": "高波Meme和叙事价值类样本胜率低，期望收益持续下降，导致整体表现不佳。",
     "tactical_rules": [
       "铁律1（含明确量化条件）：对于高波Meme类样本，若24小时涨幅超过20%，则拒绝入场。",
       "铁律2（含明确量化条件）：对于叙事价值类样本，若市值低于100万，则拒绝入场。",
-      "铁律3（含明确量化条件）：对于所有样本，若买盘比例超过70%，则降低仓位至50%。"
+      "铁律3（含明确量化条件）：对于所有样本，若买盘比例超过70%，则降低持仓比例至50%。"
     ]
   },
   "trending_symbols": [
