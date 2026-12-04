@@ -2,15 +2,15 @@
   "api_status": {
     "coingecko": {
       "ok": true,
-      "msg": "正常 (已捕获 12 个早期轮动升温赛道)"
+      "msg": "正常 (已捕获 11 个早期轮动升温赛道)"
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 5 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 7 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -29,55 +29,71 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Yield Farming",
-      "word": "#Yield Farming",
+      "keyword": "#Gaming Platform",
+      "word": "#Gaming Platform",
       "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Venice Ecosystem",
-      "word": "#Venice Ecosystem",
+      "keyword": "#Yield Farming",
+      "word": "#Yield Farming",
       "heat": 88,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#AI Applications",
-      "word": "#AI Applications",
-      "heat": 86,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Binance Alpha Spot",
-      "word": "#Binance Alpha Spot",
-      "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Quantum-Resistant",
       "word": "#Quantum-Resistant",
+      "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#AI Applications",
+      "word": "#AI Applications",
+      "heat": 84,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Zero Knowledge (ZK",
+      "word": "#Zero Knowledge (ZK",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Bitcoin($BTC), Solana($SOL), World Liberty Financial($WLFI), Ethereum($ETH), Algorand($ALGO), Zcash($ZEC), Starknet($STRK), NEAR Protocol($NEAR)",
-    "🌊 [链上TVL异动] Flex (Lending) TVL 7日激增 +189.8% 至 $5.9M",
+    "🔥 [全网热搜飙升] Bitcoin($BTC), Solana($SOL), World Liberty Financial($WLFI), NEAR Protocol($NEAR), Zcash($ZEC), XRP($XRP), Pearl($PEARL), Algorand($ALGO)",
+    "🌊 [链上TVL异动] Flex (Lending) TVL 7日激增 +186.1% 至 $5.8M",
     "🌊 [链上TVL异动] Defa By InvoiceMate (RWA) TVL 7日激增 +71.6% 至 $12.3M",
-    "🌊 [链上TVL异动] Nexo (CEX) TVL 7日激增 +35.0% 至 $10.6M",
-    "🌊 [链上TVL异动] Rysk V12 (Options Vault) TVL 7日激增 +32.2% 至 $32.6M"
+    "🌊 [链上TVL异动] Rysk V12 (Options Vault) TVL 7日激增 +27.2% 至 $33.0M",
+    "🌊 [链上TVL异动] Ember (RWA) TVL 7日激增 +27.1% 至 $107.3M",
+    "📰 [媒体快讯] FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+    "📰 [媒体快讯] ‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec"
   ],
   "tracks": [
     {
       "id": "timefi",
       "name": "TimeFi",
       "source": "🔥早期资金点火",
-      "change_24h": 7.29,
+      "change_24h": 10.09,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "timefi",
       "赛道名称": "TimeFi",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 7.29,
+      "24h涨幅(%)": 10.09,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "gaming-platform",
+      "name": "Gaming Platform",
+      "source": "🔥早期资金点火",
+      "change_24h": 5.92,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "gaming-platform",
+      "赛道名称": "Gaming Platform",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 5.92,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -85,13 +101,27 @@
       "id": "yield-farming",
       "name": "Yield Farming",
       "source": "🔥早期资金点火",
-      "change_24h": 4.88,
+      "change_24h": 1.38,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "yield-farming",
       "赛道名称": "Yield Farming",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 4.88,
+      "24h涨幅(%)": 1.38,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "quantum-resistant",
+      "name": "Quantum-Resistant",
+      "source": "🔥早期资金点火",
+      "change_24h": 0.38,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "quantum-resistant",
+      "赛道名称": "Quantum-Resistant",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 0.38,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -138,20 +168,6 @@
       "人工状态": "允许深挖"
     },
     {
-      "id": "quantum-resistant",
-      "name": "Quantum-Resistant",
-      "source": "🔥早期资金点火",
-      "change_24h": 0.0,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "quantum-resistant",
-      "赛道名称": "Quantum-Resistant",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 0.0,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
       "id": "zero-knowledge-zk",
       "name": "Zero Knowledge (ZK)",
       "source": "🔥早期资金点火",
@@ -162,20 +178,6 @@
       "赛道名称": "Zero Knowledge (ZK)",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 21.38,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "privacy-coins",
-      "name": "Privacy Coins",
-      "source": "🔥早期资金点火",
-      "change_24h": 17.03,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "privacy-coins",
-      "赛道名称": "Privacy Coins",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 17.03,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -5072,17 +5074,17 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：TimeFi, Yield Farming, Venice Ecosystem",
-    "time": "2026-12-05 04:31"
+    "content": "最新捕获赛道：TimeFi, Gaming Platform, Yield Farming",
+    "time": "2026-12-05 06:02"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Bitcoin($BTC), Solana($SOL), World Liberty Financial($WLFI), Ethereum($ETH), Algorand($ALGO), Zcash($ZEC), Starknet($STRK), NEAR Protocol($NEAR)"
+      "title": "全网热搜飙升: Bitcoin($BTC), Solana($SOL), World Liberty Financial($WLFI), NEAR Protocol($NEAR), Zcash($ZEC), XRP($XRP), Pearl($PEARL), Algorand($ALGO)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Flex (Lending) TVL 7日激增 +189.8% 至 $5.9M"
+      "title": "Flex (Lending) TVL 7日激增 +186.1% 至 $5.8M"
     },
     {
       "type": "🌊 TVL异动",
@@ -5090,11 +5092,19 @@
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Nexo (CEX) TVL 7日激增 +35.0% 至 $10.6M"
+      "title": "Rysk V12 (Options Vault) TVL 7日激增 +27.2% 至 $33.0M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Rysk V12 (Options Vault) TVL 7日激增 +32.2% 至 $32.6M"
+      "title": "Ember (RWA) TVL 7日激增 +27.1% 至 $107.3M"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec"
     }
   ],
   "hot_keywords": [
@@ -5105,37 +5115,37 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Yield Farming",
-      "word": "#Yield Farming",
+      "keyword": "#Gaming Platform",
+      "word": "#Gaming Platform",
       "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Venice Ecosystem",
-      "word": "#Venice Ecosystem",
+      "keyword": "#Yield Farming",
+      "word": "#Yield Farming",
       "heat": 88,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#AI Applications",
-      "word": "#AI Applications",
-      "heat": 86,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Binance Alpha Spot",
-      "word": "#Binance Alpha Spot",
-      "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Quantum-Resistant",
       "word": "#Quantum-Resistant",
+      "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#AI Applications",
+      "word": "#AI Applications",
+      "heat": 84,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Zero Knowledge (ZK",
+      "word": "#Zero Knowledge (ZK",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-05 05:51",
+  "updated_at": "2026-12-05 06:02:12 (UTC+8)",
   "evolution_state": {
     "generation": 148,
     "last_evolved_at": "2026-12-05 05:50",
@@ -5148,7 +5158,7 @@
     "best_pick": "$AI (+317.6%)",
     "worst_pick": "$SEPPUKU (-100.0%)",
     "attribution_summary": "🌪️ 高波Meme: 22笔, 胜率27.3%, 中位-18.6%, 盈亏比2.51 | 🏛️ 叙事价值: 38笔, 胜率13.2%, 中位-70.2%, 盈亏比0.37 | 🐶 链上早期Meme/金狗: 3笔, 胜率0.0%, 中位-98.3%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-39.4%, 盈亏比0.5",
-    "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个） | 错失$FIGHT和$POIS主要因市值或流动性超出闸门限制，建议优化闸门设置或增加流动性监控。",
+    "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个） | 错失$FIGHT和$POIS主要因市值或流动性超出闸门，建议优化闸门设置和加强流动性监控。",
     "best_generation": 23,
     "best_expectancy_pct": -32.98,
     "consecutive_degradations": 2,
@@ -5317,11 +5327,11 @@
     "BTC",
     "SOL",
     "WLFI",
-    "ETH",
-    "ALGO",
+    "NEAR",
     "ZEC",
-    "STRK",
-    "NEAR"
+    "XRP",
+    "PEARL",
+    "ALGO"
   ],
   "vc_entities": [],
   "allocation_matrix": [
@@ -5333,6 +5343,13 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
+      "track": "Gaming Platform",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Gaming Platform 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
       "track": "Yield Farming",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
       "leader": "Yield Farming 头部高流动性核心协议",
@@ -5340,16 +5357,9 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Venice Ecosystem",
+      "track": "Quantum-Resistant",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Venice Ecosystem 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
-      "track": "AI Applications",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "AI Applications 头部高流动性核心协议",
+      "leader": "Quantum-Resistant 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
