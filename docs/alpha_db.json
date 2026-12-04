@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 8 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 6 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -23,64 +23,104 @@
   },
   "keywords": [
     {
-      "keyword": "#Quantum-Resistant",
-      "word": "#Quantum-Resistant",
+      "keyword": "#TimeFi",
+      "word": "#TimeFi",
       "heat": 92,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Zero Knowledge (ZK",
-      "word": "#Zero Knowledge (ZK",
+      "keyword": "#Masternodes",
+      "word": "#Masternodes",
       "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Privacy Coins",
-      "word": "#Privacy Coins",
+      "keyword": "#AI Applications",
+      "word": "#AI Applications",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Made in USA",
-      "word": "#Made in USA",
+      "keyword": "#Quantum-Resistant",
+      "word": "#Quantum-Resistant",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Privacy",
-      "word": "#Privacy",
+      "keyword": "#Synthetic Dollar",
+      "word": "#Synthetic Dollar",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Morpho Ecosystem",
-      "word": "#Morpho Ecosystem",
+      "keyword": "#Fan Token",
+      "word": "#Fan Token",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Bitcoin($BTC), Quantum Resistant Ledger($QRL), Zcash($ZEC), EVAA Protocol($EVAA), Quantus($QTC), Starknet($STRK), Hyperliquid($HYPE), Algorand($ALGO)",
-    "🌊 [链上TVL异动] Wildcat Protocol (Uncollateralized Lending) TVL 7日激增 +115.0% 至 $10.7M",
+    "🔥 [全网热搜飙升] Bitcoin($BTC), Zcash($ZEC), Quantus($QTC), Starknet($STRK), Bittensor($TAO), Quantum Resistant Ledger($QRL), World Liberty Financial($WLFI), Algorand($ALGO)",
     "🌊 [链上TVL异动] Defa By InvoiceMate (RWA) TVL 7日激增 +71.6% 至 $12.3M",
-    "🌊 [链上TVL异动] Temple (Dexs) TVL 7日激增 +36.6% 至 $8.2M",
-    "🌊 [链上TVL异动] Symbiosis (Cross Chain Bridge) TVL 7日激增 +35.8% 至 $11.0M",
-    "📰 [媒体快讯] 抖音推出官方开放 CLI，支持 AI Agent 接入操作抖音账号",
-    "📰 [媒体快讯] Lido支持2027年PQAI目标，正推动验证者向后量子迁移",
-    "📰 [媒体快讯] Google 在 Search 中推出 Gemini 4 Neon 模型，面向 AI Pro 与 Ultra 订阅用户"
+    "🌊 [链上TVL异动] Nexo (CEX) TVL 7日激增 +30.6% 至 $10.5M",
+    "🌊 [链上TVL异动] Ember (RWA) TVL 7日激增 +30.5% 至 $110.2M",
+    "🌊 [链上TVL异动] Rysk V12 (Options Vault) TVL 7日激增 +28.5% 至 $29.6M",
+    "📰 [媒体快讯] 代币化股票及ETF永续合约交易量占比升至16.8%，30天内增长114%"
   ],
   "tracks": [
+    {
+      "id": "timefi",
+      "name": "TimeFi",
+      "source": "🔥早期资金点火",
+      "change_24h": 6.18,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "timefi",
+      "赛道名称": "TimeFi",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 6.18,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "masternodes",
+      "name": "Masternodes",
+      "source": "🔥早期资金点火",
+      "change_24h": 1.0,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "masternodes",
+      "赛道名称": "Masternodes",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 1.0,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "ai-applications",
+      "name": "AI Applications",
+      "source": "🔥早期资金点火",
+      "change_24h": 0.54,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "ai-applications",
+      "赛道名称": "AI Applications",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 0.54,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
     {
       "id": "quantum-resistant",
       "name": "Quantum-Resistant",
       "source": "🔥早期资金点火",
-      "change_24h": 23.76,
+      "change_24h": 0.0,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "quantum-resistant",
       "赛道名称": "Quantum-Resistant",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 23.76,
+      "24h涨幅(%)": 0.0,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -137,48 +177,6 @@
       "赛道名称": "Privacy",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 8.54,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "yield-aggregator",
-      "name": "Yield Aggregator",
-      "source": "🔥早期资金点火",
-      "change_24h": 5.83,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "yield-aggregator",
-      "赛道名称": "Yield Aggregator",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 5.83,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "data-availability",
-      "name": "Data Availability",
-      "source": "🔥早期资金点火",
-      "change_24h": 7.45,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "data-availability",
-      "赛道名称": "Data Availability",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 7.45,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "binance-buildkey-tge",
-      "name": "Binance Buildkey TGE",
-      "source": "🔥早期资金点火",
-      "change_24h": 16.92,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "binance-buildkey-tge",
-      "赛道名称": "Binance Buildkey TGE",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 16.92,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -4993,17 +4991,13 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：Quantum-Resistant, Zero Knowledge (ZK), Privacy Coins",
-    "time": "2026-12-04 18:03"
+    "content": "最新捕获赛道：TimeFi, Masternodes, AI Applications",
+    "time": "2026-12-05 00:02"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Bitcoin($BTC), Quantum Resistant Ledger($QRL), Zcash($ZEC), EVAA Protocol($EVAA), Quantus($QTC), Starknet($STRK), Hyperliquid($HYPE), Algorand($ALGO)"
-    },
-    {
-      "type": "🌊 TVL异动",
-      "title": "Wildcat Protocol (Uncollateralized Lending) TVL 7日激增 +115.0% 至 $10.7M"
+      "title": "全网热搜飙升: Bitcoin($BTC), Zcash($ZEC), Quantus($QTC), Starknet($STRK), Bittensor($TAO), Quantum Resistant Ledger($QRL), World Liberty Financial($WLFI), Algorand($ALGO)"
     },
     {
       "type": "🌊 TVL异动",
@@ -5011,64 +5005,60 @@
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Temple (Dexs) TVL 7日激增 +36.6% 至 $8.2M"
+      "title": "Nexo (CEX) TVL 7日激增 +30.6% 至 $10.5M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Symbiosis (Cross Chain Bridge) TVL 7日激增 +35.8% 至 $11.0M"
+      "title": "Ember (RWA) TVL 7日激增 +30.5% 至 $110.2M"
+    },
+    {
+      "type": "🌊 TVL异动",
+      "title": "Rysk V12 (Options Vault) TVL 7日激增 +28.5% 至 $29.6M"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "抖音推出官方开放 CLI，支持 AI Agent 接入操作抖音账号"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Lido支持2027年PQAI目标，正推动验证者向后量子迁移"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Google 在 Search 中推出 Gemini 4 Neon 模型，面向 AI Pro 与 Ultra 订阅用户"
+      "title": "代币化股票及ETF永续合约交易量占比升至16.8%，30天内增长114%"
     }
   ],
   "hot_keywords": [
     {
-      "keyword": "#Quantum-Resistant",
-      "word": "#Quantum-Resistant",
+      "keyword": "#TimeFi",
+      "word": "#TimeFi",
       "heat": 92,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Zero Knowledge (ZK",
-      "word": "#Zero Knowledge (ZK",
+      "keyword": "#Masternodes",
+      "word": "#Masternodes",
       "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Privacy Coins",
-      "word": "#Privacy Coins",
+      "keyword": "#AI Applications",
+      "word": "#AI Applications",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Made in USA",
-      "word": "#Made in USA",
+      "keyword": "#Quantum-Resistant",
+      "word": "#Quantum-Resistant",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Privacy",
-      "word": "#Privacy",
+      "keyword": "#Synthetic Dollar",
+      "word": "#Synthetic Dollar",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Morpho Ecosystem",
-      "word": "#Morpho Ecosystem",
+      "keyword": "#Fan Token",
+      "word": "#Fan Token",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-04 23:51",
+  "updated_at": "2026-12-05 00:02:21 (UTC+8)",
   "evolution_state": {
     "generation": 112,
     "last_evolved_at": "2026-12-04 23:50",
@@ -5081,7 +5071,7 @@
     "best_pick": "$AI (+317.6%)",
     "worst_pick": "$SEPPUKU (-100.0%)",
     "attribution_summary": "🌪️ 高波Meme: 21笔, 胜率33.3%, 中位-18.7%, 盈亏比2.18 | 🏛️ 叙事价值: 38笔, 胜率13.2%, 中位-70.2%, 盈亏比0.37 | 🐶 链上早期Meme/金狗: 3笔, 胜率0.0%, 中位-98.3%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-39.4%, 盈亏比0.5",
-    "missed_alpha_summary": "捕获 1 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个） | 错失$FIGHT主要因市值和流动性超出闸门，需优化断点识别和调整闸门阈值。",
+    "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个） | 错失$FIGHT和$POIS主要因市值或流动性超出闸门，建议优化闸门设置和加强流动性监控。",
     "best_generation": 23,
     "best_expectancy_pct": -32.98,
     "consecutive_degradations": 2,
@@ -5248,41 +5238,41 @@
   },
   "trending_symbols": [
     "BTC",
-    "QRL",
     "ZEC",
-    "EVAA",
     "QTC",
     "STRK",
-    "HYPE",
+    "TAO",
+    "QRL",
+    "WLFI",
     "ALGO"
   ],
   "vc_entities": [],
   "allocation_matrix": [
     {
+      "track": "TimeFi",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "TimeFi 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
+      "track": "Masternodes",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Masternodes 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
+      "track": "AI Applications",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "AI Applications 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
       "track": "Quantum-Resistant",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
       "leader": "Quantum-Resistant 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
-      "track": "Zero Knowledge (ZK)",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Zero Knowledge (ZK) 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
-      "track": "Privacy Coins",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Privacy Coins 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
-      "track": "Made in USA",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Made in USA 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 23:51",
+  "updated_at": "2026-12-05 00:02",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -1675,7 +1675,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-04 18:03"
+      "updated_at": "2026-12-05 00:02"
     },
     {
       "id": "pb_defense_3",
@@ -11237,6 +11237,26 @@
       "stage": "mc_liq",
       "detail": "市值($2.08万)或流动性($0.56万)超出当前闸门",
       "recorded_at": "2026-12-04 18:03"
+    },
+    {
+      "symbol": "FIGHT",
+      "chain": "coingecko",
+      "chg_24h": 6.28,
+      "chg_7d": 574.88,
+      "pool_age_hours": 48.0,
+      "stage": "mc_liq",
+      "detail": "市值($2.08万)或流动性($0.56万)超出当前闸门",
+      "recorded_at": "2026-12-05 00:02"
+    },
+    {
+      "symbol": "POIS",
+      "chain": "solana",
+      "chg_24h": 359.337,
+      "chg_7d": 0.0,
+      "pool_age_hours": 10450.597367849483,
+      "stage": "mc_liq",
+      "detail": "市值($298.38万)或流动性($15.49万)超出当前闸门",
+      "recorded_at": "2026-12-05 00:02"
     }
   ]
 }
