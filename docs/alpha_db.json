@@ -236,13 +236,12 @@
       "catalyst": "公链Robinhood背书，FAN TOKEN热点",
       "found_at": "2026-12-05 00:11",
       "recommended_price": 0.001201,
-      "live_price": 0.001225,
+      "live_price": 0.001221,
       "peak_price": 0.001225,
       "peak_roi_pct": 2.0,
-      "live_roi_pct": 2.0,
+      "live_roi_pct": 1.67,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        0.0,
         0.0,
         0.0,
         0.0,
@@ -253,7 +252,8 @@
         2.0,
         2.0,
         2.0,
-        2.0
+        2.0,
+        1.67
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -261,7 +261,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 2.0,
+      "effective_roi_pct": 1.67,
       "chg_7d": 0.0
     },
     {
@@ -794,13 +794,12 @@
       "catalyst": "量子加密+Tokenomics",
       "found_at": "2026-12-04 09:43",
       "recommended_price": 0.0001874,
-      "live_price": 0.0001847,
+      "live_price": 0.0001816,
       "peak_price": 0.0002839,
       "peak_roi_pct": 51.49,
-      "live_roi_pct": -1.44,
+      "live_roi_pct": -3.09,
       "max_drawdown_pct": -8.54,
       "roi_history": [
-        12.75,
         12.43,
         12.43,
         8.96,
@@ -811,7 +810,8 @@
         5.66,
         5.12,
         -0.05,
-        -1.44
+        -1.44,
+        -3.09
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -819,7 +819,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -1.44,
+      "effective_roi_pct": -3.09,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -5140,19 +5140,19 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-05 02:01",
+  "updated_at": "2026-12-05 02:11",
   "evolution_state": {
-    "generation": 125,
-    "last_evolved_at": "2026-12-05 02:00",
+    "generation": 126,
+    "last_evolved_at": "2026-12-05 02:10",
     "win_rate_pct": 17.5,
-    "avg_roi_pct": -37.29,
+    "avg_roi_pct": -37.31,
     "payoff_ratio": 1.31,
-    "expectancy_pct": -37.33,
+    "expectancy_pct": -37.36,
     "total_tested": 63,
     "closed_count": 61,
     "best_pick": "$AI (+317.6%)",
     "worst_pick": "$SEPPUKU (-100.0%)",
-    "attribution_summary": "🌪️ 高波Meme: 21笔, 胜率28.6%, 中位-18.7%, 盈亏比2.68 | 🏛️ 叙事价值: 38笔, 胜率13.2%, 中位-70.2%, 盈亏比0.37 | 🐶 链上早期Meme/金狗: 3笔, 胜率0.0%, 中位-98.3%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-39.4%, 盈亏比0.5",
+    "attribution_summary": "🌪️ 高波Meme: 21笔, 胜率28.6%, 中位-18.7%, 盈亏比2.67 | 🏛️ 叙事价值: 38笔, 胜率13.2%, 中位-70.2%, 盈亏比0.37 | 🐶 链上早期Meme/金狗: 3笔, 胜率0.0%, 中位-98.3%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-39.4%, 盈亏比0.5",
     "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个） | 错失$FIGHT和$POIS主要因市值或流动性超出闸门，建议优化闸门设置和加强流动性监控。",
     "best_generation": 23,
     "best_expectancy_pct": -32.98,
@@ -5190,14 +5190,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 111,
-        "at": "2026-12-04 23:40",
-        "win_rate_pct": 19.0,
-        "expectancy_pct": -37.12,
-        "payoff_ratio": 1.19,
-        "rolled_back": false
-      },
       {
         "generation": 112,
         "at": "2026-12-04 23:50",
@@ -5309,14 +5301,21 @@
         "expectancy_pct": -37.33,
         "payoff_ratio": 1.31,
         "rolled_back": false
+      },
+      {
+        "generation": 126,
+        "at": "2026-12-05 02:10",
+        "win_rate_pct": 17.5,
+        "expectancy_pct": -37.36,
+        "payoff_ratio": 1.31,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme和叙事价值类样本胜率低，期望收益负，导致整体表现不佳。",
+    "evolution_reason": "高波Meme和叙事价值类样本胜率低，导致整体胜率和期望收益下降。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：高波Meme类样本胜率低于20%，则降低其投资权重。",
-      "铁律2（含明确量化条件）：叙事价值类样本盈亏比低于1.0，则暂停投资。",
-      "铁律3（含明确量化条件）：单笔投资市值低于25万，则提高止损阈值至20%。",
-      "铁律4（含明确量化条件）：24小时内涨幅超过30%，则视为高风险，提高警惕。"
+      "铁律1（含明确量化条件）：对于高波Meme类样本，胜率低于20%时，收紧max_meme_mc_wan至200.0。",
+      "铁律2（含明确量化条件）：对于叙事价值类样本，胜率低于15%时，提高min_mc_wan至25.0。",
+      "铁律3（含明确量化条件）：对于24小时内涨幅超过1000%的样本，收紧24h涨幅上限至1000%。"
     ]
   },
   "trending_symbols": [
