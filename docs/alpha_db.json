@@ -241,7 +241,6 @@
       "live_roi_pct": 2.33,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        1.83,
         1.08,
         1.58,
         1.58,
@@ -250,6 +249,7 @@
         1.92,
         1.92,
         1.92,
+        2.33,
         2.33,
         2.33,
         2.33
@@ -799,7 +799,6 @@
       "live_roi_pct": 3.58,
       "max_drawdown_pct": -8.54,
       "roi_history": [
-        -2.61,
         -3.42,
         -3.04,
         -2.99,
@@ -810,6 +809,7 @@
         6.46,
         5.71,
         5.71,
+        3.58,
         3.58
       ],
       "trend_status": "窄幅震荡",
@@ -5135,10 +5135,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-05 04:51",
+  "updated_at": "2026-12-05 05:01",
   "evolution_state": {
-    "generation": 142,
-    "last_evolved_at": "2026-12-05 04:50",
+    "generation": 143,
+    "last_evolved_at": "2026-12-05 05:01",
     "win_rate_pct": 17.2,
     "avg_roi_pct": -36.59,
     "payoff_ratio": 1.28,
@@ -5185,14 +5185,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 128,
-        "at": "2026-12-05 02:30",
-        "win_rate_pct": 17.2,
-        "expectancy_pct": -36.77,
-        "payoff_ratio": 1.31,
-        "rolled_back": false
-      },
       {
         "generation": 129,
         "at": "2026-12-05 02:40",
@@ -5304,13 +5296,21 @@
         "expectancy_pct": -36.73,
         "payoff_ratio": 1.28,
         "rolled_back": false
+      },
+      {
+        "generation": 143,
+        "at": "2026-12-05 05:01",
+        "win_rate_pct": 17.2,
+        "expectancy_pct": -36.73,
+        "payoff_ratio": 1.28,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率提升但均益下降，叙事价值类亏损严重，链上早期Meme/金狗表现最差。",
+    "evolution_reason": "高波Meme和叙事价值类样本胜率下降，导致整体胜率和期望收益下滑。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：高波Meme胜率低于20%时，降低仓位至50%。",
-      "铁律2（含明确量化条件）：叙事价值类资产24小时涨幅超过1000%时，立即止损。",
-      "铁律3（含明确量化条件）：链上早期Meme/金狗胜率为0时，禁止买入。"
+      "铁律1（含明确量化条件）：对于高波Meme类样本，胜率低于25%时，收紧max_meme_mc_wan至200.0。",
+      "铁律2（含明确量化条件）：对于叙事价值类样本，胜率低于15%时，提高min_mc_wan至25.0。",
+      "铁律3（含明确量化条件）：对于24小时内涨幅超过1000%的样本，收紧24h涨幅上限至500%以内。"
     ]
   },
   "trending_symbols": [
