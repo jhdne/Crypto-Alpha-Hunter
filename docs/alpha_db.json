@@ -718,7 +718,6 @@
       "live_roi_pct": 12.75,
       "max_drawdown_pct": -8.54,
       "roi_history": [
-        29.24,
         28.66,
         26.09,
         24.23,
@@ -729,6 +728,7 @@
         19.21,
         15.1,
         12.33,
+        12.75,
         12.75
       ],
       "trend_status": "稳步走强",
@@ -5058,10 +5058,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-05 00:02:21 (UTC+8)",
+  "updated_at": "2026-12-05 00:03",
   "evolution_state": {
-    "generation": 112,
-    "last_evolved_at": "2026-12-04 23:50",
+    "generation": 113,
+    "last_evolved_at": "2026-12-05 00:02",
     "win_rate_pct": 19.0,
     "avg_roi_pct": -37.06,
     "payoff_ratio": 1.19,
@@ -5108,14 +5108,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 98,
-        "at": "2026-12-04 21:40",
-        "win_rate_pct": 19.0,
-        "expectancy_pct": -37.08,
-        "payoff_ratio": 1.19,
-        "rolled_back": false
-      },
       {
         "generation": 99,
         "at": "2026-12-04 21:50",
@@ -5227,13 +5219,21 @@
         "expectancy_pct": -37.11,
         "payoff_ratio": 1.19,
         "rolled_back": false
+      },
+      {
+        "generation": 113,
+        "at": "2026-12-05 00:02",
+        "win_rate_pct": 19.0,
+        "expectancy_pct": -37.11,
+        "payoff_ratio": 1.19,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme和叙事价值类样本胜率低，期望收益持续走低，链上早期Meme/金狗样本表现最差。",
+    "evolution_reason": "高波Meme和叙事价值类样本胜率低，且期望收益持续下降，导致整体表现不佳。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于高波Meme和叙事价值类样本，胜率低于15%时，立即止损。",
-      "铁律2（含明确量化条件）：对于24小时内涨幅超过1000%的样本，限制买入比例不超过50%。",
-      "铁律3（含明确量化条件）：对于市值低于100万的样本，限制买入比例不超过60%。"
+      "铁律1（含明确量化条件）：对于高波Meme类样本，若24小时涨幅超过15%，则拒绝入场。",
+      "铁律2（含明确量化条件）：对于叙事价值类样本，若24小时涨幅超过20%，则拒绝入场。",
+      "铁律3（含明确量化条件）：对于所有样本，若市值低于25万，则拒绝入场。"
     ]
   },
   "trending_symbols": [
