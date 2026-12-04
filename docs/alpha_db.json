@@ -392,10 +392,10 @@
       "catalyst": "Robinhood背书，高买盘占比，链上真实放量",
       "found_at": "2026-12-04 10:21",
       "recommended_price": 0.000588006111742318,
-      "live_price": 0.0007916,
+      "live_price": 0.0007987,
       "peak_price": 0.0009673,
       "peak_roi_pct": 64.51,
-      "live_roi_pct": 34.62,
+      "live_roi_pct": 35.83,
       "max_drawdown_pct": -10.48,
       "roi_history": [
         6.43,
@@ -409,7 +409,7 @@
         61.89,
         43.6,
         40.37,
-        34.62
+        35.83
       ],
       "trend_status": "主升浪",
       "status": "open",
@@ -417,7 +417,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 34.62,
+      "effective_roi_pct": 35.83,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -4983,14 +4983,14 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-04 13:51",
+  "updated_at": "2026-12-04 13:52",
   "evolution_state": {
     "generation": 51,
-    "last_evolved_at": "2026-12-04 13:50",
+    "last_evolved_at": "2026-12-04 13:51",
     "win_rate_pct": 19.7,
-    "avg_roi_pct": -36.59,
+    "avg_roi_pct": -36.57,
     "payoff_ratio": 1.15,
-    "expectancy_pct": -36.64,
+    "expectancy_pct": -36.62,
     "total_tested": 61,
     "closed_count": 55,
     "best_pick": "$AI (+317.6%)",
@@ -5147,18 +5147,18 @@
       },
       {
         "generation": 51,
-        "at": "2026-12-04 13:50",
+        "at": "2026-12-04 13:51",
         "win_rate_pct": 19.7,
-        "expectancy_pct": -36.64,
+        "expectancy_pct": -36.62,
         "payoff_ratio": 1.15,
         "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率提升但均益下降，叙事价值类亏损严重，链上早期Meme/金狗表现最差。",
+    "evolution_reason": "高波Meme胜率提升，但均益下降，叙事价值类亏损严重，链上早期Meme/金狗表现最差。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：将max_meme_mc_wan收紧至251.05，以减少高市值Meme的均值亏损。",
-      "铁律2（含明确量化条件）：将min_mc_wan提高至25.0，以改善极微盘的表现。",
-      "铁律3（含明确量化条件）：收紧24h涨幅上限，以降低高追样本的亏损风险。"
+      "铁律1（含明确量化条件）：高波Meme胜率低于30%时，降低仓位至20%。",
+      "铁律2（含明确量化条件）：叙事价值类投资胜率低于10%时，暂停新投资。",
+      "铁律3（含明确量化条件）：链上早期Meme/金狗投资胜率为0时，立即止损并退出该类别投资。"
     ]
   },
   "trending_symbols": [
