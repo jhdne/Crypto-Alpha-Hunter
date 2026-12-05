@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 11:51",
+  "updated_at": "2026-12-05 12:02",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -1753,7 +1753,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-05 06:02"
+      "updated_at": "2026-12-05 12:02"
     },
     {
       "id": "pb_defense_3",
@@ -16312,6 +16312,16 @@
       "stage": "mc_liq",
       "detail": "市值($211.77万)或流动性($12.77万)超出当前闸门",
       "recorded_at": "2026-12-05 06:02"
+    },
+    {
+      "symbol": "FIGHT",
+      "chain": "coingecko",
+      "chg_24h": -5.84,
+      "chg_7d": 510.6,
+      "pool_age_hours": 48.0,
+      "stage": "mc_liq",
+      "detail": "市值($2.08万)或流动性($0.56万)超出当前闸门",
+      "recorded_at": "2026-12-05 12:02"
     }
   ]
 }
