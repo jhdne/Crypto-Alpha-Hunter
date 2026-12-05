@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 11 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": true,
@@ -5404,10 +5404,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-05 15:51",
+  "updated_at": "2026-12-05 16:01",
   "evolution_state": {
-    "generation": 210,
-    "last_evolved_at": "2026-12-05 15:50",
+    "generation": 211,
+    "last_evolved_at": "2026-12-05 16:00",
     "win_rate_pct": 17.9,
     "avg_roi_pct": -35.81,
     "payoff_ratio": 1.29,
@@ -5454,14 +5454,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 196,
-        "at": "2026-12-05 13:30",
-        "win_rate_pct": 16.7,
-        "expectancy_pct": -37.04,
-        "payoff_ratio": 1.35,
-        "rolled_back": false
-      },
       {
         "generation": 197,
         "at": "2026-12-05 13:40",
@@ -5573,13 +5565,21 @@
         "expectancy_pct": -35.85,
         "payoff_ratio": 1.29,
         "rolled_back": false
+      },
+      {
+        "generation": 211,
+        "at": "2026-12-05 16:00",
+        "win_rate_pct": 17.9,
+        "expectancy_pct": -35.85,
+        "payoff_ratio": 1.29,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme和叙事价值类样本胜率低，期望收益负，需调整策略。",
+    "evolution_reason": "高波Meme和叙事价值类样本胜率低，期望收益持续为负，导致整体胜率和期望收益下降。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：高波Meme类样本胜率低于20%，则暂停买入。",
-      "铁律2（含明确量化条件）：叙事价值类样本盈亏比低于1.0，则降低仓位。",
-      "铁律3（含明确量化条件）：24小时涨幅超过100%的样本，限制买入比例至50%。"
+      "铁律1（含明确量化条件）：对于高波Meme类样本，若24小时涨幅超过100%，则拒绝入场。",
+      "铁律2（含明确量化条件）：对于叙事价值类样本，若市值低于100万，则拒绝入场。",
+      "铁律3（含明确量化条件）：对于所有样本，若买盘比例超过70%，则降低持仓比例至50%。"
     ]
   },
   "trending_symbols": [
