@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 18:01",
+  "updated_at": "2026-12-05 18:03",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -1740,7 +1740,7 @@
       "id": "pb_offense_2",
       "mode": "offense",
       "title": "二波洗盘突破豁免",
-      "condition_desc": "币龄>24小时、买盘>=55%且流动性>=3万时，豁免6小时深洗盘拦截",
+      "condition_desc": "币龄>24h、买盘>=55%且流动性>=3万时，豁免6h深洗盘拦截",
       "conditions": {
         "min_pool_age_hours": 24.0,
         "min_liq_wan": 3.0,
@@ -1753,7 +1753,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-05 14:47"
+      "updated_at": "2026-12-05 18:03"
     },
     {
       "id": "pb_defense_3",
@@ -18800,6 +18800,26 @@
       "stage": "entry_timing",
       "detail": "疑似微额刷单(均笔$4.9 < $15)",
       "recorded_at": "2026-12-05 14:47"
+    },
+    {
+      "symbol": "GCAT",
+      "chain": "polygon",
+      "chg_24h": 1.1370500697450524e+25,
+      "chg_7d": 0.0,
+      "pool_age_hours": 20337.365525265668,
+      "stage": "mc_liq",
+      "detail": "市值($170.1万)或流动性($51.03万)超出当前闸门",
+      "recorded_at": "2026-12-05 18:03"
+    },
+    {
+      "symbol": "XMAS",
+      "chain": "solana",
+      "chg_24h": 155.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 396.8059920291106,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(48.5% < 58.0%)",
+      "recorded_at": "2026-12-05 18:03"
     }
   ]
 }

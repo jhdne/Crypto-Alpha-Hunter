@@ -2,15 +2,15 @@
   "api_status": {
     "coingecko": {
       "ok": true,
-      "msg": "正常 (已捕获 9 个早期轮动升温赛道)"
+      "msg": "正常 (已捕获 8 个早期轮动升温赛道)"
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 11 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 9 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -29,46 +29,44 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
+      "keyword": "#Made in USA",
+      "word": "#Made in USA",
+      "heat": 90,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
       "keyword": "#Venice Ecosystem",
       "word": "#Venice Ecosystem",
-      "heat": 90,
+      "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Chinese Meme",
       "word": "#Chinese Meme",
-      "heat": 88,
+      "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Four.meme Ecosyste",
       "word": "#Four.meme Ecosyste",
-      "heat": 86,
+      "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#AI Applications",
       "word": "#AI Applications",
-      "heat": 84,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Synthetic Dollar",
-      "word": "#Synthetic Dollar",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Bitcoin($BTC), Algorand($ALGO), Zcash($ZEC), Solana($SOL), NEAR Protocol($NEAR), Starknet($STRK), Lighter($LIT), Bittensor($TAO)",
-    "🌊 [链上TVL异动] Flex (Lending) TVL 7日激增 +169.2% 至 $5.5M",
-    "🌊 [链上TVL异动] Nexo (CEX) TVL 7日激增 +80.3% 至 $15.4M",
+    "🔥 [全网热搜飙升] Bitcoin($BTC), Algorand($ALGO), Solana($SOL), Starknet($STRK), Quantus($QTC), Hyperliquid($HYPE), Quantum Resistant Ledger($QRL), World Liberty Financial($WLFI)",
+    "🌊 [链上TVL异动] Flex (Lending) TVL 7日激增 +169.0% 至 $5.4M",
     "🌊 [链上TVL异动] Defa By InvoiceMate (RWA) TVL 7日激增 +71.6% 至 $12.3M",
-    "🌊 [链上TVL异动] Fira (Lending) TVL 7日激增 +49.8% 至 $32.0M",
-    "📰 [媒体快讯] SK海力士将在日本新设AI研发中心",
-    "📰 [媒体快讯] 以太坊现货 ETF 昨日净流出 6995.39 万美元，持续 15 日净流出",
-    "📰 [媒体快讯] 比特币现货 ETF 昨日净流出 5.36 亿美元， 贝莱德 IBIT 净流出 5.28 亿美元居首",
-    "📰 [媒体快讯] YZi Labs联合多家团队发布AI和量子时代密码学韧性的声明",
+    "🌊 [链上TVL异动] Fira (Lending) TVL 7日激增 +51.1% 至 $32.3M",
+    "🌊 [链上TVL异动] Nexo (CEX) TVL 7日激增 +44.1% 至 $12.7M",
+    "📰 [媒体快讯] 意大利网络安全局敦促机构升级加密系统，应对AI与量子计算威胁",
+    "📰 [媒体快讯] Offchain：正与以太坊同步推进Arbitrum向后量子密码学迁移，首选SPHINCS方案",
     "📰 [媒体快讯] FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
     "📰 [媒体快讯] ‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec"
   ],
@@ -77,13 +75,27 @@
       "id": "timefi",
       "name": "TimeFi",
       "source": "🔥早期资金点火",
-      "change_24h": 6.8,
+      "change_24h": 11.57,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "timefi",
       "赛道名称": "TimeFi",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 6.8,
+      "24h涨幅(%)": 11.57,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "made-in-usa",
+      "name": "Made in USA",
+      "source": "🔥早期资金点火",
+      "change_24h": 5.65,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "made-in-usa",
+      "赛道名称": "Made in USA",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 5.65,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -91,13 +103,13 @@
       "id": "venice-ecosystem",
       "name": "Venice Ecosystem",
       "source": "🔥早期资金点火",
-      "change_24h": 3.78,
+      "change_24h": 3.85,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "venice-ecosystem",
       "赛道名称": "Venice Ecosystem",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 3.78,
+      "24h涨幅(%)": 3.85,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -105,13 +117,13 @@
       "id": "chinese-meme",
       "name": "Chinese Meme",
       "source": "🔥早期资金点火",
-      "change_24h": 1.59,
+      "change_24h": 3.51,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "chinese-meme",
       "赛道名称": "Chinese Meme",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 1.59,
+      "24h涨幅(%)": 3.51,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -168,20 +180,6 @@
       "赛道名称": "Quantum-Resistant",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 0.38,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "ai-applications",
-      "name": "AI Applications",
-      "source": "🔥早期资金点火",
-      "change_24h": 3.08,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "ai-applications",
-      "赛道名称": "AI Applications",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 3.08,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -5317,21 +5315,17 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：TimeFi, Venice Ecosystem, Chinese Meme",
-    "time": "2026-12-05 14:47"
+    "content": "最新捕获赛道：TimeFi, Made in USA, Venice Ecosystem",
+    "time": "2026-12-05 18:03"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Bitcoin($BTC), Algorand($ALGO), Zcash($ZEC), Solana($SOL), NEAR Protocol($NEAR), Starknet($STRK), Lighter($LIT), Bittensor($TAO)"
+      "title": "全网热搜飙升: Bitcoin($BTC), Algorand($ALGO), Solana($SOL), Starknet($STRK), Quantus($QTC), Hyperliquid($HYPE), Quantum Resistant Ledger($QRL), World Liberty Financial($WLFI)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Flex (Lending) TVL 7日激增 +169.2% 至 $5.5M"
-    },
-    {
-      "type": "🌊 TVL异动",
-      "title": "Nexo (CEX) TVL 7日激增 +80.3% 至 $15.4M"
+      "title": "Flex (Lending) TVL 7日激增 +169.0% 至 $5.4M"
     },
     {
       "type": "🌊 TVL异动",
@@ -5339,23 +5333,19 @@
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Fira (Lending) TVL 7日激增 +49.8% 至 $32.0M"
+      "title": "Fira (Lending) TVL 7日激增 +51.1% 至 $32.3M"
+    },
+    {
+      "type": "🌊 TVL异动",
+      "title": "Nexo (CEX) TVL 7日激增 +44.1% 至 $12.7M"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "SK海力士将在日本新设AI研发中心"
+      "title": "意大利网络安全局敦促机构升级加密系统，应对AI与量子计算威胁"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "以太坊现货 ETF 昨日净流出 6995.39 万美元，持续 15 日净流出"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "比特币现货 ETF 昨日净流出 5.36 亿美元， 贝莱德 IBIT 净流出 5.28 亿美元居首"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "YZi Labs联合多家团队发布AI和量子时代密码学韧性的声明"
+      "title": "Offchain：正与以太坊同步推进Arbitrum向后量子密码学迁移，首选SPHINCS方案"
     },
     {
       "type": "📰 媒体快讯",
@@ -5374,37 +5364,37 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
+      "keyword": "#Made in USA",
+      "word": "#Made in USA",
+      "heat": 90,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
       "keyword": "#Venice Ecosystem",
       "word": "#Venice Ecosystem",
-      "heat": 90,
+      "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Chinese Meme",
       "word": "#Chinese Meme",
-      "heat": 88,
+      "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Four.meme Ecosyste",
       "word": "#Four.meme Ecosyste",
-      "heat": 86,
+      "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#AI Applications",
       "word": "#AI Applications",
-      "heat": 84,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Synthetic Dollar",
-      "word": "#Synthetic Dollar",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-05 18:01",
+  "updated_at": "2026-12-05 18:03:27 (UTC+8)",
   "evolution_state": {
     "generation": 223,
     "last_evolved_at": "2026-12-05 18:00",
@@ -5417,7 +5407,7 @@
     "best_pick": "$AI (+317.6%)",
     "worst_pick": "$SEPPUKU (-100.0%)",
     "attribution_summary": "🌪️ 高波Meme: 24笔, 胜率29.2%, 中位-21.0%, 盈亏比2.5 | 🏛️ 叙事价值: 39笔, 胜率12.8%, 中位-67.3%, 盈亏比0.38 | 🐶 链上早期Meme/金狗: 3笔, 胜率0.0%, 中位-98.3%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-39.4%, 盈亏比0.5",
-    "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个, entry_timing:1个） | 错失标的主要因市值或流动性超出闸门限制及疑似刷单，需优化断点识别与交易策略。",
+    "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, entry_timing:1个） | 错失$GCAT和$XMAS主要因市值/流动性闸门和买盘占比未达标，需优化筛选条件。",
     "best_generation": 23,
     "best_expectancy_pct": -32.98,
     "consecutive_degradations": 2,
@@ -5585,12 +5575,12 @@
   "trending_symbols": [
     "BTC",
     "ALGO",
-    "ZEC",
     "SOL",
-    "NEAR",
     "STRK",
-    "LIT",
-    "TAO"
+    "QTC",
+    "HYPE",
+    "QRL",
+    "WLFI"
   ],
   "vc_entities": [],
   "allocation_matrix": [
@@ -5598,6 +5588,13 @@
       "track": "TimeFi",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
       "leader": "TimeFi 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
+      "track": "Made in USA",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Made in USA 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
@@ -5612,13 +5609,6 @@
       "track": "Chinese Meme",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
       "leader": "Chinese Meme 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
-      "track": "Four.meme Ecosystem (BNB Memes)",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Four.meme Ecosystem (BNB Memes) 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
