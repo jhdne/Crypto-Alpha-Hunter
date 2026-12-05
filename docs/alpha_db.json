@@ -238,10 +238,10 @@
       "catalyst": "多平台热点共振，外部催化活跃",
       "found_at": "2026-12-06 02:11",
       "recommended_price": 0.0003864,
-      "live_price": 0.0003888,
+      "live_price": 0.0003885,
       "peak_price": 0.0003888,
       "peak_roi_pct": 0.62,
-      "live_roi_pct": 0.62,
+      "live_roi_pct": 0.54,
       "max_drawdown_pct": -0.47,
       "roi_history": [
         0.0,
@@ -251,15 +251,16 @@
         -0.13,
         -0.13,
         -0.13,
-        0.62
+        0.62,
+        0.54
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.62,
+      "effective_roi_pct": 0.54,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -316,10 +317,10 @@
       "catalyst": "链上真实放量，多平台热点共振",
       "found_at": "2026-12-06 02:01",
       "recommended_price": 0.0002558,
-      "live_price": 0.0002381,
+      "live_price": 0.0002403,
       "peak_price": 0.0002558,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -6.92,
+      "live_roi_pct": -6.06,
       "max_drawdown_pct": -13.29,
       "roi_history": [
         0.0,
@@ -330,7 +331,8 @@
         -13.29,
         -6.96,
         -10.91,
-        -6.92
+        -6.92,
+        -6.06
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -338,7 +340,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -6.92,
+      "effective_roi_pct": -6.06,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -5632,10 +5634,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-06 03:21",
+  "updated_at": "2026-12-06 03:31",
   "evolution_state": {
-    "generation": 279,
-    "last_evolved_at": "2026-12-06 03:20",
+    "generation": 280,
+    "last_evolved_at": "2026-12-06 03:30",
     "win_rate_pct": 17.6,
     "avg_roi_pct": -35.55,
     "payoff_ratio": 1.31,
@@ -5682,14 +5684,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 265,
-        "at": "2026-12-06 01:00",
-        "win_rate_pct": 17.6,
-        "expectancy_pct": -35.6,
-        "payoff_ratio": 1.31,
-        "rolled_back": false
-      },
       {
         "generation": 266,
         "at": "2026-12-06 01:10",
@@ -5801,13 +5795,21 @@
         "expectancy_pct": -35.6,
         "payoff_ratio": 1.31,
         "rolled_back": false
+      },
+      {
+        "generation": 280,
+        "at": "2026-12-06 03:30",
+        "win_rate_pct": 17.6,
+        "expectancy_pct": -35.6,
+        "payoff_ratio": 1.31,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率提升但均益下降，叙事价值类亏损严重，链上早期Meme/金狗表现最差。",
+    "evolution_reason": "高波Meme和叙事价值类样本胜率低，且均益负，导致整体胜率和期望收益下降。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：高波Meme胜率低于20%时，暂停新仓位开仓。",
-      "铁律2（含明确量化条件）：叙事价值类投资胜率低于10%时，降低仓位至10%以下。",
-      "铁律3（含明确量化条件）：链上早期Meme/金狗投资胜率为0时，立即清仓并禁止未来6个月内再次投资此类资产。"
+      "铁律1（含明确量化条件）：对于高波Meme类样本，若24小时涨幅超过100%，则拒绝买入。",
+      "铁律2（含明确量化条件）：对于叙事价值类样本，若市值低于100万，则拒绝买入。",
+      "铁律3（含明确量化条件）：对于所有样本，若买盘比例超过70%，则拒绝买入。"
     ]
   },
   "trending_symbols": [
