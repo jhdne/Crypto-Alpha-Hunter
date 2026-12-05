@@ -5475,10 +5475,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-06 01:11",
+  "updated_at": "2026-12-06 01:21",
   "evolution_state": {
-    "generation": 266,
-    "last_evolved_at": "2026-12-06 01:10",
+    "generation": 267,
+    "last_evolved_at": "2026-12-06 01:20",
     "win_rate_pct": 17.6,
     "avg_roi_pct": -35.55,
     "payoff_ratio": 1.31,
@@ -5525,14 +5525,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 252,
-        "at": "2026-12-05 22:40",
-        "win_rate_pct": 17.9,
-        "expectancy_pct": -35.85,
-        "payoff_ratio": 1.29,
-        "rolled_back": false
-      },
       {
         "generation": 253,
         "at": "2026-12-05 22:50",
@@ -5644,14 +5636,21 @@
         "expectancy_pct": -35.6,
         "payoff_ratio": 1.31,
         "rolled_back": false
+      },
+      {
+        "generation": 267,
+        "at": "2026-12-06 01:20",
+        "win_rate_pct": 17.6,
+        "expectancy_pct": -35.6,
+        "payoff_ratio": 1.31,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率提升但均益下降，叙事价值类亏损严重，链上早期Meme/金狗表现最差。",
+    "evolution_reason": "高波Meme和叙事价值类样本胜率低，导致整体胜率和期望收益下降。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：高波Meme胜率低于20%时，降低仓位至10%。",
-      "铁律2（含明确量化条件）：叙事价值类投资胜率低于10%时，暂停新投资。",
-      "铁律3（含明确量化条件）：链上早期Meme/金狗投资胜率为0时，立即止损。",
-      "铁律4（含明确量化条件）：单笔投资24小时涨幅超过100%时，提高风险溢价至1.5倍。"
+      "铁律1（含明确量化条件）：对于高波Meme类样本，胜率低于20%时，限制其仓位至10%以下。",
+      "铁律2（含明确量化条件）：对于叙事价值类样本，盈亏比低于1.0时，限制其仓位至5%以下。",
+      "铁律3（含明确量化条件）：对于24小时内涨幅超过100%的样本，限制其仓位至5%以下。"
     ]
   },
   "trending_symbols": [
