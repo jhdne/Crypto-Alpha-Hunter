@@ -5404,19 +5404,19 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-05 15:41",
+  "updated_at": "2026-12-05 15:51",
   "evolution_state": {
-    "generation": 209,
-    "last_evolved_at": "2026-12-05 15:40",
-    "win_rate_pct": 16.7,
-    "avg_roi_pct": -36.99,
-    "payoff_ratio": 1.35,
-    "expectancy_pct": -37.04,
-    "total_tested": 66,
+    "generation": 210,
+    "last_evolved_at": "2026-12-05 15:50",
+    "win_rate_pct": 17.9,
+    "avg_roi_pct": -35.81,
+    "payoff_ratio": 1.29,
+    "expectancy_pct": -35.85,
+    "total_tested": 67,
     "closed_count": 65,
     "best_pick": "$AI (+317.6%)",
     "worst_pick": "$SEPPUKU (-100.0%)",
-    "attribution_summary": "🏛️ 叙事价值: 39笔, 胜率12.8%, 中位-67.3%, 盈亏比0.38 | 🌪️ 高波Meme: 23笔, 胜率26.1%, 中位-21.5%, 盈亏比2.78 | 🐶 链上早期Meme/金狗: 3笔, 胜率0.0%, 中位-98.3%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-39.4%, 盈亏比0.5",
+    "attribution_summary": "🌪️ 高波Meme: 24笔, 胜率29.2%, 中位-21.0%, 盈亏比2.5 | 🏛️ 叙事价值: 39笔, 胜率12.8%, 中位-67.3%, 盈亏比0.38 | 🐶 链上早期Meme/金狗: 3笔, 胜率0.0%, 中位-98.3%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-39.4%, 盈亏比0.5",
     "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个, entry_timing:1个） | 错失标的主要因市值或流动性超出闸门限制及疑似刷单，需优化断点识别与交易策略。",
     "best_generation": 23,
     "best_expectancy_pct": -32.98,
@@ -5454,14 +5454,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 195,
-        "at": "2026-12-05 13:20",
-        "win_rate_pct": 16.7,
-        "expectancy_pct": -37.04,
-        "payoff_ratio": 1.35,
-        "rolled_back": false
-      },
       {
         "generation": 196,
         "at": "2026-12-05 13:30",
@@ -5573,13 +5565,21 @@
         "expectancy_pct": -37.04,
         "payoff_ratio": 1.35,
         "rolled_back": false
+      },
+      {
+        "generation": 210,
+        "at": "2026-12-05 15:50",
+        "win_rate_pct": 17.9,
+        "expectancy_pct": -35.85,
+        "payoff_ratio": 1.29,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率提升，但中位数亏损扩大，链上早期Meme/金狗表现极差，导致整体期望收益下降。",
+    "evolution_reason": "高波Meme和叙事价值类样本胜率低，期望收益负，需调整策略。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：将max_meme_mc_wan收紧至200.0，以减少高市值Meme的均值亏损。",
-      "铁律2（含明确量化条件）：将min_mc_wan提高至25.0，以改善极微盘的表现。",
-      "铁律3（含明确量化条件）：收紧24h涨幅上限，以降低高追样本的亏损风险。"
+      "铁律1（含明确量化条件）：高波Meme类样本胜率低于20%，则暂停买入。",
+      "铁律2（含明确量化条件）：叙事价值类样本盈亏比低于1.0，则降低仓位。",
+      "铁律3（含明确量化条件）：24小时涨幅超过100%的样本，限制买入比例至50%。"
     ]
   },
   "trending_symbols": [
