@@ -186,6 +186,78 @@
   ],
   "projects": [
     {
+      "name": "Memestonk",
+      "symbol": "MEMESTONK",
+      "chain": "solana",
+      "contract": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+      "price": 0.001901,
+      "mc_usd": 1900867.0,
+      "mc_fdv_ratio": 100.0,
+      "liq_usd": 91411.41,
+      "vol_24h": 1343648.71,
+      "vol_1h": 98544.95,
+      "chg_1h": 4.26,
+      "chg_6h": 2516.0,
+      "chg_24h": 2516.0,
+      "buys_24h": 24435,
+      "sells_24h": 9919,
+      "buy_ratio": 71.1,
+      "pool_age_hours": 2.022128558225102,
+      "age_label": "2.0小时(首日新盘)",
+      "matched_kw": "#Chinese Meme",
+      "source": "DexScreener",
+      "dex_url": "https://dexscreener.com/solana/3qejh8vmm5ohikvoz4ztuk3xxxxgt6dgyrwznktzenum",
+      "project_type": "🌪️ 高波Meme",
+      "track": "#CHINESE MEME热点",
+      "mc_wan": 190.09,
+      "liq_wan": 9.14,
+      "vol_wan": 134.36,
+      "entry_timing": "🟢 刚开盘极早期点火",
+      "timing_score": 77.0,
+      "turnover_24h": 70.7,
+      "memory_summary": "相似历史案例：$BITCOINU(相似度1.0, 市值$96.98万, 收益-99.8%, 止损/亏损); $EMMY(相似度0.99, 市值$163.83万, 收益-99.9%, 止损/亏损); $UHI(相似度0.99, 市值$110.14万, 收益-99.9%, 止损/亏损) | 命中Playbook：[defense] 极微盘表现不佳规避(tighten); [defense] 市值门槛提升(penalize); [defense] 提高极微盘门槛(increase); [defense] 市值门槛调整(penalize)",
+      "memory_score_adj": -12.0,
+      "quant_score": 67.1,
+      "vc_hits": [],
+      "security_status": "RugCheck安全通过",
+      "news_context": "Memestonk / $MEMESTONK | memestonk (memestonk) on Solana: Analytics, Score & Community | TokenGems",
+      "cv_score": 100.0,
+      "cv_signals": [
+        "链上真实放量买盘",
+        "多平台热点共振",
+        "赛道/VC资金面对齐",
+        "合约安全审计通过",
+        "外部催化/开发活跃"
+      ],
+      "cv_confidence": "高置信度(5维交叉)",
+      "position_tier": "轻仓试错(1%)",
+      "stop_loss_pct": -18.0,
+      "take_profit_pct": 80.0,
+      "score": 81.0,
+      "report": "高赔率爆发，早期点火，资金共识强，但需注意高位派发风险和流动性问题，历史案例警示需谨慎。",
+      "catalyst": "#CHINESE MEME热点链上真实放量，合约安全",
+      "found_at": "2026-12-06 07:01",
+      "recommended_price": 0.001901,
+      "live_price": 0.001901,
+      "peak_price": 0.001901,
+      "peak_roi_pct": 0.0,
+      "live_roi_pct": 0.0,
+      "max_drawdown_pct": 0.0,
+      "roi_history": [
+        0.0
+      ],
+      "trend_status": "新入选",
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": 0.0,
+      "chg_7d": 0.0,
+      "ath_drop": 0.0,
+      "commits_4w": 0
+    },
+    {
       "name": "So Did Jesus",
       "symbol": "JESUS",
       "chain": "eth",
@@ -308,10 +380,10 @@
       "catalyst": "链上真实放量买盘，合约安全，外部催化活跃",
       "found_at": "2026-12-06 06:11",
       "recommended_price": 0.00025564838993099117,
-      "live_price": 0.0002457,
+      "live_price": 0.0002531,
       "peak_price": 0.0002625,
       "peak_roi_pct": 2.68,
-      "live_roi_pct": -3.89,
+      "live_roi_pct": -1.0,
       "max_drawdown_pct": -6.86,
       "roi_history": [
         0.0,
@@ -319,7 +391,8 @@
         2.68,
         -6.24,
         -6.86,
-        -3.89
+        -3.89,
+        -1.0
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -327,7 +400,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -3.89,
+      "effective_roi_pct": -1.0,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -385,11 +458,11 @@
       "catalyst": "早期Solana新盘，链上真实放量，合约安全",
       "found_at": "2026-12-06 06:01",
       "recommended_price": 0.00259269078644969,
-      "live_price": 0.002503,
+      "live_price": 0.002458,
       "peak_price": 0.002605,
       "peak_roi_pct": 0.47,
-      "live_roi_pct": -3.46,
-      "max_drawdown_pct": -4.0,
+      "live_roi_pct": -5.2,
+      "max_drawdown_pct": -5.2,
       "roi_history": [
         0.0,
         0.47,
@@ -397,15 +470,16 @@
         -2.57,
         -2.69,
         -4.0,
-        -3.46
+        -3.46,
+        -5.2
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -3.46,
+      "effective_roi_pct": -5.2,
       "chg_7d": 0.0
     },
     {
@@ -545,6 +619,7 @@
         -2.59,
         -2.59,
         -3.41,
+        -3.41,
         -3.41
       ],
       "trend_status": "窄幅震荡",
@@ -617,7 +692,6 @@
       "live_roi_pct": 2.8,
       "max_drawdown_pct": -0.71,
       "roi_history": [
-        0.0,
         -0.71,
         -0.12,
         0.24,
@@ -627,6 +701,7 @@
         3.87,
         3.87,
         3.17,
+        2.8,
         2.8,
         2.8
       ],
@@ -691,13 +766,12 @@
       "catalyst": "AI Agent潜力巨大，多平台共振",
       "found_at": "2026-12-06 04:31",
       "recommended_price": 8.942e-09,
-      "live_price": 1.062e-08,
+      "live_price": 1.043e-08,
       "peak_price": 1.064e-08,
       "peak_roi_pct": 18.99,
-      "live_roi_pct": 18.77,
+      "live_roi_pct": 16.64,
       "max_drawdown_pct": -0.06,
       "roi_history": [
-        0.41,
         0.7,
         1.42,
         1.69,
@@ -708,7 +782,8 @@
         13.51,
         18.99,
         18.77,
-        18.77
+        18.77,
+        16.64
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -716,7 +791,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 18.77,
+      "effective_roi_pct": 16.64,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -855,13 +930,12 @@
       "catalyst": "多平台热点共振，外部催化活跃",
       "found_at": "2026-12-06 02:11",
       "recommended_price": 0.0003864,
-      "live_price": 0.0003838,
+      "live_price": 0.000384,
       "peak_price": 0.0003888,
       "peak_roi_pct": 0.62,
-      "live_roi_pct": -0.67,
+      "live_roi_pct": -0.62,
       "max_drawdown_pct": -1.29,
       "roi_history": [
-        -0.75,
         -0.75,
         -0.75,
         -0.75,
@@ -872,7 +946,8 @@
         -0.83,
         -0.7,
         -0.7,
-        -0.67
+        -0.67,
+        -0.62
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -880,7 +955,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -0.67,
+      "effective_roi_pct": -0.62,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -937,13 +1012,12 @@
       "catalyst": "链上真实放量，多平台热点共振",
       "found_at": "2026-12-06 02:01",
       "recommended_price": 0.0002558,
-      "live_price": 0.0002505,
+      "live_price": 0.0002698,
       "peak_price": 0.0002999,
       "peak_roi_pct": 17.24,
-      "live_roi_pct": -2.07,
+      "live_roi_pct": 5.47,
       "max_drawdown_pct": -14.86,
       "roi_history": [
-        -3.87,
         -2.38,
         -9.73,
         -7.9,
@@ -954,15 +1028,16 @@
         17.24,
         9.58,
         -1.37,
-        -2.07
+        -2.07,
+        5.47
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "稳步走强",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -2.07,
+      "effective_roi_pct": 5.47,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -6026,38 +6101,38 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-06 06:51",
+  "updated_at": "2026-12-06 07:01",
   "evolution_state": {
-    "generation": 301,
-    "last_evolved_at": "2026-12-06 06:50",
-    "win_rate_pct": 18.3,
-    "avg_roi_pct": -37.38,
-    "payoff_ratio": 1.03,
-    "expectancy_pct": -37.39,
+    "generation": 302,
+    "last_evolved_at": "2026-12-06 07:00",
+    "win_rate_pct": 19.7,
+    "avg_roi_pct": -37.3,
+    "payoff_ratio": 0.94,
+    "expectancy_pct": -37.32,
     "total_tested": 71,
     "closed_count": 66,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$SEPPUKU (-100.0%)",
-    "attribution_summary": "🌪️ 高波Meme: 29笔, 胜率24.1%, 中位-20.5%, 盈亏比2.18 | 🏛️ 叙事价值: 38笔, 胜率15.8%, 中位-70.2%, 盈亏比0.36 | 🐶 链上早期Meme/金狗: 3笔, 胜率0.0%, 中位-98.3%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-39.4%, 盈亏比0.5",
+    "attribution_summary": "🌪️ 高波Meme: 29笔, 胜率27.6%, 中位-20.5%, 盈亏比1.84 | 🏛️ 叙事价值: 38笔, 胜率15.8%, 中位-70.2%, 盈亏比0.35 | 🐶 链上早期Meme/金狗: 3笔, 胜率0.0%, 中位-98.3%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-39.4%, 盈亏比0.5",
     "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, entry_timing:2个） | 错失$FIGHT、$FEPE、$XMAS主要因断点在市值、流动性、暴跌走势和买盘占比，需优化断点识别和风险控制。",
     "best_generation": 23,
     "best_expectancy_pct": -32.98,
     "consecutive_degradations": 1,
     "guardrails": {
-      "min_mc_wan": 14.0,
-      "max_meme_mc_wan": 648.0,
+      "min_mc_wan": 16.0,
+      "max_meme_mc_wan": 583.2,
       "max_narrative_mc_wan": 1000.0,
-      "max_24h_pump_limit": 126.96,
-      "sweet_spot_24h_max": 51.0,
-      "min_buy_ratio_pct": 56.0,
-      "min_score_threshold": 71.6
+      "max_24h_pump_limit": 116.8,
+      "sweet_spot_24h_max": 49.0,
+      "min_buy_ratio_pct": 56.5,
+      "min_score_threshold": 72.4
     },
     "weights": {
-      "early_timing": 0.35,
-      "buy_pressure": 0.2,
-      "mc_odds": 0.15,
-      "track_heat": 0.1,
-      "fundamentals": 0.2
+      "early_timing": 0.343,
+      "buy_pressure": 0.196,
+      "mc_odds": 0.167,
+      "track_heat": 0.098,
+      "fundamentals": 0.196
     },
     "best_guardrails": {
       "min_mc_wan": 10.0,
@@ -6076,14 +6151,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 287,
-        "at": "2026-12-06 04:40",
-        "win_rate_pct": 15.9,
-        "expectancy_pct": -39.72,
-        "payoff_ratio": 1.02,
-        "rolled_back": true
-      },
       {
         "generation": 288,
         "at": "2026-12-06 04:50",
@@ -6195,13 +6262,21 @@
         "expectancy_pct": -37.39,
         "payoff_ratio": 1.03,
         "rolled_back": false
+      },
+      {
+        "generation": 302,
+        "at": "2026-12-06 07:00",
+        "win_rate_pct": 19.7,
+        "expectancy_pct": -37.32,
+        "payoff_ratio": 0.94,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme和叙事价值类样本胜率低，但盈亏比尚可；链上早期Meme/金狗样本胜率极低，亏损严重，导致整体期望收益持续下降。",
+    "evolution_reason": "高波Meme和叙事价值类样本胜率低，期望收益持续下降，链上早期Meme/金狗样本表现最差。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于高波Meme和叙事价值类样本，仅当24小时涨幅上限低于20%时考虑买入。",
-      "铁律2（含明确量化条件）：对于链上早期Meme/金狗类样本，胜率低于5%时，直接拒绝交易。",
-      "铁律3（含明确量化条件）：对于所有样本，当市值低于100万时，增加10%的风险溢价，并严格监控交易动态。"
+      "铁律1（含明确量化条件）：将max_meme_mc_wan收紧至583.2，以减少高市值段Meme的均值亏损。",
+      "铁律2（含明确量化条件）：将min_mc_wan提高至16.0，以改善极微盘的表现。",
+      "铁律3（含明确量化条件）：收紧24h涨幅上限，以降低高追样本的亏损风险。"
     ]
   },
   "trending_symbols": [
