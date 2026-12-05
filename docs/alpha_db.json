@@ -236,23 +236,24 @@
       "catalyst": "Solana公链早期，高买盘占比，链上真实放量",
       "found_at": "2026-12-05 08:01",
       "recommended_price": 0.0019609117198825464,
-      "live_price": 0.002033,
-      "peak_price": 0.002033,
-      "peak_roi_pct": 3.68,
-      "live_roi_pct": 3.68,
+      "live_price": 0.002097,
+      "peak_price": 0.002097,
+      "peak_roi_pct": 6.94,
+      "live_roi_pct": 6.94,
       "max_drawdown_pct": -2.09,
       "roi_history": [
         0.0,
         -2.09,
-        3.68
+        3.68,
+        6.94
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "稳步走强",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 3.68,
+      "effective_roi_pct": 6.94,
       "chg_7d": 0.0
     },
     {
@@ -5294,10 +5295,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-05 08:21",
+  "updated_at": "2026-12-05 08:31",
   "evolution_state": {
-    "generation": 164,
-    "last_evolved_at": "2026-12-05 08:20",
+    "generation": 165,
+    "last_evolved_at": "2026-12-05 08:30",
     "win_rate_pct": 16.9,
     "avg_roi_pct": -37.27,
     "payoff_ratio": 1.33,
@@ -5344,14 +5345,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 150,
-        "at": "2026-12-05 06:10",
-        "win_rate_pct": 17.2,
-        "expectancy_pct": -36.73,
-        "payoff_ratio": 1.28,
-        "rolled_back": false
-      },
       {
         "generation": 151,
         "at": "2026-12-05 06:20",
@@ -5463,14 +5456,21 @@
         "expectancy_pct": -37.31,
         "payoff_ratio": 1.33,
         "rolled_back": false
+      },
+      {
+        "generation": 165,
+        "at": "2026-12-05 08:30",
+        "win_rate_pct": 16.9,
+        "expectancy_pct": -37.31,
+        "payoff_ratio": 1.33,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme和叙事价值类样本胜率低，期望收益持续下降，链上早期Meme/金狗样本表现最差。",
+    "evolution_reason": "高波Meme和叙事价值类样本胜率低，且均益负，导致整体绩效下滑。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：高波Meme和叙事价值类样本胜率低于15%，立即停止买入。",
-      "铁律2（含明确量化条件）：单笔期望收益低于-30%，暂停所有交易。",
-      "铁律3（含明确量化条件）：24小时内涨幅超过1000%的样本，直接止损。",
-      "铁律4（含明确量化条件）：市值低于100万的样本，胜率低于5%，提高min_mc_wan至30.0。"
+      "铁律1（含明确量化条件）：对于高波Meme类样本，若24小时涨幅超过20%，则收紧max_meme_mc_wan至200.0。",
+      "铁律2（含明确量化条件）：对于叙事价值类样本，若24小时涨幅超过30%，则收紧max_meme_mc_wan至200.0。",
+      "铁律3（含明确量化条件）：对于所有样本，若买盘比例超过70%，则提高min_mc_wan至25.0。"
     ]
   },
   "trending_symbols": [
