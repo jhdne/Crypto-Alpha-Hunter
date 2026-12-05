@@ -240,10 +240,10 @@
       "catalyst": "链上真实放量，合约安全，外部催化活跃",
       "found_at": "2026-12-05 13:41",
       "recommended_price": 0.00165217439402779,
-      "live_price": 0.002362097211,
+      "live_price": 0.002338521221,
       "peak_price": 0.002362097211,
       "peak_roi_pct": 42.97,
-      "live_roi_pct": 42.97,
+      "live_roi_pct": 41.54,
       "max_drawdown_pct": 0.0,
       "roi_history": [
         0.0,
@@ -253,7 +253,8 @@
         23.18,
         32.63,
         32.79,
-        42.97
+        42.97,
+        41.54
       ],
       "trend_status": "主升浪",
       "status": "open",
@@ -261,7 +262,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 42.97,
+      "effective_roi_pct": 41.54,
       "chg_7d": 0.0
     },
     {
@@ -5400,10 +5401,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-05 14:51",
+  "updated_at": "2026-12-05 15:01",
   "evolution_state": {
-    "generation": 204,
-    "last_evolved_at": "2026-12-05 14:50",
+    "generation": 205,
+    "last_evolved_at": "2026-12-05 15:01",
     "win_rate_pct": 16.7,
     "avg_roi_pct": -36.99,
     "payoff_ratio": 1.35,
@@ -5450,14 +5451,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 190,
-        "at": "2026-12-05 12:30",
-        "win_rate_pct": 16.7,
-        "expectancy_pct": -37.04,
-        "payoff_ratio": 1.35,
-        "rolled_back": false
-      },
       {
         "generation": 191,
         "at": "2026-12-05 12:40",
@@ -5569,13 +5562,21 @@
         "expectancy_pct": -37.04,
         "payoff_ratio": 1.35,
         "rolled_back": false
+      },
+      {
+        "generation": 205,
+        "at": "2026-12-05 15:01",
+        "win_rate_pct": 16.7,
+        "expectancy_pct": -37.04,
+        "payoff_ratio": 1.35,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高市值Meme亏损，收紧max_meme_mc_wan；极微盘表现不佳，提高min_mc_wan；高追样本亏损，收紧24h涨幅上限，导致胜率与期望收益持续低迷。",
+    "evolution_reason": "高波Meme和叙事价值类投资胜率低，期望收益负，需收紧条件。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于Meme类投资，收紧max_meme_mc_wan至200.0，以降低高市值段的亏损风险。",
-      "铁律2（含明确量化条件）：对于市值低于15万的极微盘投资，提高min_mc_wan至25.0，以改善其表现。",
-      "铁律3（含明确量化条件）：对于24小时内涨幅超过预设上限的样本，收紧涨幅上限，以减少追高风险。"
+      "铁律1（含明确量化条件）：对于Meme类投资，收紧max_meme_mc_wan至200.0，避免高市值段均值亏损。",
+      "铁律2（含明确量化条件）：对于极微盘投资，提高min_mc_wan至25.0，改善表现。",
+      "铁律3（含明确量化条件）：对于24h涨幅过大的样本，收紧涨幅上限，降低追高风险。"
     ]
   },
   "trending_symbols": [
