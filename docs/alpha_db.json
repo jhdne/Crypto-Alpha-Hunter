@@ -2,15 +2,15 @@
   "api_status": {
     "coingecko": {
       "ok": true,
-      "msg": "正常 (已捕获 10 个早期轮动升温赛道)"
+      "msg": "正常 (已捕获 9 个早期轮动升温赛道)"
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 8 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 11 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -29,8 +29,8 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Gaming Platform",
-      "word": "#Gaming Platform",
+      "keyword": "#Venice Ecosystem",
+      "word": "#Venice Ecosystem",
       "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -47,8 +47,8 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Yield Farming",
-      "word": "#Yield Farming",
+      "keyword": "#AI Applications",
+      "word": "#AI Applications",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -60,12 +60,15 @@
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Bitcoin($BTC), Solana($SOL), Zcash($ZEC), Algorand($ALGO), Quantus($QTC), Bittensor($TAO), Starknet($STRK), NEAR Protocol($NEAR)",
-    "🌊 [链上TVL异动] Flex (Lending) TVL 7日激增 +164.6% 至 $5.4M",
+    "🔥 [全网热搜飙升] Bitcoin($BTC), Algorand($ALGO), Zcash($ZEC), Solana($SOL), NEAR Protocol($NEAR), Starknet($STRK), Lighter($LIT), Bittensor($TAO)",
+    "🌊 [链上TVL异动] Flex (Lending) TVL 7日激增 +169.2% 至 $5.5M",
+    "🌊 [链上TVL异动] Nexo (CEX) TVL 7日激增 +80.3% 至 $15.4M",
     "🌊 [链上TVL异动] Defa By InvoiceMate (RWA) TVL 7日激增 +71.6% 至 $12.3M",
-    "🌊 [链上TVL异动] Fira (Lending) TVL 7日激增 +43.0% 至 $30.5M",
-    "🌊 [链上TVL异动] Nexo (CEX) TVL 7日激增 +42.2% 至 $11.9M",
-    "📰 [媒体快讯] Forward Industries董事长Kyle Samani疑出售157,542枚SOL，约价值973万美元",
+    "🌊 [链上TVL异动] Fira (Lending) TVL 7日激增 +49.8% 至 $32.0M",
+    "📰 [媒体快讯] SK海力士将在日本新设AI研发中心",
+    "📰 [媒体快讯] 以太坊现货 ETF 昨日净流出 6995.39 万美元，持续 15 日净流出",
+    "📰 [媒体快讯] 比特币现货 ETF 昨日净流出 5.36 亿美元， 贝莱德 IBIT 净流出 5.28 亿美元居首",
+    "📰 [媒体快讯] YZi Labs联合多家团队发布AI和量子时代密码学韧性的声明",
     "📰 [媒体快讯] FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
     "📰 [媒体快讯] ‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec"
   ],
@@ -74,13 +77,55 @@
       "id": "timefi",
       "name": "TimeFi",
       "source": "🔥早期资金点火",
-      "change_24h": 11.76,
+      "change_24h": 6.8,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "timefi",
       "赛道名称": "TimeFi",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 11.76,
+      "24h涨幅(%)": 6.8,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "venice-ecosystem",
+      "name": "Venice Ecosystem",
+      "source": "🔥早期资金点火",
+      "change_24h": 3.78,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "venice-ecosystem",
+      "赛道名称": "Venice Ecosystem",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 3.78,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "chinese-meme",
+      "name": "Chinese Meme",
+      "source": "🔥早期资金点火",
+      "change_24h": 1.59,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "chinese-meme",
+      "赛道名称": "Chinese Meme",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 1.59,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "four-meme-ecosystem",
+      "name": "Four.meme Ecosystem (BNB Memes)",
+      "source": "🔥早期资金点火",
+      "change_24h": 0.38,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "four-meme-ecosystem",
+      "赛道名称": "Four.meme Ecosystem (BNB Memes)",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 0.38,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -95,34 +140,6 @@
       "赛道名称": "Gaming Platform",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 1.64,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "chinese-meme",
-      "name": "Chinese Meme",
-      "source": "🔥早期资金点火",
-      "change_24h": 1.44,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "chinese-meme",
-      "赛道名称": "Chinese Meme",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 1.44,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "four-meme-ecosystem",
-      "name": "Four.meme Ecosystem (BNB Memes)",
-      "source": "🔥早期资金点火",
-      "change_24h": 0.07,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "four-meme-ecosystem",
-      "赛道名称": "Four.meme Ecosystem (BNB Memes)",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 0.07,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -151,20 +168,6 @@
       "赛道名称": "Quantum-Resistant",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 0.38,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "venice-ecosystem",
-      "name": "Venice Ecosystem",
-      "source": "🔥早期资金点火",
-      "change_24h": 4.19,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "venice-ecosystem",
-      "赛道名称": "Venice Ecosystem",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 4.19,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -5309,17 +5312,21 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：TimeFi, Gaming Platform, Chinese Meme",
-    "time": "2026-12-05 12:02"
+    "content": "最新捕获赛道：TimeFi, Venice Ecosystem, Chinese Meme",
+    "time": "2026-12-05 14:47"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Bitcoin($BTC), Solana($SOL), Zcash($ZEC), Algorand($ALGO), Quantus($QTC), Bittensor($TAO), Starknet($STRK), NEAR Protocol($NEAR)"
+      "title": "全网热搜飙升: Bitcoin($BTC), Algorand($ALGO), Zcash($ZEC), Solana($SOL), NEAR Protocol($NEAR), Starknet($STRK), Lighter($LIT), Bittensor($TAO)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Flex (Lending) TVL 7日激增 +164.6% 至 $5.4M"
+      "title": "Flex (Lending) TVL 7日激增 +169.2% 至 $5.5M"
+    },
+    {
+      "type": "🌊 TVL异动",
+      "title": "Nexo (CEX) TVL 7日激增 +80.3% 至 $15.4M"
     },
     {
       "type": "🌊 TVL异动",
@@ -5327,15 +5334,23 @@
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Fira (Lending) TVL 7日激增 +43.0% 至 $30.5M"
-    },
-    {
-      "type": "🌊 TVL异动",
-      "title": "Nexo (CEX) TVL 7日激增 +42.2% 至 $11.9M"
+      "title": "Fira (Lending) TVL 7日激增 +49.8% 至 $32.0M"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "Forward Industries董事长Kyle Samani疑出售157,542枚SOL，约价值973万美元"
+      "title": "SK海力士将在日本新设AI研发中心"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "以太坊现货 ETF 昨日净流出 6995.39 万美元，持续 15 日净流出"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "比特币现货 ETF 昨日净流出 5.36 亿美元， 贝莱德 IBIT 净流出 5.28 亿美元居首"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "YZi Labs联合多家团队发布AI和量子时代密码学韧性的声明"
     },
     {
       "type": "📰 媒体快讯",
@@ -5354,8 +5369,8 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Gaming Platform",
-      "word": "#Gaming Platform",
+      "keyword": "#Venice Ecosystem",
+      "word": "#Venice Ecosystem",
       "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -5372,8 +5387,8 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Yield Farming",
-      "word": "#Yield Farming",
+      "keyword": "#AI Applications",
+      "word": "#AI Applications",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -5384,7 +5399,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-05 14:41",
+  "updated_at": "2026-12-05 14:47:09 (UTC+8)",
   "evolution_state": {
     "generation": 203,
     "last_evolved_at": "2026-12-05 14:40",
@@ -5397,7 +5412,7 @@
     "best_pick": "$AI (+317.6%)",
     "worst_pick": "$SEPPUKU (-100.0%)",
     "attribution_summary": "🏛️ 叙事价值: 39笔, 胜率12.8%, 中位-67.3%, 盈亏比0.38 | 🌪️ 高波Meme: 23笔, 胜率26.1%, 中位-21.5%, 盈亏比2.78 | 🐶 链上早期Meme/金狗: 3笔, 胜率0.0%, 中位-98.3%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-39.4%, 盈亏比0.5",
-    "missed_alpha_summary": "捕获 1 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个） | 错失$FIGHT主要因市值和流动性超出闸门，建议优化闸门设置或引入流动性阈值调整机制。",
+    "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个, entry_timing:1个） | 错失标的主要因市值或流动性超出闸门限制及疑似刷单，需优化断点识别与交易策略。",
     "best_generation": 23,
     "best_expectancy_pct": -32.98,
     "consecutive_degradations": 2,
@@ -5564,13 +5579,13 @@
   },
   "trending_symbols": [
     "BTC",
-    "SOL",
-    "ZEC",
     "ALGO",
-    "QTC",
-    "TAO",
+    "ZEC",
+    "SOL",
+    "NEAR",
     "STRK",
-    "NEAR"
+    "LIT",
+    "TAO"
   ],
   "vc_entities": [],
   "allocation_matrix": [
@@ -5582,9 +5597,9 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Gaming Platform",
+      "track": "Venice Ecosystem",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Gaming Platform 头部高流动性核心协议",
+      "leader": "Venice Ecosystem 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },

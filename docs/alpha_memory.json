@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 14:41",
+  "updated_at": "2026-12-05 14:47",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -1753,7 +1753,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-05 12:02"
+      "updated_at": "2026-12-05 14:47"
     },
     {
       "id": "pb_defense_3",
@@ -17613,6 +17613,36 @@
       "stage": "mc_liq",
       "detail": "市值($2.08万)或流动性($0.56万)超出当前闸门",
       "recorded_at": "2026-12-05 12:02"
+    },
+    {
+      "symbol": "GCAT",
+      "chain": "polygon",
+      "chg_24h": 1.1370500697450524e+25,
+      "chg_7d": 0.0,
+      "pool_age_hours": 20334.0940542331,
+      "stage": "mc_liq",
+      "detail": "市值($170.1万)或流动性($51.03万)超出当前闸门",
+      "recorded_at": "2026-12-05 14:47"
+    },
+    {
+      "symbol": "FIGHT",
+      "chain": "coingecko",
+      "chg_24h": -2.17,
+      "chg_7d": 517.53,
+      "pool_age_hours": 48.0,
+      "stage": "mc_liq",
+      "detail": "市值($2.08万)或流动性($0.56万)超出当前闸门",
+      "recorded_at": "2026-12-05 14:47"
+    },
+    {
+      "symbol": "QI",
+      "chain": "solana",
+      "chg_24h": 100.027,
+      "chg_7d": 0.0,
+      "pool_age_hours": 28.223390864133833,
+      "stage": "entry_timing",
+      "detail": "疑似微额刷单(均笔$4.9 < $15)",
+      "recorded_at": "2026-12-05 14:47"
     }
   ]
 }
