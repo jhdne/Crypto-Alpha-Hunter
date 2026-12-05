@@ -236,17 +236,18 @@
       "catalyst": "Solana公链早期，高买盘占比，链上真实放量",
       "found_at": "2026-12-05 08:01",
       "recommended_price": 0.0019609117198825464,
-      "live_price": 0.002101,
-      "peak_price": 0.002101,
-      "peak_roi_pct": 7.14,
-      "live_roi_pct": 7.14,
+      "live_price": 0.002179,
+      "peak_price": 0.002179,
+      "peak_roi_pct": 11.12,
+      "live_roi_pct": 11.12,
       "max_drawdown_pct": -2.09,
       "roi_history": [
         0.0,
         -2.09,
         3.68,
         6.94,
-        7.14
+        7.14,
+        11.12
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -254,7 +255,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 7.14,
+      "effective_roi_pct": 11.12,
       "chg_7d": 0.0
     },
     {
@@ -5296,10 +5297,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-05 08:41",
+  "updated_at": "2026-12-05 08:51",
   "evolution_state": {
-    "generation": 166,
-    "last_evolved_at": "2026-12-05 08:40",
+    "generation": 167,
+    "last_evolved_at": "2026-12-05 08:50",
     "win_rate_pct": 16.9,
     "avg_roi_pct": -37.27,
     "payoff_ratio": 1.33,
@@ -5346,14 +5347,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 152,
-        "at": "2026-12-05 06:26",
-        "win_rate_pct": 17.2,
-        "expectancy_pct": -36.73,
-        "payoff_ratio": 1.28,
-        "rolled_back": false
-      },
       {
         "generation": 153,
         "at": "2026-12-05 06:30",
@@ -5461,6 +5454,14 @@
       {
         "generation": 166,
         "at": "2026-12-05 08:40",
+        "win_rate_pct": 16.9,
+        "expectancy_pct": -37.31,
+        "payoff_ratio": 1.33,
+        "rolled_back": false
+      },
+      {
+        "generation": 167,
+        "at": "2026-12-05 08:50",
         "win_rate_pct": 16.9,
         "expectancy_pct": -37.31,
         "payoff_ratio": 1.33,
