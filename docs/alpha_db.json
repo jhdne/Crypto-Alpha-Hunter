@@ -5308,10 +5308,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-05 12:11",
+  "updated_at": "2026-12-05 12:12",
   "evolution_state": {
-    "generation": 187,
-    "last_evolved_at": "2026-12-05 12:10",
+    "generation": 188,
+    "last_evolved_at": "2026-12-05 12:11",
     "win_rate_pct": 16.7,
     "avg_roi_pct": -36.99,
     "payoff_ratio": 1.35,
@@ -5358,14 +5358,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 173,
-        "at": "2026-12-05 09:50",
-        "win_rate_pct": 16.9,
-        "expectancy_pct": -37.31,
-        "payoff_ratio": 1.33,
-        "rolled_back": false
-      },
       {
         "generation": 174,
         "at": "2026-12-05 10:00",
@@ -5477,13 +5469,21 @@
         "expectancy_pct": -37.04,
         "payoff_ratio": 1.35,
         "rolled_back": false
+      },
+      {
+        "generation": 188,
+        "at": "2026-12-05 12:11",
+        "win_rate_pct": 16.7,
+        "expectancy_pct": -37.04,
+        "payoff_ratio": 1.35,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme和叙事价值类样本胜率低，期望收益负，需调整策略。",
+    "evolution_reason": "高波Meme和叙事价值类样本亏损严重，导致整体胜率和期望收益下降。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于Meme类投资，收紧max_meme_mc_wan至200.0，避免高市值段均值亏损。",
-      "铁律2（含明确量化条件）：对于极微盘投资，提高min_mc_wan至25.0，改善表现。",
-      "铁律3（含明确量化条件）：对于24h涨幅过大的样本，收紧涨幅上限，降低追高风险。"
+      "铁律1（含明确量化条件）：对于高波Meme类样本，若24小时涨幅超过150%，则收紧max_meme_mc_wan至200.0。",
+      "铁律2（含明确量化条件）：对于市值低于15万的极微盘样本，若买盘比例超过55%，则提高min_mc_wan至25.0。",
+      "铁律3（含明确量化条件）：对于24小时内涨幅超过27.9%的样本，收紧24小时涨幅上限，以降低追高风险。"
     ]
   },
   "trending_symbols": [
