@@ -187,6 +187,77 @@
   ],
   "projects": [
     {
+      "name": "HyperMomentum",
+      "symbol": "HMT",
+      "chain": "elysium",
+      "contract": "0x21Beed64a18aEbCFA1ef256AAa8B06ED5499A7e6",
+      "price": 0.0002558,
+      "mc_usd": 255878.0,
+      "mc_fdv_ratio": 100.0,
+      "liq_usd": 45625.4,
+      "vol_24h": 431356.46,
+      "vol_1h": 10599.24,
+      "chg_1h": 4.49,
+      "chg_6h": 32.89,
+      "chg_24h": 9890.0,
+      "buys_24h": 2867,
+      "sells_24h": 1690,
+      "buy_ratio": 62.9,
+      "pool_age_hours": 21.685295162333382,
+      "age_label": "21.7小时(首日新盘)",
+      "matched_kw": "#Yield-Bearing Toke",
+      "source": "DexScreener",
+      "dex_url": "https://dexscreener.com/elysium/0x8c2ef8aeeb66dd46cae0e10e4c7d99253e36c9076470c4b9c29aa0e6f674ede6",
+      "project_type": "🌪️ 高波Meme",
+      "track": "#YIELD-BEARING TOKE热点",
+      "mc_wan": 25.59,
+      "liq_wan": 4.56,
+      "vol_wan": 43.14,
+      "entry_timing": "🚀 二波洗盘突破",
+      "timing_score": 77.0,
+      "turnover_24h": 168.6,
+      "memory_summary": "相似历史案例：$SQI(相似度0.99, 市值$18.42万, 收益-23.9%, 止损/亏损); $SANTA(相似度0.97, 市值$41.72万, 收益-74.9%, 止损/亏损); $MIAO(相似度0.97, 市值$32.79万, 收益-18.4%, 止损/亏损) | 命中Playbook：[defense] 高买盘风险规避(avoid); [defense] 极微盘表现不佳规避(tighten); [defense] 市值门槛(avoid); [defense] 买盘比例限制(penalize)",
+      "memory_score_adj": -12.0,
+      "quant_score": 75.5,
+      "vc_hits": [],
+      "security_status": "未覆盖链放行",
+      "news_context": "What Are Yield Bearing Stablecoins? | Koinly | Tokemak TOKE (TOKE-USD) Live Price, News, Chart & Price History - Yahoo F",
+      "cv_score": 92.0,
+      "cv_signals": [
+        "链上真实放量买盘",
+        "多平台热点共振",
+        "赛道/VC资金面对齐",
+        "外部催化/开发活跃"
+      ],
+      "cv_confidence": "高置信度(4维交叉)",
+      "position_tier": "轻仓试错(1%)",
+      "stop_loss_pct": -18.0,
+      "take_profit_pct": 80.0,
+      "score": 77.7,
+      "report": "HMT具备高爆发潜力，但需警惕历史相似案例风险，建议轻仓试错，关注买盘比例与市值门槛。",
+      "catalyst": "链上真实放量，多平台热点共振",
+      "found_at": "2026-12-06 02:01",
+      "recommended_price": 0.0002558,
+      "live_price": 0.0002558,
+      "peak_price": 0.0002558,
+      "peak_roi_pct": 0.0,
+      "live_roi_pct": 0.0,
+      "max_drawdown_pct": 0.0,
+      "roi_history": [
+        0.0
+      ],
+      "trend_status": "新入选",
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": 0.0,
+      "chg_7d": 0.0,
+      "ath_drop": 0.0,
+      "commits_4w": 0
+    },
+    {
       "name": "miao biao",
       "symbol": "MIAO",
       "chain": "bsc",
@@ -5475,10 +5546,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-06 01:51",
+  "updated_at": "2026-12-06 02:01",
   "evolution_state": {
-    "generation": 270,
-    "last_evolved_at": "2026-12-06 01:50",
+    "generation": 271,
+    "last_evolved_at": "2026-12-06 02:00",
     "win_rate_pct": 17.6,
     "avg_roi_pct": -35.55,
     "payoff_ratio": 1.31,
@@ -5525,14 +5596,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 256,
-        "at": "2026-12-05 23:20",
-        "win_rate_pct": 17.9,
-        "expectancy_pct": -35.85,
-        "payoff_ratio": 1.29,
-        "rolled_back": false
-      },
       {
         "generation": 257,
         "at": "2026-12-05 23:30",
@@ -5644,13 +5707,21 @@
         "expectancy_pct": -35.6,
         "payoff_ratio": 1.31,
         "rolled_back": false
+      },
+      {
+        "generation": 271,
+        "at": "2026-12-06 02:00",
+        "win_rate_pct": 17.6,
+        "expectancy_pct": -35.6,
+        "payoff_ratio": 1.31,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme和叙事价值类样本胜率低，且均益负，导致整体胜率和期望收益下降。",
+    "evolution_reason": "高波Meme和叙事价值类样本胜率低，且均益负，导致整体表现不佳；链上早期Meme/金狗类样本表现最差，胜率为0。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于高波Meme类样本，若24小时涨幅超过100%，则拒绝入场。",
-      "铁律2（含明确量化条件）：对于叙事价值类样本，若24小时涨幅超过200%，则拒绝入场。",
-      "铁律3（含明确量化条件）：对于所有样本，若市值小于25万，则拒绝入场。"
+      "铁律1（含明确量化条件）：对于高波Meme类样本，胜率低于20%时，收紧max_meme_mc_wan至200.0。",
+      "铁律2（含明确量化条件）：对于叙事价值类样本，胜率低于10%时，提高min_mc_wan至25.0。",
+      "铁律3（含明确量化条件）：对于24小时内涨幅超过1000%的样本，收紧24h涨幅上限至1000%。"
     ]
   },
   "trending_symbols": [
