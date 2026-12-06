@@ -240,21 +240,22 @@
       "catalyst": "多平台热点共振，合约安全审计通过，活跃开发",
       "found_at": "2026-12-07 04:31",
       "recommended_price": 0.09792,
-      "live_price": 0.09792,
-      "peak_price": 0.09792,
-      "peak_roi_pct": 0.0,
-      "live_roi_pct": 0.0,
+      "live_price": 0.0985,
+      "peak_price": 0.0985,
+      "peak_roi_pct": 0.59,
+      "live_roi_pct": 0.59,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        0.0
+        0.0,
+        0.59
       ],
-      "trend_status": "新入选",
+      "trend_status": "企稳反弹",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.0,
+      "effective_roi_pct": 0.59,
       "chg_7d": 0.0
     },
     {
@@ -852,13 +853,12 @@
       "catalyst": "早期Solana新盘，链上真实放量，合约安全",
       "found_at": "2026-12-06 06:01",
       "recommended_price": 0.00259269078644969,
-      "live_price": 0.002956,
+      "live_price": 0.002916,
       "peak_price": 0.003121,
       "peak_roi_pct": 20.38,
-      "live_roi_pct": 14.01,
+      "live_roi_pct": 12.47,
       "max_drawdown_pct": -5.97,
       "roi_history": [
-        6.26,
         4.29,
         4.22,
         11.24,
@@ -869,7 +869,8 @@
         11.04,
         10.66,
         14.32,
-        14.01
+        14.01,
+        12.47
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -877,7 +878,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 14.01,
+      "effective_roi_pct": 12.47,
       "chg_7d": 0.0
     },
     {
@@ -1086,13 +1087,12 @@
       "catalyst": "AI赋能，早期点火，共识强",
       "found_at": "2026-12-06 05:11",
       "recommended_price": 6.23932947411606e-05,
-      "live_price": 7.306e-05,
+      "live_price": 7.275e-05,
       "peak_price": 7.462e-05,
       "peak_roi_pct": 19.6,
-      "live_roi_pct": 17.1,
+      "live_roi_pct": 16.6,
       "max_drawdown_pct": -0.71,
       "roi_history": [
-        15.83,
         16.01,
         15.53,
         15.91,
@@ -1103,7 +1103,8 @@
         17.14,
         17.16,
         17.19,
-        17.1
+        17.1,
+        16.6
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -1111,7 +1112,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 17.1,
+      "effective_roi_pct": 16.6,
       "chg_7d": 0.0
     },
     {
@@ -1166,13 +1167,12 @@
       "catalyst": "AI Agent潜力巨大，多平台共振",
       "found_at": "2026-12-06 04:31",
       "recommended_price": 8.942e-09,
-      "live_price": 9.33e-09,
+      "live_price": 9.358e-09,
       "peak_price": 1.256e-08,
       "peak_roi_pct": 40.46,
-      "live_roi_pct": 4.34,
+      "live_roi_pct": 4.65,
       "max_drawdown_pct": -6.26,
       "roi_history": [
-        6.41,
         6.58,
         6.54,
         6.79,
@@ -1183,15 +1183,16 @@
         5.16,
         5.28,
         5.31,
-        4.34
+        4.34,
+        4.65
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 4.34,
+      "effective_roi_pct": 4.65,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -1336,7 +1337,6 @@
       "live_roi_pct": -0.03,
       "max_drawdown_pct": -3.99,
       "roi_history": [
-        -0.88,
         -0.78,
         -0.6,
         -0.44,
@@ -1346,6 +1346,7 @@
         -0.16,
         0.16,
         0.16,
+        -0.03,
         -0.03,
         -0.03
       ],
@@ -6276,19 +6277,19 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-07 04:31",
+  "updated_at": "2026-12-07 04:41",
   "evolution_state": {
-    "generation": 432,
-    "last_evolved_at": "2026-12-07 04:30",
-    "win_rate_pct": 17.9,
-    "avg_roi_pct": -34.95,
-    "payoff_ratio": 1.03,
-    "expectancy_pct": -35.02,
-    "total_tested": 78,
-    "closed_count": 72,
+    "generation": 433,
+    "last_evolved_at": "2026-12-07 04:40",
+    "win_rate_pct": 18.2,
+    "avg_roi_pct": -34.14,
+    "payoff_ratio": 1.04,
+    "expectancy_pct": -34.21,
+    "total_tested": 77,
+    "closed_count": 71,
     "best_pick": "$LONGCAT (+317.3%)",
-    "worst_pick": "$SEPPUKU (-100.0%)",
-    "attribution_summary": "🏛️ 叙事价值: 40笔, 胜率12.5%, 中位-66.3%, 盈亏比0.39 | 🌪️ 高波Meme: 36笔, 胜率25.0%, 中位-20.7%, 盈亏比1.89 | 🐶 链上早期Meme/金狗: 2笔, 胜率0.0%, 中位-98.7%, 盈亏比0.5",
+    "worst_pick": "$EMMY (-99.9%)",
+    "attribution_summary": "🏛️ 叙事价值: 40笔, 胜率12.5%, 中位-66.3%, 盈亏比0.39 | 🌪️ 高波Meme: 36笔, 胜率25.0%, 中位-20.7%, 盈亏比1.88 | 🐶 链上早期Meme/金狗: 1笔, 胜率0.0%, 中位-98.3%, 盈亏比0.5",
     "missed_alpha_summary": "捕获 6 个>24h币龄翻倍漏网热点（断点分布: mc_liq:6个） | 错失标的主要因市值或流动性超出闸门限制，建议优化阈值设置和实时监控。",
     "best_generation": 23,
     "best_expectancy_pct": -32.98,
@@ -6326,14 +6327,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 418,
-        "at": "2026-12-07 02:10",
-        "win_rate_pct": 17.9,
-        "expectancy_pct": -35.08,
-        "payoff_ratio": 1.02,
-        "rolled_back": false
-      },
       {
         "generation": 419,
         "at": "2026-12-07 02:20",
@@ -6445,13 +6438,21 @@
         "expectancy_pct": -35.02,
         "payoff_ratio": 1.03,
         "rolled_back": false
+      },
+      {
+        "generation": 433,
+        "at": "2026-12-07 04:40",
+        "win_rate_pct": 18.2,
+        "expectancy_pct": -34.21,
+        "payoff_ratio": 1.04,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme策略胜率提升，但早期Meme/金狗策略表现不佳，导致整体胜率与期望收益下降。",
+    "evolution_reason": "高波Meme胜率提升但中位数亏损，叙事价值类胜率低且中位数亏损大，早期Meme/金狗表现不佳。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对高波Meme策略，仅当24小时涨幅上限低于20%时进行投资。",
-      "铁律2（含明确量化条件）：对叙事价值策略，仅当市值低于1000万且买盘比例低于60%时进行投资。",
-      "铁律3（含明确量化条件）：对所有策略，单笔期望收益需高于-30%方可执行。"
+      "铁律1（含明确量化条件）：对高波Meme收紧24h涨幅上限至20%，对叙事价值类收紧max_buy_ratio至50%。",
+      "铁律2（含明确量化条件）：对市值低于15万的极微盘提高min_mc_wan至30.0。",
+      "铁律3（含明确量化条件）：对连续几代胜率低于15%的样本，暂停交易并重新评估策略。"
     ]
   },
   "trending_symbols": [
