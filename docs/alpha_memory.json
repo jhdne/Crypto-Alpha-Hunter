@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 18:01",
+  "updated_at": "2026-12-06 18:03",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -2039,7 +2039,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-06 14:34"
+      "updated_at": "2026-12-06 18:03"
     },
     {
       "id": "pb_defense_3",
@@ -27459,6 +27459,26 @@
       "stage": "mc_liq",
       "detail": "市值($24.3万)或流动性($3.19万)超出当前闸门",
       "recorded_at": "2026-12-06 14:34"
+    },
+    {
+      "symbol": "FIGHT",
+      "chain": "coingecko",
+      "chg_24h": 9.28,
+      "chg_7d": 510.17,
+      "pool_age_hours": 48.0,
+      "stage": "mc_liq",
+      "detail": "市值($2.08万)或流动性($0.56万)超出当前闸门",
+      "recorded_at": "2026-12-06 18:02"
+    },
+    {
+      "symbol": "FEPE",
+      "chain": "solana",
+      "chg_24h": 169.007,
+      "chg_7d": 0.0,
+      "pool_age_hours": 40.75567719598611,
+      "stage": "mc_liq",
+      "detail": "市值($17.82万)或流动性($2.76万)超出当前闸门",
+      "recorded_at": "2026-12-06 18:02"
     }
   ]
 }

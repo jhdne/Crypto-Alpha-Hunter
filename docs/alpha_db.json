@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 8 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 9 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -35,20 +35,20 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Cybersecurity",
-      "word": "#Cybersecurity",
-      "heat": 88,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
       "keyword": "#Rollup",
       "word": "#Rollup",
-      "heat": 86,
+      "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#The Boy’s Club",
       "word": "#The Boy’s Club",
+      "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Cybersecurity",
+      "word": "#Cybersecurity",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -60,11 +60,12 @@
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Starknet($STRK), Bitcoin($BTC), Solana($SOL), Algorand($ALGO), Bittensor($TAO), Hyperliquid($HYPE), Pudgy Penguins($PENGU), Quantus($QTC)",
-    "🌊 [链上TVL异动] Flex (Lending) TVL 7日激增 +171.0% 至 $5.4M",
+    "🔥 [全网热搜飙升] Starknet($STRK), Bitcoin($BTC), Algorand($ALGO), Nervos Network($CKB), Solana($SOL), Pudgy Penguins($PENGU), Quantus($QTC), Hyperliquid($HYPE)",
+    "🌊 [链上TVL异动] Flex (Lending) TVL 7日激增 +168.9% 至 $5.4M",
     "🌊 [链上TVL异动] Defa By InvoiceMate (RWA) TVL 7日激增 +71.6% 至 $12.3M",
-    "🌊 [链上TVL异动] Fira (Lending) TVL 7日激增 +58.5% 至 $33.9M",
-    "🌊 [链上TVL异动] xALGO Liquid Staking (Liquid Staking) TVL 7日激增 +48.1% 至 $28.9M",
+    "🌊 [链上TVL异动] Endur (Liquid Staking) TVL 7日激增 +59.7% 至 $10.7M",
+    "🌊 [链上TVL异动] Fira (Lending) TVL 7日激增 +58.4% 至 $33.9M",
+    "📰 [媒体快讯] OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
     "📰 [媒体快讯] Binance announces post-quantum upgrade for blockchain security",
     "📰 [媒体快讯] FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
     "📰 [媒体快讯] ‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec"
@@ -74,13 +75,13 @@
       "id": "bitcoin-layer-2",
       "name": "Bitcoin Sidechains",
       "source": "🔥早期资金点火",
-      "change_24h": 24.16,
+      "change_24h": 28.11,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "bitcoin-layer-2",
       "赛道名称": "Bitcoin Sidechains",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 24.16,
+      "24h涨幅(%)": 28.11,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -88,13 +89,41 @@
       "id": "sidechain",
       "name": "SideChain",
       "source": "🔥早期资金点火",
-      "change_24h": 18.95,
+      "change_24h": 22.68,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "sidechain",
       "赛道名称": "SideChain",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 18.95,
+      "24h涨幅(%)": 22.68,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "rollup",
+      "name": "Rollup",
+      "source": "🔥早期资金点火",
+      "change_24h": 18.32,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "rollup",
+      "赛道名称": "Rollup",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 18.32,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "the-boy-s-club",
+      "name": "The Boy’s Club",
+      "source": "🔥早期资金点火",
+      "change_24h": 11.26,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "the-boy-s-club",
+      "赛道名称": "The Boy’s Club",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 11.26,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -109,20 +138,6 @@
       "赛道名称": "Cybersecurity",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 13.79,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "rollup",
-      "name": "Rollup",
-      "source": "🔥早期资金点火",
-      "change_24h": 13.62,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "rollup",
-      "赛道名称": "Rollup",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 13.62,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -165,20 +180,6 @@
       "赛道名称": "Robinhood Chain Meme",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 3.02,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "chinese-meme",
-      "name": "Chinese Meme",
-      "source": "🔥早期资金点火",
-      "change_24h": 2.4,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "chinese-meme",
-      "赛道名称": "Chinese Meme",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 2.4,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -6185,17 +6186,17 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：Bitcoin Sidechains, SideChain, Cybersecurity",
-    "time": "2026-12-06 14:34"
+    "content": "最新捕获赛道：Bitcoin Sidechains, SideChain, Rollup",
+    "time": "2026-12-06 18:02"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Starknet($STRK), Bitcoin($BTC), Solana($SOL), Algorand($ALGO), Bittensor($TAO), Hyperliquid($HYPE), Pudgy Penguins($PENGU), Quantus($QTC)"
+      "title": "全网热搜飙升: Starknet($STRK), Bitcoin($BTC), Algorand($ALGO), Nervos Network($CKB), Solana($SOL), Pudgy Penguins($PENGU), Quantus($QTC), Hyperliquid($HYPE)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Flex (Lending) TVL 7日激增 +171.0% 至 $5.4M"
+      "title": "Flex (Lending) TVL 7日激增 +168.9% 至 $5.4M"
     },
     {
       "type": "🌊 TVL异动",
@@ -6203,11 +6204,15 @@
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Fira (Lending) TVL 7日激增 +58.5% 至 $33.9M"
+      "title": "Endur (Liquid Staking) TVL 7日激增 +59.7% 至 $10.7M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "xALGO Liquid Staking (Liquid Staking) TVL 7日激增 +48.1% 至 $28.9M"
+      "title": "Fira (Lending) TVL 7日激增 +58.4% 至 $33.9M"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat"
     },
     {
       "type": "📰 媒体快讯",
@@ -6236,20 +6241,20 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Cybersecurity",
-      "word": "#Cybersecurity",
-      "heat": 88,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
       "keyword": "#Rollup",
       "word": "#Rollup",
-      "heat": 86,
+      "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#The Boy’s Club",
       "word": "#The Boy’s Club",
+      "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Cybersecurity",
+      "word": "#Cybersecurity",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -6260,7 +6265,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-06 18:01",
+  "updated_at": "2026-12-06 18:03:02 (UTC+8)",
   "evolution_state": {
     "generation": 369,
     "last_evolved_at": "2026-12-06 18:00",
@@ -6441,12 +6446,12 @@
   "trending_symbols": [
     "STRK",
     "BTC",
-    "SOL",
     "ALGO",
-    "TAO",
-    "HYPE",
+    "CKB",
+    "SOL",
     "PENGU",
-    "QTC"
+    "QTC",
+    "HYPE"
   ],
   "vc_entities": [],
   "allocation_matrix": [
@@ -6465,16 +6470,16 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Cybersecurity",
+      "track": "Rollup",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Cybersecurity 头部高流动性核心协议",
+      "leader": "Rollup 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Rollup",
+      "track": "The Boy’s Club",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Rollup 头部高流动性核心协议",
+      "leader": "The Boy’s Club 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
