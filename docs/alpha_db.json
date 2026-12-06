@@ -240,25 +240,26 @@
       "catalyst": "多平台热点共振，合约安全审计通过，活跃开发",
       "found_at": "2026-12-07 04:31",
       "recommended_price": 0.09792,
-      "live_price": 0.09775,
+      "live_price": 0.09764,
       "peak_price": 0.09851,
       "peak_roi_pct": 0.6,
-      "live_roi_pct": -0.17,
+      "live_roi_pct": -0.29,
       "max_drawdown_pct": -0.36,
       "roi_history": [
         0.0,
         0.59,
         0.6,
         -0.36,
-        -0.17
+        -0.17,
+        -0.29
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -0.17,
+      "effective_roi_pct": -0.29,
       "chg_7d": 0.0
     },
     {
@@ -856,13 +857,12 @@
       "catalyst": "早期Solana新盘，链上真实放量，合约安全",
       "found_at": "2026-12-06 06:01",
       "recommended_price": 0.00259269078644969,
-      "live_price": 0.002972,
+      "live_price": 0.002925,
       "peak_price": 0.003121,
       "peak_roi_pct": 20.38,
-      "live_roi_pct": 14.63,
+      "live_roi_pct": 12.82,
       "max_drawdown_pct": -5.97,
       "roi_history": [
-        12.43,
         10.46,
         10.31,
         8.69,
@@ -873,7 +873,8 @@
         12.47,
         9.85,
         15.4,
-        14.63
+        14.63,
+        12.82
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -881,7 +882,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 14.63,
+      "effective_roi_pct": 12.82,
       "chg_7d": 0.0
     },
     {
@@ -1090,13 +1091,12 @@
       "catalyst": "AI赋能，早期点火，共识强",
       "found_at": "2026-12-06 05:11",
       "recommended_price": 6.23932947411606e-05,
-      "live_price": 7.235e-05,
+      "live_price": 7.234e-05,
       "peak_price": 7.462e-05,
       "peak_roi_pct": 19.6,
-      "live_roi_pct": 15.96,
+      "live_roi_pct": 15.94,
       "max_drawdown_pct": -0.71,
       "roi_history": [
-        15.8,
         15.32,
         15.53,
         16.02,
@@ -1107,7 +1107,8 @@
         16.6,
         16.47,
         16.5,
-        15.96
+        15.96,
+        15.94
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -1115,7 +1116,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 15.96,
+      "effective_roi_pct": 15.94,
       "chg_7d": 0.0
     },
     {
@@ -1170,13 +1171,12 @@
       "catalyst": "AI Agent潜力巨大，多平台共振",
       "found_at": "2026-12-06 04:31",
       "recommended_price": 8.942e-09,
-      "live_price": 9.311e-09,
+      "live_price": 9.296e-09,
       "peak_price": 1.256e-08,
       "peak_roi_pct": 40.46,
-      "live_roi_pct": 4.13,
+      "live_roi_pct": 3.96,
       "max_drawdown_pct": -6.26,
       "roi_history": [
-        6.7,
         6.64,
         6.45,
         6.7,
@@ -1187,7 +1187,8 @@
         4.65,
         4.51,
         4.42,
-        4.13
+        4.13,
+        3.96
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -1195,7 +1196,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 4.13,
+      "effective_roi_pct": 3.96,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -1341,7 +1342,6 @@
       "max_drawdown_pct": -3.99,
       "roi_history": [
         -0.52,
-        -0.52,
         -0.65,
         -0.16,
         0.16,
@@ -1350,6 +1350,7 @@
         -0.03,
         -0.03,
         -0.03,
+        -0.47,
         -0.47,
         -0.47
       ],
@@ -6280,14 +6281,14 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-07 05:11",
+  "updated_at": "2026-12-07 05:21",
   "evolution_state": {
-    "generation": 436,
-    "last_evolved_at": "2026-12-07 05:10",
+    "generation": 437,
+    "last_evolved_at": "2026-12-07 05:20",
     "win_rate_pct": 18.2,
-    "avg_roi_pct": -34.13,
+    "avg_roi_pct": -34.16,
     "payoff_ratio": 1.04,
-    "expectancy_pct": -34.2,
+    "expectancy_pct": -34.22,
     "total_tested": 77,
     "closed_count": 71,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -6330,14 +6331,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 422,
-        "at": "2026-12-07 02:50",
-        "win_rate_pct": 17.9,
-        "expectancy_pct": -35.14,
-        "payoff_ratio": 1.02,
-        "rolled_back": false
-      },
       {
         "generation": 423,
         "at": "2026-12-07 03:00",
@@ -6449,13 +6442,21 @@
         "expectancy_pct": -34.2,
         "payoff_ratio": 1.04,
         "rolled_back": false
+      },
+      {
+        "generation": 437,
+        "at": "2026-12-07 05:20",
+        "win_rate_pct": 18.2,
+        "expectancy_pct": -34.22,
+        "payoff_ratio": 1.04,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率提升但中位数亏损，叙事价值类项目持续亏损，优化max_meme_mc_wan和min_mc_wan以降低风险。",
+    "evolution_reason": "高波Meme胜率提升但中位数亏损，叙事价值类项目持续亏损，需调整策略以降低风险。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：将max_meme_mc_wan收紧至200.0，以降低高市值Meme项目的风险。",
-      "铁律2（含明确量化条件）：将min_mc_wan提高至25.0，以避免极微盘项目的低效投资。",
-      "铁律3（含明确量化条件）：收紧24h涨幅上限，以减少高追样本的亏损风险。"
+      "铁律1（含明确量化条件）：将max_meme_mc_wan收紧至200.0，以减少高市值Meme项目的风险。",
+      "铁律2（含明确量化条件）：提高min_mc_wan至25.0，以排除极微盘项目，避免低市值带来的不稳定。",
+      "铁律3（含明确量化条件）：收紧24h涨幅上限，以降低追高样本的亏损风险。"
     ]
   },
   "trending_symbols": [
