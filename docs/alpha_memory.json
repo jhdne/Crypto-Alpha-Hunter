@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 05:51",
+  "updated_at": "2026-12-07 06:01",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -2117,7 +2117,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-07 05:37"
+      "updated_at": "2026-12-07 06:01"
     },
     {
       "id": "pb_defense_3",
@@ -28794,6 +28794,56 @@
       "stage": "mc_liq",
       "detail": "市值($3652.07万)或流动性($59.87万)超出当前闸门",
       "recorded_at": "2026-12-07 05:37"
+    },
+    {
+      "symbol": "HKR",
+      "chain": "solana",
+      "chg_24h": 2193.471,
+      "chg_7d": 0.0,
+      "pool_age_hours": 723.1016822581158,
+      "stage": "mc_liq",
+      "detail": "市值($11.28万)或流动性($2.54万)超出当前闸门",
+      "recorded_at": "2026-12-07 06:01"
+    },
+    {
+      "symbol": "VEIL",
+      "chain": "base",
+      "chg_24h": 715.438,
+      "chg_7d": 0.0,
+      "pool_age_hours": 16849.811960022118,
+      "stage": "mc_liq",
+      "detail": "市值($19.13万)或流动性($2.83万)超出当前闸门",
+      "recorded_at": "2026-12-07 06:01"
+    },
+    {
+      "symbol": "FOLD",
+      "chain": "solana",
+      "chg_24h": 367.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 137.00868120034536,
+      "stage": "mc_liq",
+      "detail": "市值($22.76万)或流动性($3.46万)超出当前闸门",
+      "recorded_at": "2026-12-07 06:01"
+    },
+    {
+      "symbol": "POWER",
+      "chain": "coingecko",
+      "chg_24h": 169.69,
+      "chg_7d": 227.94,
+      "pool_age_hours": 48.0,
+      "stage": "mc_liq",
+      "detail": "市值($3713.88万)或流动性($60.26万)超出当前闸门",
+      "recorded_at": "2026-12-07 06:01"
+    },
+    {
+      "symbol": "POWER",
+      "chain": "bsc",
+      "chg_24h": 175.814,
+      "chg_7d": 0.0,
+      "pool_age_hours": 8819.81612669746,
+      "stage": "mc_liq",
+      "detail": "市值($3713.88万)或流动性($60.26万)超出当前闸门",
+      "recorded_at": "2026-12-07 06:01"
     }
   ]
 }
