@@ -623,10 +623,10 @@
       "catalyst": "链上真实放量买盘，合约安全，外部催化活跃",
       "found_at": "2026-12-06 06:11",
       "recommended_price": 0.00025564838993099117,
-      "live_price": 0.0002285,
+      "live_price": 0.0002239,
       "peak_price": 0.0003661,
       "peak_roi_pct": 43.2,
-      "live_roi_pct": -10.62,
+      "live_roi_pct": -12.42,
       "max_drawdown_pct": -15.2,
       "roi_history": [
         -10.78,
@@ -640,7 +640,7 @@
         -12.03,
         -11.17,
         -14.41,
-        -10.62
+        -12.42
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -648,7 +648,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -10.62,
+      "effective_roi_pct": -12.42,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -6275,14 +6275,14 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-06 21:10",
+  "updated_at": "2026-12-06 21:11",
   "evolution_state": {
     "generation": 388,
-    "last_evolved_at": "2026-12-06 21:10",
+    "last_evolved_at": "2026-12-06 21:11",
     "win_rate_pct": 19.2,
-    "avg_roi_pct": -34.29,
+    "avg_roi_pct": -34.31,
     "payoff_ratio": 0.96,
-    "expectancy_pct": -34.38,
+    "expectancy_pct": -34.4,
     "total_tested": 78,
     "closed_count": 70,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -6439,18 +6439,18 @@
       },
       {
         "generation": 388,
-        "at": "2026-12-06 21:10",
+        "at": "2026-12-06 21:11",
         "win_rate_pct": 19.2,
-        "expectancy_pct": -34.38,
+        "expectancy_pct": -34.4,
         "payoff_ratio": 0.96,
         "rolled_back": false
       }
     ],
     "evolution_reason": "高波Meme和叙事价值类投资胜率低，期望收益负，需调整策略。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：高波Meme类投资胜率低于20%，则降低投资权重。",
-      "铁律2（含明确量化条件）：叙事价值类投资盈亏比低于0.5，则避免投资。",
-      "铁律3（含明确量化条件）：单笔投资期望收益低于-30%，则暂停投资直至市场条件改善。"
+      "铁律1（含明确量化条件）：高波Meme和叙事价值类投资胜率低于15%，则暂停投资。",
+      "铁律2（含明确量化条件）：投资前，若24小时内涨幅超过30%，则拒绝投资。",
+      "铁律3（含明确量化条件）：投资前，若市值低于20万，则拒绝投资。"
     ]
   },
   "trending_symbols": [
