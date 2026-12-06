@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 23:51",
+  "updated_at": "2026-12-07 00:02",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -2052,7 +2052,7 @@
       "id": "pb_offense_2",
       "mode": "offense",
       "title": "二波洗盘突破豁免",
-      "condition_desc": "币龄>24小时、买盘>=55%且流动性>=3万时，豁免6小时深洗盘拦截",
+      "condition_desc": "币龄>24小时、买盘占比>=55%且流动性>=3万时，豁免6小时深洗盘拦截",
       "conditions": {
         "min_pool_age_hours": 24.0,
         "min_liq_wan": 3.0,
@@ -2065,7 +2065,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-06 18:03"
+      "updated_at": "2026-12-07 00:02"
     },
     {
       "id": "pb_defense_3",
@@ -28592,6 +28592,46 @@
       "stage": "mc_liq",
       "detail": "市值($17.82万)或流动性($2.76万)超出当前闸门",
       "recorded_at": "2026-12-06 18:02"
+    },
+    {
+      "symbol": "HKR",
+      "chain": "solana",
+      "chg_24h": 2526.535,
+      "chg_7d": 0.0,
+      "pool_age_hours": 717.1092088788748,
+      "stage": "mc_liq",
+      "detail": "市值($7.74万)或流动性($2.09万)超出当前闸门",
+      "recorded_at": "2026-12-07 00:02"
+    },
+    {
+      "symbol": "VEIL",
+      "chain": "base",
+      "chg_24h": 930.184,
+      "chg_7d": 0.0,
+      "pool_age_hours": 16843.819184717206,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(49.7% < 58.0%)",
+      "recorded_at": "2026-12-07 00:02"
+    },
+    {
+      "symbol": "FOLD",
+      "chain": "solana",
+      "chg_24h": 522.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 131.01621001905866,
+      "stage": "mc_liq",
+      "detail": "市值($18.62万)或流动性($3.09万)超出当前闸门",
+      "recorded_at": "2026-12-07 00:02"
+    },
+    {
+      "symbol": "FIGHT",
+      "chain": "coingecko",
+      "chg_24h": -11.76,
+      "chg_7d": 397.85,
+      "pool_age_hours": 48.0,
+      "stage": "mc_liq",
+      "detail": "市值($4.5万)或流动性($8.61万)超出当前闸门",
+      "recorded_at": "2026-12-07 00:02"
     }
   ]
 }
