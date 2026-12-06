@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 12:01",
+  "updated_at": "2026-12-06 12:03",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -1896,7 +1896,7 @@
       "id": "pb_offense_2",
       "mode": "offense",
       "title": "二波洗盘突破豁免",
-      "condition_desc": "币龄>24h、买盘>=55%且流动性>=3万时，豁免6h深洗盘拦截",
+      "condition_desc": "币龄>24小时、买盘>=55%且流动性>=3万时，豁免6小时深洗盘拦截",
       "conditions": {
         "min_pool_age_hours": 24.0,
         "min_liq_wan": 3.0,
@@ -1909,7 +1909,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-06 06:03"
+      "updated_at": "2026-12-06 12:03"
     },
     {
       "id": "pb_defense_3",
@@ -24951,6 +24951,36 @@
       "stage": "entry_timing",
       "detail": "买盘占比偏弱(48.6% < 55.5%)",
       "recorded_at": "2026-12-06 06:03"
+    },
+    {
+      "symbol": "FEPE",
+      "chain": "solana",
+      "chg_24h": 924.818,
+      "chg_7d": 0.0,
+      "pool_age_hours": 34.75781501048141,
+      "stage": "mc_liq",
+      "detail": "市值($17.77万)或流动性($2.69万)超出当前闸门",
+      "recorded_at": "2026-12-06 12:03"
+    },
+    {
+      "symbol": "FIGHT",
+      "chain": "coingecko",
+      "chg_24h": 10.87,
+      "chg_7d": 613.02,
+      "pool_age_hours": 48.0,
+      "stage": "mc_liq",
+      "detail": "市值($2.08万)或流动性($0.56万)超出当前闸门",
+      "recorded_at": "2026-12-06 12:03"
+    },
+    {
+      "symbol": "LUCY",
+      "chain": "solana",
+      "chg_24h": 155.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 41.065159204204875,
+      "stage": "mc_liq",
+      "detail": "市值($4.88万)或流动性($1.43万)超出当前闸门",
+      "recorded_at": "2026-12-06 12:03"
     }
   ]
 }

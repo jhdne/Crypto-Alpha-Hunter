@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 9 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -35,37 +35,37 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#TimeFi",
-      "word": "#TimeFi",
+      "keyword": "#Rollup",
+      "word": "#Rollup",
       "heat": 88,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Cybersecurity",
+      "word": "#Cybersecurity",
+      "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Directed Acyclic G",
+      "word": "#Directed Acyclic G",
+      "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Venice Ecosystem",
       "word": "#Venice Ecosystem",
-      "heat": 86,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Chinese Meme",
-      "word": "#Chinese Meme",
-      "heat": 84,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#AI Applications",
-      "word": "#AI Applications",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Bitcoin($BTC), Algorand($ALGO), BNB($BNB), Solana($SOL), Quantus($QTC), Hyperliquid($HYPE), Nervos Network($CKB), Quantum Resistant Ledger($QRL)",
-    "🌊 [链上TVL异动] Flex (Lending) TVL 7日激增 +157.2% 至 $5.2M",
+    "🔥 [全网热搜飙升] Bitcoin($BTC), Starknet($STRK), Algorand($ALGO), Solana($SOL), Nervos Network($CKB), Hedera($HBAR), Quantus($QTC), Zcash($ZEC)",
+    "🌊 [链上TVL异动] Flex (Lending) TVL 7日激增 +163.4% 至 $5.3M",
     "🌊 [链上TVL异动] Defa By InvoiceMate (RWA) TVL 7日激增 +71.6% 至 $12.3M",
-    "🌊 [链上TVL异动] Reti Pooling (Staking Pool) TVL 7日激增 +62.2% 至 $98.0M",
-    "🌊 [链上TVL异动] Fira (Lending) TVL 7日激增 +57.6% 至 $33.7M",
-    "📰 [媒体快讯] ApeChain原生收益漏洞补丁已部署测试网Blue",
+    "🌊 [链上TVL异动] Fira (Lending) TVL 7日激增 +58.5% 至 $33.9M",
+    "🌊 [链上TVL异动] Reti Pooling (Staking Pool) TVL 7日激增 +55.0% 至 $93.4M",
+    "📰 [媒体快讯] 某巨鲸昨日被清算95,340枚ETH后，其两个地址在今早反弹后开始加仓",
     "📰 [媒体快讯] Binance announces post-quantum upgrade for blockchain security",
     "📰 [媒体快讯] FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
     "📰 [媒体快讯] ‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec"
@@ -75,13 +75,13 @@
       "id": "bitcoin-layer-2",
       "name": "Bitcoin Sidechains",
       "source": "🔥早期资金点火",
-      "change_24h": 16.17,
+      "change_24h": 27.28,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "bitcoin-layer-2",
       "赛道名称": "Bitcoin Sidechains",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 16.17,
+      "24h涨幅(%)": 27.28,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -89,13 +89,41 @@
       "id": "sidechain",
       "name": "SideChain",
       "source": "🔥早期资金点火",
-      "change_24h": 8.99,
+      "change_24h": 21.33,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "sidechain",
       "赛道名称": "SideChain",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 8.99,
+      "24h涨幅(%)": 21.33,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "rollup",
+      "name": "Rollup",
+      "source": "🔥早期资金点火",
+      "change_24h": 16.94,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "rollup",
+      "赛道名称": "Rollup",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 16.94,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "cybersecurity",
+      "name": "Cybersecurity",
+      "source": "🔥早期资金点火",
+      "change_24h": 16.44,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "cybersecurity",
+      "赛道名称": "Cybersecurity",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 16.44,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -152,34 +180,6 @@
       "赛道名称": "Chinese Meme",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 2.4,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "four-meme-ecosystem",
-      "name": "Four.meme Ecosystem (BNB Memes)",
-      "source": "🔥早期资金点火",
-      "change_24h": 3.34,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "four-meme-ecosystem",
-      "赛道名称": "Four.meme Ecosystem (BNB Memes)",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 3.34,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "made-in-usa",
-      "name": "Made in USA",
-      "source": "🔥早期资金点火",
-      "change_24h": 5.65,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "made-in-usa",
-      "赛道名称": "Made in USA",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 5.65,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -6192,17 +6192,17 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：Bitcoin Sidechains, SideChain, TimeFi",
-    "time": "2026-12-06 06:03"
+    "content": "最新捕获赛道：Bitcoin Sidechains, SideChain, Rollup",
+    "time": "2026-12-06 12:03"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Bitcoin($BTC), Algorand($ALGO), BNB($BNB), Solana($SOL), Quantus($QTC), Hyperliquid($HYPE), Nervos Network($CKB), Quantum Resistant Ledger($QRL)"
+      "title": "全网热搜飙升: Bitcoin($BTC), Starknet($STRK), Algorand($ALGO), Solana($SOL), Nervos Network($CKB), Hedera($HBAR), Quantus($QTC), Zcash($ZEC)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Flex (Lending) TVL 7日激增 +157.2% 至 $5.2M"
+      "title": "Flex (Lending) TVL 7日激增 +163.4% 至 $5.3M"
     },
     {
       "type": "🌊 TVL异动",
@@ -6210,15 +6210,15 @@
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Reti Pooling (Staking Pool) TVL 7日激增 +62.2% 至 $98.0M"
+      "title": "Fira (Lending) TVL 7日激增 +58.5% 至 $33.9M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Fira (Lending) TVL 7日激增 +57.6% 至 $33.7M"
+      "title": "Reti Pooling (Staking Pool) TVL 7日激增 +55.0% 至 $93.4M"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "ApeChain原生收益漏洞补丁已部署测试网Blue"
+      "title": "某巨鲸昨日被清算95,340枚ETH后，其两个地址在今早反弹后开始加仓"
     },
     {
       "type": "📰 媒体快讯",
@@ -6247,31 +6247,31 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#TimeFi",
-      "word": "#TimeFi",
+      "keyword": "#Rollup",
+      "word": "#Rollup",
       "heat": 88,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Cybersecurity",
+      "word": "#Cybersecurity",
+      "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Directed Acyclic G",
+      "word": "#Directed Acyclic G",
+      "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Venice Ecosystem",
       "word": "#Venice Ecosystem",
-      "heat": 86,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Chinese Meme",
-      "word": "#Chinese Meme",
-      "heat": 84,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#AI Applications",
-      "word": "#AI Applications",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-06 12:01",
+  "updated_at": "2026-12-06 12:03:13 (UTC+8)",
   "evolution_state": {
     "generation": 333,
     "last_evolved_at": "2026-12-06 12:00",
@@ -6283,8 +6283,8 @@
     "closed_count": 67,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$SEPPUKU (-100.0%)",
-    "attribution_summary": "🌪️ 高波Meme: 34笔, 胜率32.4%, 中位-18.6%, 盈亏比1.43 | 🏛️ 叙事价值: 39笔, 胜率12.8%, 中位-67.3%, 盈亏比0.4 | 🐶 链上早期Meme/金狗: 3笔, 胜率0.0%, 中位-98.3%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-39.4%, 盈亏比0.5",
-    "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, entry_timing:2个） | 错失$FIGHT、$FEPE、$XMAS主要因断点在市值、流动性、暴跌走势和买盘占比，需优化断点识别和风险控制。",
+    "attribution_summary": "🌪️ 高波Meme: 34笔, 胜率29.4%, 中位-18.6%, 盈亏比1.63 | 🏛️ 叙事价值: 39笔, 胜率12.8%, 中位-67.3%, 盈亏比0.39 | 🐶 链上早期Meme/金狗: 3笔, 胜率0.0%, 中位-98.3%, 盈亏比0.5 | 🚀 叙事异动黑马: 1笔, 胜率0.0%, 中位-39.4%, 盈亏比0.5",
+    "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: mc_liq:3个） | 错失标的主要因市值或流动性超出闸门，建议优化闸门设置或引入豁免条件。",
     "best_generation": 23,
     "best_expectancy_pct": -32.98,
     "consecutive_degradations": 1,
@@ -6451,13 +6451,13 @@
   },
   "trending_symbols": [
     "BTC",
+    "STRK",
     "ALGO",
-    "BNB",
     "SOL",
-    "QTC",
-    "HYPE",
     "CKB",
-    "QRL"
+    "HBAR",
+    "QTC",
+    "ZEC"
   ],
   "vc_entities": [],
   "allocation_matrix": [
@@ -6476,16 +6476,16 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "TimeFi",
+      "track": "Rollup",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "TimeFi 头部高流动性核心协议",
+      "leader": "Rollup 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Venice Ecosystem",
+      "track": "Cybersecurity",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Venice Ecosystem 头部高流动性核心协议",
+      "leader": "Cybersecurity 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
