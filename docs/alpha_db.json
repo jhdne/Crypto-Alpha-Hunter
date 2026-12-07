@@ -246,7 +246,6 @@
       "live_roi_pct": -0.53,
       "max_drawdown_pct": -1.27,
       "roi_history": [
-        -0.33,
         0.82,
         0.92,
         0.73,
@@ -257,6 +256,7 @@
         0.15,
         -0.8,
         0.26,
+        -0.53,
         -0.53
       ],
       "trend_status": "窄幅震荡",
@@ -869,7 +869,6 @@
       "live_roi_pct": 11.16,
       "max_drawdown_pct": -5.97,
       "roi_history": [
-        9.73,
         12.7,
         11.62,
         12.08,
@@ -880,6 +879,7 @@
         11.93,
         10.19,
         10.89,
+        11.16,
         11.16
       ],
       "trend_status": "稳步走强",
@@ -1097,13 +1097,12 @@
       "catalyst": "AI赋能，早期点火，共识强",
       "found_at": "2026-12-06 05:11",
       "recommended_price": 6.23932947411606e-05,
-      "live_price": 6.867e-05,
+      "live_price": 6.854e-05,
       "peak_price": 7.462e-05,
       "peak_roi_pct": 19.6,
-      "live_roi_pct": 10.06,
+      "live_roi_pct": 9.85,
       "max_drawdown_pct": -0.71,
       "roi_history": [
-        9.4,
         9.64,
         9.39,
         9.31,
@@ -1114,7 +1113,8 @@
         8.79,
         10.06,
         9.53,
-        10.06
+        10.06,
+        9.85
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -1122,7 +1122,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 10.06,
+      "effective_roi_pct": 9.85,
       "chg_7d": 0.0
     },
     {
@@ -1177,13 +1177,12 @@
       "catalyst": "AI Agent潜力巨大，多平台共振",
       "found_at": "2026-12-06 04:31",
       "recommended_price": 8.942e-09,
-      "live_price": 8.776e-09,
+      "live_price": 8.636e-09,
       "peak_price": 1.256e-08,
       "peak_roi_pct": 40.46,
-      "live_roi_pct": -1.86,
+      "live_roi_pct": -3.42,
       "max_drawdown_pct": -6.61,
       "roi_history": [
-        4.53,
         3.89,
         0.87,
         0.87,
@@ -1194,15 +1193,16 @@
         -6.61,
         -4.0,
         -2.36,
-        -1.86
+        -1.86,
+        -3.42
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -1.86,
+      "effective_roi_pct": -3.42,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -1347,7 +1347,6 @@
       "live_roi_pct": -0.75,
       "max_drawdown_pct": -3.99,
       "roi_history": [
-        -0.34,
         0.03,
         -0.03,
         -0.03,
@@ -1358,6 +1357,7 @@
         -0.18,
         -0.16,
         -0.16,
+        -0.75,
         -0.75
       ],
       "trend_status": "窄幅震荡",
@@ -6287,14 +6287,14 @@
       "reason": "去中心化交易所聚合器，提高交易效率，市场接受度高"
     }
   ],
-  "updated_at": "2026-12-07 09:41",
+  "updated_at": "2026-12-07 09:51",
   "evolution_state": {
-    "generation": 465,
-    "last_evolved_at": "2026-12-07 09:40",
+    "generation": 466,
+    "last_evolved_at": "2026-12-07 09:50",
     "win_rate_pct": 17.9,
-    "avg_roi_pct": -33.9,
+    "avg_roi_pct": -33.93,
     "payoff_ratio": 1.06,
-    "expectancy_pct": -33.91,
+    "expectancy_pct": -33.94,
     "total_tested": 78,
     "closed_count": 71,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -6337,14 +6337,6 @@
       "fundamentals": 0.2
     },
     "history": [
-      {
-        "generation": 451,
-        "at": "2026-12-07 07:20",
-        "win_rate_pct": 17.9,
-        "expectancy_pct": -33.93,
-        "payoff_ratio": 1.02,
-        "rolled_back": false
-      },
       {
         "generation": 452,
         "at": "2026-12-07 07:30",
@@ -6456,13 +6448,21 @@
         "expectancy_pct": -33.91,
         "payoff_ratio": 1.06,
         "rolled_back": false
+      },
+      {
+        "generation": 466,
+        "at": "2026-12-07 09:50",
+        "win_rate_pct": 17.9,
+        "expectancy_pct": -33.94,
+        "payoff_ratio": 1.06,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率低且盈亏比不佳，叙事价值类投资胜率更低，链上早期Meme/金狗表现尚可。",
+    "evolution_reason": "高波Meme胜率低且盈亏比不佳，叙事价值类投资胜率更低，链上早期Meme/金狗表现尚可；整体期望收益持续为负，需调整策略。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于高波Meme，胜率低于20%或盈亏比低于1.5时，暂停投资。",
-      "铁律2（含明确量化条件）：对于叙事价值类投资，胜率低于10%或盈亏比低于0.5时，暂停投资。",
-      "铁律3（含明确量化条件）：对于链上早期Meme/金狗，仅当市值低于100万且24小时涨幅低于50%时考虑投资。"
+      "铁律1（含明确量化条件）：高波Meme胜率低于20%时，减少投资比例。",
+      "铁律2（含明确量化条件）：叙事价值类投资胜率低于10%时，避免投资。",
+      "铁律3（含明确量化条件）：链上早期Meme/金狗投资胜率低于5%时，谨慎投资。"
     ]
   },
   "trending_symbols": [
