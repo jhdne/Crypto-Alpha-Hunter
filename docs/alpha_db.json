@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 17 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 14 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -29,20 +29,20 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
+      "keyword": "#Robinhood Chain Me",
+      "word": "#Robinhood Chain Me",
+      "heat": 90,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
       "keyword": "#TimeFi",
       "word": "#TimeFi",
-      "heat": 90,
+      "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Reality Ecosystem",
       "word": "#Reality Ecosystem",
-      "heat": 88,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Frog-Themed",
-      "word": "#Frog-Themed",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -53,40 +53,54 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#4chan-Themed",
-      "word": "#4chan-Themed",
+      "keyword": "#Frog-Themed",
+      "word": "#Frog-Themed",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Bitcoin($BTC), Pudgy Penguins($PENGU), Quantus($QTC), Starknet($STRK), NEAR Protocol($NEAR), Zcash($ZEC), Espresso($ESP), Solana($SOL)",
-    "🌊 [链上TVL异动] Flex (Lending) TVL 7日激增 +211.8% 至 $7.6M",
+    "🔥 [全网热搜飙升] Bitcoin($BTC), Pudgy Penguins($PENGU), XRP($XRP), Starknet($STRK), LayerZero($ZRO), Quantum Resistant Ledger($QRL), Hyperliquid($HYPE), Solana($SOL)",
+    "🌊 [链上TVL异动] Flex (Lending) TVL 7日激增 +213.2% 至 $7.7M",
     "🌊 [链上TVL异动] Defa By InvoiceMate (RWA) TVL 7日激增 +71.6% 至 $12.3M",
-    "🌊 [链上TVL异动] Fira (Lending) TVL 7日激增 +58.4% 至 $33.8M",
-    "🌊 [链上TVL异动] xALGO Liquid Staking (Liquid Staking) TVL 7日激增 +52.8% 至 $30.1M",
-    "📰 [媒体快讯] MiniMax开源MFlashKV引擎，AI推理吞吐量提升39%",
-    "📰 [媒体快讯] 连续八周净流出遭终结，HYPE现货 ETF 本周净流入 76.49 万美元",
-    "📰 [媒体快讯] 以太坊现货 ETF 上周净流出 3.65 亿美元，连续十周净流出",
-    "📰 [媒体快讯] SOL现货ETF上周净流出542万美元，XRP现货ETF净流入282.81万美元",
-    "📰 [媒体快讯] 比特币现货 ETF 上周净流出 17.99 亿美元，创历史第二高",
-    "📰 [媒体快讯] 马斯克：美联邦年浪费欺诈或达2万亿美元，唯有AI与机器人能防破产",
-    "📰 [媒体快讯] 马斯克：AI已进入递归自我改进阶段，Grok是唯一用X数据训练的模型",
+    "🌊 [链上TVL异动] Fira (Lending) TVL 7日激增 +58.4% 至 $33.9M",
+    "🌊 [链上TVL异动] xALGO Liquid Staking (Liquid Staking) TVL 7日激增 +56.9% 至 $30.7M",
+    "📰 [媒体快讯] AI产业链利空消息冲击，台股重挫逾5%失守年线",
+    "📰 [媒体快讯] Dario Amodei 回应批评：Anthropic 将支持 AI 立法五项要素，承认泄露草案有失误",
+    "📰 [媒体快讯] Pompliano：比特币与AI将是未来十年核心优势，“AI是进攻，比特币是防御”",
+    "📰 [媒体快讯] BN254 explained: What Ethereum’s warning means for crypto",
     "📰 [媒体快讯] NSA mulls restrictions on AI-powered cryptography research: Reuters",
-    "📰 [媒体快讯] Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest"
+    "📰 [媒体快讯] Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+    "📰 [媒体快讯] France’s DeFi liability proposal could leave platforms paying",
+    "📰 [媒体快讯] OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+    "📰 [媒体快讯] Binance announces post-quantum upgrade for blockchain security"
   ],
   "tracks": [
     {
       "id": "rollups-as-a-service-raas",
       "name": "Rollups-as-a-Service (RaaS)",
       "source": "🔥早期资金点火",
-      "change_24h": 19.36,
+      "change_24h": 20.05,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "rollups-as-a-service-raas",
       "赛道名称": "Rollups-as-a-Service (RaaS)",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 19.36,
+      "24h涨幅(%)": 20.05,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "robinhood-chain-meme",
+      "name": "Robinhood Chain Meme",
+      "source": "🔥早期资金点火",
+      "change_24h": 18.3,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "robinhood-chain-meme",
+      "赛道名称": "Robinhood Chain Meme",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 18.3,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -94,13 +108,13 @@
       "id": "timefi",
       "name": "TimeFi",
       "source": "🔥早期资金点火",
-      "change_24h": 18.79,
+      "change_24h": 15.88,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "timefi",
       "赛道名称": "TimeFi",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 18.79,
+      "24h涨幅(%)": 15.88,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -108,13 +122,13 @@
       "id": "reality-ecosystem",
       "name": "Reality Ecosystem",
       "source": "🔥早期资金点火",
-      "change_24h": 14.52,
+      "change_24h": 15.02,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "reality-ecosystem",
       "赛道名称": "Reality Ecosystem",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 14.52,
+      "24h涨幅(%)": 15.02,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -171,20 +185,6 @@
       "赛道名称": "The Boy’s Club",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 13.34,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "rollup",
-      "name": "Rollup",
-      "source": "🔥早期资金点火",
-      "change_24h": 23.15,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "rollup",
-      "赛道名称": "Rollup",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 23.15,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -6203,17 +6203,17 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：Rollups-as-a-Service (RaaS), TimeFi, Reality Ecosystem",
-    "time": "2026-12-07 12:02"
+    "content": "最新捕获赛道：Rollups-as-a-Service (RaaS), Robinhood Chain Meme, TimeFi",
+    "time": "2026-12-07 15:03"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Bitcoin($BTC), Pudgy Penguins($PENGU), Quantus($QTC), Starknet($STRK), NEAR Protocol($NEAR), Zcash($ZEC), Espresso($ESP), Solana($SOL)"
+      "title": "全网热搜飙升: Bitcoin($BTC), Pudgy Penguins($PENGU), XRP($XRP), Starknet($STRK), LayerZero($ZRO), Quantum Resistant Ledger($QRL), Hyperliquid($HYPE), Solana($SOL)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Flex (Lending) TVL 7日激增 +211.8% 至 $7.6M"
+      "title": "Flex (Lending) TVL 7日激增 +213.2% 至 $7.7M"
     },
     {
       "type": "🌊 TVL异动",
@@ -6221,39 +6221,27 @@
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Fira (Lending) TVL 7日激增 +58.4% 至 $33.8M"
+      "title": "Fira (Lending) TVL 7日激增 +58.4% 至 $33.9M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "xALGO Liquid Staking (Liquid Staking) TVL 7日激增 +52.8% 至 $30.1M"
+      "title": "xALGO Liquid Staking (Liquid Staking) TVL 7日激增 +56.9% 至 $30.7M"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "MiniMax开源MFlashKV引擎，AI推理吞吐量提升39%"
+      "title": "AI产业链利空消息冲击，台股重挫逾5%失守年线"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "连续八周净流出遭终结，HYPE现货 ETF 本周净流入 76.49 万美元"
+      "title": "Dario Amodei 回应批评：Anthropic 将支持 AI 立法五项要素，承认泄露草案有失误"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "以太坊现货 ETF 上周净流出 3.65 亿美元，连续十周净流出"
+      "title": "Pompliano：比特币与AI将是未来十年核心优势，“AI是进攻，比特币是防御”"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "SOL现货ETF上周净流出542万美元，XRP现货ETF净流入282.81万美元"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "比特币现货 ETF 上周净流出 17.99 亿美元，创历史第二高"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "马斯克：美联邦年浪费欺诈或达2万亿美元，唯有AI与机器人能防破产"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "马斯克：AI已进入递归自我改进阶段，Grok是唯一用X数据训练的模型"
+      "title": "BN254 explained: What Ethereum’s warning means for crypto"
     },
     {
       "type": "📰 媒体快讯",
@@ -6262,6 +6250,18 @@
     {
       "type": "📰 媒体快讯",
       "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "France’s DeFi liability proposal could leave platforms paying"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "Binance announces post-quantum upgrade for blockchain security"
     }
   ],
   "hot_keywords": [
@@ -6272,20 +6272,20 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
+      "keyword": "#Robinhood Chain Me",
+      "word": "#Robinhood Chain Me",
+      "heat": 90,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
       "keyword": "#TimeFi",
       "word": "#TimeFi",
-      "heat": 90,
+      "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Reality Ecosystem",
       "word": "#Reality Ecosystem",
-      "heat": 88,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Frog-Themed",
-      "word": "#Frog-Themed",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -6296,13 +6296,13 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#4chan-Themed",
-      "word": "#4chan-Themed",
+      "keyword": "#Frog-Themed",
+      "word": "#Frog-Themed",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-07 15:01",
+  "updated_at": "2026-12-07 15:03:33 (UTC+8)",
   "evolution_state": {
     "generation": 498,
     "last_evolved_at": "2026-12-07 15:00",
@@ -6315,7 +6315,7 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 39笔, 胜率25.6%, 中位-20.5%, 盈亏比2.25 | 🏛️ 叙事价值: 40笔, 胜率12.5%, 中位-66.3%, 盈亏比0.39",
-    "missed_alpha_summary": "捕获 5 个>24h币龄翻倍漏网热点（断点分布: mc_liq:5个） | 错失标的主要因市值或流动性超出闸门限制，建议优化闸门设置和量化模型。",
+    "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: mc_liq:3个, entry_timing:1个） | 错失标的主要因市值或流动性超出闸门限制，及买盘占比偏弱。改进方向为优化闸门设置和加强买盘占比分析。",
     "best_generation": 496,
     "best_expectancy_pct": -29.52,
     "consecutive_degradations": 0,
@@ -6483,11 +6483,11 @@
   "trending_symbols": [
     "BTC",
     "PENGU",
-    "QTC",
+    "XRP",
     "STRK",
-    "NEAR",
-    "ZEC",
-    "ESP",
+    "ZRO",
+    "QRL",
+    "HYPE",
     "SOL"
   ],
   "vc_entities": [],
@@ -6496,6 +6496,13 @@
       "track": "Rollups-as-a-Service (RaaS)",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
       "leader": "Rollups-as-a-Service (RaaS) 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
+      "track": "Robinhood Chain Meme",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Robinhood Chain Meme 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
@@ -6510,13 +6517,6 @@
       "track": "Reality Ecosystem",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
       "leader": "Reality Ecosystem 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
-      "track": "Frog-Themed",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Frog-Themed 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
