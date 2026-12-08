@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 12 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 11 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -23,8 +23,8 @@
   },
   "keywords": [
     {
-      "keyword": "#Made in USA",
-      "word": "#Made in USA",
+      "keyword": "#Binance Buildkey T",
+      "word": "#Binance Buildkey T",
       "heat": 92,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -35,45 +35,100 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Lending/Borrowing ",
-      "word": "#Lending/Borrowing ",
+      "keyword": "#Data Availability",
+      "word": "#Data Availability",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Fan Token",
-      "word": "#Fan Token",
+      "keyword": "#Lending/Borrowing ",
+      "word": "#Lending/Borrowing ",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Entertainment",
-      "word": "#Entertainment",
+      "keyword": "#Yield Farming",
+      "word": "#Yield Farming",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Data Availability",
-      "word": "#Data Availability",
+      "keyword": "#Gaming Platform",
+      "word": "#Gaming Platform",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] ZetaChain($ZETA), Starknet($STRK), Bitcoin($BTC), World Liberty Financial($WLFI), Pudgy Penguins($PENGU), Algorand($ALGO), Hyperliquid($HYPE), Quantum Resistant Ledger($QRL)",
-    "🌊 [链上TVL异动] Lista DEX (Dexs) TVL 7日激增 +323.5% 至 $41.6M",
-    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +170.6% 至 $14.1M",
-    "🌊 [链上TVL异动] Flex (Lending) TVL 7日激增 +142.9% 至 $7.5M",
-    "🌊 [链上TVL异动] Defa By InvoiceMate (RWA) TVL 7日激增 +71.6% 至 $12.3M",
-    "📰 [媒体快讯] 调查员Darcy：正配合警方调查Solv冻结用户50枚BTC，未发现资金直接与Solv黑客关联",
-    "📰 [媒体快讯] 赵长鹏：暂不涉足AI竞品，将继续专注加密领域并关注去中心化AI投资机会",
-    "📰 [媒体快讯] Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-    "📰 [媒体快讯] Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-    "📰 [媒体快讯] Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-    "📰 [媒体快讯] Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
-    "📰 [媒体快讯] Bitcoin regains ground as investors weigh quantum risks, Fed decision"
+    "🔥 [全网热搜飙升] Official Trump($TRUMP), Bitcoin($BTC), Solana($SOL), ZetaChain($ZETA), Starknet($STRK), Pearl($PEARL), Ethena($ENA), Pudgy Penguins($PENGU)",
+    "🌊 [链上TVL异动] Lista DEX (Dexs) TVL 7日激增 +323.1% 至 $41.5M",
+    "🌊 [链上TVL异动] Flex (Lending) TVL 7日激增 +251.3% 至 $11.0M",
+    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +171.3% 至 $14.1M",
+    "🌊 [链上TVL异动] Re7 Labs (Risk Curators) TVL 7日激增 +73.4% 至 $69.9M",
+    "📰 [媒体快讯] 比特币现货 ETF 昨日净流入 2.14 亿美元，富达 ETF FBTC 净流入 3.4 亿美元居首",
+    "📰 [媒体快讯] Ethlabs：以太坊新增3个PQAI开发网",
+    "📰 [媒体快讯] Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+    "📰 [媒体快讯] Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+    "📰 [媒体快讯] ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+    "📰 [媒体快讯] Singapore’s largest bank opens its gold vault to retail with 1-gram tokens"
   ],
   "tracks": [
+    {
+      "id": "binance-buildkey-tge",
+      "name": "Binance Buildkey TGE",
+      "source": "🔥早期资金点火",
+      "change_24h": 15.24,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "binance-buildkey-tge",
+      "赛道名称": "Binance Buildkey TGE",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 15.24,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "timefi",
+      "name": "TimeFi",
+      "source": "🔥早期资金点火",
+      "change_24h": 10.28,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "timefi",
+      "赛道名称": "TimeFi",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 10.28,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "data-availability",
+      "name": "Data Availability",
+      "source": "🔥早期资金点火",
+      "change_24h": 3.99,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "data-availability",
+      "赛道名称": "Data Availability",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 3.99,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "lending-borrowing",
+      "name": "Lending/Borrowing Protocols",
+      "source": "🔥早期资金点火",
+      "change_24h": 3.5,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "lending-borrowing",
+      "赛道名称": "Lending/Borrowing Protocols",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 3.5,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
     {
       "id": "made-in-usa",
       "name": "Made in USA",
@@ -85,34 +140,6 @@
       "赛道名称": "Made in USA",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 10.97,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "timefi",
-      "name": "TimeFi",
-      "source": "🔥早期资金点火",
-      "change_24h": 8.26,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "timefi",
-      "赛道名称": "TimeFi",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 8.26,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "lending-borrowing",
-      "name": "Lending/Borrowing Protocols",
-      "source": "🔥早期资金点火",
-      "change_24h": 5.6,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "lending-borrowing",
-      "赛道名称": "Lending/Borrowing Protocols",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 5.6,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -155,34 +182,6 @@
       "赛道名称": "AI Applications",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 7.18,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "bitcoin-layer-2",
-      "name": "Bitcoin Sidechains",
-      "source": "🔥早期资金点火",
-      "change_24h": 6.73,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "bitcoin-layer-2",
-      "赛道名称": "Bitcoin Sidechains",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 6.73,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "robinhood-chain-meme",
-      "name": "Robinhood Chain Meme",
-      "source": "🔥早期资金点火",
-      "change_24h": 6.45,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "robinhood-chain-meme",
-      "赛道名称": "Robinhood Chain Meme",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 6.45,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -6240,63 +6239,59 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：Made in USA, TimeFi, Lending/Borrowing Protocols",
-    "time": "2026-12-08 18:02"
+    "content": "最新捕获赛道：Binance Buildkey TGE, TimeFi, Data Availability",
+    "time": "2026-12-09 00:03"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: ZetaChain($ZETA), Starknet($STRK), Bitcoin($BTC), World Liberty Financial($WLFI), Pudgy Penguins($PENGU), Algorand($ALGO), Hyperliquid($HYPE), Quantum Resistant Ledger($QRL)"
+      "title": "全网热搜飙升: Official Trump($TRUMP), Bitcoin($BTC), Solana($SOL), ZetaChain($ZETA), Starknet($STRK), Pearl($PEARL), Ethena($ENA), Pudgy Penguins($PENGU)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Lista DEX (Dexs) TVL 7日激增 +323.5% 至 $41.6M"
+      "title": "Lista DEX (Dexs) TVL 7日激增 +323.1% 至 $41.5M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +170.6% 至 $14.1M"
+      "title": "Flex (Lending) TVL 7日激增 +251.3% 至 $11.0M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Flex (Lending) TVL 7日激增 +142.9% 至 $7.5M"
+      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +171.3% 至 $14.1M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Defa By InvoiceMate (RWA) TVL 7日激增 +71.6% 至 $12.3M"
+      "title": "Re7 Labs (Risk Curators) TVL 7日激增 +73.4% 至 $69.9M"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "调查员Darcy：正配合警方调查Solv冻结用户50枚BTC，未发现资金直接与Solv黑客关联"
+      "title": "比特币现货 ETF 昨日净流入 2.14 亿美元，富达 ETF FBTC 净流入 3.4 亿美元居首"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "赵长鹏：暂不涉足AI竞品，将继续专注加密领域并关注去中心化AI投资机会"
+      "title": "Ethlabs：以太坊新增3个PQAI开发网"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump"
+      "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push"
+      "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?"
+      "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision"
+      "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens"
     }
   ],
   "hot_keywords": [
     {
-      "keyword": "#Made in USA",
-      "word": "#Made in USA",
+      "keyword": "#Binance Buildkey T",
+      "word": "#Binance Buildkey T",
       "heat": 92,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -6307,31 +6302,31 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Lending/Borrowing ",
-      "word": "#Lending/Borrowing ",
+      "keyword": "#Data Availability",
+      "word": "#Data Availability",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Fan Token",
-      "word": "#Fan Token",
+      "keyword": "#Lending/Borrowing ",
+      "word": "#Lending/Borrowing ",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Entertainment",
-      "word": "#Entertainment",
+      "keyword": "#Yield Farming",
+      "word": "#Yield Farming",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Data Availability",
-      "word": "#Data Availability",
+      "keyword": "#Gaming Platform",
+      "word": "#Gaming Platform",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-09 00:01",
+  "updated_at": "2026-12-09 00:03:17 (UTC+8)",
   "evolution_state": {
     "generation": 697,
     "last_evolved_at": "2026-12-09 00:00",
@@ -6343,8 +6338,8 @@
     "closed_count": 71,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 36笔, 胜率13.9%, 中位-53.3%, 盈亏比0.42 | 🌪️ 高波Meme: 42笔, 胜率26.2%, 中位-20.2%, 盈亏比2.07",
-    "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: mc_liq:3个, discovery_gap:1个） | 错失的标的主要因市值或流动性超出闸门，或未出现在扫描源中，改进方向为优化筛选条件和扩大数据覆盖范围。",
+    "attribution_summary": "🏛️ 叙事价值: 36笔, 胜率13.9%, 中位-53.3%, 盈亏比0.42 | 🌪️ 高波Meme: 42笔, 胜率26.2%, 中位-20.2%, 盈亏比2.08",
+    "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:1个, mc_liq:2个, mc_above_guardrail:1个） | 错失标的主要因断点包括买盘占比偏弱、市值或流动性超出闸门。改进方向为优化断点识别和调整闸门设置。",
     "best_generation": 678,
     "best_expectancy_pct": -26.13,
     "consecutive_degradations": 0,
@@ -6510,21 +6505,21 @@
     ]
   },
   "trending_symbols": [
+    "TRUMP",
+    "BTC",
+    "SOL",
     "ZETA",
     "STRK",
-    "BTC",
-    "WLFI",
-    "PENGU",
-    "ALGO",
-    "HYPE",
-    "QRL"
+    "PEARL",
+    "ENA",
+    "PENGU"
   ],
   "vc_entities": [],
   "allocation_matrix": [
     {
-      "track": "Made in USA",
+      "track": "Binance Buildkey TGE",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Made in USA 头部高流动性核心协议",
+      "leader": "Binance Buildkey TGE 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
@@ -6536,16 +6531,16 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Lending/Borrowing Protocols",
+      "track": "Data Availability",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Lending/Borrowing Protocols 头部高流动性核心协议",
+      "leader": "Data Availability 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Fan Token",
+      "track": "Lending/Borrowing Protocols",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Fan Token 头部高流动性核心协议",
+      "leader": "Lending/Borrowing Protocols 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
