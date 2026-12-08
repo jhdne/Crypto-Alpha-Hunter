@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 12:01",
+  "updated_at": "2026-12-08 12:03",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -2247,7 +2247,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-08 09:35"
+      "updated_at": "2026-12-08 12:03"
     },
     {
       "id": "pb_defense_3",
@@ -29133,6 +29133,46 @@
       "stage": "mc_liq",
       "detail": "市值($2.75万)或流动性($5.44万)超出当前闸门",
       "recorded_at": "2026-12-08 09:35"
+    },
+    {
+      "symbol": "BITCOINER",
+      "chain": "eth",
+      "chg_24h": 194459.248,
+      "chg_7d": 0.0,
+      "pool_age_hours": 24.913384552399318,
+      "stage": "mc_liq",
+      "detail": "市值($308.76万)或流动性($13.19万)超出当前闸门",
+      "recorded_at": "2026-12-08 12:03"
+    },
+    {
+      "symbol": "SEPE",
+      "chain": "eth",
+      "chg_24h": 27872.607,
+      "chg_7d": 0.0,
+      "pool_age_hours": 25.39671792136298,
+      "stage": "mc_liq",
+      "detail": "市值($889.9万)或流动性($22.78万)超出当前闸门",
+      "recorded_at": "2026-12-08 12:03"
+    },
+    {
+      "symbol": "RSNXX",
+      "chain": "coingecko",
+      "chg_24h": 525.91,
+      "chg_7d": 629.14,
+      "pool_age_hours": 48.0,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前扫描源浅层分页或热词列表中",
+      "recorded_at": "2026-12-08 12:03"
+    },
+    {
+      "symbol": "POWER",
+      "chain": "coingecko",
+      "chg_24h": -15.03,
+      "chg_7d": 142.37,
+      "pool_age_hours": 48.0,
+      "stage": "mc_liq",
+      "detail": "市值($2.75万)或流动性($5.44万)超出当前闸门",
+      "recorded_at": "2026-12-08 12:03"
     }
   ]
 }
