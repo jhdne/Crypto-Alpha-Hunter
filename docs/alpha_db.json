@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 11 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": true,
@@ -319,13 +319,12 @@
       "catalyst": "链上真实放量，多平台热点共振",
       "found_at": "2026-12-08 22:31",
       "recommended_price": 0.0006532,
-      "live_price": 0.0008774,
-      "peak_price": 0.0008774,
-      "peak_roi_pct": 34.32,
-      "live_roi_pct": 34.32,
+      "live_price": 0.0009391,
+      "peak_price": 0.0009391,
+      "peak_roi_pct": 43.77,
+      "live_roi_pct": 43.77,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        16.35,
         16.35,
         16.35,
         18.19,
@@ -336,7 +335,8 @@
         26.87,
         29.32,
         30.07,
-        34.32
+        34.32,
+        43.77
       ],
       "trend_status": "主升浪",
       "status": "open",
@@ -344,7 +344,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 34.32,
+      "effective_roi_pct": 43.77,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -399,13 +399,12 @@
       "catalyst": "链上真实放量，合约安全，外部催化活跃",
       "found_at": "2026-12-08 20:41",
       "recommended_price": 0.0005583922378300215,
-      "live_price": 0.0005089,
+      "live_price": 0.0005086,
       "peak_price": 0.0005583922378300215,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -8.86,
+      "live_roi_pct": -8.92,
       "max_drawdown_pct": -12.34,
       "roi_history": [
-        -6.84,
         -5.16,
         -7.07,
         -7.79,
@@ -416,7 +415,8 @@
         -2.81,
         -4.53,
         -3.97,
-        -8.86
+        -8.86,
+        -8.92
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -424,7 +424,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -8.86,
+      "effective_roi_pct": -8.92,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -563,21 +563,22 @@
       "catalyst": "Shivon Zilis Hedgehog Post 引发 Robinhood 上 SHR",
       "found_at": "2026-12-08 03:34",
       "recommended_price": 0.00171563578140609,
-      "live_price": 0.00171563578140609,
-      "peak_price": 0.00171563578140609,
-      "peak_roi_pct": 0.0,
-      "live_roi_pct": 0.0,
+      "live_price": 0.003654,
+      "peak_price": 0.003654,
+      "peak_roi_pct": 112.98,
+      "live_roi_pct": 112.98,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        0.0
+        0.0,
+        112.98
       ],
-      "trend_status": "新入选",
-      "status": "open",
-      "closed_at": "",
-      "closed_price": 0.0,
-      "closed_roi_pct": 0.0,
-      "close_reason": "",
-      "effective_roi_pct": 0.0,
+      "trend_status": "✅ 止盈落袋",
+      "status": "closed",
+      "closed_at": "2026-12-09 06:10",
+      "closed_price": 0.003654,
+      "closed_roi_pct": 112.98,
+      "close_reason": "take_profit",
+      "effective_roi_pct": 112.98,
       "chg_7d": 0.0
     },
     {
@@ -6335,22 +6336,22 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-09 06:03",
+  "updated_at": "2026-12-09 06:11",
   "evolution_state": {
-    "generation": 733,
-    "last_evolved_at": "2026-12-09 06:02",
-    "win_rate_pct": 20.3,
-    "avg_roi_pct": -24.68,
-    "payoff_ratio": 1.32,
-    "expectancy_pct": -24.7,
+    "generation": 734,
+    "last_evolved_at": "2026-12-09 06:10",
+    "win_rate_pct": 21.5,
+    "avg_roi_pct": -23.13,
+    "payoff_ratio": 1.38,
+    "expectancy_pct": -23.15,
     "total_tested": 79,
-    "closed_count": 74,
+    "closed_count": 75,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 44笔, 胜率25.0%, 中位-20.1%, 盈亏比2.17 | 🏛️ 叙事价值: 35笔, 胜率14.3%, 中位-52.3%, 盈亏比0.43",
+    "attribution_summary": "🌪️ 高波Meme: 44笔, 胜率27.3%, 中位-20.1%, 盈亏比2.25 | 🏛️ 叙事价值: 35笔, 胜率14.3%, 中位-52.3%, 盈亏比0.43",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: mc_above_guardrail:2个, entry_timing:2个） | 错失标的主要因市值上限和买盘占比未达标准，需优化断点捕捉和买盘分析。",
-    "best_generation": 713,
-    "best_expectancy_pct": -24.54,
+    "best_generation": 733,
+    "best_expectancy_pct": -23.15,
     "consecutive_degradations": 0,
     "guardrails": {
       "min_mc_wan": 25.0,
@@ -6385,14 +6386,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 719,
-        "at": "2026-12-09 03:40",
-        "win_rate_pct": 20.3,
-        "expectancy_pct": -24.86,
-        "payoff_ratio": 1.3,
-        "rolled_back": false
-      },
       {
         "generation": 720,
         "at": "2026-12-09 03:50",
@@ -6504,13 +6497,21 @@
         "expectancy_pct": -24.7,
         "payoff_ratio": 1.32,
         "rolled_back": false
+      },
+      {
+        "generation": 734,
+        "at": "2026-12-09 06:10",
+        "win_rate_pct": 21.5,
+        "expectancy_pct": -23.15,
+        "payoff_ratio": 1.38,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率低且盈亏比高，叙事价值类样本亏损严重，导致整体胜率和期望收益下降。",
+    "evolution_reason": "高波Meme胜率低且盈亏比高，叙事价值类亏损严重，整体期望收益为负。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于高波Meme，胜率低于20%或盈亏比低于1.5时，暂停交易。",
-      "铁律2（含明确量化条件）：对于叙事价值类样本，若24小时内涨幅超过1000%，则自动止损。",
-      "铁律3（含明确量化条件）：所有交易前，确保min_mc_wan不低于25.0，max_buy_ratio不超过60.0%"
+      "铁律1（含明确量化条件）：对于高波Meme，胜率低于30%或盈亏比低于1.5时，暂停交易。",
+      "铁律2（含明确量化条件）：对于叙事价值类，胜率低于15%或盈亏比低于0.5时，限制仓位至10%以下。",
+      "铁律3（含明确量化条件）：对于24小时内涨幅超过1000%的资产，限制买入比例至50%以下。"
     ]
   },
   "trending_symbols": [
