@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 11 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": true,
@@ -188,6 +188,75 @@
   ],
   "projects": [
     {
+      "name": "Nigga Its Over",
+      "symbol": "NIO",
+      "chain": "eth",
+      "contract": "0x3dfd2a5dc611ba33b0f9ef2465d9eec4f86f74f1",
+      "price": 0.00028114141196551,
+      "mc_usd": 272174.343073662,
+      "mc_fdv_ratio": 100.0,
+      "liq_usd": 38478.0401,
+      "vol_24h": 309372.275595788,
+      "vol_1h": 12457.1223762082,
+      "chg_1h": 10.81,
+      "chg_6h": 91.93,
+      "chg_24h": 15282.562,
+      "buys_24h": 636,
+      "sells_24h": 253,
+      "buy_ratio": 71.5,
+      "pool_age_hours": 11.432174347043038,
+      "age_label": "11.4小时(首日新盘)",
+      "source": "Gecko_trending_pools",
+      "dex_url": "https://www.geckoterminal.com/eth/pools/0xaf497131d203b1e3b248972b6a7717c1e38cad3997b6d60e3cd6d37fff2c2178",
+      "project_type": "🌪️ 高波Meme",
+      "track": "Eth 早期新盘",
+      "mc_wan": 27.22,
+      "liq_wan": 3.85,
+      "vol_wan": 30.94,
+      "entry_timing": "⚡ 强势接力加速",
+      "timing_score": 77.0,
+      "turnover_24h": 113.7,
+      "memory_summary": "相似历史案例：$JESUS(相似度0.99, 市值$13.94万, 收益+107.9%, 止盈/盈利); $QROLL(相似度0.99, 市值$55.45万, 收益-25.6%, 止损/亏损); $UHI(相似度0.99, 市值$110.14万, 收益-99.9%, 止损/亏损) | 命中Playbook：[defense] 极微盘表现不佳规避(tighten); [defense] 市值门槛(avoid); [defense] 市值门槛提升(penalize); [defense] 提高极微盘门槛(increase)",
+      "memory_score_adj": -12.0,
+      "quant_score": 77.5,
+      "vc_hits": [],
+      "security_status": "GoPlus安全通过",
+      "news_context": "Nigga Its Over ($NIO) — vote, chart, contract · CoinCatapult | 什麼是 NIO 幣？N**ga Its Over 代幣解釋",
+      "cv_score": 78.0,
+      "cv_signals": [
+        "链上真实放量买盘",
+        "合约安全审计通过",
+        "外部催化/开发活跃"
+      ],
+      "cv_confidence": "高置信度(3维交叉)",
+      "position_tier": "轻仓试错(1%)",
+      "stop_loss_pct": -18.0,
+      "take_profit_pct": 80.0,
+      "score": 76.3,
+      "report": "NIO潜力巨大，但高位派发风险和流动性低，需谨慎试错，止盈止损位需严格设定。",
+      "catalyst": "链上真实放量，资金共识强",
+      "found_at": "2026-12-09 00:21",
+      "recommended_price": 0.00028114141196551,
+      "live_price": 0.00028114141196551,
+      "peak_price": 0.00028114141196551,
+      "peak_roi_pct": 0.0,
+      "live_roi_pct": 0.0,
+      "max_drawdown_pct": 0.0,
+      "roi_history": [
+        0.0
+      ],
+      "trend_status": "新入选",
+      "status": "open",
+      "closed_at": "",
+      "closed_price": 0.0,
+      "closed_roi_pct": 0.0,
+      "close_reason": "",
+      "effective_roi_pct": 0.0,
+      "chg_7d": 0.0,
+      "ath_drop": 0.0,
+      "commits_4w": 0
+    },
+    {
       "name": "LC SHIB",
       "symbol": "LC",
       "chain": "solana",
@@ -239,10 +308,10 @@
       "catalyst": "链上真实放量，多平台热点共振",
       "found_at": "2026-12-08 22:31",
       "recommended_price": 0.0006532,
-      "live_price": 0.0007425,
-      "peak_price": 0.0007425,
-      "peak_roi_pct": 13.67,
-      "live_roi_pct": 13.67,
+      "live_price": 0.0007485,
+      "peak_price": 0.0007485,
+      "peak_roi_pct": 14.59,
+      "live_roi_pct": 14.59,
       "max_drawdown_pct": 0.0,
       "roi_history": [
         0.0,
@@ -255,7 +324,8 @@
         4.42,
         8.83,
         11.41,
-        13.67
+        13.67,
+        14.59
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -263,7 +333,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 13.67,
+      "effective_roi_pct": 14.59,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -318,13 +388,12 @@
       "catalyst": "链上真实放量，合约安全，外部催化活跃",
       "found_at": "2026-12-08 20:41",
       "recommended_price": 0.0005583922378300215,
-      "live_price": 0.0005065,
+      "live_price": 0.0005098,
       "peak_price": 0.0005583922378300215,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -9.29,
+      "live_roi_pct": -8.7,
       "max_drawdown_pct": -10.9,
       "roi_history": [
-        -10.9,
         -9.45,
         -4.8,
         -2.92,
@@ -335,7 +404,8 @@
         -10.44,
         -10.62,
         -10.03,
-        -9.29
+        -9.29,
+        -8.7
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -343,7 +413,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -9.29,
+      "effective_roi_pct": -8.7,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -1479,13 +1549,12 @@
       "catalyst": "早期Solana新盘，链上真实放量，合约安全",
       "found_at": "2026-12-06 06:01",
       "recommended_price": 0.00259269078644969,
-      "live_price": 0.003113,
+      "live_price": 0.003149,
       "peak_price": 0.003659,
       "peak_roi_pct": 41.13,
-      "live_roi_pct": 20.07,
+      "live_roi_pct": 21.46,
       "max_drawdown_pct": -5.97,
       "roi_history": [
-        31.91,
         32.33,
         31.18,
         27.4,
@@ -1496,7 +1565,8 @@
         24.04,
         22.5,
         17.72,
-        20.07
+        20.07,
+        21.46
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -1504,7 +1574,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 20.07,
+      "effective_roi_pct": 21.46,
       "chg_7d": 0.0
     },
     {
@@ -1713,13 +1783,12 @@
       "catalyst": "AI赋能，早期点火，共识强",
       "found_at": "2026-12-06 05:11",
       "recommended_price": 6.23932947411606e-05,
-      "live_price": 6.769e-05,
+      "live_price": 6.774e-05,
       "peak_price": 7.504e-05,
       "peak_roi_pct": 20.27,
-      "live_roi_pct": 8.49,
+      "live_roi_pct": 8.57,
       "max_drawdown_pct": -0.71,
       "roi_history": [
-        11.28,
         11.18,
         11.07,
         9.4,
@@ -1730,7 +1799,8 @@
         8.6,
         8.79,
         8.62,
-        8.49
+        8.49,
+        8.57
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -1738,7 +1808,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 8.49,
+      "effective_roi_pct": 8.57,
       "chg_7d": 0.0
     },
     {
@@ -1957,13 +2027,12 @@
       "catalyst": "多平台热点共振，外部催化活跃",
       "found_at": "2026-12-06 02:11",
       "recommended_price": 0.0003864,
-      "live_price": 0.0004177,
+      "live_price": 0.0004145,
       "peak_price": 0.0004216,
       "peak_roi_pct": 9.11,
-      "live_roi_pct": 8.1,
+      "live_roi_pct": 7.27,
       "max_drawdown_pct": -3.99,
       "roi_history": [
-        8.98,
         9.11,
         7.27,
         7.27,
@@ -1974,7 +2043,8 @@
         7.56,
         7.79,
         8.1,
-        8.1
+        8.1,
+        7.27
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -1982,7 +2052,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 8.1,
+      "effective_roi_pct": 7.27,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -6163,79 +6233,6 @@
       "close_reason": "stop_loss",
       "effective_roi_pct": -98.31,
       "chg_7d": 0.0
-    },
-    {
-      "name": "Foodcoin",
-      "symbol": "FOOD",
-      "chain": "solana",
-      "contract": "FTu55MyigXns96jz4nTCDDiTCjYJjyrHSceCgG9Upump",
-      "price": 0.0010824948623174102,
-      "mc_usd": 1051499.72716716,
-      "liq_usd": 100857.438,
-      "vol_24h": 3651675.06807031,
-      "vol_1h": 42193.0838126855,
-      "chg_1h": 14.28,
-      "chg_6h": 19.82,
-      "chg_24h": 38.823,
-      "buys_24h": 40079,
-      "sells_24h": 23489,
-      "buy_ratio": 63.0,
-      "pool_age_hours": 36.187845995028816,
-      "age_label": "1.5天(早期发酵)",
-      "source": "Gecko_trending_pools",
-      "dex_url": "https://www.geckoterminal.com/solana/pools/2XhQqp1vDVxtaa21bPsekQF5gjts9euqRPSZ6Urs41qk",
-      "project_type": "🏛️ 叙事价值",
-      "track": "Solana 早期新盘",
-      "entry_timing": "🟢 刚开盘极早期点火",
-      "timing_score": 74.0,
-      "mc_wan": 105.15,
-      "liq_wan": 10.09,
-      "vol_wan": 365.17,
-      "quant_score": 88.2,
-      "news_context": "Foodcoin (FOOD) Price Today | Buy & Swap | OpenSea | FoodCoin price today, FOOD to USD live price, marketcap and chart |",
-      "score": 89.2,
-      "report": "早期温和放量，买盘强劲，市值适中，量/市值比高，未追高，为早期高赔率买点。止盈止损位需密切关注市场情绪和量能变化。",
-      "catalyst": "早期温和放量，买盘强劲",
-      "found_at": "2026-11-14 11:27",
-      "recommended_price": 0.0010824948623174102,
-      "live_price": 3.714e-05,
-      "live_roi_pct": -96.57,
-      "peak_price": 0.0010824948623174102,
-      "peak_roi_pct": 0.0,
-      "max_drawdown_pct": -96.64,
-      "roi_history": [
-        -93.92,
-        -94.58,
-        -94.63,
-        -94.87,
-        -95.79,
-        -95.04,
-        -96.06,
-        -96.24,
-        -96.09,
-        -96.64,
-        -96.3,
-        -96.57
-      ],
-      "trend_status": "🛑 触发止损",
-      "turnover_24h": 347.3,
-      "cv_score": 65.0,
-      "cv_signals": [],
-      "cv_confidence": "中置信度",
-      "mc_fdv_ratio": 0.0,
-      "ath_drop": 0.0,
-      "commits_4w": 0,
-      "vc_hits": [],
-      "position_tier": "轻仓试错(1-2%)",
-      "stop_loss_pct": -18.0,
-      "take_profit_pct": 60.0,
-      "status": "closed",
-      "closed_at": "2026-12-03 12:48",
-      "closed_price": 3.714e-05,
-      "closed_roi_pct": -96.57,
-      "close_reason": "stop_loss",
-      "effective_roi_pct": -96.57,
-      "chg_7d": 0.0
     }
   ],
   "alert": {
@@ -6327,14 +6324,14 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-09 00:11",
+  "updated_at": "2026-12-09 00:21",
   "evolution_state": {
-    "generation": 698,
-    "last_evolved_at": "2026-12-09 00:10",
+    "generation": 699,
+    "last_evolved_at": "2026-12-09 00:20",
     "win_rate_pct": 20.5,
-    "avg_roi_pct": -26.33,
+    "avg_roi_pct": -26.32,
     "payoff_ratio": 1.25,
-    "expectancy_pct": -26.34,
+    "expectancy_pct": -26.33,
     "total_tested": 78,
     "closed_count": 71,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -6377,14 +6374,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 684,
-        "at": "2026-12-08 21:50",
-        "win_rate_pct": 20.5,
-        "expectancy_pct": -26.68,
-        "payoff_ratio": 1.25,
-        "rolled_back": false
-      },
       {
         "generation": 685,
         "at": "2026-12-08 22:01",
@@ -6496,13 +6485,21 @@
         "expectancy_pct": -26.34,
         "payoff_ratio": 1.25,
         "rolled_back": false
+      },
+      {
+        "generation": 699,
+        "at": "2026-12-09 00:20",
+        "win_rate_pct": 20.5,
+        "expectancy_pct": -26.33,
+        "payoff_ratio": 1.25,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率26.2%，但期望收益为负，叙事价值胜率仅13.9%，但中位数亏损较大，导致整体绩效不佳。",
+    "evolution_reason": "高波Meme胜率提升但中位数亏损，叙事价值胜率低但中位数亏损较大，整体期望收益持续为负。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于胜率低于15%的类别，收紧max_meme_mc_wan至200.0。",
-      "铁律2（含明确量化条件）：对于单笔期望收益低于-20%的样本，提高min_mc_wan至25.0。",
-      "铁律3（含明确量化条件）：对于24小时内涨幅超过1000%的样本，收紧24h涨幅上限至1000%。"
+      "铁律1（含明确量化条件）：将max_meme_mc_wan收紧至200.0，以减少高市值段Meme的均值亏损。",
+      "铁律2（含明确量化条件）：将min_mc_wan提高至25.0，以改善极微盘的表现。",
+      "铁律3（含明确量化条件）：收紧24h涨幅上限，以降低高追样本的亏损风险。"
     ]
   },
   "trending_symbols": [
