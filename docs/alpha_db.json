@@ -319,13 +319,12 @@
       "catalyst": "链上真实放量，多平台热点共振",
       "found_at": "2026-12-08 22:31",
       "recommended_price": 0.0006532,
-      "live_price": 0.001077,
-      "peak_price": 0.001077,
-      "peak_roi_pct": 64.88,
-      "live_roi_pct": 64.88,
+      "live_price": 0.001101,
+      "peak_price": 0.001101,
+      "peak_roi_pct": 68.55,
+      "live_roi_pct": 68.55,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        29.32,
         30.07,
         34.32,
         43.77,
@@ -336,7 +335,8 @@
         59.06,
         61.82,
         64.42,
-        64.88
+        64.88,
+        68.55
       ],
       "trend_status": "主升浪",
       "status": "open",
@@ -344,7 +344,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 64.88,
+      "effective_roi_pct": 68.55,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -399,13 +399,12 @@
       "catalyst": "链上真实放量，合约安全，外部催化活跃",
       "found_at": "2026-12-08 20:41",
       "recommended_price": 0.0005583922378300215,
-      "live_price": 0.0004845,
+      "live_price": 0.0004751,
       "peak_price": 0.0005583922378300215,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -13.23,
-      "max_drawdown_pct": -14.38,
+      "live_roi_pct": -14.92,
+      "max_drawdown_pct": -14.92,
       "roi_history": [
-        -4.53,
         -3.97,
         -8.86,
         -8.92,
@@ -416,7 +415,8 @@
         -13.39,
         -13.77,
         -14.38,
-        -13.23
+        -13.23,
+        -14.92
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -424,7 +424,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -13.23,
+      "effective_roi_pct": -14.92,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -6336,22 +6336,22 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-09 07:31",
+  "updated_at": "2026-12-09 07:41",
   "evolution_state": {
-    "generation": 742,
-    "last_evolved_at": "2026-12-09 07:30",
+    "generation": 743,
+    "last_evolved_at": "2026-12-09 07:40",
     "win_rate_pct": 21.5,
-    "avg_roi_pct": -22.92,
+    "avg_roi_pct": -22.89,
     "payoff_ratio": 1.4,
-    "expectancy_pct": -22.94,
+    "expectancy_pct": -22.91,
     "total_tested": 79,
     "closed_count": 75,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 44笔, 胜率27.3%, 中位-20.1%, 盈亏比2.29 | 🏛️ 叙事价值: 35笔, 胜率14.3%, 中位-52.3%, 盈亏比0.43",
+    "attribution_summary": "🌪️ 高波Meme: 44笔, 胜率27.3%, 中位-20.1%, 盈亏比2.3 | 🏛️ 叙事价值: 35笔, 胜率14.3%, 中位-52.3%, 盈亏比0.43",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: mc_above_guardrail:2个, entry_timing:2个） | 错失标的主要因市值上限和买盘占比未达标准，需优化断点捕捉和买盘分析。",
-    "best_generation": 741,
-    "best_expectancy_pct": -22.94,
+    "best_generation": 742,
+    "best_expectancy_pct": -22.91,
     "consecutive_degradations": 0,
     "guardrails": {
       "min_mc_wan": 25.0,
@@ -6386,14 +6386,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 728,
-        "at": "2026-12-09 05:10",
-        "win_rate_pct": 20.3,
-        "expectancy_pct": -24.79,
-        "payoff_ratio": 1.31,
-        "rolled_back": false
-      },
       {
         "generation": 729,
         "at": "2026-12-09 05:20",
@@ -6505,13 +6497,21 @@
         "expectancy_pct": -22.94,
         "payoff_ratio": 1.4,
         "rolled_back": false
+      },
+      {
+        "generation": 743,
+        "at": "2026-12-09 07:40",
+        "win_rate_pct": 21.5,
+        "expectancy_pct": -22.91,
+        "payoff_ratio": 1.4,
+        "rolled_back": false
       }
     ],
     "evolution_reason": "高波Meme胜率低且盈亏比不佳，叙事价值类样本亏损严重，整体期望收益持续为负。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于高波Meme，胜率低于25%或盈亏比低于1.5时，暂停交易。",
+      "铁律1（含明确量化条件）：对于高波Meme，胜率低于30%或盈亏比低于1.5时，暂停交易。",
       "铁律2（含明确量化条件）：对于叙事价值类样本，若24小时内涨幅超过1000%，则自动止损。",
-      "铁律3（含明确量化条件）：所有交易样本，若市值低于25万，则提高买入比例限制至55%。"
+      "铁律3（含明确量化条件）：单笔交易市值超过100万时，买盘比例不得超过60%。"
     ]
   },
   "trending_symbols": [
