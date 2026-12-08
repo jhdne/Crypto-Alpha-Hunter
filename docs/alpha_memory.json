@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 09:31",
+  "updated_at": "2026-12-08 09:35",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -2247,7 +2247,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-08 06:02"
+      "updated_at": "2026-12-08 09:35"
     },
     {
       "id": "pb_defense_3",
@@ -29103,6 +29103,36 @@
       "stage": "mc_liq",
       "detail": "市值($2.75万)或流动性($5.44万)超出当前闸门",
       "recorded_at": "2026-12-08 06:02"
+    },
+    {
+      "symbol": "CES",
+      "chain": "polygon",
+      "chg_24h": 1.313216392830744e+22,
+      "chg_7d": 0.0,
+      "pool_age_hours": 6163.292557721734,
+      "stage": "mc_liq",
+      "detail": "市值($18.24万)或流动性($12.84万)超出当前闸门",
+      "recorded_at": "2026-12-08 09:35"
+    },
+    {
+      "symbol": "AMC",
+      "chain": "robinhood",
+      "chg_24h": 344.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 2278.1184857751264,
+      "stage": "mc_liq",
+      "detail": "市值($10.62万)或流动性($5.95万)超出当前闸门",
+      "recorded_at": "2026-12-08 09:35"
+    },
+    {
+      "symbol": "POWER",
+      "chain": "coingecko",
+      "chg_24h": -27.08,
+      "chg_7d": 135.62,
+      "pool_age_hours": 48.0,
+      "stage": "mc_liq",
+      "detail": "市值($2.75万)或流动性($5.44万)超出当前闸门",
+      "recorded_at": "2026-12-08 09:35"
     }
   ]
 }
