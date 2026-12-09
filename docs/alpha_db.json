@@ -549,13 +549,12 @@
       "catalyst": "链上真实放量，多平台热点共振",
       "found_at": "2026-12-08 22:31",
       "recommended_price": 0.0006532,
-      "live_price": 0.0009622,
+      "live_price": 0.000981,
       "peak_price": 0.001145,
       "peak_roi_pct": 75.29,
-      "live_roi_pct": 47.31,
+      "live_roi_pct": 50.18,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        54.78,
         54.78,
         55.08,
         51.15,
@@ -566,7 +565,8 @@
         47.26,
         47.31,
         47.31,
-        47.31
+        47.31,
+        50.18
       ],
       "trend_status": "主升浪",
       "status": "open",
@@ -574,7 +574,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 47.31,
+      "effective_roi_pct": 50.18,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -6355,14 +6355,14 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-09 15:21",
+  "updated_at": "2026-12-09 15:31",
   "evolution_state": {
-    "generation": 790,
-    "last_evolved_at": "2026-12-09 15:20",
+    "generation": 791,
+    "last_evolved_at": "2026-12-09 15:30",
     "win_rate_pct": 21.2,
-    "avg_roi_pct": -21.38,
+    "avg_roi_pct": -21.34,
     "payoff_ratio": 1.46,
-    "expectancy_pct": -21.4,
+    "expectancy_pct": -21.37,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -6405,14 +6405,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 776,
-        "at": "2026-12-09 13:00",
-        "win_rate_pct": 21.2,
-        "expectancy_pct": -21.03,
-        "payoff_ratio": 1.48,
-        "rolled_back": false
-      },
       {
         "generation": 777,
         "at": "2026-12-09 13:10",
@@ -6522,6 +6514,14 @@
         "at": "2026-12-09 15:20",
         "win_rate_pct": 21.2,
         "expectancy_pct": -21.4,
+        "payoff_ratio": 1.46,
+        "rolled_back": false
+      },
+      {
+        "generation": 791,
+        "at": "2026-12-09 15:30",
+        "win_rate_pct": 21.2,
+        "expectancy_pct": -21.37,
         "payoff_ratio": 1.46,
         "rolled_back": false
       }
