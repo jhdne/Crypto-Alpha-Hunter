@@ -39,7 +39,7 @@
             </div>
             <div class="flex items-center gap-2 flex-wrap">
                 <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] bg-slate-900 border border-slate-800 text-slate-300"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>GLM/Groq AI</span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] bg-slate-900 border border-slate-800 text-slate-300"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>1H 扫描雷达</span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] bg-slate-900 border border-slate-800 text-slate-300"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>多维交叉验证</span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] bg-slate-900 border border-slate-800 text-slate-300"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>飞书同步</span>
-                <span class="font-mono text-[11px] text-slate-400 bg-slate-900 px-2.5 py-1 rounded-md border border-slate-800">2026-12-09 23:01</span>
+                <span class="font-mono text-[11px] text-slate-400 bg-slate-900 px-2.5 py-1 rounded-md border border-slate-800">2026-12-09 23:11</span>
                 <a href="https://open.larksuite.com" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium border border-slate-700 transition">飞书控制台 ↗</a>
             </div>
         </div>
@@ -50,10 +50,10 @@
         <section class="inst-card rounded-xl p-5">
             <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-4 border-b border-slate-800/80">
                 <div class="flex items-center gap-2.5">
-                    <span class="font-mono text-xs px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-300 border border-emerald-500/30 font-semibold">GEN #836</span>
+                    <span class="font-mono text-xs px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-300 border border-emerald-500/30 font-semibold">GEN #837</span>
                     <h2 class="text-sm font-bold text-slate-100">自主进化风控中枢（动态参数与策略归因）</h2>
                 </div>
-                <span class="font-mono text-[11px] text-slate-500">上次进化: 2026-12-09 23:01</span>
+                <span class="font-mono text-[11px] text-slate-500">上次进化: 2026-12-09 23:10</span>
             </div>
 
             <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mb-4 font-mono">
@@ -86,12 +86,12 @@
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 pt-3 border-t border-slate-800/80">
                 <div>
                     <div class="text-xs font-semibold text-slate-300 mb-1">策略归因与自我反思</div>
-                    <p class="text-xs text-slate-400 leading-relaxed">高波Meme胜率稳定，但均益持续为负，叙事价值策略胜率低且均益亏损严重，优化max_meme_mc_wan和min_mc_wan以控制风险。</p>
+                    <p class="text-xs text-slate-400 leading-relaxed">高波Meme胜率稳定但均益负，叙事价值胜率低且均益更差，优化max_meme_mc_wan和min_mc_wan，控制追涨。</p>
                     <p class="text-[11px] text-slate-500 mt-1 font-mono">归因明细：🌪️ 高波Meme: 47笔, 胜率25.5%, 中位-20.5%, 盈亏比2.41 | 🏛️ 叙事价值: 32笔, 胜率15.6%, 中位-39.2%, 盈亏比0.46</p>
                 </div>
                 <div>
                     <div class="text-xs font-semibold text-slate-300 mb-1">当前生效执行铁律</div>
-                    <ul class="space-y-1"><li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>铁律1（含明确量化条件）：对于高波Meme策略，将max_meme_mc_wan收紧至200.0以降低市值风险。</span></li><li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>铁律2（含明确量化条件）：对于极微盘策略，将min_mc_wan提高至25.0以提升策略表现。</span></li><li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>铁律3（含明确量化条件）：对于24h涨幅超过特定阈值的样本，收紧涨幅上限以避免极端亏损。</span></li></ul>
+                    <ul class="space-y-1"><li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>铁律1（含明确量化条件）：对于高波Meme，仅当24小时涨幅小于2.41倍时考虑买入。</span></li><li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>铁律2（含明确量化条件）：对于叙事价值，仅当市值大于25.0万且买盘比例小于55.0%时考虑买入。</span></li><li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>铁律3（含明确量化条件）：对于所有交易，24小时涨幅上限设置为不超过20%。</span></li></ul>
                 </div>
             </div>
         </section>
