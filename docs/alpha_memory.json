@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 06:01",
+  "updated_at": "2026-12-10 06:03",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -2481,7 +2481,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-10 04:16"
+      "updated_at": "2026-12-10 06:03"
     },
     {
       "id": "pb_defense_3",
@@ -29745,6 +29745,56 @@
       "stage": "mc_above_guardrail",
       "detail": "市值 $4270.2万 已超出当前上限 $1000万",
       "recorded_at": "2026-12-10 04:16"
+    },
+    {
+      "symbol": "PQPEPE",
+      "chain": "eth",
+      "chg_24h": 9995.276,
+      "chg_7d": 0.0,
+      "pool_age_hours": 29.099411289162106,
+      "stage": "entry_timing",
+      "detail": "24h极端暴涨(+12591.2%)且市值偏大，防流动性退出",
+      "recorded_at": "2026-12-10 06:03"
+    },
+    {
+      "symbol": "SS",
+      "chain": "robinhood",
+      "chg_24h": 3675.557,
+      "chg_7d": 0.0,
+      "pool_age_hours": 26.827725627024968,
+      "stage": "mc_liq",
+      "detail": "市值($2007.61万)或流动性($13.32万)超出当前闸门",
+      "recorded_at": "2026-12-10 06:03"
+    },
+    {
+      "symbol": "CHOMIK",
+      "chain": "solana",
+      "chg_24h": 784.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 13464.281150837607,
+      "stage": "mc_liq",
+      "detail": "市值($14.1万)或流动性($3.28万)超出当前闸门",
+      "recorded_at": "2026-12-10 06:03"
+    },
+    {
+      "symbol": "EDEN",
+      "chain": "coingecko",
+      "chg_24h": 22.4,
+      "chg_7d": 153.27,
+      "pool_age_hours": 48.0,
+      "stage": "mc_above_guardrail",
+      "detail": "市值 $4296.3万 已超出当前上限 $1000万",
+      "recorded_at": "2026-12-10 06:03"
+    },
+    {
+      "symbol": "IOTX",
+      "chain": "coingecko",
+      "chg_24h": 137.48,
+      "chg_7d": 94.0,
+      "pool_age_hours": 48.0,
+      "stage": "mc_above_guardrail",
+      "detail": "市值 $4275.2万 已超出当前上限 $1000万",
+      "recorded_at": "2026-12-10 06:03"
     }
   ]
 }

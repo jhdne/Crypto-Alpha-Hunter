@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 13 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 11 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -41,51 +41,49 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Fan Token",
-      "word": "#Fan Token",
+      "keyword": "#Yield Aggregator",
+      "word": "#Yield Aggregator",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Robotics",
-      "word": "#Robotics",
+      "keyword": "#Fan Token",
+      "word": "#Fan Token",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#bStocks Ecosystem",
-      "word": "#bStocks Ecosystem",
+      "keyword": "#Cat-Themed",
+      "word": "#Cat-Themed",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Cash Cat($CASHCAT), Lil' Shrub($SHRUB), Bitcoin($BTC), Saturn($STRN), Starknet($STRK), Pudgy Penguins($PENGU), Sui($SUI), Solana($SOL)",
-    "🌊 [链上TVL异动] Templar Precept (Lending) TVL 7日激增 +9273342.2% 至 $5.0M",
-    "🌊 [链上TVL异动] Lista DEX (Dexs) TVL 7日激增 +338.4% 至 $41.8M",
-    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +178.0% 至 $14.3M",
-    "🌊 [链上TVL异动] Flex (Lending) TVL 7日激增 +150.0% 至 $11.7M",
-    "📰 [媒体快讯] Chainlink将标普全球稳定币风险评分引入Canton Network",
-    "📰 [媒体快讯] 美SEC向Fiat Chain Holdings发出不采取行动函",
-    "📰 [媒体快讯] Binance与3ERA签署非约束性MoU，探索RWA代币化",
+    "🔥 [全网热搜飙升] Lil' Shrub($SHRUB), Bitcoin($BTC), Starknet($STRK), Solana($SOL), Pudgy Penguins($PENGU), NEAR Protocol($NEAR), Zcash($ZEC), Sui($SUI)",
+    "🌊 [链上TVL异动] Templar Precept (Lending) TVL 7日激增 +9273986.3% 至 $5.0M",
+    "🌊 [链上TVL异动] Lista DEX (Dexs) TVL 7日激增 +337.3% 至 $41.7M",
+    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +177.3% 至 $14.3M",
+    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +158.7% 至 $5.1M",
+    "📰 [媒体快讯] Lummis提出HOLD法案，保护现货加密ETF在分叉时的消费者资产",
+    "📰 [媒体快讯] Chainalysis参与曼谷行动，50人被捕",
     "📰 [媒体快讯] Fed raises rates by 25 basis points, projects further hikes in 2027",
     "📰 [媒体快讯] Bitcoin reclaims $50K as markets await Fed rate decision",
     "📰 [媒体快讯] Polymarket says secured funds and pledges top fundraising target",
-    "📰 [媒体快讯] Bitcoin’s race to PQAI: Will it upgrade in time?",
-    "📰 [媒体快讯] Ethereum Foundation, Bitmine back decentralization policy group as regulators de"
+    "📰 [媒体快讯] Bitcoin’s race to post quantum and post AI: Will it upgrade in time?"
   ],
   "tracks": [
     {
       "id": "robinhood-chain-meme",
       "name": "Robinhood Chain Meme",
       "source": "🔥早期资金点火",
-      "change_24h": 17.23,
+      "change_24h": 23.37,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "robinhood-chain-meme",
       "赛道名称": "Robinhood Chain Meme",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 17.23,
+      "24h涨幅(%)": 23.37,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -93,13 +91,13 @@
       "id": "account-abstraction",
       "name": "Account Abstraction",
       "source": "🔥早期资金点火",
-      "change_24h": 16.74,
+      "change_24h": 17.46,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "account-abstraction",
       "赛道名称": "Account Abstraction",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 16.74,
+      "24h涨幅(%)": 17.46,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -107,13 +105,27 @@
       "id": "binance-buildkey-tge",
       "name": "Binance Buildkey TGE",
       "source": "🔥早期资金点火",
-      "change_24h": 16.24,
+      "change_24h": 11.72,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "binance-buildkey-tge",
       "赛道名称": "Binance Buildkey TGE",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 16.24,
+      "24h涨幅(%)": 11.72,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "yield-aggregator",
+      "name": "Yield Aggregator",
+      "source": "🔥早期资金点火",
+      "change_24h": 10.55,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "yield-aggregator",
+      "赛道名称": "Yield Aggregator",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 10.55,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -128,20 +140,6 @@
       "赛道名称": "Fan Token",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 10.63,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "yield-aggregator",
-      "name": "Yield Aggregator",
-      "source": "🔥早期资金点火",
-      "change_24h": 14.52,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "yield-aggregator",
-      "赛道名称": "Yield Aggregator",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 14.52,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -6312,40 +6310,36 @@
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
     "content": "最新捕获赛道：Robinhood Chain Meme, Account Abstraction, Binance Buildkey TGE",
-    "time": "2026-12-10 04:15"
+    "time": "2026-12-10 06:03"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Cash Cat($CASHCAT), Lil' Shrub($SHRUB), Bitcoin($BTC), Saturn($STRN), Starknet($STRK), Pudgy Penguins($PENGU), Sui($SUI), Solana($SOL)"
+      "title": "全网热搜飙升: Lil' Shrub($SHRUB), Bitcoin($BTC), Starknet($STRK), Solana($SOL), Pudgy Penguins($PENGU), NEAR Protocol($NEAR), Zcash($ZEC), Sui($SUI)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Templar Precept (Lending) TVL 7日激增 +9273342.2% 至 $5.0M"
+      "title": "Templar Precept (Lending) TVL 7日激增 +9273986.3% 至 $5.0M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Lista DEX (Dexs) TVL 7日激增 +338.4% 至 $41.8M"
+      "title": "Lista DEX (Dexs) TVL 7日激增 +337.3% 至 $41.7M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +178.0% 至 $14.3M"
+      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +177.3% 至 $14.3M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Flex (Lending) TVL 7日激增 +150.0% 至 $11.7M"
+      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +158.7% 至 $5.1M"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "Chainlink将标普全球稳定币风险评分引入Canton Network"
+      "title": "Lummis提出HOLD法案，保护现货加密ETF在分叉时的消费者资产"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "美SEC向Fiat Chain Holdings发出不采取行动函"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Binance与3ERA签署非约束性MoU，探索RWA代币化"
+      "title": "Chainalysis参与曼谷行动，50人被捕"
     },
     {
       "type": "📰 媒体快讯",
@@ -6361,11 +6355,7 @@
     },
     {
       "type": "📰 媒体快讯",
-      "title": "Bitcoin’s race to PQAI: Will it upgrade in time?"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators de"
+      "title": "Bitcoin’s race to post quantum and post AI: Will it upgrade in time?"
     }
   ],
   "hot_keywords": [
@@ -6388,25 +6378,25 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Fan Token",
-      "word": "#Fan Token",
+      "keyword": "#Yield Aggregator",
+      "word": "#Yield Aggregator",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Robotics",
-      "word": "#Robotics",
+      "keyword": "#Fan Token",
+      "word": "#Fan Token",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#bStocks Ecosystem",
-      "word": "#bStocks Ecosystem",
+      "keyword": "#Cat-Themed",
+      "word": "#Cat-Themed",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-10 06:01",
+  "updated_at": "2026-12-10 06:03:19 (UTC+8)",
   "evolution_state": {
     "generation": 879,
     "last_evolved_at": "2026-12-10 06:01",
@@ -6419,8 +6409,8 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 49笔, 胜率24.5%, 中位-20.3%, 盈亏比2.45 | 🏛️ 叙事价值: 31笔, 胜率16.1%, 中位-27.6%, 盈亏比0.46",
-    "missed_alpha_summary": "捕获 5 个>24h币龄翻倍漏网热点（断点分布: entry_timing:1个, mc_liq:2个, mc_above_guardrail:2个） | 错失标的主要因断点包括市值过大、流动性不足和市值超出上限。改进方向为优化断点识别和流动性评估。",
-    "best_generation": 878,
+    "missed_alpha_summary": "捕获 5 个>24h币龄翻倍漏网热点（断点分布: entry_timing:1个, mc_liq:2个, mc_above_guardrail:2个） | 错失标的主要因断点包括市值过大、流动性不足和市值超出上限，改进方向为优化断点识别和调整阈值。",
+    "best_generation": 877,
     "best_expectancy_pct": -18.87,
     "consecutive_degradations": 0,
     "guardrails": {
@@ -6585,14 +6575,14 @@
     ]
   },
   "trending_symbols": [
-    "CASHCAT",
     "SHRUB",
     "BTC",
-    "STRN",
     "STRK",
+    "SOL",
     "PENGU",
-    "SUI",
-    "SOL"
+    "NEAR",
+    "ZEC",
+    "SUI"
   ],
   "vc_entities": [],
   "allocation_matrix": [
@@ -6618,9 +6608,9 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Fan Token",
+      "track": "Yield Aggregator",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Fan Token 头部高流动性核心协议",
+      "leader": "Yield Aggregator 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
