@@ -387,13 +387,12 @@
       "catalyst": "BTCFi赛道热点共振，外部催化活跃",
       "found_at": "2026-12-09 08:11",
       "recommended_price": 0.0004095,
-      "live_price": 0.0003908,
+      "live_price": 0.0003867,
       "peak_price": 0.0004625,
       "peak_roi_pct": 12.94,
-      "live_roi_pct": -4.57,
+      "live_roi_pct": -5.57,
       "max_drawdown_pct": -7.79,
       "roi_history": [
-        -6.72,
         -6.13,
         -6.13,
         -2.71,
@@ -404,7 +403,8 @@
         -0.37,
         -0.37,
         -4.57,
-        -4.57
+        -4.57,
+        -5.57
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -412,7 +412,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -4.57,
+      "effective_roi_pct": -5.57,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -549,13 +549,12 @@
       "catalyst": "链上真实放量，多平台热点共振",
       "found_at": "2026-12-08 22:31",
       "recommended_price": 0.0006532,
-      "live_price": 0.001013,
+      "live_price": 0.0009873,
       "peak_price": 0.001145,
       "peak_roi_pct": 75.29,
-      "live_roi_pct": 55.08,
+      "live_roi_pct": 51.15,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        56.92,
         57.99,
         57.69,
         56.61,
@@ -566,7 +565,8 @@
         55.08,
         54.78,
         54.78,
-        55.08
+        55.08,
+        51.15
       ],
       "trend_status": "主升浪",
       "status": "open",
@@ -574,7 +574,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 55.08,
+      "effective_roi_pct": 51.15,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -6355,19 +6355,19 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-09 13:51",
+  "updated_at": "2026-12-09 14:01",
   "evolution_state": {
-    "generation": 781,
-    "last_evolved_at": "2026-12-09 13:50",
+    "generation": 782,
+    "last_evolved_at": "2026-12-09 14:00",
     "win_rate_pct": 21.2,
-    "avg_roi_pct": -21.07,
-    "payoff_ratio": 1.48,
-    "expectancy_pct": -21.1,
+    "avg_roi_pct": -21.13,
+    "payoff_ratio": 1.47,
+    "expectancy_pct": -21.16,
     "total_tested": 80,
     "closed_count": 76,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 47笔, 胜率25.5%, 中位-20.3%, 盈亏比2.39 | 🏛️ 叙事价值: 33笔, 胜率15.2%, 中位-50.8%, 盈亏比0.44",
+    "attribution_summary": "🌪️ 高波Meme: 47笔, 胜率25.5%, 中位-20.3%, 盈亏比2.38 | 🏛️ 叙事价值: 33笔, 胜率15.2%, 中位-50.8%, 盈亏比0.44",
     "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, entry_timing:1个, mc_above_guardrail:1个） | 错失标的主要因断点统计中的mc_liq、entry_timing和mc_above_guardrail，需优化市值、流动性门槛和买盘占比监控。",
     "best_generation": 760,
     "best_expectancy_pct": -20.79,
@@ -6405,14 +6405,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 767,
-        "at": "2026-12-09 11:30",
-        "win_rate_pct": 21.2,
-        "expectancy_pct": -21.18,
-        "payoff_ratio": 1.47,
-        "rolled_back": false
-      },
       {
         "generation": 768,
         "at": "2026-12-09 11:40",
@@ -6524,14 +6516,21 @@
         "expectancy_pct": -21.1,
         "payoff_ratio": 1.48,
         "rolled_back": false
+      },
+      {
+        "generation": 782,
+        "at": "2026-12-09 14:00",
+        "win_rate_pct": 21.2,
+        "expectancy_pct": -21.16,
+        "payoff_ratio": 1.47,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率低且盈亏比高，叙事价值类样本亏损严重，整体期望收益持续为负。",
+    "evolution_reason": "高波Meme胜率低，但盈亏比高；叙事价值胜率低，盈亏比低。期望收益持续为负，需调整策略。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于高波Meme，胜率低于20%或盈亏比低于1.5时，暂停投资。",
-      "铁律2（含明确量化条件）：对于叙事价值类样本，胜率低于15%或盈亏比低于0.5时，限制投资。",
-      "铁律3（含明确量化条件）：对于单笔投资，若24小时涨幅超过1000%，则自动止损。",
-      "铁律4（含明确量化条件）：对于市值低于15万的样本，投资金额上限为25万wan。"
+      "铁律1（含明确量化条件）：对于高波Meme，胜率低于20%时，收紧max_meme_mc_wan至200.0。",
+      "铁律2（含明确量化条件）：对于极微盘，市值低于15万时，提高min_mc_wan至25.0。",
+      "铁律3（含明确量化条件）：对于24小时涨幅超过1000%的样本，收紧涨幅上限，避免极端波动风险。"
     ]
   },
   "trending_symbols": [
