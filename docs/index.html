@@ -39,7 +39,7 @@
             </div>
             <div class="flex items-center gap-2 flex-wrap">
                 <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] bg-slate-900 border border-slate-800 text-slate-300"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>GLM/Groq AI</span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] bg-slate-900 border border-slate-800 text-slate-300"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>1H 扫描雷达</span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] bg-slate-900 border border-slate-800 text-slate-300"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>多维交叉验证</span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] bg-slate-900 border border-slate-800 text-slate-300"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>飞书同步</span>
-                <span class="font-mono text-[11px] text-slate-400 bg-slate-900 px-2.5 py-1 rounded-md border border-slate-800">2026-12-09 22:31</span>
+                <span class="font-mono text-[11px] text-slate-400 bg-slate-900 px-2.5 py-1 rounded-md border border-slate-800">2026-12-09 22:41</span>
                 <a href="https://open.larksuite.com" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium border border-slate-700 transition">飞书控制台 ↗</a>
             </div>
         </div>
@@ -50,10 +50,10 @@
         <section class="inst-card rounded-xl p-5">
             <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-4 border-b border-slate-800/80">
                 <div class="flex items-center gap-2.5">
-                    <span class="font-mono text-xs px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-300 border border-emerald-500/30 font-semibold">GEN #833</span>
+                    <span class="font-mono text-xs px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-300 border border-emerald-500/30 font-semibold">GEN #834</span>
                     <h2 class="text-sm font-bold text-slate-100">自主进化风控中枢（动态参数与策略归因）</h2>
                 </div>
-                <span class="font-mono text-[11px] text-slate-500">上次进化: 2026-12-09 22:30</span>
+                <span class="font-mono text-[11px] text-slate-500">上次进化: 2026-12-09 22:40</span>
             </div>
 
             <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mb-4 font-mono">
@@ -86,12 +86,12 @@
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 pt-3 border-t border-slate-800/80">
                 <div>
                     <div class="text-xs font-semibold text-slate-300 mb-1">策略归因与自我反思</div>
-                    <p class="text-xs text-slate-400 leading-relaxed">高波Meme胜率低，叙事价值类亏损严重，整体期望收益持续为负。</p>
+                    <p class="text-xs text-slate-400 leading-relaxed">高波Meme胜率25.5%，但期望收益为负，叙事价值胜率15.2%，中位数亏损大，导致整体胜率稳定但期望收益持续为负。</p>
                     <p class="text-[11px] text-slate-500 mt-1 font-mono">归因明细：🌪️ 高波Meme: 47笔, 胜率25.5%, 中位-20.5%, 盈亏比2.41 | 🏛️ 叙事价值: 33笔, 胜率15.2%, 中位-50.8%, 盈亏比0.44</p>
                 </div>
                 <div>
                     <div class="text-xs font-semibold text-slate-300 mb-1">当前生效执行铁律</div>
-                    <ul class="space-y-1"><li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>铁律1（含明确量化条件）：高波Meme胜率低于20%时，暂停该类别投资。</span></li><li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>铁律2（含明确量化条件）：叙事价值类投资中，盈亏比低于1.0时，限制投资额度。</span></li><li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>铁律3（含明确量化条件）：单笔投资24小时涨幅超过1000%时，自动触发止损机制。</span></li></ul>
+                    <ul class="space-y-1"><li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>铁律1（含明确量化条件）：对于高波Meme，胜率低于30%时，收紧max_meme_mc_wan至200.0。</span></li><li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>铁律2（含明确量化条件）：对于叙事价值，若24小时内涨幅超过50%，则提高min_mc_wan至25.0。</span></li><li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>铁律3（含明确量化条件）：对于24小时内涨幅超过1000%的样本，收紧24h涨幅上限，并限制买盘比例不超过55%。</span></li></ul>
                 </div>
             </div>
         </section>
@@ -171,7 +171,7 @@
                     <p class="text-xs text-slate-500">仅展示今日新增捕获标的（每 1 小时刷新），历史标的已按日期归档至下方</p>
                 </div>
                 <div class="flex flex-wrap gap-1.5">
-                    <button onclick="filterProjects('all', this)" class="filter-btn px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 text-slate-900 transition">全部 (4)</button>
+                    <button onclick="filterProjects('all', this)" class="filter-btn px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 text-slate-900 transition">全部 (5)</button>
                     <button onclick="filterProjects('meme', this)" class="filter-btn px-3 py-1 rounded-lg text-xs font-medium bg-slate-900 text-slate-300 border border-slate-800 hover:bg-slate-800 transition">早期 Meme</button>
                     <button onclick="filterProjects('breakout', this)" class="filter-btn px-3 py-1 rounded-lg text-xs font-medium bg-slate-900 text-slate-300 border border-slate-800 hover:bg-slate-800 transition">叙事黑马</button>
                     <button onclick="filterProjects('leader', this)" class="filter-btn px-3 py-1 rounded-lg text-xs font-medium bg-slate-900 text-slate-300 border border-slate-800 hover:bg-slate-800 transition">赛道龙头</button>
@@ -180,6 +180,72 @@
             </div>
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
                 
+    <article class="project-card inst-card rounded-xl p-5 flex flex-col justify-between transition hover:border-slate-600/80" data-type="meme">
+        <div>
+            <div class="flex items-start justify-between gap-3 mb-3">
+                <div class="min-w-0">
+                    <div class="flex items-center gap-2 flex-wrap">
+                        <span class="text-lg font-bold text-slate-100 tracking-tight font-mono">$CATE</span>
+                        <span class="text-[11px] font-mono px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">ETH</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded border bg-amber-500/10 text-amber-300 border-amber-500/30">🌪️ 高波Meme</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800/90 text-slate-300 border border-slate-700/80">高置信度(3维交叉)</span>
+                        
+                    </div>
+                    <div class="flex items-center gap-2 mt-1.5 text-xs text-slate-400 flex-wrap">
+                        <span class="text-slate-200 font-medium">Catecoin</span>
+                        <span>·</span>
+                        <span>Eth 早期新盘</span>
+                        <span>·</span>
+                        <span class="text-emerald-400">⚡ 强势接力加速</span>
+                        <span>·</span>
+                        <span>9.6小时(首日新盘)</span>
+                    </div>
+                </div>
+                <div class="text-right shrink-0">
+                    <div class="font-mono text-sm font-bold px-2.5 py-1 rounded-lg border bg-emerald-500/15 text-emerald-300 border-emerald-500/40">81.3</div>
+                    <div class="text-[10px] text-slate-500 mt-1">轻仓试错(1%)</div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-4 gap-2.5 py-2.5 px-3 rounded-lg bg-[#090d16] border border-slate-800/90 text-xs font-mono mb-3">
+                <div>
+                    <span class="text-[10px] text-slate-500 font-sans block">建仓参考价</span>
+                    <span class="text-slate-100 font-semibold">$0.000274</span>
+                </div>
+                <div>
+                    <span class="text-[10px] text-slate-500 font-sans block">1h / 24h 动量</span>
+                    <span class="font-semibold"><span class="text-emerald-400">+2.3%</span> <span class="text-slate-600">/</span> <span class="text-emerald-400">+17748.1%</span></span>
+                </div>
+                <div>
+                    <span class="text-[10px] text-slate-500 font-sans block">流通市值 / LP</span>
+                    <span class="text-slate-200 font-semibold">$27.4W <span class="text-slate-500">/ $3.9W</span></span>
+                </div>
+                <div>
+                    <span class="text-[10px] text-slate-500 font-sans block">买卖盘 / 换手</span>
+                    <span class="text-slate-200">959B / 364S (72.5%)</span>
+                </div>
+            </div>
+
+            <div class="text-xs text-slate-300 bg-[#0a0f1a] rounded-lg p-3 border border-slate-800/80 leading-relaxed mb-2">
+                <div class="text-[11px] text-amber-300/90 font-medium mb-1">催化逻辑：早期点火，资金共识强，合约安全，外部催化活跃</div>
+                <div class="text-slate-300">Catecoin (CATE) 早期点火，链上真实放量，合约安全，但需警惕高位派发风险，轻仓试错，止损位-18%，止盈位80%。</div>
+            </div>
+        </div>
+
+        <div class="pt-2.5 border-t border-slate-800/80 flex items-center justify-between text-[11px] text-slate-500">
+            <div class="flex items-center gap-2 font-mono">
+                <span>2026-12-09 22:41</span>
+                <span class="text-slate-600">|</span><span title="0x8dd1e6f92851a81571a45b821256d4f8168180f2">0x8dd1...80f2</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+                <a href="https://www.geckoterminal.com/eth/pools/0x0c3c22abd71be549dafc9bf92721bbff041222bd109804108ae3ed2838080e1a" target="_blank" rel="noopener noreferrer" class="px-2 py-1 rounded bg-slate-800/80 hover:bg-slate-700 text-emerald-300 transition">DEX ↗</a>
+                <a href="https://x.com/search?q=%24CATE&amp;src=typed_query&amp;f=live" target="_blank" rel="noopener noreferrer" class="px-2 py-1 rounded bg-slate-800/80 hover:bg-slate-700 text-sky-300 transition">𝕏 ↗</a>
+                <a href="https://www.coingecko.com/en/search?query=CATE" target="_blank" rel="noopener noreferrer" class="px-2 py-1 rounded bg-slate-800/80 hover:bg-slate-700 text-indigo-300 transition">CG ↗</a>
+            </div>
+        </div>
+    </article>
+    
+
     <article class="project-card inst-card rounded-xl p-5 flex flex-col justify-between transition hover:border-slate-600/80" data-type="meme">
         <div>
             <div class="flex items-start justify-between gap-3 mb-3">
@@ -453,7 +519,7 @@
                     <h2 class="text-base font-bold text-slate-100">历史扫描归档与走势跟踪</h2>
                     <p class="text-xs text-slate-500">按日期折叠隐藏，点击对应日期即可展开查看扫描打分、推荐后走势曲线与实时盈亏</p>
                 </div>
-                <span class="font-mono text-xs text-slate-500">22 个历史交易日</span>
+                <span class="font-mono text-xs text-slate-500">21 个历史交易日</span>
             </div>
             <div class="space-y-2.5">
                 
@@ -3241,67 +3307,6 @@
                 </td>
                 <td class="py-2.5 px-3 text-right">
                     <a href="https://www.geckoterminal.com/eth/pools/0xc027c6897dd4ee14145d01de9fb2dea75e8637c7" target="_blank" rel="noopener noreferrer" class="text-xs px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 text-emerald-300 transition">K线 ↗</a>
-                </td>
-            </tr>
-            
-                    </tbody>
-                </table>
-            </div>
-        </details>
-        
-
-        <details class="history-day inst-card rounded-xl overflow-hidden group">
-            <summary class="cursor-pointer list-none px-4 py-3.5 flex flex-wrap items-center justify-between gap-3 hover:bg-slate-800/30 transition select-none">
-                <div class="flex items-center gap-3">
-                    <span class="font-mono text-sm font-bold text-slate-100">2026-11-15</span>
-                    <span class="text-xs px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">1 个标的</span>
-                    <span class="text-xs text-slate-400 font-mono">平均打分 85.2</span>
-                </div>
-                <div class="flex items-center gap-4 text-xs font-mono">
-                    <span class="text-slate-400">胜率 <strong class="text-slate-200">0.0%</strong></span>
-                    <span class="text-slate-400">平均收益 <strong class="text-rose-400">-98.6%</strong></span>
-                    <span class="text-slate-400 group-open:rotate-180 transition-transform">▾</span>
-                </div>
-            </summary>
-            <div class="border-t border-slate-800/80 overflow-x-auto bg-[#090d16]">
-                <table class="w-full text-left text-xs">
-                    <thead class="text-[11px] text-slate-500 uppercase bg-[#0b101b]">
-                        <tr>
-                            <th class="py-2 px-3 font-medium">标的 / 市值</th>
-                            <th class="py-2 px-3 font-medium">入场打分</th>
-                            <th class="py-2 px-3 font-medium">推荐价 → 现价</th>
-                            <th class="py-2 px-3 font-medium">走势跟踪</th>
-                            <th class="py-2 px-3 font-medium">实时盈亏 / 极值</th>
-                            <th class="py-2 px-3 font-medium text-right">详情</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        
-            <tr class="border-t border-slate-800/80 hover:bg-slate-800/30 transition">
-                <td class="py-2.5 px-3">
-                    <div class="flex items-center gap-2">
-                        <span class="font-mono font-bold text-slate-100">$GTACOIN</span>
-                        <span class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-slate-800 text-slate-400">SOLANA</span>
-                    </div>
-                    <div class="text-[11px] text-slate-500 truncate max-w-[160px]">Solana 早期新盘 · $27.3W</div>
-                </td>
-                <td class="py-2.5 px-3 font-mono font-bold text-sky-300">85.2</td>
-                <td class="py-2.5 px-3 font-mono text-xs">
-                    <div class="text-slate-400">$0.000273</div>
-                    <div class="text-slate-200">→ $0.00000377</div>
-                </td>
-                <td class="py-2.5 px-3">
-                    <div class="flex items-center gap-2">
-                        <svg width="84" height="24" viewBox="0 0 84 24" class="inline-block align-middle"><polyline fill="none" stroke="#f43f5e" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" points="0.0,3.0 42.0,21.0 84.0,21.0" /></svg>
-                        <span class="text-[11px] px-2 py-0.5 rounded border bg-slate-800 text-slate-300 border-slate-700">🛑 触发止损</span>
-                    </div>
-                </td>
-                <td class="py-2.5 px-3 font-mono text-xs">
-                    <div class="font-bold text-rose-400">-98.6%</div>
-                    <div class="text-[10px] text-slate-500">峰 +0.0% / 撤 -98.6%</div>
-                </td>
-                <td class="py-2.5 px-3 text-right">
-                    <a href="https://dexscreener.com/solana/9ztc73qq2p77grmhzzsfp4tezmisvkxbpvjvonnzevbe" target="_blank" rel="noopener noreferrer" class="text-xs px-2 py-1 rounded bg-slate-800 hover:bg-slate-700 text-emerald-300 transition">K线 ↗</a>
                 </td>
             </tr>
             
