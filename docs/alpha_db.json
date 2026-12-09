@@ -246,6 +246,7 @@
       "max_drawdown_pct": 0.0,
       "roi_history": [
         0.0,
+        0.0,
         0.0
       ],
       "trend_status": "窄幅震荡",
@@ -6381,10 +6382,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-09 22:51",
+  "updated_at": "2026-12-09 23:01",
   "evolution_state": {
-    "generation": 835,
-    "last_evolved_at": "2026-12-09 22:50",
+    "generation": 836,
+    "last_evolved_at": "2026-12-09 23:01",
     "win_rate_pct": 21.5,
     "avg_roi_pct": -19.99,
     "payoff_ratio": 1.53,
@@ -6395,7 +6396,7 @@
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 47笔, 胜率25.5%, 中位-20.5%, 盈亏比2.41 | 🏛️ 叙事价值: 32笔, 胜率15.6%, 中位-39.2%, 盈亏比0.46",
     "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, entry_timing:1个, mc_above_guardrail:1个） | 错失标的主要因断点包括市值流动性超限、买盘占比不足和市值上限。改进方向为优化断点识别和调整阈值。",
-    "best_generation": 834,
+    "best_generation": 835,
     "best_expectancy_pct": -20.01,
     "consecutive_degradations": 0,
     "guardrails": {
@@ -6431,14 +6432,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 821,
-        "at": "2026-12-09 20:30",
-        "win_rate_pct": 21.2,
-        "expectancy_pct": -21.42,
-        "payoff_ratio": 1.46,
-        "rolled_back": false
-      },
       {
         "generation": 822,
         "at": "2026-12-09 20:40",
@@ -6550,13 +6543,21 @@
         "expectancy_pct": -20.01,
         "payoff_ratio": 1.53,
         "rolled_back": false
+      },
+      {
+        "generation": 836,
+        "at": "2026-12-09 23:01",
+        "win_rate_pct": 21.5,
+        "expectancy_pct": -20.01,
+        "payoff_ratio": 1.53,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率稳定，但均益持续为负，叙事价值策略亏损严重，需调整策略。",
+    "evolution_reason": "高波Meme胜率稳定，但均益持续为负，叙事价值策略胜率低且均益亏损严重，优化max_meme_mc_wan和min_mc_wan以控制风险。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：高波Meme策略胜率低于20%时，暂停新开仓。",
-      "铁律2（含明确量化条件）：叙事价值策略亏损超过20%时，全面清仓。",
-      "铁律3（含明确量化条件）：单笔交易买盘比例超过60%时，提高风险系数至1.5倍。"
+      "铁律1（含明确量化条件）：对于高波Meme策略，将max_meme_mc_wan收紧至200.0以降低市值风险。",
+      "铁律2（含明确量化条件）：对于极微盘策略，将min_mc_wan提高至25.0以提升策略表现。",
+      "铁律3（含明确量化条件）：对于24h涨幅超过特定阈值的样本，收紧涨幅上限以避免极端亏损。"
     ]
   },
   "trending_symbols": [
