@@ -237,11 +237,11 @@
       "catalyst": "BSC新盘潜力，真实买盘，安全审计",
       "found_at": "2026-12-09 23:51",
       "recommended_price": 1.85367369735006e-09,
-      "live_price": 1.607e-09,
+      "live_price": 1.543e-09,
       "peak_price": 1.85367369735006e-09,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -13.31,
-      "max_drawdown_pct": -16.38,
+      "live_roi_pct": -16.76,
+      "max_drawdown_pct": -16.76,
       "roi_history": [
         0.0,
         -2.95,
@@ -250,7 +250,8 @@
         -4.3,
         -7.8,
         -16.38,
-        -13.31
+        -13.31,
+        -16.76
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -258,7 +259,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -13.31,
+      "effective_roi_pct": -16.76,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -6392,10 +6393,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-10 00:51",
+  "updated_at": "2026-12-10 01:01",
   "evolution_state": {
-    "generation": 848,
-    "last_evolved_at": "2026-12-10 00:50",
+    "generation": 849,
+    "last_evolved_at": "2026-12-10 01:01",
     "win_rate_pct": 21.5,
     "avg_roi_pct": -18.85,
     "payoff_ratio": 1.55,
@@ -6406,7 +6407,7 @@
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 48笔, 胜率25.0%, 中位-20.4%, 盈亏比2.41 | 🏛️ 叙事价值: 31笔, 胜率16.1%, 中位-27.6%, 盈亏比0.46",
     "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, mc_above_guardrail:2个） | 错失标的主要因市值或流动性超出预设闸门，建议优化阈值设定和动态调整策略。",
-    "best_generation": 847,
+    "best_generation": 848,
     "best_expectancy_pct": -18.88,
     "consecutive_degradations": 0,
     "guardrails": {
@@ -6442,14 +6443,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 834,
-        "at": "2026-12-09 22:40",
-        "win_rate_pct": 21.2,
-        "expectancy_pct": -20.99,
-        "payoff_ratio": 1.5,
-        "rolled_back": false
-      },
       {
         "generation": 835,
         "at": "2026-12-09 22:50",
@@ -6561,13 +6554,21 @@
         "expectancy_pct": -18.88,
         "payoff_ratio": 1.55,
         "rolled_back": false
+      },
+      {
+        "generation": 849,
+        "at": "2026-12-10 01:01",
+        "win_rate_pct": 21.5,
+        "expectancy_pct": -18.88,
+        "payoff_ratio": 1.55,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率低，叙事价值类胜率更低，整体期望收益为负，需调整策略。",
+    "evolution_reason": "高波Meme胜率低，叙事价值类胜率更低，整体期望收益持续为负。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于高波Meme，胜率低于20%时，限制持仓市值不超过200万。",
-      "铁律2（含明确量化条件）：对于叙事价值类，胜率低于15%时，限制持仓市值不超过25万。",
-      "铁律3（含明确量化条件）：对于24小时内涨幅超过1000%的样本，限制买入比例不超过55%。"
+      "铁律1（含明确量化条件）：对于高波Meme，胜率低于20%时，停止买入。",
+      "铁律2（含明确量化条件）：对于叙事价值类，盈亏比低于1时，停止买入。",
+      "铁律3（含明确量化条件）：24小时内涨幅超过1000%的资产，自动止损。"
     ]
   },
   "trending_symbols": [
