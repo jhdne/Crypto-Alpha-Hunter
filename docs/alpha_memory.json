@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 17:51",
+  "updated_at": "2026-12-09 18:02",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -2455,7 +2455,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-09 12:03"
+      "updated_at": "2026-12-09 18:02"
     },
     {
       "id": "pb_defense_3",
@@ -29609,6 +29609,36 @@
       "stage": "mc_above_guardrail",
       "detail": "市值 $3601.1万 已超出当前上限 $1000万",
       "recorded_at": "2026-12-09 12:03"
+    },
+    {
+      "symbol": "MEOWL",
+      "chain": "eth",
+      "chg_24h": 7864.664,
+      "chg_7d": 0.0,
+      "pool_age_hours": 26.478174449006715,
+      "stage": "mc_liq",
+      "detail": "市值($369.92万)或流动性($14.64万)超出当前闸门",
+      "recorded_at": "2026-12-09 18:02"
+    },
+    {
+      "symbol": "NOICE",
+      "chain": "base",
+      "chg_24h": 201.307,
+      "chg_7d": 0.0,
+      "pool_age_hours": 13600.234826321535,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(54.3% < 58.0%)",
+      "recorded_at": "2026-12-09 18:02"
+    },
+    {
+      "symbol": "EDEN",
+      "chain": "coingecko",
+      "chg_24h": 62.62,
+      "chg_7d": 146.27,
+      "pool_age_hours": 48.0,
+      "stage": "mc_above_guardrail",
+      "detail": "市值 $4153.4万 已超出当前上限 $1000万",
+      "recorded_at": "2026-12-09 18:02"
     }
   ]
 }

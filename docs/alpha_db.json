@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 9 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 13 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -23,8 +23,8 @@
   },
   "keywords": [
     {
-      "keyword": "#Gaming Platform",
-      "word": "#Gaming Platform",
+      "keyword": "#Made in USA",
+      "word": "#Made in USA",
       "heat": 92,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -35,42 +35,102 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#SocialFi",
-      "word": "#SocialFi",
+      "keyword": "#Fan Token",
+      "word": "#Fan Token",
       "heat": 88,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Robinhood Chain Me",
+      "word": "#Robinhood Chain Me",
+      "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Sports",
+      "word": "#Sports",
+      "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Binance Launchpool",
       "word": "#Binance Launchpool",
-      "heat": 86,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Decentralized Iden",
-      "word": "#Decentralized Iden",
-      "heat": 84,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Fan Token",
-      "word": "#Fan Token",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Ethena($ENA), Cash Cat($CASHCAT), Bitcoin($BTC), Pudgy Penguins($PENGU), Solana($SOL), ZetaChain($ZETA), Aero($AERO), XRP($XRP)",
-    "🌊 [链上TVL异动] Templar Precept (Lending) TVL 7日激增 +9257563.6% 至 $5.0M",
-    "🌊 [链上TVL异动] Lista DEX (Dexs) TVL 7日激增 +332.5% 至 $41.6M",
-    "🌊 [链上TVL异动] Flex (Lending) TVL 7日激增 +274.7% 至 $11.5M",
-    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +174.3% 至 $14.1M",
-    "📰 [媒体快讯] 微软：AI智能体会主动寻找其他智能体，并使用人类无法理解的语言相互交流",
+    "🔥 [全网热搜飙升] Bitcoin($BTC), Ethena($ENA), Hyperliquid($HYPE), Solana($SOL), ZetaChain($ZETA), Bittensor($TAO), Cash Cat($CASHCAT), Lighter($LIT)",
+    "🌊 [链上TVL异动] Templar Precept (Lending) TVL 7日激增 +9254889.4% 至 $5.0M",
+    "🌊 [链上TVL异动] Lista DEX (Dexs) TVL 7日激增 +332.6% 至 $41.6M",
+    "🌊 [链上TVL异动] Flex (Lending) TVL 7日激增 +272.6% 至 $11.5M",
+    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +174.5% 至 $14.2M",
+    "📰 [媒体快讯] OKX Star：未来十年稳定币市场规模或达 3 万亿美元，AI 将推动加密应用发展",
+    "📰 [媒体快讯] 芝加哥期权交易所与Ondo Finance合作探索股票及ETF代币化",
+    "📰 [媒体快讯] 数据：美国现货比特币ETF近30个交易日净流出12.23万枚比特币",
+    "📰 [媒体快讯] Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+    "📰 [媒体快讯] Ethereum’s post-quantum testnet hums along 18 hours after launch",
+    "📰 [媒体快讯] Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
     "📰 [媒体快讯] Anthropic restricts frontier AI models from code-breaking research",
-    "📰 [媒体快讯] Tether plans stake in Ethena Labs to widen its DeFi reach",
-    "📰 [媒体快讯] Bitcoin consolidates near $47K as traders await Fed’s tone on rates"
+    "📰 [媒体快讯] Tether plans stake in Ethena Labs to widen its DeFi reach"
   ],
   "tracks": [
+    {
+      "id": "made-in-usa",
+      "name": "Made in USA",
+      "source": "🔥早期资金点火",
+      "change_24h": 12.91,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "made-in-usa",
+      "赛道名称": "Made in USA",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 12.91,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "binance-buildkey-tge",
+      "name": "Binance Buildkey TGE",
+      "source": "🔥早期资金点火",
+      "change_24h": 12.82,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "binance-buildkey-tge",
+      "赛道名称": "Binance Buildkey TGE",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 12.82,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "fan-token",
+      "name": "Fan Token",
+      "source": "🔥早期资金点火",
+      "change_24h": 9.22,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "fan-token",
+      "赛道名称": "Fan Token",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 9.22,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "robinhood-chain-meme",
+      "name": "Robinhood Chain Meme",
+      "source": "🔥早期资金点火",
+      "change_24h": 5.15,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "robinhood-chain-meme",
+      "赛道名称": "Robinhood Chain Meme",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 5.15,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
     {
       "id": "gaming-platform",
       "name": "Gaming Platform",
@@ -82,20 +142,6 @@
       "赛道名称": "Gaming Platform",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 13.35,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "binance-buildkey-tge",
-      "name": "Binance Buildkey TGE",
-      "source": "🔥早期资金点火",
-      "change_24h": 10.41,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "binance-buildkey-tge",
-      "赛道名称": "Binance Buildkey TGE",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 10.41,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -128,20 +174,6 @@
       "人工状态": "允许深挖"
     },
     {
-      "id": "fan-token",
-      "name": "Fan Token",
-      "source": "🔥早期资金点火",
-      "change_24h": 5.22,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "fan-token",
-      "赛道名称": "Fan Token",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 5.22,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
       "id": "identity",
       "name": "Decentralized Identifier (DID)",
       "source": "🔥早期资金点火",
@@ -152,34 +184,6 @@
       "赛道名称": "Decentralized Identifier (DID)",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 5.2,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "payment-solutions",
-      "name": "Payment Solutions",
-      "source": "🔥早期资金点火",
-      "change_24h": 4.98,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "payment-solutions",
-      "赛道名称": "Payment Solutions",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 4.98,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "timefi",
-      "name": "TimeFi",
-      "source": "🔥早期资金点火",
-      "change_24h": 8.68,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "timefi",
-      "赛道名称": "TimeFi",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 8.68,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -6276,33 +6280,53 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：Gaming Platform, Binance Buildkey TGE, SocialFi",
-    "time": "2026-12-09 12:02"
+    "content": "最新捕获赛道：Made in USA, Binance Buildkey TGE, Fan Token",
+    "time": "2026-12-09 18:02"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Ethena($ENA), Cash Cat($CASHCAT), Bitcoin($BTC), Pudgy Penguins($PENGU), Solana($SOL), ZetaChain($ZETA), Aero($AERO), XRP($XRP)"
+      "title": "全网热搜飙升: Bitcoin($BTC), Ethena($ENA), Hyperliquid($HYPE), Solana($SOL), ZetaChain($ZETA), Bittensor($TAO), Cash Cat($CASHCAT), Lighter($LIT)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Templar Precept (Lending) TVL 7日激增 +9257563.6% 至 $5.0M"
+      "title": "Templar Precept (Lending) TVL 7日激增 +9254889.4% 至 $5.0M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Lista DEX (Dexs) TVL 7日激增 +332.5% 至 $41.6M"
+      "title": "Lista DEX (Dexs) TVL 7日激增 +332.6% 至 $41.6M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Flex (Lending) TVL 7日激增 +274.7% 至 $11.5M"
+      "title": "Flex (Lending) TVL 7日激增 +272.6% 至 $11.5M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +174.3% 至 $14.1M"
+      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +174.5% 至 $14.2M"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "微软：AI智能体会主动寻找其他智能体，并使用人类无法理解的语言相互交流"
+      "title": "OKX Star：未来十年稳定币市场规模或达 3 万亿美元，AI 将推动加密应用发展"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "芝加哥期权交易所与Ondo Finance合作探索股票及ETF代币化"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "数据：美国现货比特币ETF近30个交易日净流出12.23万枚比特币"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims"
     },
     {
       "type": "📰 媒体快讯",
@@ -6311,16 +6335,12 @@
     {
       "type": "📰 媒体快讯",
       "title": "Tether plans stake in Ethena Labs to widen its DeFi reach"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates"
     }
   ],
   "hot_keywords": [
     {
-      "keyword": "#Gaming Platform",
-      "word": "#Gaming Platform",
+      "keyword": "#Made in USA",
+      "word": "#Made in USA",
       "heat": 92,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -6331,31 +6351,31 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#SocialFi",
-      "word": "#SocialFi",
+      "keyword": "#Fan Token",
+      "word": "#Fan Token",
       "heat": 88,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Robinhood Chain Me",
+      "word": "#Robinhood Chain Me",
+      "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Sports",
+      "word": "#Sports",
+      "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Binance Launchpool",
       "word": "#Binance Launchpool",
-      "heat": 86,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Decentralized Iden",
-      "word": "#Decentralized Iden",
-      "heat": 84,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Fan Token",
-      "word": "#Fan Token",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-09 17:51",
+  "updated_at": "2026-12-09 18:02:15 (UTC+8)",
   "evolution_state": {
     "generation": 805,
     "last_evolved_at": "2026-12-09 17:50",
@@ -6368,7 +6388,7 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 47笔, 胜率25.5%, 中位-20.5%, 盈亏比2.32 | 🏛️ 叙事价值: 33笔, 胜率15.2%, 中位-50.8%, 盈亏比0.44",
-    "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, entry_timing:1个, mc_above_guardrail:1个） | 错失标的主要因断点统计中的mc_liq、entry_timing和mc_above_guardrail，需优化市值、流动性门槛和买盘占比监控。",
+    "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, entry_timing:1个, mc_above_guardrail:1个） | 错失标的主要因断点包括市值流动性超限、买盘占比不足和市值上限。改进方向为优化断点识别和调整阈值。",
     "best_generation": 760,
     "best_expectancy_pct": -20.79,
     "consecutive_degradations": 0,
@@ -6534,21 +6554,21 @@
     ]
   },
   "trending_symbols": [
-    "ENA",
-    "CASHCAT",
     "BTC",
-    "PENGU",
+    "ENA",
+    "HYPE",
     "SOL",
     "ZETA",
-    "AERO",
-    "XRP"
+    "TAO",
+    "CASHCAT",
+    "LIT"
   ],
   "vc_entities": [],
   "allocation_matrix": [
     {
-      "track": "Gaming Platform",
+      "track": "Made in USA",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Gaming Platform 头部高流动性核心协议",
+      "leader": "Made in USA 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
@@ -6560,16 +6580,16 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "SocialFi",
+      "track": "Fan Token",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "SocialFi 头部高流动性核心协议",
+      "leader": "Fan Token 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Binance Launchpool",
+      "track": "Robinhood Chain Meme",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Binance Launchpool 头部高流动性核心协议",
+      "leader": "Robinhood Chain Meme 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
