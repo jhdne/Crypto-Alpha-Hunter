@@ -248,6 +248,7 @@
         0.0,
         0.0,
         0.0,
+        0.0,
         0.0
       ],
       "trend_status": "窄幅震荡",
@@ -6383,10 +6384,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-09 23:11",
+  "updated_at": "2026-12-09 23:21",
   "evolution_state": {
-    "generation": 837,
-    "last_evolved_at": "2026-12-09 23:10",
+    "generation": 838,
+    "last_evolved_at": "2026-12-09 23:20",
     "win_rate_pct": 21.5,
     "avg_roi_pct": -19.99,
     "payoff_ratio": 1.53,
@@ -6397,7 +6398,7 @@
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 47笔, 胜率25.5%, 中位-20.5%, 盈亏比2.41 | 🏛️ 叙事价值: 32笔, 胜率15.6%, 中位-39.2%, 盈亏比0.46",
     "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, entry_timing:1个, mc_above_guardrail:1个） | 错失标的主要因断点包括市值流动性超限、买盘占比不足和市值上限。改进方向为优化断点识别和调整阈值。",
-    "best_generation": 836,
+    "best_generation": 837,
     "best_expectancy_pct": -20.01,
     "consecutive_degradations": 0,
     "guardrails": {
@@ -6433,14 +6434,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 823,
-        "at": "2026-12-09 20:50",
-        "win_rate_pct": 21.2,
-        "expectancy_pct": -21.28,
-        "payoff_ratio": 1.47,
-        "rolled_back": false
-      },
       {
         "generation": 824,
         "at": "2026-12-09 21:01",
@@ -6552,14 +6545,21 @@
         "expectancy_pct": -20.01,
         "payoff_ratio": 1.53,
         "rolled_back": false
+      },
+      {
+        "generation": 838,
+        "at": "2026-12-09 23:20",
+        "win_rate_pct": 21.5,
+        "expectancy_pct": -20.01,
+        "payoff_ratio": 1.53,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率稳定但均益负，叙事价值胜率低且均益更差，优化max_meme_mc_wan和min_mc_wan，控制追涨。",
+    "evolution_reason": "高波Meme胜率稳定，但均益负向；叙事价值胜率低，均益更差。优化max_meme_mc_wan和min_mc_wan，调整24h涨幅上限以控制风险。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于高波Meme，仅当24小时涨幅小于2.41倍时考虑买入。",
-      "铁律2（含明确量化条件）：对于叙事价值，仅当市值大于25.0万且买盘比例小于55.0%时考虑买入。",
-      "铁律3（含明确量化条件）：对于所有交易，24小时涨幅上限设置为不超过20%。",
-      "铁律4（含明确量化条件）：对于所有交易，收紧max_meme_mc_wan至200.0，提高min_mc_wan至25.0。"
+      "铁律1（含明确量化条件）：对于高波Meme，仅当市值段均值亏损时，收紧max_meme_mc_wan至200.0。",
+      "铁律2（含明确量化条件）：对于极微盘，当表现不佳时，提高min_mc_wan至25.0。",
+      "铁律3（含明确量化条件）：对于高追样本，当24h涨幅上限过高时，收紧涨幅上限以减少亏损风险。"
     ]
   },
   "trending_symbols": [
