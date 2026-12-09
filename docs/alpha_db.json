@@ -6406,10 +6406,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-10 04:31",
+  "updated_at": "2026-12-10 04:41",
   "evolution_state": {
-    "generation": 870,
-    "last_evolved_at": "2026-12-10 04:31",
+    "generation": 871,
+    "last_evolved_at": "2026-12-10 04:40",
     "win_rate_pct": 21.2,
     "avg_roi_pct": -18.8,
     "payoff_ratio": 1.57,
@@ -6420,7 +6420,7 @@
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 49笔, 胜率24.5%, 中位-20.3%, 盈亏比2.45 | 🏛️ 叙事价值: 31笔, 胜率16.1%, 中位-27.6%, 盈亏比0.46",
     "missed_alpha_summary": "捕获 5 个>24h币龄翻倍漏网热点（断点分布: entry_timing:1个, mc_liq:2个, mc_above_guardrail:2个） | 错失标的主要因断点包括市值过大、流动性不足和市值超出上限。改进方向为优化断点识别和流动性评估。",
-    "best_generation": 869,
+    "best_generation": 870,
     "best_expectancy_pct": -18.87,
     "consecutive_degradations": 0,
     "guardrails": {
@@ -6456,14 +6456,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 856,
-        "at": "2026-12-10 02:10",
-        "win_rate_pct": 21.2,
-        "expectancy_pct": -18.87,
-        "payoff_ratio": 1.57,
-        "rolled_back": false
-      },
       {
         "generation": 857,
         "at": "2026-12-10 02:20",
@@ -6575,13 +6567,21 @@
         "expectancy_pct": -18.87,
         "payoff_ratio": 1.57,
         "rolled_back": false
+      },
+      {
+        "generation": 871,
+        "at": "2026-12-10 04:40",
+        "win_rate_pct": 21.2,
+        "expectancy_pct": -18.87,
+        "payoff_ratio": 1.57,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率低，但盈亏比高；叙事价值胜率低，盈亏比低，需调整策略。",
+    "evolution_reason": "高波Meme胜率低，但盈亏比高；叙事价值胜率低，盈亏比低。期望收益持续为负。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：高波Meme胜率低于20%时，降低仓位至50%。",
-      "铁律2（含明确量化条件）：叙事价值盈亏比低于1时，避免投资。",
-      "铁律3（含明确量化条件）：24小时涨幅超过1000%的资产，立即止损。"
+      "铁律1（含明确量化条件）：对于高波Meme，胜率低于20%时，收紧max_meme_mc_wan至200.0。",
+      "铁律2（含明确量化条件）：对于叙事价值，胜率低于15%时，提高min_mc_wan至25.0。",
+      "铁律3（含明确量化条件）：对于24h涨幅超过1000%的样本，收紧涨幅上限至1000%。"
     ]
   },
   "trending_symbols": [
