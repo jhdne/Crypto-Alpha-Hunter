@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 12:01",
+  "updated_at": "2026-12-10 12:03",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -2507,7 +2507,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-10 06:03"
+      "updated_at": "2026-12-10 12:03"
     },
     {
       "id": "pb_defense_3",
@@ -28633,16 +28633,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "FIGHT",
-      "chain": "coingecko",
-      "chg_24h": -9.75,
-      "chg_7d": 644.73,
-      "pool_age_hours": 48.0,
-      "stage": "mc_above_guardrail",
-      "detail": "市值 $4883.2万 已超出当前上限 $1000万",
-      "recorded_at": "2026-12-03 10:35"
-    },
-    {
       "symbol": "RIVER",
       "chain": "coingecko",
       "chg_24h": 51.16,
@@ -29821,6 +29811,26 @@
       "stage": "mc_above_guardrail",
       "detail": "市值 $4275.2万 已超出当前上限 $1000万",
       "recorded_at": "2026-12-10 06:03"
+    },
+    {
+      "symbol": "IOTX",
+      "chain": "coingecko",
+      "chg_24h": 127.02,
+      "chg_7d": 88.59,
+      "pool_age_hours": 48.0,
+      "stage": "mc_above_guardrail",
+      "detail": "市值 $4046.0万 已超出当前上限 $1000万",
+      "recorded_at": "2026-12-10 12:03"
+    },
+    {
+      "symbol": "SS",
+      "chain": "robinhood",
+      "chg_24h": 114.767,
+      "chg_7d": 0.0,
+      "pool_age_hours": 32.831805687348044,
+      "stage": "mc_liq",
+      "detail": "市值($2426.86万)或流动性($14.54万)超出当前闸门",
+      "recorded_at": "2026-12-10 12:03"
     }
   ]
 }
