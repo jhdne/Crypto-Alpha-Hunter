@@ -234,11 +234,11 @@
       "catalyst": "链上真实放量，多平台热点共振",
       "found_at": "2026-12-10 12:21",
       "recommended_price": 7.385e-09,
-      "live_price": 7.207e-09,
+      "live_price": 7.078e-09,
       "peak_price": 7.385e-09,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -2.41,
-      "max_drawdown_pct": -2.41,
+      "live_roi_pct": -4.16,
+      "max_drawdown_pct": -4.16,
       "roi_history": [
         0.0,
         -0.24,
@@ -249,7 +249,8 @@
         -1.33,
         -1.84,
         -2.25,
-        -2.41
+        -2.41,
+        -4.16
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -257,7 +258,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -2.41,
+      "effective_roi_pct": -4.16,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -331,6 +332,7 @@
         3.75,
         3.69,
         3.69,
+        3.69,
         3.69
       ],
       "trend_status": "窄幅震荡",
@@ -397,10 +399,10 @@
       "catalyst": "早期点火，资金共识强，链上真实放量",
       "found_at": "2026-12-10 12:11",
       "recommended_price": 0.000926,
-      "live_price": 0.001641,
-      "peak_price": 0.001641,
-      "peak_roi_pct": 77.21,
-      "live_roi_pct": 77.21,
+      "live_price": 0.001897,
+      "peak_price": 0.001897,
+      "peak_roi_pct": 104.86,
+      "live_roi_pct": 104.86,
       "max_drawdown_pct": -4.78,
       "roi_history": [
         0.0,
@@ -413,15 +415,16 @@
         0.9,
         1.1,
         21.92,
-        77.21
+        77.21,
+        104.86
       ],
-      "trend_status": "主升浪",
-      "status": "open",
-      "closed_at": "",
-      "closed_price": 0.0,
-      "closed_roi_pct": 0.0,
-      "close_reason": "",
-      "effective_roi_pct": 77.21,
+      "trend_status": "✅ 止盈落袋",
+      "status": "closed",
+      "closed_at": "2026-12-10 14:00",
+      "closed_price": 0.001897,
+      "closed_roi_pct": 104.86,
+      "close_reason": "take_profit",
+      "effective_roi_pct": 104.86,
       "chg_7d": 0.0
     },
     {
@@ -475,13 +478,12 @@
       "catalyst": "Elysium新盘，资金共识强",
       "found_at": "2026-12-10 12:01",
       "recommended_price": 0.0005365,
-      "live_price": 0.0004772,
+      "live_price": 0.000477,
       "peak_price": 0.0005365,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -11.05,
+      "live_roi_pct": -11.09,
       "max_drawdown_pct": -12.28,
       "roi_history": [
-        0.0,
         -2.74,
         -6.9,
         -8.07,
@@ -492,7 +494,8 @@
         -9.56,
         -7.42,
         -12.28,
-        -11.05
+        -11.05,
+        -11.09
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -500,7 +503,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -11.05,
+      "effective_roi_pct": -11.09,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -557,13 +560,12 @@
       "catalyst": "链上真实放量，多平台热点共振",
       "found_at": "2026-12-10 08:21",
       "recommended_price": 0.0009126,
-      "live_price": 0.00081,
-      "peak_price": 0.0009126,
-      "peak_roi_pct": 0.0,
-      "live_roi_pct": -11.24,
+      "live_price": 0.0009267,
+      "peak_price": 0.0009267,
+      "peak_roi_pct": 1.55,
+      "live_roi_pct": 1.55,
       "max_drawdown_pct": -14.07,
       "roi_history": [
-        -12.14,
         -12.14,
         -11.41,
         -11.1,
@@ -574,15 +576,16 @@
         -11.74,
         -12.22,
         -11.62,
-        -11.24
+        -11.24,
+        1.55
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "企稳反弹",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -11.24,
+      "effective_roi_pct": 1.55,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -6407,22 +6410,22 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-10 13:51",
+  "updated_at": "2026-12-10 14:01",
   "evolution_state": {
-    "generation": 926,
-    "last_evolved_at": "2026-12-10 13:50",
-    "win_rate_pct": 21.1,
-    "avg_roi_pct": -18.92,
-    "payoff_ratio": 1.64,
-    "expectancy_pct": -18.94,
-    "total_tested": 76,
-    "closed_count": 73,
+    "generation": 927,
+    "last_evolved_at": "2026-12-10 14:00",
+    "win_rate_pct": 22.1,
+    "avg_roi_pct": -17.14,
+    "payoff_ratio": 1.65,
+    "expectancy_pct": -17.19,
+    "total_tested": 77,
+    "closed_count": 74,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 50笔, 胜率26.0%, 中位-20.1%, 盈亏比2.48 | 🏛️ 叙事价值: 26笔, 胜率11.5%, 中位-52.5%, 盈亏比0.2",
+    "attribution_summary": "🏛️ 叙事价值: 27笔, 胜率14.8%, 中位-50.8%, 盈亏比0.56 | 🌪️ 高波Meme: 50笔, 胜率26.0%, 中位-20.1%, 盈亏比2.43",
     "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: mc_above_guardrail:1个, mc_liq:1个） | 错失$IOTX和$SS主要因市值和流动性超出预设上限，需调整阈值或豁免特定条件。",
-    "best_generation": 913,
-    "best_expectancy_pct": -17.99,
+    "best_generation": 926,
+    "best_expectancy_pct": -17.19,
     "consecutive_degradations": 0,
     "guardrails": {
       "min_mc_wan": 25.0,
@@ -6457,14 +6460,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 912,
-        "at": "2026-12-10 11:30",
-        "win_rate_pct": 22.5,
-        "expectancy_pct": -18.48,
-        "payoff_ratio": 1.5,
-        "rolled_back": false
-      },
       {
         "generation": 913,
         "at": "2026-12-10 11:40",
@@ -6576,14 +6571,22 @@
         "expectancy_pct": -18.94,
         "payoff_ratio": 1.64,
         "rolled_back": false
+      },
+      {
+        "generation": 927,
+        "at": "2026-12-10 14:00",
+        "win_rate_pct": 22.1,
+        "expectancy_pct": -17.19,
+        "payoff_ratio": 1.65,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率低，叙事价值策略亏损严重，整体期望收益持续为负。",
+    "evolution_reason": "叙事价值类胜率低，高波Meme类虽胜率高但盈亏比高，导致整体表现不佳。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于高波Meme，胜率低于25%时，停止买入。",
-      "铁律2（含明确量化条件）：对于叙事价值策略，盈亏比低于0.5时，停止买入。",
-      "铁律3（含明确量化条件）：24小时内涨幅超过1000%的资产，立即卖出。",
-      "铁律4（含明确量化条件）：单笔交易市值超过100万时，增加风险控制措施。"
+      "铁律1（含明确量化条件）：叙事价值类交易胜率低于15%，则停止该类交易。",
+      "铁律2（含明确量化条件）：高波Meme类交易盈亏比低于1.5，则限制该类交易规模。",
+      "铁律3（含明确量化条件）：单笔交易24小时涨幅超过1000%，则自动止损。",
+      "铁律4（含明确量化条件）：交易买盘比例超过60%，则限制该笔交易规模。"
     ]
   },
   "trending_symbols": [
