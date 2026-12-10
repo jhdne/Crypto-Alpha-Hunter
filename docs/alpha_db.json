@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 9 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 10 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -23,79 +23,108 @@
   },
   "keywords": [
     {
-      "keyword": "#Venice Ecosystem",
-      "word": "#Venice Ecosystem",
+      "keyword": "#Robinhood Chain Me",
+      "word": "#Robinhood Chain Me",
       "heat": 92,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Robinhood Chain Me",
-      "word": "#Robinhood Chain Me",
+      "keyword": "#Venice Ecosystem",
+      "word": "#Venice Ecosystem",
       "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Yield Aggregator",
-      "word": "#Yield Aggregator",
+      "keyword": "#Binance Buildkey T",
+      "word": "#Binance Buildkey T",
       "heat": 88,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#AI Agents",
-      "word": "#AI Agents",
-      "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Reality Ecosystem",
       "word": "#Reality Ecosystem",
+      "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Yield Farming",
+      "word": "#Yield Farming",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#AI Applications",
-      "word": "#AI Applications",
+      "keyword": "#AI Agents",
+      "word": "#AI Agents",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Bitcoin($BTC), Starknet($STRK), Pudgy Penguins($PENGU), Lighter($LIT), Saturn($STRN), Aave($AAVE), Venice Token($VVV), Extended($XTEN)",
-    "🌊 [链上TVL异动] Templar Precept (Lending) TVL 7日激增 +9356289.4% 至 $5.0M",
-    "🌊 [链上TVL异动] Lista DEX (Dexs) TVL 7日激增 +340.7% 至 $41.2M",
-    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +285.9% 至 $7.8M",
-    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +196.9% 至 $14.2M",
-    "📰 [媒体快讯] 英国要求AI实验室公开风险负责人 推动安全标准统一",
-    "📰 [媒体快讯] BNB Chain New L1 Devnet-3将于12月14日上线，Devnet-2同步弃用",
+    "🔥 [全网热搜飙升] Pons($PONS), Bitcoin($BTC), Pudgy Penguins($PENGU), Pearl($PEARL), Ethena($ENA), Ethereum($ETH), Monad($MON), Aave($AAVE)",
+    "🌊 [链上TVL异动] Templar Precept (Lending) TVL 7日激增 +9323865.2% 至 $5.0M",
+    "🌊 [链上TVL异动] Lista DEX (Dexs) TVL 7日激增 +342.8% 至 $41.2M",
+    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +293.6% 至 $8.1M",
+    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +193.3% 至 $14.2M",
+    "📰 [媒体快讯] 美至少7州因AI网络攻击关闭失业保险门户，劳工部已启动刑事调查",
+    "📰 [媒体快讯] Vitalik：以太坊核心开发者同意精简H*升级，为PQAI共识升级让路",
+    "📰 [媒体快讯] 3倍杠杆比特币ETF上市首30分钟下跌8.5%",
     "📰 [媒体快讯] Dolomite’s USD1 pool has less than a cent available for withdrawals",
     "📰 [媒体快讯] US bill targets anonymous access to foreign AI hacking tools"
   ],
   "tracks": [
     {
-      "id": "venice-ecosystem",
-      "name": "Venice Ecosystem",
-      "source": "🔥早期资金点火",
-      "change_24h": 14.12,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "venice-ecosystem",
-      "赛道名称": "Venice Ecosystem",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 14.12,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
       "id": "robinhood-chain-meme",
       "name": "Robinhood Chain Meme",
       "source": "🔥早期资金点火",
-      "change_24h": 12.59,
+      "change_24h": 7.73,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "robinhood-chain-meme",
       "赛道名称": "Robinhood Chain Meme",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 12.59,
+      "24h涨幅(%)": 7.73,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "venice-ecosystem",
+      "name": "Venice Ecosystem",
+      "source": "🔥早期资金点火",
+      "change_24h": 5.67,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "venice-ecosystem",
+      "赛道名称": "Venice Ecosystem",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 5.67,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "binance-buildkey-tge",
+      "name": "Binance Buildkey TGE",
+      "source": "🔥早期资金点火",
+      "change_24h": 5.01,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "binance-buildkey-tge",
+      "赛道名称": "Binance Buildkey TGE",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 5.01,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "reality-ecosystem",
+      "name": "Reality Ecosystem",
+      "source": "🔥早期资金点火",
+      "change_24h": 4.39,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "reality-ecosystem",
+      "赛道名称": "Reality Ecosystem",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 4.39,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -152,34 +181,6 @@
       "赛道名称": "Made in USA",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 13.81,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "binance-buildkey-tge",
-      "name": "Binance Buildkey TGE",
-      "source": "🔥早期资金点火",
-      "change_24h": 11.72,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "binance-buildkey-tge",
-      "赛道名称": "Binance Buildkey TGE",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 11.72,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "fan-token",
-      "name": "Fan Token",
-      "source": "🔥早期资金点火",
-      "change_24h": 10.63,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "fan-token",
-      "赛道名称": "Fan Token",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 10.63,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -6354,37 +6355,41 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：Venice Ecosystem, Robinhood Chain Meme, Yield Aggregator",
-    "time": "2026-12-10 21:43"
+    "content": "最新捕获赛道：Robinhood Chain Meme, Venice Ecosystem, Binance Buildkey TGE",
+    "time": "2026-12-11 00:03"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Bitcoin($BTC), Starknet($STRK), Pudgy Penguins($PENGU), Lighter($LIT), Saturn($STRN), Aave($AAVE), Venice Token($VVV), Extended($XTEN)"
+      "title": "全网热搜飙升: Pons($PONS), Bitcoin($BTC), Pudgy Penguins($PENGU), Pearl($PEARL), Ethena($ENA), Ethereum($ETH), Monad($MON), Aave($AAVE)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Templar Precept (Lending) TVL 7日激增 +9356289.4% 至 $5.0M"
+      "title": "Templar Precept (Lending) TVL 7日激增 +9323865.2% 至 $5.0M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Lista DEX (Dexs) TVL 7日激增 +340.7% 至 $41.2M"
+      "title": "Lista DEX (Dexs) TVL 7日激增 +342.8% 至 $41.2M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +285.9% 至 $7.8M"
+      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +293.6% 至 $8.1M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +196.9% 至 $14.2M"
+      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +193.3% 至 $14.2M"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "英国要求AI实验室公开风险负责人 推动安全标准统一"
+      "title": "美至少7州因AI网络攻击关闭失业保险门户，劳工部已启动刑事调查"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "BNB Chain New L1 Devnet-3将于12月14日上线，Devnet-2同步弃用"
+      "title": "Vitalik：以太坊核心开发者同意精简H*升级，为PQAI共识升级让路"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "3倍杠杆比特币ETF上市首30分钟下跌8.5%"
     },
     {
       "type": "📰 媒体快讯",
@@ -6397,43 +6402,43 @@
   ],
   "hot_keywords": [
     {
-      "keyword": "#Venice Ecosystem",
-      "word": "#Venice Ecosystem",
+      "keyword": "#Robinhood Chain Me",
+      "word": "#Robinhood Chain Me",
       "heat": 92,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Robinhood Chain Me",
-      "word": "#Robinhood Chain Me",
+      "keyword": "#Venice Ecosystem",
+      "word": "#Venice Ecosystem",
       "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Yield Aggregator",
-      "word": "#Yield Aggregator",
+      "keyword": "#Binance Buildkey T",
+      "word": "#Binance Buildkey T",
       "heat": 88,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#AI Agents",
-      "word": "#AI Agents",
-      "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Reality Ecosystem",
       "word": "#Reality Ecosystem",
+      "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Yield Farming",
+      "word": "#Yield Farming",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#AI Applications",
-      "word": "#AI Applications",
+      "keyword": "#AI Agents",
+      "word": "#AI Agents",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-11 00:01",
+  "updated_at": "2026-12-11 00:03:51 (UTC+8)",
   "evolution_state": {
     "generation": 988,
     "last_evolved_at": "2026-12-11 00:01",
@@ -6446,7 +6451,7 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 52笔, 胜率26.9%, 中位-20.1%, 盈亏比2.52 | 🏛️ 叙事价值: 27笔, 胜率18.5%, 中位-22.8%, 盈亏比0.52",
-    "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: entry_timing:1个, mc_liq:1个, cio_veto:1个） | 错失标的主要因断点买盘占比、市值流动性及AI评分未达标，需优化断点识别及评分模型。",
+    "missed_alpha_summary": "捕获 1 个>24h币龄翻倍漏网热点（断点分布: entry_timing:1个） | 错失$TWO主要因买盘占比未达预期，需优化买盘占比分析及豁免条件。",
     "best_generation": 982,
     "best_expectancy_pct": -13.43,
     "consecutive_degradations": 0,
@@ -6613,24 +6618,17 @@
     ]
   },
   "trending_symbols": [
+    "PONS",
     "BTC",
-    "STRK",
     "PENGU",
-    "LIT",
-    "STRN",
-    "AAVE",
-    "VVV",
-    "XTEN"
+    "PEARL",
+    "ENA",
+    "ETH",
+    "MON",
+    "AAVE"
   ],
   "vc_entities": [],
   "allocation_matrix": [
-    {
-      "track": "Venice Ecosystem",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Venice Ecosystem 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
     {
       "track": "Robinhood Chain Meme",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
@@ -6639,16 +6637,23 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Yield Aggregator",
+      "track": "Venice Ecosystem",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Yield Aggregator 头部高流动性核心协议",
+      "leader": "Venice Ecosystem 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "AI Agents",
+      "track": "Binance Buildkey TGE",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "AI Agents 头部高流动性核心协议",
+      "leader": "Binance Buildkey TGE 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
+      "track": "Reality Ecosystem",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Reality Ecosystem 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }

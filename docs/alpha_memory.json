@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 00:01",
+  "updated_at": "2026-12-11 00:03",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -2611,7 +2611,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-10 21:43"
+      "updated_at": "2026-12-11 00:03"
     },
     {
       "id": "pb_defense_3",
@@ -28737,16 +28737,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "ROTH",
-      "chain": "solana",
-      "chg_24h": 205.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 26.625843299031256,
-      "stage": "mc_liq",
-      "detail": "市值($5.18万)或流动性($1.01万)超出当前闸门",
-      "recorded_at": "2026-12-04 12:02"
-    },
-    {
       "symbol": "FIGHT",
       "chain": "coingecko",
       "chg_24h": -27.67,
@@ -29935,6 +29925,16 @@
       "stage": "cio_veto",
       "detail": "AI分 45.0 / 综合分 57.3 低于门槛(75.0)",
       "recorded_at": "2026-12-10 21:43"
+    },
+    {
+      "symbol": "TWO",
+      "chain": "solana",
+      "chg_24h": 958.562,
+      "chg_7d": 0.0,
+      "pool_age_hours": 27.89000536084175,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(54.5% < 58.0%)",
+      "recorded_at": "2026-12-11 00:03"
     }
   ]
 }
