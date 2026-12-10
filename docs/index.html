@@ -39,7 +39,7 @@
             </div>
             <div class="flex items-center gap-2 flex-wrap">
                 <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] bg-slate-900 border border-slate-800 text-slate-300"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>GLM/Groq AI</span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] bg-slate-900 border border-slate-800 text-slate-300"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>1H 扫描雷达</span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] bg-slate-900 border border-slate-800 text-slate-300"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>多维交叉验证</span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] bg-slate-900 border border-slate-800 text-slate-300"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>飞书同步</span>
-                <span class="font-mono text-[11px] text-slate-400 bg-slate-900 px-2.5 py-1 rounded-md border border-slate-800">2026-12-10 21:01</span>
+                <span class="font-mono text-[11px] text-slate-400 bg-slate-900 px-2.5 py-1 rounded-md border border-slate-800">2026-12-10 21:11</span>
                 <a href="https://open.larksuite.com" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium border border-slate-700 transition">飞书控制台 ↗</a>
             </div>
         </div>
@@ -50,10 +50,10 @@
         <section class="inst-card rounded-xl p-5">
             <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-4 border-b border-slate-800/80">
                 <div class="flex items-center gap-2.5">
-                    <span class="font-mono text-xs px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-300 border border-emerald-500/30 font-semibold">GEN #970</span>
+                    <span class="font-mono text-xs px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-300 border border-emerald-500/30 font-semibold">GEN #971</span>
                     <h2 class="text-sm font-bold text-slate-100">自主进化风控中枢（动态参数与策略归因）</h2>
                 </div>
-                <span class="font-mono text-[11px] text-slate-500">上次进化: 2026-12-10 21:00</span>
+                <span class="font-mono text-[11px] text-slate-500">上次进化: 2026-12-10 21:10</span>
             </div>
 
             <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mb-4 font-mono">
@@ -86,12 +86,12 @@
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 pt-3 border-t border-slate-800/80">
                 <div>
                     <div class="text-xs font-semibold text-slate-300 mb-1">策略归因与自我反思</div>
-                    <p class="text-xs text-slate-400 leading-relaxed">高波Meme胜率提升但均益下降，叙事价值类样本亏损严重，整体期望收益持续为负。</p>
-                    <p class="text-[11px] text-slate-500 mt-1 font-mono">归因明细：🌪️ 高波Meme: 52笔, 胜率26.9%, 中位-20.1%, 盈亏比2.52 | 🏛️ 叙事价值: 28笔, 胜率17.9%, 中位-24.2%, 盈亏比0.48</p>
+                    <p class="text-xs text-slate-400 leading-relaxed">高波Meme胜率低且盈亏比高，叙事价值类样本表现更差，导致整体胜率和期望收益下降。</p>
+                    <p class="text-[11px] text-slate-500 mt-1 font-mono">归因明细：🌪️ 高波Meme: 52笔, 胜率26.9%, 中位-20.1%, 盈亏比2.52 | 🏛️ 叙事价值: 28笔, 胜率17.9%, 中位-24.2%, 盈亏比0.49</p>
                 </div>
                 <div>
                     <div class="text-xs font-semibold text-slate-300 mb-1">当前生效执行铁律</div>
-                    <ul class="space-y-1"><li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>铁律1（含明确量化条件）：对于高波Meme，胜率低于25%时，收紧max_meme_mc_wan至200.0。</span></li><li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>铁律2（含明确量化条件）：对于叙事价值类样本，胜率低于15%时，提高min_mc_wan至25.0。</span></li><li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>铁律3（含明确量化条件）：对于24小时内涨幅超过1000%的样本，收紧24h涨幅上限至1000%。</span></li></ul>
+                    <ul class="space-y-1"><li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>铁律1（含明确量化条件）：对于高波Meme，胜率低于25%或盈亏比低于2.0时，暂停交易。</span></li><li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>铁律2（含明确量化条件）：对于叙事价值类样本，胜率低于15%或盈亏比低于0.5时，限制仓位至10%以下。</span></li><li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>铁律3（含明确量化条件）：对于24小时内涨幅超过1000%的样本，立即进行风险评估，若风险过高则拒绝交易。</span></li></ul>
                 </div>
             </div>
         </section>
@@ -255,7 +255,7 @@
                         <span class="text-[11px] font-mono px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">BSC</span>
                         <span class="text-[11px] px-2 py-0.5 rounded border bg-sky-500/10 text-sky-300 border-sky-500/30">🏛️ 叙事价值</span>
                         <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800/90 text-slate-300 border border-slate-700/80">高置信度(4维交叉)</span>
-                        <span class="font-mono text-[11px] px-2 py-0.5 rounded border border-slate-700 bg-slate-900 text-emerald-400">实盘 +6.2%</span>
+                        <span class="font-mono text-[11px] px-2 py-0.5 rounded border border-slate-700 bg-slate-900 text-emerald-400">实盘 +7.2%</span>
                     </div>
                     <div class="flex items-center gap-2 mt-1.5 text-xs text-slate-400 flex-wrap">
                         <span class="text-slate-200 font-medium">Agent ID</span>
