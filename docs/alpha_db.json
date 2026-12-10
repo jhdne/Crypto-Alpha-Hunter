@@ -238,13 +238,12 @@
       "catalyst": "Robinhood Chain新盘潜力巨大",
       "found_at": "2026-12-10 23:01",
       "recommended_price": 0.000977839161151759,
-      "live_price": 0.0009117,
+      "live_price": 0.0008903,
       "peak_price": 0.000991,
       "peak_roi_pct": 1.35,
-      "live_roi_pct": -6.76,
+      "live_roi_pct": -8.95,
       "max_drawdown_pct": -9.38,
       "roi_history": [
-        -9.38,
         -6.2,
         -1.53,
         -2.07,
@@ -255,15 +254,16 @@
         -3.75,
         -3.68,
         -5.95,
-        -6.76
+        -6.76,
+        -8.95
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "破位回撤",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -6.76,
+      "effective_roi_pct": -8.95,
       "chg_7d": 0.0
     },
     {
@@ -394,13 +394,12 @@
       "catalyst": "链上真实放量，多平台热点共振",
       "found_at": "2026-12-10 12:21",
       "recommended_price": 7.385e-09,
-      "live_price": 7.826e-09,
+      "live_price": 7.823e-09,
       "peak_price": 8.035e-09,
       "peak_roi_pct": 8.8,
-      "live_roi_pct": 5.97,
+      "live_roi_pct": 5.93,
       "max_drawdown_pct": -6.72,
       "roi_history": [
-        8.25,
         7.62,
         6.68,
         6.19,
@@ -411,7 +410,8 @@
         5.74,
         5.88,
         5.82,
-        5.97
+        5.97,
+        5.93
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -419,7 +419,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 5.97,
+      "effective_roi_pct": 5.93,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -483,7 +483,6 @@
       "live_roi_pct": -5.7,
       "max_drawdown_pct": -5.7,
       "roi_history": [
-        -2.06,
         -2.93,
         -3.31,
         -3.31,
@@ -494,6 +493,7 @@
         -3.31,
         -3.31,
         -3.31,
+        -5.7,
         -5.7
       ],
       "trend_status": "窄幅震荡",
@@ -727,7 +727,6 @@
       "live_roi_pct": -7.65,
       "max_drawdown_pct": -14.07,
       "roi_history": [
-        -4.88,
         -5.44,
         -5.04,
         -3.41,
@@ -738,6 +737,7 @@
         -6.48,
         -6.57,
         -6.57,
+        -7.65,
         -7.65
       ],
       "trend_status": "窄幅震荡",
@@ -6443,14 +6443,14 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-11 01:11",
+  "updated_at": "2026-12-11 01:21",
   "evolution_state": {
-    "generation": 995,
-    "last_evolved_at": "2026-12-11 01:10",
+    "generation": 996,
+    "last_evolved_at": "2026-12-11 01:20",
     "win_rate_pct": 23.8,
-    "avg_roi_pct": -13.45,
+    "avg_roi_pct": -13.48,
     "payoff_ratio": 1.74,
-    "expectancy_pct": -13.48,
+    "expectancy_pct": -13.5,
     "total_tested": 80,
     "closed_count": 74,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -6493,14 +6493,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 981,
-        "at": "2026-12-10 22:50",
-        "win_rate_pct": 23.8,
-        "expectancy_pct": -14.42,
-        "payoff_ratio": 1.69,
-        "rolled_back": false
-      },
       {
         "generation": 982,
         "at": "2026-12-10 23:00",
@@ -6612,13 +6604,22 @@
         "expectancy_pct": -13.48,
         "payoff_ratio": 1.74,
         "rolled_back": false
+      },
+      {
+        "generation": 996,
+        "at": "2026-12-11 01:20",
+        "win_rate_pct": 23.8,
+        "expectancy_pct": -13.5,
+        "payoff_ratio": 1.74,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率低，但盈亏比高，叙事价值类胜率低且盈亏比低，整体期望收益为负。",
+    "evolution_reason": "高波Meme胜率低且盈亏比高，叙事价值类胜率低且盈亏比低，整体期望收益持续为负。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：高波Meme胜率低于20%时，减少持仓比例至10%。",
-      "铁律2（含明确量化条件）：叙事价值类盈亏比低于1时，避免新开仓位。",
-      "铁律3（含明确量化条件）：单笔交易亏损超过5%时，立即止损。"
+      "铁律1（含明确量化条件）：对于高波Meme，胜率低于25%时，限制其持仓市值不超过200万。",
+      "铁律2（含明确量化条件）：对于叙事价值类资产，胜率低于20%时，限制其持仓市值不超过25万。",
+      "铁律3（含明确量化条件）：对于任何资产，24小时内涨幅超过1000%时，立即止损。",
+      "铁律4（含明确量化条件）：对于任何资产，买盘比例超过60%时，限制其持仓市值不超过50万。"
     ]
   },
   "trending_symbols": [
