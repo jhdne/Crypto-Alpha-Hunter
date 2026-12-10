@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 17:51",
+  "updated_at": "2026-12-10 18:02",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -2559,7 +2559,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-10 12:03"
+      "updated_at": "2026-12-10 18:02"
     },
     {
       "id": "pb_defense_3",
@@ -28685,36 +28685,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "RIVER",
-      "chain": "coingecko",
-      "chg_24h": 51.16,
-      "chg_7d": 103.87,
-      "pool_age_hours": 48.0,
-      "stage": "mc_above_guardrail",
-      "detail": "市值 $4824.4万 已超出当前上限 $1000万",
-      "recorded_at": "2026-12-03 10:35"
-    },
-    {
-      "symbol": "QI",
-      "chain": "solana",
-      "chg_24h": 970.809,
-      "chg_7d": 0.0,
-      "pool_age_hours": 1341.011867643396,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(54.9% < 56.5%)",
-      "recorded_at": "2026-12-04 09:48"
-    },
-    {
-      "symbol": "FIGHT",
-      "chain": "coingecko",
-      "chg_24h": -13.77,
-      "chg_7d": 533.43,
-      "pool_age_hours": 48.0,
-      "stage": "mc_liq",
-      "detail": "市值($5230.25万)或流动性($154.35万)超出当前闸门",
-      "recorded_at": "2026-12-04 09:48"
-    },
-    {
       "symbol": "486",
       "chain": "solana",
       "chg_24h": 339.0,
@@ -29883,6 +29853,36 @@
       "stage": "mc_liq",
       "detail": "市值($2426.86万)或流动性($14.54万)超出当前闸门",
       "recorded_at": "2026-12-10 12:03"
+    },
+    {
+      "symbol": "MEH",
+      "chain": "eth",
+      "chg_24h": 7109.741,
+      "chg_7d": 0.0,
+      "pool_age_hours": 18337.76600894259,
+      "stage": "entry_timing",
+      "detail": "高位放量派发迹象(24h+7657.5%, 1h-21.5%)",
+      "recorded_at": "2026-12-10 18:02"
+    },
+    {
+      "symbol": "CHUMP",
+      "chain": "robinhood",
+      "chg_24h": 172.859,
+      "chg_7d": 0.0,
+      "pool_age_hours": 3176.293574832082,
+      "stage": "entry_timing",
+      "detail": "高位放量派发迹象(24h+175.0%, 1h-4.2%)",
+      "recorded_at": "2026-12-10 18:02"
+    },
+    {
+      "symbol": "IOTX",
+      "chain": "coingecko",
+      "chg_24h": 121.84,
+      "chg_7d": 91.38,
+      "pool_age_hours": 48.0,
+      "stage": "mc_above_guardrail",
+      "detail": "市值 $4010.6万 已超出当前上限 $1000万",
+      "recorded_at": "2026-12-10 18:02"
     }
   ]
 }
