@@ -234,13 +234,12 @@
       "catalyst": "链上真实放量，多平台热点共振",
       "found_at": "2026-12-10 12:21",
       "recommended_price": 7.385e-09,
-      "live_price": 7.424e-09,
+      "live_price": 7.44e-09,
       "peak_price": 7.892e-09,
       "peak_roi_pct": 6.87,
-      "live_roi_pct": 0.53,
+      "live_roi_pct": 0.74,
       "max_drawdown_pct": -6.72,
       "roi_history": [
-        -5.85,
         -5.17,
         -4.69,
         -3.55,
@@ -251,15 +250,16 @@
         1.07,
         0.51,
         0.68,
-        0.53
+        0.53,
+        0.74
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.53,
+      "effective_roi_pct": 0.74,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -325,7 +325,7 @@
       "roi_history": [
         3.69,
         3.69,
-        3.69,
+        3.91,
         3.91,
         3.91,
         3.91,
@@ -561,13 +561,12 @@
       "catalyst": "链上真实放量，多平台热点共振",
       "found_at": "2026-12-10 08:21",
       "recommended_price": 0.0009126,
-      "live_price": 0.0008699,
+      "live_price": 0.0008592,
       "peak_price": 0.0009365,
       "peak_roi_pct": 2.62,
-      "live_roi_pct": -4.68,
+      "live_roi_pct": -5.85,
       "max_drawdown_pct": -14.07,
       "roi_history": [
-        -0.98,
         -0.37,
         -0.22,
         -0.19,
@@ -578,15 +577,16 @@
         -4.69,
         -4.67,
         -4.92,
-        -4.68
+        -4.68,
+        -5.85
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -4.68,
+      "effective_roi_pct": -5.85,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -6411,19 +6411,19 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-10 17:21",
+  "updated_at": "2026-12-10 17:31",
   "evolution_state": {
-    "generation": 948,
-    "last_evolved_at": "2026-12-10 17:20",
+    "generation": 949,
+    "last_evolved_at": "2026-12-10 17:30",
     "win_rate_pct": 21.2,
-    "avg_roi_pct": -16.79,
+    "avg_roi_pct": -16.81,
     "payoff_ratio": 1.69,
-    "expectancy_pct": -16.87,
+    "expectancy_pct": -16.89,
     "total_tested": 80,
     "closed_count": 75,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 29笔, 胜率13.8%, 中位-25.6%, 盈亏比0.56 | 🌪️ 高波Meme: 51笔, 胜率25.5%, 中位-20.3%, 盈亏比2.52",
+    "attribution_summary": "🏛️ 叙事价值: 29笔, 胜率13.8%, 中位-25.6%, 盈亏比0.56 | 🌪️ 高波Meme: 51笔, 胜率25.5%, 中位-20.3%, 盈亏比2.51",
     "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: mc_above_guardrail:1个, mc_liq:1个） | 错失$IOTX和$SS主要因市值和流动性超出预设上限，需调整阈值或豁免特定条件。",
     "best_generation": 942,
     "best_expectancy_pct": -16.75,
@@ -6461,14 +6461,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 934,
-        "at": "2026-12-10 15:00",
-        "win_rate_pct": 21.2,
-        "expectancy_pct": -16.9,
-        "payoff_ratio": 1.69,
-        "rolled_back": false
-      },
       {
         "generation": 935,
         "at": "2026-12-10 15:10",
@@ -6580,13 +6572,21 @@
         "expectancy_pct": -16.87,
         "payoff_ratio": 1.69,
         "rolled_back": false
+      },
+      {
+        "generation": 949,
+        "at": "2026-12-10 17:30",
+        "win_rate_pct": 21.2,
+        "expectancy_pct": -16.89,
+        "payoff_ratio": 1.69,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率提升但期望收益下降，叙事价值策略亏损严重。",
+    "evolution_reason": "高波Meme胜率提升但均益下降，叙事价值策略亏损严重，需调整策略以降低风险。",
     "tactical_rules": [
       "铁律1（含明确量化条件）：将max_meme_mc_wan收紧至200.0，以降低高市值Meme的持仓风险。",
-      "铁律2（含明确量化条件）：将min_mc_wan提高至25.0，以排除极微盘表现不佳的资产。",
-      "铁律3（含明确量化条件）：收紧24h涨幅上限，避免高追样本的亏损风险。"
+      "铁律2（含明确量化条件）：提高min_mc_wan至25.0，以优化极微盘的表现。",
+      "铁律3（含明确量化条件）：收紧24h涨幅上限，以避免高追样本的亏损风险。"
     ]
   },
   "trending_symbols": [
