@@ -253,6 +253,7 @@
         -12.61,
         -8.48,
         -11.57,
+        -14.07,
         -14.07
       ],
       "trend_status": "破位回撤",
@@ -402,13 +403,13 @@
       "live_roi_pct": 5.39,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        4.73,
         5.96,
         5.96,
         5.96,
         5.96,
         5.96,
         5.96,
+        5.39,
         5.39,
         5.39,
         5.39,
@@ -6402,10 +6403,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-10 09:41",
+  "updated_at": "2026-12-10 09:51",
   "evolution_state": {
-    "generation": 901,
-    "last_evolved_at": "2026-12-10 09:40",
+    "generation": 902,
+    "last_evolved_at": "2026-12-10 09:50",
     "win_rate_pct": 22.8,
     "avg_roi_pct": -18.67,
     "payoff_ratio": 1.48,
@@ -6416,7 +6417,7 @@
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 49笔, 胜率26.5%, 中位-20.3%, 盈亏比2.27 | 🏛️ 叙事价值: 30笔, 胜率16.7%, 中位-38.2%, 盈亏比0.45",
     "missed_alpha_summary": "捕获 5 个>24h币龄翻倍漏网热点（断点分布: entry_timing:1个, mc_liq:2个, mc_above_guardrail:2个） | 错失标的主要因断点包括市值过大、流动性不足和市值超出上限，改进方向为优化断点识别和调整阈值。",
-    "best_generation": 900,
+    "best_generation": 901,
     "best_expectancy_pct": -18.69,
     "consecutive_degradations": 0,
     "guardrails": {
@@ -6452,14 +6453,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 887,
-        "at": "2026-12-10 07:20",
-        "win_rate_pct": 21.2,
-        "expectancy_pct": -18.87,
-        "payoff_ratio": 1.57,
-        "rolled_back": false
-      },
       {
         "generation": 888,
         "at": "2026-12-10 07:30",
@@ -6567,6 +6560,14 @@
       {
         "generation": 901,
         "at": "2026-12-10 09:40",
+        "win_rate_pct": 22.8,
+        "expectancy_pct": -18.69,
+        "payoff_ratio": 1.48,
+        "rolled_back": false
+      },
+      {
+        "generation": 902,
+        "at": "2026-12-10 09:50",
         "win_rate_pct": 22.8,
         "expectancy_pct": -18.69,
         "payoff_ratio": 1.48,
