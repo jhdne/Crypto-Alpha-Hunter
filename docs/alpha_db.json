@@ -467,13 +467,12 @@
       "catalyst": "链上真实放量，多平台热点共振",
       "found_at": "2026-12-10 12:21",
       "recommended_price": 7.385e-09,
-      "live_price": 7.739e-09,
+      "live_price": 7.721e-09,
       "peak_price": 8.035e-09,
       "peak_roi_pct": 8.8,
-      "live_roi_pct": 4.79,
+      "live_roi_pct": 4.55,
       "max_drawdown_pct": -6.72,
       "roi_history": [
-        5.85,
         5.85,
         5.84,
         5.77,
@@ -484,7 +483,8 @@
         5.02,
         5.17,
         4.94,
-        4.79
+        4.79,
+        4.55
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -492,7 +492,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 4.79,
+      "effective_roi_pct": 4.55,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -558,7 +558,6 @@
       "roi_history": [
         -5.32,
         -5.32,
-        -5.32,
         -5.43,
         -5.43,
         -5.43,
@@ -567,9 +566,10 @@
         -5.43,
         -5.43,
         -4.67,
+        -4.61,
         -4.61
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
@@ -794,13 +794,12 @@
       "catalyst": "链上真实放量，多平台热点共振",
       "found_at": "2026-12-10 08:21",
       "recommended_price": 0.0009126,
-      "live_price": 0.0008325,
+      "live_price": 0.000841,
       "peak_price": 0.0009365,
       "peak_roi_pct": 2.62,
-      "live_roi_pct": -8.78,
+      "live_roi_pct": -7.85,
       "max_drawdown_pct": -14.07,
       "roi_history": [
-        -8.66,
         -8.79,
         -5.5,
         -5.5,
@@ -811,15 +810,16 @@
         -10.65,
         -9.88,
         -10.09,
-        -8.78
+        -8.78,
+        -7.85
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -8.78,
+      "effective_roi_pct": -7.85,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -6443,22 +6443,22 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-11 03:31",
+  "updated_at": "2026-12-11 03:41",
   "evolution_state": {
-    "generation": 1009,
-    "last_evolved_at": "2026-12-11 03:30",
+    "generation": 1010,
+    "last_evolved_at": "2026-12-11 03:40",
     "win_rate_pct": 22.5,
-    "avg_roi_pct": -12.85,
+    "avg_roi_pct": -12.84,
     "payoff_ratio": 1.9,
-    "expectancy_pct": -12.93,
+    "expectancy_pct": -12.92,
     "total_tested": 80,
     "closed_count": 75,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 54笔, 胜率27.8%, 中位-20.1%, 盈亏比2.51 | 🏛️ 叙事价值: 26笔, 胜率11.5%, 中位-24.2%, 盈亏比0.75",
     "missed_alpha_summary": "捕获 1 个>24h币龄翻倍漏网热点（断点分布: entry_timing:1个） | 错失$TWO主要因买盘占比未达预期，需优化买盘占比分析及豁免条件。",
-    "best_generation": 1008,
-    "best_expectancy_pct": -12.93,
+    "best_generation": 1009,
+    "best_expectancy_pct": -12.92,
     "consecutive_degradations": 0,
     "guardrails": {
       "min_mc_wan": 25.0,
@@ -6493,14 +6493,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 995,
-        "at": "2026-12-11 01:10",
-        "win_rate_pct": 23.8,
-        "expectancy_pct": -13.48,
-        "payoff_ratio": 1.74,
-        "rolled_back": false
-      },
       {
         "generation": 996,
         "at": "2026-12-11 01:20",
@@ -6612,14 +6604,21 @@
         "expectancy_pct": -12.93,
         "payoff_ratio": 1.9,
         "rolled_back": false
+      },
+      {
+        "generation": 1010,
+        "at": "2026-12-11 03:40",
+        "win_rate_pct": 22.5,
+        "expectancy_pct": -12.92,
+        "payoff_ratio": 1.9,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率低，期望负值，叙事价值类胜率更低，期望更负；历代绩效持续下滑。",
+    "evolution_reason": "高波Meme胜率持续走低，影响整体胜率；叙事价值类样本虽胜率较低，但盈亏比尚可，需调整策略。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：高波Meme胜率低于30%，收紧max_meme_mc_wan至200.0。",
-      "铁律2（含明确量化条件）：极微盘市值低于15万，提高min_mc_wan至25.0。",
-      "铁律3（含明确量化条件）：24小时涨幅上限超过1000%，收紧24h涨幅上限。",
-      "铁律4（含明确量化条件）：单笔期望收益低于-10%，暂停交易。"
+      "铁律1（含明确量化条件）：高波Meme胜率低于20%时，减少仓位至50%以下。",
+      "铁律2（含明确量化条件）：叙事价值类样本盈亏比低于1.0时，避免参与。",
+      "铁律3（含明确量化条件）：单笔交易期望收益低于-10%时，暂停交易并重新评估策略。"
     ]
   },
   "trending_symbols": [
