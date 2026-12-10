@@ -234,13 +234,12 @@
       "catalyst": "链上真实放量，多平台热点共振",
       "found_at": "2026-12-10 12:21",
       "recommended_price": 7.385e-09,
-      "live_price": 7.413e-09,
+      "live_price": 7.433e-09,
       "peak_price": 7.892e-09,
       "peak_roi_pct": 6.87,
-      "live_roi_pct": 0.38,
+      "live_roi_pct": 0.65,
       "max_drawdown_pct": -6.72,
       "roi_history": [
-        -4.69,
         -3.55,
         -1.75,
         5.24,
@@ -251,15 +250,16 @@
         0.68,
         0.53,
         0.74,
-        0.38
+        0.38,
+        0.65
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.38,
+      "effective_roi_pct": 0.65,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -323,7 +323,7 @@
       "live_roi_pct": 3.91,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        3.69,
+        3.91,
         3.91,
         3.91,
         3.91,
@@ -561,13 +561,12 @@
       "catalyst": "链上真实放量，多平台热点共振",
       "found_at": "2026-12-10 08:21",
       "recommended_price": 0.0009126,
-      "live_price": 0.0008383,
+      "live_price": 0.0008221,
       "peak_price": 0.0009365,
       "peak_roi_pct": 2.62,
-      "live_roi_pct": -8.14,
+      "live_roi_pct": -9.92,
       "max_drawdown_pct": -14.07,
       "roi_history": [
-        -0.22,
         -0.19,
         -1.94,
         -1.81,
@@ -578,7 +577,8 @@
         -4.92,
         -4.68,
         -5.85,
-        -8.14
+        -8.14,
+        -9.92
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -586,7 +586,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -8.14,
+      "effective_roi_pct": -9.92,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -6411,14 +6411,14 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-10 17:41",
+  "updated_at": "2026-12-10 17:51",
   "evolution_state": {
-    "generation": 950,
-    "last_evolved_at": "2026-12-10 17:40",
+    "generation": 951,
+    "last_evolved_at": "2026-12-10 17:50",
     "win_rate_pct": 21.2,
-    "avg_roi_pct": -16.84,
+    "avg_roi_pct": -16.86,
     "payoff_ratio": 1.69,
-    "expectancy_pct": -16.91,
+    "expectancy_pct": -16.94,
     "total_tested": 80,
     "closed_count": 75,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -6461,14 +6461,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 936,
-        "at": "2026-12-10 15:20",
-        "win_rate_pct": 21.2,
-        "expectancy_pct": -16.91,
-        "payoff_ratio": 1.72,
-        "rolled_back": false
-      },
       {
         "generation": 937,
         "at": "2026-12-10 15:30",
@@ -6578,6 +6570,14 @@
         "at": "2026-12-10 17:40",
         "win_rate_pct": 21.2,
         "expectancy_pct": -16.91,
+        "payoff_ratio": 1.69,
+        "rolled_back": false
+      },
+      {
+        "generation": 951,
+        "at": "2026-12-10 17:50",
+        "win_rate_pct": 21.2,
+        "expectancy_pct": -16.94,
         "payoff_ratio": 1.69,
         "rolled_back": false
       }
