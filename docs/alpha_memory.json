@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 21:41",
+  "updated_at": "2026-12-10 21:43",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -2598,7 +2598,7 @@
       "id": "pb_offense_2",
       "mode": "offense",
       "title": "二波洗盘突破豁免",
-      "condition_desc": "币龄>24小时、买盘>=55%且流动性>=3万时，豁免6小时深洗盘拦截",
+      "condition_desc": "币龄>24小时、买盘占比≥55%且流动性≥3万时，豁免6小时深洗盘拦截",
       "conditions": {
         "min_pool_age_hours": 24.0,
         "min_liq_wan": 3.0,
@@ -2611,7 +2611,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-10 18:02"
+      "updated_at": "2026-12-10 21:43"
     },
     {
       "id": "pb_defense_3",
@@ -28736,36 +28736,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "486",
-      "chain": "solana",
-      "chg_24h": 339.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 1453.0705298000573,
-      "stage": "mc_liq",
-      "detail": "市值($5.32万)或流动性($1.7万)超出当前闸门",
-      "recorded_at": "2026-12-04 09:48"
-    },
-    {
-      "symbol": "FIGHT",
-      "chain": "coingecko",
-      "chg_24h": -21.46,
-      "chg_7d": 535.53,
-      "pool_age_hours": 48.0,
-      "stage": "mc_liq",
-      "detail": "市值($5230.25万)或流动性($154.35万)超出当前闸门",
-      "recorded_at": "2026-12-04 12:02"
-    },
-    {
-      "symbol": "486",
-      "chain": "solana",
-      "chg_24h": 378.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 1455.2910925277736,
-      "stage": "mc_liq",
-      "detail": "市值($6.01万)或流动性($1.81万)超出当前闸门",
-      "recorded_at": "2026-12-04 12:02"
-    },
-    {
       "symbol": "ROTH",
       "chain": "solana",
       "chg_24h": 205.0,
@@ -29934,6 +29904,36 @@
       "stage": "mc_above_guardrail",
       "detail": "市值 $4010.6万 已超出当前上限 $1000万",
       "recorded_at": "2026-12-10 18:02"
+    },
+    {
+      "symbol": "TWO",
+      "chain": "solana",
+      "chg_24h": 524.007,
+      "chg_7d": 0.0,
+      "pool_age_hours": 25.550107995735274,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(54.4% < 58.0%)",
+      "recorded_at": "2026-12-10 21:43"
+    },
+    {
+      "symbol": "PRUSD",
+      "chain": "bsc",
+      "chg_24h": 279.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 499.1004583434264,
+      "stage": "mc_liq",
+      "detail": "市值($3823.11万)或流动性($1.41万)超出当前闸门",
+      "recorded_at": "2026-12-10 21:43"
+    },
+    {
+      "symbol": "CHUMP",
+      "chain": "robinhood",
+      "chg_24h": 106.556,
+      "chg_7d": 0.0,
+      "pool_age_hours": 3179.9784413409234,
+      "stage": "cio_veto",
+      "detail": "AI分 45.0 / 综合分 57.3 低于门槛(75.0)",
+      "recorded_at": "2026-12-10 21:43"
     }
   ]
 }
