@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 8 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 9 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -41,30 +41,31 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Sports",
-      "word": "#Sports",
+      "keyword": "#Made in USA",
+      "word": "#Made in USA",
       "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Reality Ecosystem",
+      "word": "#Reality Ecosystem",
+      "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Binance Alpha Spot",
       "word": "#Binance Alpha Spot",
-      "heat": 84,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Synthetic Dollar",
-      "word": "#Synthetic Dollar",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Bitcoin($BTC), Hyperliquid($HYPE), Venice Token($VVV), Pudgy Penguins($PENGU), Pons($PONS), NEAR Protocol($NEAR), Starknet($STRK), World Liberty Financial($WLFI)",
-    "🌊 [链上TVL异动] Lista DEX (Dexs) TVL 7日激增 +340.2% 至 $41.1M",
-    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +331.3% 至 $8.8M",
+    "🔥 [全网热搜飙升] Apro($AT), EVAA Protocol($EVAA), Solana($SOL), Monad($MON), Bitway($BTW), Bittensor($TAO), Ethena($ENA), Pudgy Penguins($PENGU)",
+    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +351.0% 至 $8.9M",
     "🌊 [链上TVL异动] Templar Precept (Lending) TVL 7日激增 +238.7% 至 $5.0M",
-    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +186.6% 至 $14.2M",
+    "🌊 [链上TVL异动] Lista DEX (Dexs) TVL 7日激增 +194.0% 至 $41.1M",
+    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +191.9% 至 $14.2M",
+    "📰 [媒体快讯] Bitcoin extends losses as AI financing fears hit Asian stocks",
     "📰 [媒体快讯] Anthropic warns it may be unable to stop AI from deploying itself",
     "📰 [媒体快讯] Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
     "📰 [媒体快讯] Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express"
@@ -74,13 +75,13 @@
       "id": "binance-buildkey-tge",
       "name": "Binance Buildkey TGE",
       "source": "🔥早期资金点火",
-      "change_24h": 11.82,
+      "change_24h": 23.99,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "binance-buildkey-tge",
       "赛道名称": "Binance Buildkey TGE",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 11.82,
+      "24h涨幅(%)": 23.99,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -88,13 +89,13 @@
       "id": "yield-farming",
       "name": "Yield Farming",
       "source": "🔥早期资金点火",
-      "change_24h": 7.06,
+      "change_24h": 14.53,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "yield-farming",
       "赛道名称": "Yield Farming",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 7.06,
+      "24h涨幅(%)": 14.53,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -102,13 +103,27 @@
       "id": "fan-token",
       "name": "Fan Token",
       "source": "🔥早期资金点火",
-      "change_24h": 6.41,
+      "change_24h": 11.45,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "fan-token",
       "赛道名称": "Fan Token",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 6.41,
+      "24h涨幅(%)": 11.45,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "made-in-usa",
+      "name": "Made in USA",
+      "source": "🔥早期资金点火",
+      "change_24h": 9.79,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "made-in-usa",
+      "赛道名称": "Made in USA",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 9.79,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -165,20 +180,6 @@
       "赛道名称": "Robinhood Chain Meme",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 7.73,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "venice-ecosystem",
-      "name": "Venice Ecosystem",
-      "source": "🔥早期资金点火",
-      "change_24h": 5.67,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "venice-ecosystem",
-      "赛道名称": "Venice Ecosystem",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 5.67,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -6395,20 +6396,16 @@
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
     "content": "最新捕获赛道：Binance Buildkey TGE, Yield Farming, Fan Token",
-    "time": "2026-12-11 12:02"
+    "time": "2026-12-11 17:00"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Bitcoin($BTC), Hyperliquid($HYPE), Venice Token($VVV), Pudgy Penguins($PENGU), Pons($PONS), NEAR Protocol($NEAR), Starknet($STRK), World Liberty Financial($WLFI)"
+      "title": "全网热搜飙升: Apro($AT), EVAA Protocol($EVAA), Solana($SOL), Monad($MON), Bitway($BTW), Bittensor($TAO), Ethena($ENA), Pudgy Penguins($PENGU)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Lista DEX (Dexs) TVL 7日激增 +340.2% 至 $41.1M"
-    },
-    {
-      "type": "🌊 TVL异动",
-      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +331.3% 至 $8.8M"
+      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +351.0% 至 $8.9M"
     },
     {
       "type": "🌊 TVL异动",
@@ -6416,7 +6413,15 @@
     },
     {
       "type": "🌊 TVL异动",
-      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +186.6% 至 $14.2M"
+      "title": "Lista DEX (Dexs) TVL 7日激增 +194.0% 至 $41.1M"
+    },
+    {
+      "type": "🌊 TVL异动",
+      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +191.9% 至 $14.2M"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "Bitcoin extends losses as AI financing fears hit Asian stocks"
     },
     {
       "type": "📰 媒体快讯",
@@ -6451,25 +6456,25 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Sports",
-      "word": "#Sports",
+      "keyword": "#Made in USA",
+      "word": "#Made in USA",
       "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Reality Ecosystem",
+      "word": "#Reality Ecosystem",
+      "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Binance Alpha Spot",
       "word": "#Binance Alpha Spot",
-      "heat": 84,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Synthetic Dollar",
-      "word": "#Synthetic Dollar",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-11 16:51",
+  "updated_at": "2026-12-11 17:01:06 (UTC+8)",
   "evolution_state": {
     "generation": 1090,
     "last_evolved_at": "2026-12-11 16:50",
@@ -6482,7 +6487,7 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 58笔, 胜率27.6%, 中位-19.4%, 盈亏比2.49 | 🏛️ 叙事价值: 22笔, 胜率9.1%, 中位-22.1%, 盈亏比1.09",
-    "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个, mc_above_guardrail:1个, entry_timing:1个） | 错失标的主要因市值、流动性、买盘占比等断点，需优化阈值和时机判断。",
+    "missed_alpha_summary": "捕获 8 个>24h币龄翻倍漏网热点（断点分布: mc_liq:4个, entry_timing:1个, mc_above_guardrail:3个） | 错失标的主要因断点如市值、流动性超出闸门或脉冲过猛，需优化断点识别与拦截策略。",
     "best_generation": 1089,
     "best_expectancy_pct": -10.43,
     "consecutive_degradations": 0,
@@ -6648,14 +6653,14 @@
     ]
   },
   "trending_symbols": [
-    "BTC",
-    "HYPE",
-    "VVV",
-    "PENGU",
-    "PONS",
-    "NEAR",
-    "STRK",
-    "WLFI"
+    "AT",
+    "EVAA",
+    "SOL",
+    "MON",
+    "BTW",
+    "TAO",
+    "ENA",
+    "PENGU"
   ],
   "vc_entities": [],
   "allocation_matrix": [
@@ -6681,9 +6686,9 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Sports",
+      "track": "Made in USA",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Sports 头部高流动性核心协议",
+      "leader": "Made in USA 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
