@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 9 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 10 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -23,48 +23,49 @@
   },
   "keywords": [
     {
+      "keyword": "#Prediction Markets",
+      "word": "#Prediction Markets",
+      "heat": 92,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
       "keyword": "#Binance Buildkey T",
       "word": "#Binance Buildkey T",
-      "heat": 92,
+      "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Yield Farming",
       "word": "#Yield Farming",
-      "heat": 90,
+      "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Fan Token",
-      "word": "#Fan Token",
-      "heat": 88,
+      "keyword": "#Gambling (GambleFi",
+      "word": "#Gambling (GambleFi",
+      "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Yield Aggregator",
+      "word": "#Yield Aggregator",
+      "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Made in USA",
       "word": "#Made in USA",
-      "heat": 86,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Reality Ecosystem",
-      "word": "#Reality Ecosystem",
-      "heat": 84,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Binance Alpha Spot",
-      "word": "#Binance Alpha Spot",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Apro($AT), EVAA Protocol($EVAA), Solana($SOL), Monad($MON), Bitway($BTW), Bittensor($TAO), Ethena($ENA), Pudgy Penguins($PENGU)",
-    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +351.0% 至 $8.9M",
+    "🔥 [全网热搜飙升] Apro($AT), Predict.fun($PREDICT), Bitcoin($BTC), Bitway($BTW), Starknet($STRK), Monad($MON), Pudgy Penguins($PENGU), Zcash($ZEC)",
+    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +352.4% 至 $8.9M",
     "🌊 [链上TVL异动] Templar Precept (Lending) TVL 7日激增 +238.7% 至 $5.0M",
-    "🌊 [链上TVL异动] Lista DEX (Dexs) TVL 7日激增 +194.0% 至 $41.1M",
-    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +191.9% 至 $14.2M",
+    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +196.1% 至 $14.1M",
+    "🌊 [链上TVL异动] Lista DEX (Dexs) TVL 7日激增 +195.2% 至 $41.1M",
+    "📰 [媒体快讯] HTX DeepThink：高利率加重 AI 融资压力，比特币 ETF 资金短暂回流尚难确认周期底部",
     "📰 [媒体快讯] Bitcoin extends losses as AI financing fears hit Asian stocks",
     "📰 [媒体快讯] Anthropic warns it may be unable to stop AI from deploying itself",
     "📰 [媒体快讯] Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
@@ -72,16 +73,30 @@
   ],
   "tracks": [
     {
+      "id": "prediction-markets",
+      "name": "Prediction Markets",
+      "source": "🔥早期资金点火",
+      "change_24h": 19.55,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "prediction-markets",
+      "赛道名称": "Prediction Markets",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 19.55,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
       "id": "binance-buildkey-tge",
       "name": "Binance Buildkey TGE",
       "source": "🔥早期资金点火",
-      "change_24h": 23.99,
+      "change_24h": 18.54,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "binance-buildkey-tge",
       "赛道名称": "Binance Buildkey TGE",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 23.99,
+      "24h涨幅(%)": 18.54,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -89,13 +104,27 @@
       "id": "yield-farming",
       "name": "Yield Farming",
       "source": "🔥早期资金点火",
-      "change_24h": 14.53,
+      "change_24h": 16.72,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "yield-farming",
       "赛道名称": "Yield Farming",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 14.53,
+      "24h涨幅(%)": 16.72,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "gambling",
+      "name": "Gambling (GambleFi)",
+      "source": "🔥早期资金点火",
+      "change_24h": 13.98,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "gambling",
+      "赛道名称": "Gambling (GambleFi)",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 13.98,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -152,34 +181,6 @@
       "赛道名称": "Yield Aggregator",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 10.59,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "synthetic-issuer",
-      "name": "Synthetic Issuer",
-      "source": "🔥早期资金点火",
-      "change_24h": 3.39,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "synthetic-issuer",
-      "赛道名称": "Synthetic Issuer",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 3.39,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "robinhood-chain-meme",
-      "name": "Robinhood Chain Meme",
-      "source": "🔥早期资金点火",
-      "change_24h": 7.73,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "robinhood-chain-meme",
-      "赛道名称": "Robinhood Chain Meme",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 7.73,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -6395,17 +6396,17 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：Binance Buildkey TGE, Yield Farming, Fan Token",
-    "time": "2026-12-11 17:00"
+    "content": "最新捕获赛道：Prediction Markets, Binance Buildkey TGE, Yield Farming",
+    "time": "2026-12-11 18:03"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Apro($AT), EVAA Protocol($EVAA), Solana($SOL), Monad($MON), Bitway($BTW), Bittensor($TAO), Ethena($ENA), Pudgy Penguins($PENGU)"
+      "title": "全网热搜飙升: Apro($AT), Predict.fun($PREDICT), Bitcoin($BTC), Bitway($BTW), Starknet($STRK), Monad($MON), Pudgy Penguins($PENGU), Zcash($ZEC)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +351.0% 至 $8.9M"
+      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +352.4% 至 $8.9M"
     },
     {
       "type": "🌊 TVL异动",
@@ -6413,11 +6414,15 @@
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Lista DEX (Dexs) TVL 7日激增 +194.0% 至 $41.1M"
+      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +196.1% 至 $14.1M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +191.9% 至 $14.2M"
+      "title": "Lista DEX (Dexs) TVL 7日激增 +195.2% 至 $41.1M"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "HTX DeepThink：高利率加重 AI 融资压力，比特币 ETF 资金短暂回流尚难确认周期底部"
     },
     {
       "type": "📰 媒体快讯",
@@ -6438,43 +6443,43 @@
   ],
   "hot_keywords": [
     {
+      "keyword": "#Prediction Markets",
+      "word": "#Prediction Markets",
+      "heat": 92,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
       "keyword": "#Binance Buildkey T",
       "word": "#Binance Buildkey T",
-      "heat": 92,
+      "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Yield Farming",
       "word": "#Yield Farming",
-      "heat": 90,
+      "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Fan Token",
-      "word": "#Fan Token",
-      "heat": 88,
+      "keyword": "#Gambling (GambleFi",
+      "word": "#Gambling (GambleFi",
+      "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Yield Aggregator",
+      "word": "#Yield Aggregator",
+      "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Made in USA",
       "word": "#Made in USA",
-      "heat": 86,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Reality Ecosystem",
-      "word": "#Reality Ecosystem",
-      "heat": 84,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Binance Alpha Spot",
-      "word": "#Binance Alpha Spot",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-11 18:01",
+  "updated_at": "2026-12-11 18:03:28 (UTC+8)",
   "evolution_state": {
     "generation": 1097,
     "last_evolved_at": "2026-12-11 18:00",
@@ -6487,7 +6492,7 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 58笔, 胜率27.6%, 中位-19.9%, 盈亏比2.49 | 🏛️ 叙事价值: 22笔, 胜率9.1%, 中位-22.1%, 盈亏比1.09",
-    "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个, mc_above_guardrail:1个, entry_timing:1个） | 错失标的主要因市值、流动性、买盘占比等断点，需优化阈值和时机判断。",
+    "missed_alpha_summary": "捕获 8 个>24h币龄翻倍漏网热点（断点分布: cio_veto:1个, mc_liq:6个, mc_above_guardrail:1个） | 错失标的主要因断点包括AI评分不足、市值或流动性超出阈值、市值超出上限。改进方向为优化评分模型、调整阈值设置。",
     "best_generation": 1089,
     "best_expectancy_pct": -10.43,
     "consecutive_degradations": 0,
@@ -6654,16 +6659,23 @@
   },
   "trending_symbols": [
     "AT",
-    "EVAA",
-    "SOL",
-    "MON",
+    "PREDICT",
+    "BTC",
     "BTW",
-    "TAO",
-    "ENA",
-    "PENGU"
+    "STRK",
+    "MON",
+    "PENGU",
+    "ZEC"
   ],
   "vc_entities": [],
   "allocation_matrix": [
+    {
+      "track": "Prediction Markets",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Prediction Markets 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
     {
       "track": "Binance Buildkey TGE",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
@@ -6679,16 +6691,9 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Fan Token",
+      "track": "Gambling (GambleFi)",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Fan Token 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
-      "track": "Made in USA",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Made in USA 头部高流动性核心协议",
+      "leader": "Gambling (GambleFi) 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
