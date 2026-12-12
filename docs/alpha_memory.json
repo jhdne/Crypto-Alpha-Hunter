@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 05:51",
+  "updated_at": "2026-12-13 06:02",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -2819,7 +2819,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-13 05:49"
+      "updated_at": "2026-12-13 06:02"
     },
     {
       "id": "pb_defense_3",
@@ -28944,86 +28944,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "AMC",
-      "chain": "eth",
-      "chg_24h": 654.03,
-      "chg_7d": 0.0,
-      "pool_age_hours": 28.501039247512818,
-      "stage": "mc_liq",
-      "detail": "市值($245.59万)或流动性($11.8万)超出当前闸门",
-      "recorded_at": "2026-12-08 18:02"
-    },
-    {
-      "symbol": "PISTACIO",
-      "chain": "solana",
-      "chg_24h": 193.026,
-      "chg_7d": 0.0,
-      "pool_age_hours": 2510.661594818963,
-      "stage": "mc_liq",
-      "detail": "市值($12.27万)或流动性($4.03万)超出当前闸门",
-      "recorded_at": "2026-12-08 18:02"
-    },
-    {
-      "symbol": "POWER",
-      "chain": "coingecko",
-      "chg_24h": -33.56,
-      "chg_7d": 105.65,
-      "pool_age_hours": 48.0,
-      "stage": "mc_liq",
-      "detail": "市值($2.75万)或流动性($5.44万)超出当前闸门",
-      "recorded_at": "2026-12-08 18:02"
-    },
-    {
-      "symbol": "LIANG",
-      "chain": "solana",
-      "chg_24h": 481.397,
-      "chg_7d": 0.0,
-      "pool_age_hours": 134.9209144930045,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(51.6% < 58.0%)",
-      "recorded_at": "2026-12-09 00:03"
-    },
-    {
-      "symbol": "HOODCAT",
-      "chain": "robinhood",
-      "chg_24h": 251.748,
-      "chg_7d": 0.0,
-      "pool_age_hours": 34.19784892340501,
-      "stage": "mc_liq",
-      "detail": "市值($1052.31万)或流动性($24.17万)超出当前闸门",
-      "recorded_at": "2026-12-09 00:03"
-    },
-    {
-      "symbol": "EDEN",
-      "chain": "coingecko",
-      "chg_24h": 103.98,
-      "chg_7d": 83.51,
-      "pool_age_hours": 48.0,
-      "stage": "mc_above_guardrail",
-      "detail": "市值 $3252.0万 已超出当前上限 $1000万",
-      "recorded_at": "2026-12-09 00:03"
-    },
-    {
-      "symbol": "POWER",
-      "chain": "coingecko",
-      "chg_24h": -32.37,
-      "chg_7d": 101.81,
-      "pool_age_hours": 48.0,
-      "stage": "mc_liq",
-      "detail": "市值($2.75万)或流动性($5.44万)超出当前闸门",
-      "recorded_at": "2026-12-09 00:03"
-    },
-    {
-      "symbol": "BTW",
-      "chain": "polygon",
-      "chg_24h": 4.546082027264234e+28,
-      "chg_7d": 0.0,
-      "pool_age_hours": 8425.588494089312,
-      "stage": "mc_above_guardrail",
-      "detail": "市值 $6101.8万 已超出当前上限 $1000万",
-      "recorded_at": "2026-12-09 01:53"
-    },
-    {
       "symbol": "ALM",
       "chain": "bsc",
       "chg_24h": 2907.028,
@@ -30142,6 +30062,86 @@
       "stage": "mc_liq",
       "detail": "市值($470.26万)或流动性($50.11万)超出当前闸门",
       "recorded_at": "2026-12-13 05:49"
+    },
+    {
+      "symbol": "HACKED",
+      "chain": "solana",
+      "chg_24h": 451.573,
+      "chg_7d": 0.0,
+      "pool_age_hours": 415.9664293415017,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(52.3% < 58.0%)",
+      "recorded_at": "2026-12-13 06:02"
+    },
+    {
+      "symbol": "FINE",
+      "chain": "eth",
+      "chg_24h": 292.231,
+      "chg_7d": 0.0,
+      "pool_age_hours": 121.49009934597545,
+      "stage": "mc_liq",
+      "detail": "市值($1317.34万)或流动性($27.66万)超出当前闸门",
+      "recorded_at": "2026-12-13 06:02"
+    },
+    {
+      "symbol": "AT",
+      "chain": "coingecko",
+      "chg_24h": -1.74,
+      "chg_7d": 277.83,
+      "pool_age_hours": 48.0,
+      "stage": "mc_liq",
+      "detail": "市值($4726.51万)或流动性($129.55万)超出当前闸门",
+      "recorded_at": "2026-12-13 06:02"
+    },
+    {
+      "symbol": "MERKLE",
+      "chain": "solana",
+      "chg_24h": 233.009,
+      "chg_7d": 0.0,
+      "pool_age_hours": 39.892043836447925,
+      "stage": "mc_liq",
+      "detail": "市值($6.66万)或流动性($1.69万)超出当前闸门",
+      "recorded_at": "2026-12-13 06:02"
+    },
+    {
+      "symbol": "WIZARDCAT",
+      "chain": "solana",
+      "chg_24h": 232.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 434.1647863274813,
+      "stage": "mc_liq",
+      "detail": "市值($6.62万)或流动性($1.72万)超出当前闸门",
+      "recorded_at": "2026-12-13 06:02"
+    },
+    {
+      "symbol": "EDEN",
+      "chain": "coingecko",
+      "chg_24h": 5.26,
+      "chg_7d": 177.48,
+      "pool_age_hours": 48.0,
+      "stage": "mc_above_guardrail",
+      "detail": "市值 $3630.3万 已超出当前上限 $1000万",
+      "recorded_at": "2026-12-13 06:02"
+    },
+    {
+      "symbol": "RIVER",
+      "chain": "coingecko",
+      "chg_24h": 17.16,
+      "chg_7d": 116.15,
+      "pool_age_hours": 48.0,
+      "stage": "mc_liq",
+      "detail": "市值($4537.89万)或流动性($62.58万)超出当前闸门",
+      "recorded_at": "2026-12-13 06:02"
+    },
+    {
+      "symbol": "BONER",
+      "chain": "robinhood",
+      "chg_24h": 107.192,
+      "chg_7d": 0.0,
+      "pool_age_hours": 2737.0370438296263,
+      "stage": "mc_liq",
+      "detail": "市值($484.89万)或流动性($51.45万)超出当前闸门",
+      "recorded_at": "2026-12-13 06:02"
     }
   ]
 }
