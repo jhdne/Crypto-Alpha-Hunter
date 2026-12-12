@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 6 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 10 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -23,62 +23,108 @@
   },
   "keywords": [
     {
-      "keyword": "#Robinhood Chain Me",
-      "word": "#Robinhood Chain Me",
+      "keyword": "#Reality Ecosystem",
+      "word": "#Reality Ecosystem",
       "heat": 92,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Made in USA",
-      "word": "#Made in USA",
+      "keyword": "#Robinhood Chain Me",
+      "word": "#Robinhood Chain Me",
       "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Reality Ecosystem",
-      "word": "#Reality Ecosystem",
+      "keyword": "#Rollups-as-a-Servi",
+      "word": "#Rollups-as-a-Servi",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Venice Ecosystem",
-      "word": "#Venice Ecosystem",
+      "keyword": "#Privacy Coins",
+      "word": "#Privacy Coins",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Decentralized Iden",
-      "word": "#Decentralized Iden",
+      "keyword": "#Cat-Themed",
+      "word": "#Cat-Themed",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#SocialFi",
-      "word": "#SocialFi",
+      "keyword": "#Derivatives",
+      "word": "#Derivatives",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Pudgy Penguins($PENGU), Predict.fun($PREDICT), Solana($SOL), Bitway($BTW), Sui($SUI), Bitcoin($BTC), EVAA Protocol($EVAA), Pi Network($PI)",
-    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +498.9% 至 $9.9M",
+    "🔥 [全网热搜飙升] Pudgy Penguins($PENGU), Bitcoin($BTC), EVAA Protocol($EVAA), Bitway($BTW), Quantus($QTC), Zcash($ZEC), Ethereum($ETH), Solana($SOL)",
+    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +508.4% 至 $9.9M",
     "🌊 [链上TVL异动] Templar Precept (Lending) TVL 7日激增 +238.7% 至 $5.0M",
-    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +220.0% 至 $14.2M",
-    "🌊 [链上TVL异动] Lista DEX (Dexs) TVL 7日激增 +209.5% 至 $41.2M",
+    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +232.5% 至 $14.2M",
+    "🌊 [链上TVL异动] Lista DEX (Dexs) TVL 7日激增 +216.5% 至 $41.2M",
+    "📰 [媒体快讯] 分析：加密交易者从大宗商品转向AI资产，芯片及存储股永续合约交易量占比超50%",
+    "📰 [媒体快讯] 神鱼称其Agent链上抢救3760万美元的KAS，原持有人可核验身份后申请领回",
+    "📰 [媒体快讯] 稳定币薪资基础设施公司PACT完成新一轮战略融资，Maven 11等参投",
+    "📰 [媒体快讯] Coinbase chief Armstrong says crypto will become preferred currency of AI",
     "📰 [媒体快讯] Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook"
   ],
   "tracks": [
     {
+      "id": "reality-ecosystem",
+      "name": "Reality Ecosystem",
+      "source": "🔥早期资金点火",
+      "change_24h": 7.32,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "reality-ecosystem",
+      "赛道名称": "Reality Ecosystem",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 7.32,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
       "id": "robinhood-chain-meme",
       "name": "Robinhood Chain Meme",
       "source": "🔥早期资金点火",
-      "change_24h": 30.38,
+      "change_24h": 7.11,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "robinhood-chain-meme",
       "赛道名称": "Robinhood Chain Meme",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 30.38,
+      "24h涨幅(%)": 7.11,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "rollups-as-a-service-raas",
+      "name": "Rollups-as-a-Service (RaaS)",
+      "source": "🔥早期资金点火",
+      "change_24h": 3.99,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "rollups-as-a-service-raas",
+      "赛道名称": "Rollups-as-a-Service (RaaS)",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 3.99,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "privacy-coins",
+      "name": "Privacy Coins",
+      "source": "🔥早期资金点火",
+      "change_24h": 3.81,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "privacy-coins",
+      "赛道名称": "Privacy Coins",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 3.81,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -93,20 +139,6 @@
       "赛道名称": "Made in USA",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 14.13,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "reality-ecosystem",
-      "name": "Reality Ecosystem",
-      "source": "🔥早期资金点火",
-      "change_24h": 7.63,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "reality-ecosystem",
-      "赛道名称": "Reality Ecosystem",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 7.63,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -149,34 +181,6 @@
       "赛道名称": "Binance Buildkey TGE",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 11.6,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "prediction-markets",
-      "name": "Prediction Markets",
-      "source": "🔥早期资金点火",
-      "change_24h": 7.77,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "prediction-markets",
-      "赛道名称": "Prediction Markets",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 7.77,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "yield-farming",
-      "name": "Yield Farming",
-      "source": "🔥早期资金点火",
-      "change_24h": 10.06,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "yield-farming",
-      "赛道名称": "Yield Farming",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 10.06,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -6425,17 +6429,17 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：Robinhood Chain Meme, Made in USA, Reality Ecosystem",
-    "time": "2026-12-12 18:02"
+    "content": "最新捕获赛道：Reality Ecosystem, Robinhood Chain Meme, Rollups-as-a-Service (RaaS)",
+    "time": "2026-12-13 00:02"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Pudgy Penguins($PENGU), Predict.fun($PREDICT), Solana($SOL), Bitway($BTW), Sui($SUI), Bitcoin($BTC), EVAA Protocol($EVAA), Pi Network($PI)"
+      "title": "全网热搜飙升: Pudgy Penguins($PENGU), Bitcoin($BTC), EVAA Protocol($EVAA), Bitway($BTW), Quantus($QTC), Zcash($ZEC), Ethereum($ETH), Solana($SOL)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +498.9% 至 $9.9M"
+      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +508.4% 至 $9.9M"
     },
     {
       "type": "🌊 TVL异动",
@@ -6443,11 +6447,27 @@
     },
     {
       "type": "🌊 TVL异动",
-      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +220.0% 至 $14.2M"
+      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +232.5% 至 $14.2M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Lista DEX (Dexs) TVL 7日激增 +209.5% 至 $41.2M"
+      "title": "Lista DEX (Dexs) TVL 7日激增 +216.5% 至 $41.2M"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "分析：加密交易者从大宗商品转向AI资产，芯片及存储股永续合约交易量占比超50%"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "神鱼称其Agent链上抢救3760万美元的KAS，原持有人可核验身份后申请领回"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "稳定币薪资基础设施公司PACT完成新一轮战略融资，Maven 11等参投"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI"
     },
     {
       "type": "📰 媒体快讯",
@@ -6456,43 +6476,43 @@
   ],
   "hot_keywords": [
     {
-      "keyword": "#Robinhood Chain Me",
-      "word": "#Robinhood Chain Me",
+      "keyword": "#Reality Ecosystem",
+      "word": "#Reality Ecosystem",
       "heat": 92,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Made in USA",
-      "word": "#Made in USA",
+      "keyword": "#Robinhood Chain Me",
+      "word": "#Robinhood Chain Me",
       "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Reality Ecosystem",
-      "word": "#Reality Ecosystem",
+      "keyword": "#Rollups-as-a-Servi",
+      "word": "#Rollups-as-a-Servi",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Venice Ecosystem",
-      "word": "#Venice Ecosystem",
+      "keyword": "#Privacy Coins",
+      "word": "#Privacy Coins",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Decentralized Iden",
-      "word": "#Decentralized Iden",
+      "keyword": "#Cat-Themed",
+      "word": "#Cat-Themed",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#SocialFi",
-      "word": "#SocialFi",
+      "keyword": "#Derivatives",
+      "word": "#Derivatives",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-12 23:51",
+  "updated_at": "2026-12-13 00:02:15 (UTC+8)",
   "evolution_state": {
     "generation": 1278,
     "last_evolved_at": "2026-12-12 23:50",
@@ -6505,7 +6525,7 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🏛️ 叙事价值: 21笔, 胜率9.5%, 中位-21.4%, 盈亏比1.14 | 🌪️ 高波Meme: 59笔, 胜率25.4%, 中位-20.0%, 盈亏比2.65",
-    "missed_alpha_summary": "捕获 6 个>24h币龄翻倍漏网热点（断点分布: entry_timing:2个, mc_liq:3个, mc_above_guardrail:1个） | 错失标的主要因断点包括买盘占比偏弱、市值或流动性超出闸门、市值超出上限。改进方向为优化断点识别和调整闸门设置。",
+    "missed_alpha_summary": "捕获 5 个>24h币龄翻倍漏网热点（断点分布: mc_liq:4个, mc_above_guardrail:1个） | 错失标的主要因市值或流动性超出预设闸门，建议优化闸门设置和实时监控。",
     "best_generation": 1147,
     "best_expectancy_pct": -9.95,
     "consecutive_degradations": 0,
@@ -6672,30 +6692,16 @@
   },
   "trending_symbols": [
     "PENGU",
-    "PREDICT",
-    "SOL",
-    "BTW",
-    "SUI",
     "BTC",
     "EVAA",
-    "PI"
+    "BTW",
+    "QTC",
+    "ZEC",
+    "ETH",
+    "SOL"
   ],
   "vc_entities": [],
   "allocation_matrix": [
-    {
-      "track": "Robinhood Chain Meme",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Robinhood Chain Meme 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
-      "track": "Made in USA",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Made in USA 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
     {
       "track": "Reality Ecosystem",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
@@ -6704,9 +6710,23 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Venice Ecosystem",
+      "track": "Robinhood Chain Meme",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Venice Ecosystem 头部高流动性核心协议",
+      "leader": "Robinhood Chain Meme 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
+      "track": "Rollups-as-a-Service (RaaS)",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Rollups-as-a-Service (RaaS) 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
+      "track": "Privacy Coins",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Privacy Coins 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
