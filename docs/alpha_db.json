@@ -6,7 +6,7 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 8 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 7 条热搜、TVL与融资情报)"
     },
     "llm": {
       "ok": false,
@@ -23,26 +23,26 @@
   },
   "keywords": [
     {
-      "keyword": "#Reality Ecosystem",
-      "word": "#Reality Ecosystem",
+      "keyword": "#Yield Aggregator",
+      "word": "#Yield Aggregator",
       "heat": 92,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Robinhood Chain Me",
-      "word": "#Robinhood Chain Me",
-      "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Binance Buildkey T",
       "word": "#Binance Buildkey T",
+      "heat": 90,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Reality Ecosystem",
+      "word": "#Reality Ecosystem",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Yield Farming",
-      "word": "#Yield Farming",
+      "keyword": "#Prediction Markets",
+      "word": "#Prediction Markets",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -53,34 +53,75 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Binance Alpha Spot",
-      "word": "#Binance Alpha Spot",
+      "keyword": "#Gambling (GambleFi",
+      "word": "#Gambling (GambleFi",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Pudgy Penguins($PENGU), Bitway($BTW), Bitcoin($BTC), NEAR Protocol($NEAR), EVAA Protocol($EVAA), Pearl($PEARL), Algorand($ALGO), Zcash($ZEC)",
-    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +383.8% 至 $9.9M",
+    "🔥 [全网热搜飙升] Pudgy Penguins($PENGU), Bitcoin($BTC), Starknet($STRK), NEAR Protocol($NEAR), Avalanche($AVAX), Bitway($BTW), XRP($XRP), EVAA Protocol($EVAA)",
+    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +382.0% 至 $9.8M",
     "🌊 [链上TVL异动] Templar Precept (Lending) TVL 7日激增 +238.7% 至 $5.0M",
-    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +228.0% 至 $14.2M",
-    "🌊 [链上TVL异动] Lista DEX (Dexs) TVL 7日激增 +212.2% 至 $41.1M",
-    "📰 [媒体快讯] 华为2026年营收有望首破万亿元，昇腾AI芯片发货量已超百万",
+    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +222.1% 至 $14.2M",
+    "🌊 [链上TVL异动] Lista DEX (Dexs) TVL 7日激增 +211.8% 至 $41.1M",
     "📰 [媒体快讯] Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
     "📰 [媒体快讯] THORChain proposal offers nodes a way to turn away illicit funds"
   ],
   "tracks": [
     {
+      "id": "yield-aggregator",
+      "name": "Yield Aggregator",
+      "source": "🔥早期资金点火",
+      "change_24h": 13.68,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "yield-aggregator",
+      "赛道名称": "Yield Aggregator",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 13.68,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "binance-buildkey-tge",
+      "name": "Binance Buildkey TGE",
+      "source": "🔥早期资金点火",
+      "change_24h": 11.6,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "binance-buildkey-tge",
+      "赛道名称": "Binance Buildkey TGE",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 11.6,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
       "id": "reality-ecosystem",
       "name": "Reality Ecosystem",
       "source": "🔥早期资金点火",
-      "change_24h": 21.75,
+      "change_24h": 11.6,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "reality-ecosystem",
       "赛道名称": "Reality Ecosystem",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 21.75,
+      "24h涨幅(%)": 11.6,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "prediction-markets",
+      "name": "Prediction Markets",
+      "source": "🔥早期资金点火",
+      "change_24h": 7.77,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "prediction-markets",
+      "赛道名称": "Prediction Markets",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 7.77,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -99,20 +140,6 @@
       "人工状态": "允许深挖"
     },
     {
-      "id": "binance-buildkey-tge",
-      "name": "Binance Buildkey TGE",
-      "source": "🔥早期资金点火",
-      "change_24h": 11.07,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "binance-buildkey-tge",
-      "赛道名称": "Binance Buildkey TGE",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 11.07,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
       "id": "yield-farming",
       "name": "Yield Farming",
       "source": "🔥早期资金点火",
@@ -127,20 +154,6 @@
       "人工状态": "允许深挖"
     },
     {
-      "id": "yield-aggregator",
-      "name": "Yield Aggregator",
-      "source": "🔥早期资金点火",
-      "change_24h": 13.25,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "yield-aggregator",
-      "赛道名称": "Yield Aggregator",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 13.25,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
       "id": "binance-alpha-spotlight",
       "name": "Binance Alpha Spotlight",
       "source": "🔥早期资金点火",
@@ -151,20 +164,6 @@
       "赛道名称": "Binance Alpha Spotlight",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 7.72,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "prediction-markets",
-      "name": "Prediction Markets",
-      "source": "🔥早期资金点火",
-      "change_24h": 19.55,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "prediction-markets",
-      "赛道名称": "Prediction Markets",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 19.55,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -6412,17 +6411,17 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：Reality Ecosystem, Robinhood Chain Meme, Binance Buildkey TGE",
-    "time": "2026-12-12 12:02"
+    "content": "最新捕获赛道：Yield Aggregator, Binance Buildkey TGE, Reality Ecosystem",
+    "time": "2026-12-12 13:29"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Pudgy Penguins($PENGU), Bitway($BTW), Bitcoin($BTC), NEAR Protocol($NEAR), EVAA Protocol($EVAA), Pearl($PEARL), Algorand($ALGO), Zcash($ZEC)"
+      "title": "全网热搜飙升: Pudgy Penguins($PENGU), Bitcoin($BTC), Starknet($STRK), NEAR Protocol($NEAR), Avalanche($AVAX), Bitway($BTW), XRP($XRP), EVAA Protocol($EVAA)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +383.8% 至 $9.9M"
+      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +382.0% 至 $9.8M"
     },
     {
       "type": "🌊 TVL异动",
@@ -6430,15 +6429,11 @@
     },
     {
       "type": "🌊 TVL异动",
-      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +228.0% 至 $14.2M"
+      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +222.1% 至 $14.2M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Lista DEX (Dexs) TVL 7日激增 +212.2% 至 $41.1M"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "华为2026年营收有望首破万亿元，昇腾AI芯片发货量已超百万"
+      "title": "Lista DEX (Dexs) TVL 7日激增 +211.8% 至 $41.1M"
     },
     {
       "type": "📰 媒体快讯",
@@ -6451,26 +6446,26 @@
   ],
   "hot_keywords": [
     {
-      "keyword": "#Reality Ecosystem",
-      "word": "#Reality Ecosystem",
+      "keyword": "#Yield Aggregator",
+      "word": "#Yield Aggregator",
       "heat": 92,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Robinhood Chain Me",
-      "word": "#Robinhood Chain Me",
-      "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Binance Buildkey T",
       "word": "#Binance Buildkey T",
+      "heat": 90,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Reality Ecosystem",
+      "word": "#Reality Ecosystem",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Yield Farming",
-      "word": "#Yield Farming",
+      "keyword": "#Prediction Markets",
+      "word": "#Prediction Markets",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -6481,13 +6476,13 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Binance Alpha Spot",
-      "word": "#Binance Alpha Spot",
+      "keyword": "#Gambling (GambleFi",
+      "word": "#Gambling (GambleFi",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-12 13:21",
+  "updated_at": "2026-12-12 13:29:32 (UTC+8)",
   "evolution_state": {
     "generation": 1214,
     "last_evolved_at": "2026-12-12 13:20",
@@ -6500,7 +6495,7 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 59笔, 胜率25.4%, 中位-20.0%, 盈亏比2.63 | 🏛️ 叙事价值: 21笔, 胜率9.5%, 中位-21.4%, 盈亏比1.2",
-    "missed_alpha_summary": "捕获 8 个>24h币龄翻倍漏网热点（断点分布: mc_liq:5个, mc_above_guardrail:2个, entry_timing:1个） | 错失标的主要因断点统计和入场时机不当，需优化断点识别和入场时机判断。",
+    "missed_alpha_summary": "捕获 7 个>24h币龄翻倍漏网热点（断点分布: mc_liq:5个, mc_above_guardrail:1个, entry_timing:1个） | 错失标的主要因市值或流动性超出闸门、市值超出上限及买盘占比偏弱，需优化断点识别与入场时机。",
     "best_generation": 1147,
     "best_expectancy_pct": -9.95,
     "consecutive_degradations": 0,
@@ -6667,27 +6662,20 @@
   },
   "trending_symbols": [
     "PENGU",
-    "BTW",
     "BTC",
+    "STRK",
     "NEAR",
-    "EVAA",
-    "PEARL",
-    "ALGO",
-    "ZEC"
+    "AVAX",
+    "BTW",
+    "XRP",
+    "EVAA"
   ],
   "vc_entities": [],
   "allocation_matrix": [
     {
-      "track": "Reality Ecosystem",
+      "track": "Yield Aggregator",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Reality Ecosystem 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
-      "track": "Robinhood Chain Meme",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Robinhood Chain Meme 头部高流动性核心协议",
+      "leader": "Yield Aggregator 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
@@ -6699,9 +6687,16 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Yield Farming",
+      "track": "Reality Ecosystem",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Yield Farming 头部高流动性核心协议",
+      "leader": "Reality Ecosystem 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
+      "track": "Prediction Markets",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Prediction Markets 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
