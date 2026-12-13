@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 10 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 9 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -23,66 +23,107 @@
   },
   "keywords": [
     {
-      "keyword": "#Binance Buildkey T",
-      "word": "#Binance Buildkey T",
+      "keyword": "#AI Applications",
+      "word": "#AI Applications",
       "heat": 92,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#SocialFi",
-      "word": "#SocialFi",
-      "heat": 90,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Decentralized Iden",
-      "word": "#Decentralized Iden",
-      "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Fan Token",
       "word": "#Fan Token",
+      "heat": 90,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Binance Buildkey T",
+      "word": "#Binance Buildkey T",
+      "heat": 88,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Venice Ecosystem",
+      "word": "#Venice Ecosystem",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#AI Applications",
-      "word": "#AI Applications",
+      "keyword": "#Sports",
+      "word": "#Sports",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Entertainment",
-      "word": "#Entertainment",
+      "keyword": "#Automated Market M",
+      "word": "#Automated Market M",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Pudgy Penguins($PENGU), Bitcoin($BTC), Hyperliquid($HYPE), Pi Network($PI), Solana($SOL), Bittensor($TAO), Zcash($ZEC), Pons($PONS)",
-    "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +567.0% 至 $8.8M",
-    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +552.4% 至 $10.6M",
-    "🌊 [链上TVL异动] Templar Precept (Lending) TVL 7日激增 +238.7% 至 $5.0M",
-    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +215.9% 至 $14.2M",
+    "🔥 [全网热搜飙升] Pudgy Penguins($PENGU), EVAA Protocol($EVAA), Pi Network($PI), Internet Computer($ICP), Bitcoin($BTC), Sui($SUI), Pons($PONS), Ethena($ENA)",
+    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +557.3% 至 $10.7M",
+    "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +552.6% 至 $8.7M",
+    "🌊 [链上TVL异动] Figure Markets Prime (Lending) TVL 7日激增 +267.8% 至 $30.0M",
+    "🌊 [链上TVL异动] Templar Precept (Lending) TVL 7日激增 +238.6% 至 $5.0M",
     "📰 [媒体快讯] Bitwise首席执行官：2027年末RWA代币化将迎来转折点，传统金融机构将不得不实现链上整合",
-    "📰 [媒体快讯] Vitalik：若以太坊因“AI网络安全末日”崩溃，个人净资产将缩水约90%，但自己不会卖出",
     "📰 [媒体快讯] Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
     "📰 [媒体快讯] Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
     "📰 [媒体快讯] Coinbase chief Armstrong says crypto will become preferred currency of AI"
   ],
   "tracks": [
     {
+      "id": "ai-applications",
+      "name": "AI Applications",
+      "source": "🔥早期资金点火",
+      "change_24h": 7.4,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "ai-applications",
+      "赛道名称": "AI Applications",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 7.4,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "fan-token",
+      "name": "Fan Token",
+      "source": "🔥早期资金点火",
+      "change_24h": 6.66,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "fan-token",
+      "赛道名称": "Fan Token",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 6.66,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
       "id": "binance-buildkey-tge",
       "name": "Binance Buildkey TGE",
       "source": "🔥早期资金点火",
-      "change_24h": 9.33,
+      "change_24h": 6.41,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "binance-buildkey-tge",
       "赛道名称": "Binance Buildkey TGE",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 9.33,
+      "24h涨幅(%)": 6.41,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "venice-ecosystem",
+      "name": "Venice Ecosystem",
+      "source": "🔥早期资金点火",
+      "change_24h": 4.7,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "venice-ecosystem",
+      "赛道名称": "Venice Ecosystem",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 4.7,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -115,20 +156,6 @@
       "人工状态": "允许深挖"
     },
     {
-      "id": "fan-token",
-      "name": "Fan Token",
-      "source": "🔥早期资金点火",
-      "change_24h": 6.46,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "fan-token",
-      "赛道名称": "Fan Token",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 6.46,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
       "id": "robinhood-chain-meme",
       "name": "Robinhood Chain Meme",
       "source": "🔥早期资金点火",
@@ -153,34 +180,6 @@
       "赛道名称": "Dex Aggregator",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 4.97,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "entertainment",
-      "name": "Entertainment",
-      "source": "🔥早期资金点火",
-      "change_24h": 4.89,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "entertainment",
-      "赛道名称": "Entertainment",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 4.89,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "yield-farming",
-      "name": "Yield Farming",
-      "source": "🔥早期资金点火",
-      "change_24h": 4.09,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "yield-farming",
-      "赛道名称": "Yield Farming",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 4.09,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -6439,37 +6438,33 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：Binance Buildkey TGE, SocialFi, Decentralized Identifier (DID)",
-    "time": "2026-12-14 00:02"
+    "content": "最新捕获赛道：AI Applications, Fan Token, Binance Buildkey TGE",
+    "time": "2026-12-14 06:02"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Pudgy Penguins($PENGU), Bitcoin($BTC), Hyperliquid($HYPE), Pi Network($PI), Solana($SOL), Bittensor($TAO), Zcash($ZEC), Pons($PONS)"
+      "title": "全网热搜飙升: Pudgy Penguins($PENGU), EVAA Protocol($EVAA), Pi Network($PI), Internet Computer($ICP), Bitcoin($BTC), Sui($SUI), Pons($PONS), Ethena($ENA)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Twyne (Lending) TVL 7日激增 +567.0% 至 $8.8M"
+      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +557.3% 至 $10.7M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +552.4% 至 $10.6M"
+      "title": "Twyne (Lending) TVL 7日激增 +552.6% 至 $8.7M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Templar Precept (Lending) TVL 7日激增 +238.7% 至 $5.0M"
+      "title": "Figure Markets Prime (Lending) TVL 7日激增 +267.8% 至 $30.0M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +215.9% 至 $14.2M"
+      "title": "Templar Precept (Lending) TVL 7日激增 +238.6% 至 $5.0M"
     },
     {
       "type": "📰 媒体快讯",
       "title": "Bitwise首席执行官：2027年末RWA代币化将迎来转折点，传统金融机构将不得不实现链上整合"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Vitalik：若以太坊因“AI网络安全末日”崩溃，个人净资产将缩水约90%，但自己不会卖出"
     },
     {
       "type": "📰 媒体快讯",
@@ -6486,43 +6481,43 @@
   ],
   "hot_keywords": [
     {
-      "keyword": "#Binance Buildkey T",
-      "word": "#Binance Buildkey T",
+      "keyword": "#AI Applications",
+      "word": "#AI Applications",
       "heat": 92,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#SocialFi",
-      "word": "#SocialFi",
-      "heat": 90,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Decentralized Iden",
-      "word": "#Decentralized Iden",
-      "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Fan Token",
       "word": "#Fan Token",
+      "heat": 90,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Binance Buildkey T",
+      "word": "#Binance Buildkey T",
+      "heat": 88,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Venice Ecosystem",
+      "word": "#Venice Ecosystem",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#AI Applications",
-      "word": "#AI Applications",
+      "keyword": "#Sports",
+      "word": "#Sports",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Entertainment",
-      "word": "#Entertainment",
+      "keyword": "#Automated Market M",
+      "word": "#Automated Market M",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 05:51",
+  "updated_at": "2026-12-14 06:02:11 (UTC+8)",
   "evolution_state": {
     "generation": 1456,
     "last_evolved_at": "2026-12-14 05:50",
@@ -6535,7 +6530,7 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-20.0%, 盈亏比2.48 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比1.71",
-    "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:2个, mc_above_guardrail:1个, mc_liq:1个） | 错失标的主要因断点包括买盘占比偏弱、市值超出上限和流动性超出闸门，改进方向为优化买盘占比监测、调整市值和流动性阈值。",
+    "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: discovery_gap:1个, entry_timing:1个, mc_liq:1个） | 错失标的主要因断点统计中的discovery_gap、entry_timing和mc_liq，需改进扫描源覆盖和买盘占比分析。",
     "best_generation": 1452,
     "best_expectancy_pct": -8.25,
     "consecutive_degradations": 0,
@@ -6702,16 +6697,30 @@
   },
   "trending_symbols": [
     "PENGU",
-    "BTC",
-    "HYPE",
+    "EVAA",
     "PI",
-    "SOL",
-    "TAO",
-    "ZEC",
-    "PONS"
+    "ICP",
+    "BTC",
+    "SUI",
+    "PONS",
+    "ENA"
   ],
   "vc_entities": [],
   "allocation_matrix": [
+    {
+      "track": "AI Applications",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "AI Applications 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
+      "track": "Fan Token",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Fan Token 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
     {
       "track": "Binance Buildkey TGE",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
@@ -6720,23 +6729,9 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "SocialFi",
+      "track": "Venice Ecosystem",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "SocialFi 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
-      "track": "Decentralized Identifier (DID)",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Decentralized Identifier (DID) 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
-      "track": "Fan Token",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Fan Token 头部高流动性核心协议",
+      "leader": "Venice Ecosystem 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }

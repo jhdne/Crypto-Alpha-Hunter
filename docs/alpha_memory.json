@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 05:51",
+  "updated_at": "2026-12-14 06:02",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -2884,7 +2884,7 @@
       "id": "pb_offense_2",
       "mode": "offense",
       "title": "二波洗盘突破豁免",
-      "condition_desc": "币龄>24小时、买盘占比>=55%且流动性>=3万时，豁免6小时深洗盘拦截",
+      "condition_desc": "币龄>24h、买盘>=55%且流动性>=3万时，豁免6h深洗盘拦截",
       "conditions": {
         "min_pool_age_hours": 24.0,
         "min_liq_wan": 3.0,
@@ -2897,7 +2897,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-14 00:02"
+      "updated_at": "2026-12-14 06:02"
     },
     {
       "id": "pb_defense_3",
@@ -29024,36 +29024,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "IOTX",
-      "chain": "coingecko",
-      "chg_24h": 155.64,
-      "chg_7d": 108.18,
-      "pool_age_hours": 48.0,
-      "stage": "mc_above_guardrail",
-      "detail": "市值 $4596.3万 已超出当前上限 $1000万",
-      "recorded_at": "2026-12-10 00:03"
-    },
-    {
-      "symbol": "PQPEPE",
-      "chain": "eth",
-      "chg_24h": 90673.661,
-      "chg_7d": 0.0,
-      "pool_age_hours": 27.31122049589952,
-      "stage": "entry_timing",
-      "detail": "24h极端暴涨(+90673.7%)且市值偏大，防流动性退出",
-      "recorded_at": "2026-12-10 04:16"
-    },
-    {
-      "symbol": "SS",
-      "chain": "robinhood",
-      "chg_24h": 22208.926,
-      "chg_7d": 0.0,
-      "pool_age_hours": 25.03955383353763,
-      "stage": "mc_liq",
-      "detail": "市值($1954.83万)或流动性($12.99万)超出当前闸门",
-      "recorded_at": "2026-12-10 04:16"
-    },
-    {
       "symbol": "CHOMIK",
       "chain": "solana",
       "chg_24h": 1029.0,
@@ -30222,6 +30192,36 @@
       "stage": "mc_liq",
       "detail": "市值($367.36万)或流动性($57.64万)超出当前闸门",
       "recorded_at": "2026-12-14 00:02"
+    },
+    {
+      "symbol": "CES",
+      "chain": "polygon",
+      "chg_24h": 1.3520962936175677e+22,
+      "chg_7d": 0.0,
+      "pool_age_hours": 6303.740733532045,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前扫描源浅层分页或热词列表中",
+      "recorded_at": "2026-12-14 06:02"
+    },
+    {
+      "symbol": "PUNCH",
+      "chain": "solana",
+      "chg_24h": 545.05,
+      "chg_7d": 0.0,
+      "pool_age_hours": 59.647824771470496,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(55.9% < 58.0%)",
+      "recorded_at": "2026-12-14 06:02"
+    },
+    {
+      "symbol": "PUNCH",
+      "chain": "solana",
+      "chg_24h": 188.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 60.92010276403692,
+      "stage": "mc_liq",
+      "detail": "市值($19.73万)或流动性($3.37万)超出当前闸门",
+      "recorded_at": "2026-12-14 06:02"
     }
   ]
 }
