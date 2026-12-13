@@ -312,13 +312,12 @@
       "catalyst": "基于Solana的人工智能代理潜力巨大",
       "found_at": "2026-12-12 21:11",
       "recommended_price": 0.0013453527611569551,
-      "live_price": 0.001568,
-      "peak_price": 0.001598,
-      "peak_roi_pct": 18.78,
-      "live_roi_pct": 16.55,
+      "live_price": 0.001606,
+      "peak_price": 0.001606,
+      "peak_roi_pct": 19.37,
+      "live_roi_pct": 19.37,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        17.29,
         10.6,
         14.02,
         14.54,
@@ -329,7 +328,8 @@
         13.65,
         14.69,
         13.28,
-        16.55
+        16.55,
+        19.37
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -337,7 +337,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 16.55,
+      "effective_roi_pct": 19.37,
       "chg_7d": 0.0
     },
     {
@@ -483,9 +483,9 @@
         5.49,
         5.49,
         5.49,
-        5.49,
         6.09,
         5.29,
+        4.95,
         4.95,
         4.95,
         4.95
@@ -6504,19 +6504,19 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-13 15:21",
+  "updated_at": "2026-12-13 15:31",
   "evolution_state": {
-    "generation": 1372,
-    "last_evolved_at": "2026-12-13 15:20",
+    "generation": 1373,
+    "last_evolved_at": "2026-12-13 15:30",
     "win_rate_pct": 21.2,
-    "avg_roi_pct": -9.46,
+    "avg_roi_pct": -9.43,
     "payoff_ratio": 2.29,
-    "expectancy_pct": -9.54,
+    "expectancy_pct": -9.51,
     "total_tested": 80,
     "closed_count": 76,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.59 | 🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-20.3%, 盈亏比1.31",
+    "attribution_summary": "🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.59 | 🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-20.3%, 盈亏比1.34",
     "missed_alpha_summary": "捕获 9 个>24h币龄翻倍漏网热点（断点分布: mc_liq:5个, mc_above_guardrail:2个, entry_timing:2个） | 错失标的主要因市值或流动性超出闸门、买盘占比偏弱等，需优化断点识别与买盘占比分析。",
     "best_generation": 1364,
     "best_expectancy_pct": -9.1,
@@ -6554,14 +6554,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 1358,
-        "at": "2026-12-13 13:00",
-        "win_rate_pct": 22.5,
-        "expectancy_pct": -10.21,
-        "payoff_ratio": 2.11,
-        "rolled_back": false
-      },
       {
         "generation": 1359,
         "at": "2026-12-13 13:10",
@@ -6671,6 +6663,14 @@
         "at": "2026-12-13 15:20",
         "win_rate_pct": 21.2,
         "expectancy_pct": -9.54,
+        "payoff_ratio": 2.29,
+        "rolled_back": false
+      },
+      {
+        "generation": 1373,
+        "at": "2026-12-13 15:30",
+        "win_rate_pct": 21.2,
+        "expectancy_pct": -9.51,
         "payoff_ratio": 2.29,
         "rolled_back": false
       }
