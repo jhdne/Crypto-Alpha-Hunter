@@ -312,13 +312,12 @@
       "catalyst": "基于Solana的人工智能代理潜力巨大",
       "found_at": "2026-12-12 21:11",
       "recommended_price": 0.0013453527611569551,
-      "live_price": 0.00163,
+      "live_price": 0.001616,
       "peak_price": 0.00163,
       "peak_roi_pct": 21.16,
-      "live_roi_pct": 21.16,
+      "live_roi_pct": 20.12,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        13.13,
         13.65,
         14.69,
         13.28,
@@ -329,7 +328,8 @@
         19.82,
         19.82,
         20.12,
-        21.16
+        21.16,
+        20.12
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -337,7 +337,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 21.16,
+      "effective_roi_pct": 20.12,
       "chg_7d": 0.0
     },
     {
@@ -477,7 +477,6 @@
       "live_roi_pct": 4.55,
       "max_drawdown_pct": -17.14,
       "roi_history": [
-        6.09,
         5.29,
         4.95,
         4.95,
@@ -487,6 +486,7 @@
         5.15,
         5.15,
         4.82,
+        4.55,
         4.55,
         4.55
       ],
@@ -6504,19 +6504,19 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-13 16:31",
+  "updated_at": "2026-12-13 16:41",
   "evolution_state": {
-    "generation": 1379,
-    "last_evolved_at": "2026-12-13 16:30",
+    "generation": 1380,
+    "last_evolved_at": "2026-12-13 16:40",
     "win_rate_pct": 21.2,
-    "avg_roi_pct": -9.41,
+    "avg_roi_pct": -9.42,
     "payoff_ratio": 2.3,
-    "expectancy_pct": -9.49,
+    "expectancy_pct": -9.5,
     "total_tested": 80,
     "closed_count": 76,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.59 | 🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-20.3%, 盈亏比1.36",
+    "attribution_summary": "🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.59 | 🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-20.3%, 盈亏比1.35",
     "missed_alpha_summary": "捕获 9 个>24h币龄翻倍漏网热点（断点分布: mc_liq:5个, mc_above_guardrail:2个, entry_timing:2个） | 错失标的主要因市值或流动性超出闸门、买盘占比偏弱等，需优化断点识别与买盘占比分析。",
     "best_generation": 1364,
     "best_expectancy_pct": -9.1,
@@ -6554,14 +6554,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 1365,
-        "at": "2026-12-13 14:10",
-        "win_rate_pct": 22.8,
-        "expectancy_pct": -9.1,
-        "payoff_ratio": 2.17,
-        "rolled_back": false
-      },
       {
         "generation": 1366,
         "at": "2026-12-13 14:20",
@@ -6673,13 +6665,22 @@
         "expectancy_pct": -9.49,
         "payoff_ratio": 2.3,
         "rolled_back": false
+      },
+      {
+        "generation": 1380,
+        "at": "2026-12-13 16:40",
+        "win_rate_pct": 21.2,
+        "expectancy_pct": -9.5,
+        "payoff_ratio": 2.3,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率低，叙事价值胜率更低，整体期望收益持续为负。",
+    "evolution_reason": "高波Meme胜率低且盈亏比不佳，叙事价值类样本胜率更低，整体期望收益持续为负。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：高波Meme胜率低于20%时，暂停新开仓。",
-      "铁律2（含明确量化条件）：叙事价值胜率低于10%时，降低仓位至50%。",
-      "铁律3（含明确量化条件）：单笔交易盈亏比低于2时，限制单笔交易规模至10%以下。"
+      "铁律1（含明确量化条件）：高波Meme胜率低于20%时，停止新开仓。",
+      "铁律2（含明确量化条件）：叙事价值类样本胜率低于10%时，降低仓位至50%以下。",
+      "铁律3（含明确量化条件）：单笔交易24小时涨幅超过1000%时，自动触发止损。",
+      "铁律4（含明确量化条件）：任何样本的买盘比例超过60%时，提高警惕，谨慎操作。"
     ]
   },
   "trending_symbols": [
