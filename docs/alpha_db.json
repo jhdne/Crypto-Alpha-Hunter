@@ -237,10 +237,10 @@
       "catalyst": "FAN TOKEN热点，资金共识强",
       "found_at": "2026-12-14 00:41",
       "recommended_price": 0.0002968,
-      "live_price": 0.0002523,
+      "live_price": 0.0002537,
       "peak_price": 0.0003048,
       "peak_roi_pct": 2.7,
-      "live_roi_pct": -14.99,
+      "live_roi_pct": -14.52,
       "max_drawdown_pct": -14.99,
       "roi_history": [
         0.0,
@@ -252,7 +252,8 @@
         -0.91,
         -3.77,
         -14.93,
-        -14.99
+        -14.99,
+        -14.52
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -260,7 +261,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -14.99,
+      "effective_roi_pct": -14.52,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -393,13 +394,12 @@
       "catalyst": "基于Solana的人工智能代理潜力巨大",
       "found_at": "2026-12-12 21:11",
       "recommended_price": 0.0013453527611569551,
-      "live_price": 0.001617,
+      "live_price": 0.001585,
       "peak_price": 0.001809,
       "peak_roi_pct": 34.46,
-      "live_roi_pct": 20.19,
+      "live_roi_pct": 17.81,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        34.46,
         24.28,
         23.91,
         21.01,
@@ -410,7 +410,8 @@
         22.12,
         20.12,
         19.75,
-        20.19
+        20.19,
+        17.81
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -418,7 +419,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 20.19,
+      "effective_roi_pct": 17.81,
       "chg_7d": 0.0
     },
     {
@@ -561,7 +562,6 @@
         6.36,
         6.36,
         6.36,
-        6.36,
         6.02,
         6.02,
         6.02,
@@ -569,6 +569,7 @@
         6.96,
         6.96,
         6.96,
+        7.3,
         7.3
       ],
       "trend_status": "稳步走强",
@@ -6520,19 +6521,19 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 02:11",
+  "updated_at": "2026-12-14 02:21",
   "evolution_state": {
-    "generation": 1434,
-    "last_evolved_at": "2026-12-14 02:10",
+    "generation": 1435,
+    "last_evolved_at": "2026-12-14 02:20",
     "win_rate_pct": 22.8,
-    "avg_roi_pct": -8.65,
-    "payoff_ratio": 2.21,
-    "expectancy_pct": -8.67,
+    "avg_roi_pct": -8.68,
+    "payoff_ratio": 2.2,
+    "expectancy_pct": -8.7,
     "total_tested": 79,
     "closed_count": 75,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 60笔, 胜率26.7%, 中位-20.1%, 盈亏比2.44 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比1.39",
+    "attribution_summary": "🌪️ 高波Meme: 60笔, 胜率26.7%, 中位-20.1%, 盈亏比2.44 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比1.37",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:2个, mc_above_guardrail:1个, mc_liq:1个） | 错失标的主要因断点包括买盘占比偏弱、市值超出上限和流动性超出闸门，改进方向为优化买盘占比监测、调整市值和流动性阈值。",
     "best_generation": 1430,
     "best_expectancy_pct": -8.64,
@@ -6570,14 +6571,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 1422,
-        "at": "2026-12-13 23:50",
-        "win_rate_pct": 22.5,
-        "expectancy_pct": -9.5,
-        "payoff_ratio": 2.17,
-        "rolled_back": false
-      },
       {
         "generation": 1423,
         "at": "2026-12-14 00:02",
@@ -6689,13 +6682,21 @@
         "expectancy_pct": -8.67,
         "payoff_ratio": 2.21,
         "rolled_back": false
+      },
+      {
+        "generation": 1435,
+        "at": "2026-12-14 02:20",
+        "win_rate_pct": 22.8,
+        "expectancy_pct": -8.7,
+        "payoff_ratio": 2.2,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率低且盈亏比高，叙事价值类胜率低但盈亏比尚可，整体期望收益为负。",
+    "evolution_reason": "高波Meme胜率低，叙事价值胜率更低，整体期望收益持续为负。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：高波Meme胜率低于20%时，暂停入场。",
-      "铁律2（含明确量化条件）：叙事价值类盈亏比低于1.2时，降低仓位。",
-      "铁律3（含明确量化条件）：单笔交易买盘比例超过60%时，谨慎入场。"
+      "铁律1（含明确量化条件）：对于高波Meme，胜率低于25%时，停止新开仓。",
+      "铁律2（含明确量化条件）：对于叙事价值，胜率低于10%时，仅允许低仓位操作。",
+      "铁律3（含明确量化条件）：24小时内涨幅超过1000%的资产，自动触发止损机制。"
     ]
   },
   "trending_symbols": [
