@@ -312,13 +312,12 @@
       "catalyst": "基于Solana的人工智能代理潜力巨大",
       "found_at": "2026-12-12 21:11",
       "recommended_price": 0.0013453527611569551,
-      "live_price": 0.001612,
+      "live_price": 0.001616,
       "peak_price": 0.001629,
       "peak_roi_pct": 21.08,
-      "live_roi_pct": 19.82,
+      "live_roi_pct": 20.12,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        18.78,
         15.66,
         13.13,
         13.65,
@@ -329,7 +328,8 @@
         19.67,
         21.08,
         19.82,
-        19.82
+        19.82,
+        20.12
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -337,7 +337,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 19.82,
+      "effective_roi_pct": 20.12,
       "chg_7d": 0.0
     },
     {
@@ -471,13 +471,12 @@
       "catalyst": "多平台热点共振，合约安全审计通过",
       "found_at": "2026-12-11 20:41",
       "recommended_price": 0.001494,
-      "live_price": 0.001566,
+      "live_price": 0.001562,
       "peak_price": 0.001848,
       "peak_roi_pct": 23.69,
-      "live_roi_pct": 4.82,
+      "live_roi_pct": 4.55,
       "max_drawdown_pct": -17.14,
       "roi_history": [
-        5.49,
         5.49,
         6.09,
         5.29,
@@ -488,7 +487,8 @@
         5.22,
         5.15,
         5.15,
-        4.82
+        4.82,
+        4.55
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -496,7 +496,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 4.82,
+      "effective_roi_pct": 4.55,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -6504,13 +6504,13 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-13 16:11",
+  "updated_at": "2026-12-13 16:21",
   "evolution_state": {
-    "generation": 1377,
-    "last_evolved_at": "2026-12-13 16:10",
+    "generation": 1378,
+    "last_evolved_at": "2026-12-13 16:20",
     "win_rate_pct": 21.2,
     "avg_roi_pct": -9.42,
-    "payoff_ratio": 2.29,
+    "payoff_ratio": 2.3,
     "expectancy_pct": -9.5,
     "total_tested": 80,
     "closed_count": 76,
@@ -6554,14 +6554,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 1363,
-        "at": "2026-12-13 13:50",
-        "win_rate_pct": 22.8,
-        "expectancy_pct": -9.13,
-        "payoff_ratio": 2.17,
-        "rolled_back": false
-      },
       {
         "generation": 1364,
         "at": "2026-12-13 14:00",
@@ -6673,13 +6665,21 @@
         "expectancy_pct": -9.5,
         "payoff_ratio": 2.29,
         "rolled_back": false
+      },
+      {
+        "generation": 1378,
+        "at": "2026-12-13 16:20",
+        "win_rate_pct": 21.2,
+        "expectancy_pct": -9.5,
+        "payoff_ratio": 2.3,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率低，但盈亏比高；叙事价值胜率低，盈亏比适中。整体期望收益持续为负，需调整策略。",
+    "evolution_reason": "高波Meme胜率低，但盈亏比高；叙事价值胜率低，盈亏比适中。整体期望收益持续为负。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：高波Meme胜率低于20%时，降低仓位至50%。",
-      "铁律2（含明确量化条件）：叙事价值胜率低于10%时，避免投资。",
-      "铁律3（含明确量化条件）：24小时涨幅超过1000%的资产，立即止损。"
+      "铁律1（含明确量化条件）：对于高波Meme，胜率低于20%时，降低仓位至10%。",
+      "铁律2（含明确量化条件）：对于叙事价值，胜率低于10%时，降低仓位至5%。",
+      "铁律3（含明确量化条件）：24小时内涨幅超过1000%的资产，自动止损。"
     ]
   },
   "trending_symbols": [
