@@ -237,11 +237,11 @@
       "catalyst": "FAN TOKEN热点，资金共识强",
       "found_at": "2026-12-14 00:41",
       "recommended_price": 0.0002968,
-      "live_price": 0.0002941,
+      "live_price": 0.0002856,
       "peak_price": 0.0003048,
       "peak_roi_pct": 2.7,
-      "live_roi_pct": -0.91,
-      "max_drawdown_pct": -0.91,
+      "live_roi_pct": -3.77,
+      "max_drawdown_pct": -3.77,
       "roi_history": [
         0.0,
         2.39,
@@ -249,7 +249,8 @@
         2.19,
         2.29,
         2.7,
-        -0.91
+        -0.91,
+        -3.77
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -257,7 +258,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -0.91,
+      "effective_roi_pct": -3.77,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -390,13 +391,12 @@
       "catalyst": "基于Solana的人工智能代理潜力巨大",
       "found_at": "2026-12-12 21:11",
       "recommended_price": 0.0013453527611569551,
-      "live_price": 0.001643,
+      "live_price": 0.001616,
       "peak_price": 0.001809,
       "peak_roi_pct": 34.46,
-      "live_roi_pct": 22.12,
+      "live_roi_pct": 20.12,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        14.91,
         14.17,
         25.32,
         34.46,
@@ -407,7 +407,8 @@
         22.2,
         22.12,
         23.54,
-        22.12
+        22.12,
+        20.12
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -415,7 +416,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 22.12,
+      "effective_roi_pct": 20.12,
       "chg_7d": 0.0
     },
     {
@@ -555,7 +556,6 @@
       "live_roi_pct": 6.96,
       "max_drawdown_pct": -17.14,
       "roi_history": [
-        5.42,
         5.56,
         5.96,
         6.36,
@@ -566,6 +566,7 @@
         6.02,
         6.02,
         7.03,
+        6.96,
         6.96
       ],
       "trend_status": "稳步走强",
@@ -6517,19 +6518,19 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 01:41",
+  "updated_at": "2026-12-14 01:51",
   "evolution_state": {
-    "generation": 1431,
-    "last_evolved_at": "2026-12-14 01:40",
+    "generation": 1432,
+    "last_evolved_at": "2026-12-14 01:50",
     "win_rate_pct": 22.8,
-    "avg_roi_pct": -8.63,
+    "avg_roi_pct": -8.66,
     "payoff_ratio": 2.21,
-    "expectancy_pct": -8.65,
+    "expectancy_pct": -8.68,
     "total_tested": 79,
     "closed_count": 75,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 60笔, 胜率26.7%, 中位-20.1%, 盈亏比2.44 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比1.42",
+    "attribution_summary": "🌪️ 高波Meme: 60笔, 胜率26.7%, 中位-20.1%, 盈亏比2.44 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比1.39",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:2个, mc_above_guardrail:1个, mc_liq:1个） | 错失标的主要因断点包括买盘占比偏弱、市值超出上限和流动性超出闸门，改进方向为优化买盘占比监测、调整市值和流动性阈值。",
     "best_generation": 1430,
     "best_expectancy_pct": -8.64,
@@ -6567,14 +6568,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 1419,
-        "at": "2026-12-13 23:20",
-        "win_rate_pct": 21.2,
-        "expectancy_pct": -9.53,
-        "payoff_ratio": 2.29,
-        "rolled_back": false
-      },
       {
         "generation": 1420,
         "at": "2026-12-13 23:30",
@@ -6686,14 +6679,21 @@
         "expectancy_pct": -8.65,
         "payoff_ratio": 2.21,
         "rolled_back": false
+      },
+      {
+        "generation": 1432,
+        "at": "2026-12-14 01:50",
+        "win_rate_pct": 22.8,
+        "expectancy_pct": -8.68,
+        "payoff_ratio": 2.21,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率低且盈亏比不佳，叙事价值类样本表现略好，但整体期望收益仍为负。",
+    "evolution_reason": "高波Meme胜率低，叙事价值胜率更低，整体期望收益持续为负。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于Meme类投资，胜率低于25%或盈亏比低于2.0时，暂停投资。",
-      "铁律2（含明确量化条件）：对于叙事价值类投资，单笔期望收益低于-5%时，降低投资比例。",
-      "铁律3（含明确量化条件）：对于24小时内涨幅超过1000%的样本，立即进行风险评估，必要时退出。",
-      "铁律4（含明确量化条件）：对于市值低于15万的样本，投资比例上限为25%。"
+      "铁律1（含明确量化条件）：对于高波Meme，胜率低于25%时，限制仓位至10%。",
+      "铁律2（含明确量化条件）：对于叙事价值，胜率低于10%时，限制仓位至5%。",
+      "铁律3（含明确量化条件）：24小时内涨幅超过1000%的资产，自动进入观察名单，限制买入比例至30%。"
     ]
   },
   "trending_symbols": [
