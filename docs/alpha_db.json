@@ -236,23 +236,24 @@
       "catalyst": "Solana新盘，高量能买盘，潜力爆发",
       "found_at": "2026-12-13 13:41",
       "recommended_price": 0.0008741,
-      "live_price": 0.001386,
+      "live_price": 0.0007575,
       "peak_price": 0.001386,
       "peak_roi_pct": 58.56,
-      "live_roi_pct": 58.56,
-      "max_drawdown_pct": 0.0,
+      "live_roi_pct": -13.34,
+      "max_drawdown_pct": -13.34,
       "roi_history": [
         0.0,
         15.2,
-        58.56
+        58.56,
+        -13.34
       ],
-      "trend_status": "主升浪",
+      "trend_status": "破位回撤",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 58.56,
+      "effective_roi_pct": -13.34,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0
@@ -310,13 +311,12 @@
       "catalyst": "基于Solana的人工智能代理潜力巨大",
       "found_at": "2026-12-12 21:11",
       "recommended_price": 0.0013453527611569551,
-      "live_price": 0.001541,
+      "live_price": 0.001569,
       "peak_price": 0.001594,
       "peak_roi_pct": 18.48,
-      "live_roi_pct": 14.54,
+      "live_roi_pct": 16.62,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        12.09,
         14.32,
         12.61,
         13.8,
@@ -327,7 +327,8 @@
         17.29,
         10.6,
         14.02,
-        14.54
+        14.54,
+        16.62
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -335,7 +336,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 14.54,
+      "effective_roi_pct": 16.62,
       "chg_7d": 0.0
     },
     {
@@ -477,7 +478,7 @@
       "roi_history": [
         5.35,
         5.35,
-        5.35,
+        5.49,
         5.49,
         5.49,
         5.49,
@@ -6502,22 +6503,22 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-13 14:01",
+  "updated_at": "2026-12-13 14:11",
   "evolution_state": {
-    "generation": 1364,
-    "last_evolved_at": "2026-12-13 14:00",
+    "generation": 1365,
+    "last_evolved_at": "2026-12-13 14:10",
     "win_rate_pct": 22.8,
-    "avg_roi_pct": -9.1,
+    "avg_roi_pct": -9.07,
     "payoff_ratio": 2.17,
-    "expectancy_pct": -9.12,
+    "expectancy_pct": -9.1,
     "total_tested": 79,
     "closed_count": 75,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-20.3%, 盈亏比1.29 | 🌪️ 高波Meme: 59笔, 胜率27.1%, 中位-20.0%, 盈亏比2.45",
+    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-20.3%, 盈亏比1.31 | 🌪️ 高波Meme: 59笔, 胜率27.1%, 中位-20.0%, 盈亏比2.45",
     "missed_alpha_summary": "捕获 9 个>24h币龄翻倍漏网热点（断点分布: mc_liq:5个, mc_above_guardrail:2个, entry_timing:2个） | 错失标的主要因市值或流动性超出闸门、买盘占比偏弱等，需优化断点识别与买盘占比分析。",
-    "best_generation": 1363,
-    "best_expectancy_pct": -9.12,
+    "best_generation": 1364,
+    "best_expectancy_pct": -9.1,
     "consecutive_degradations": 0,
     "guardrails": {
       "min_mc_wan": 25.0,
@@ -6552,14 +6553,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 1350,
-        "at": "2026-12-13 11:40",
-        "win_rate_pct": 22.5,
-        "expectancy_pct": -10.21,
-        "payoff_ratio": 2.11,
-        "rolled_back": false
-      },
       {
         "generation": 1351,
         "at": "2026-12-13 11:50",
@@ -6671,13 +6664,21 @@
         "expectancy_pct": -9.12,
         "payoff_ratio": 2.17,
         "rolled_back": false
+      },
+      {
+        "generation": 1365,
+        "at": "2026-12-13 14:10",
+        "win_rate_pct": 22.8,
+        "expectancy_pct": -9.1,
+        "payoff_ratio": 2.17,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme策略胜率提升，但叙事价值策略持续亏损，整体期望收益略有改善。",
+    "evolution_reason": "高波Meme胜率提升但中位数亏损，叙事价值交易胜率低但中位数亏损较大，整体期望收益持续为负。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：将max_meme_mc_wan收紧至200.0，以减少高市值段Meme的均值亏损。",
-      "铁律2（含明确量化条件）：将min_mc_wan提高至25.0，以改善极微盘的表现。",
-      "铁律3（含明确量化条件）：收紧24h涨幅上限，以降低高追样本的亏损风险。"
+      "铁律1（含明确量化条件）：对于Meme类交易，收紧max_meme_mc_wan至200.0，以降低高市值段均值亏损。",
+      "铁律2（含明确量化条件）：对于极微盘交易，提高min_mc_wan至25.0，以改善表现。",
+      "铁律3（含明确量化条件）：对于24小时涨幅超过特定阈值的样本，收紧涨幅上限，以减少追高风险。"
     ]
   },
   "trending_symbols": [
