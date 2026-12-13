@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 9 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 8 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -23,93 +23,64 @@
   },
   "keywords": [
     {
-      "keyword": "#Fan Token",
-      "word": "#Fan Token",
-      "heat": 92,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
       "keyword": "#SocialFi",
       "word": "#SocialFi",
-      "heat": 90,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Binance Buildkey T",
-      "word": "#Binance Buildkey T",
-      "heat": 88,
+      "heat": 92,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Decentralized Iden",
       "word": "#Decentralized Iden",
+      "heat": 90,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Fan Token",
+      "word": "#Fan Token",
+      "heat": 88,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Binance Buildkey T",
+      "word": "#Binance Buildkey T",
       "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Storage",
+      "word": "#Storage",
+      "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Sports",
       "word": "#Sports",
-      "heat": 84,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Yield Farming",
-      "word": "#Yield Farming",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Pudgy Penguins($PENGU), Hyperliquid($HYPE), Bitcoin($BTC), Pons($PONS), Apro($AT), Bitway($BTW), Quant($QNT), Predict.fun($PREDICT)",
-    "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +579.3% 至 $8.8M",
-    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +554.9% 至 $10.7M",
-    "🌊 [链上TVL异动] Templar Precept (Lending) TVL 7日激增 +238.7% 至 $5.0M",
-    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +225.1% 至 $14.3M",
-    "📰 [媒体快讯] 韩国投资者加仓杠杆ETF及Strategy股票",
+    "🔥 [全网热搜飙升] Pudgy Penguins($PENGU), Bitcoin($BTC), Pons($PONS), Bitway($BTW), Ethena($ENA), Kaspa($KAS), Hyperliquid($HYPE), BNB($BNB)",
+    "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +574.0% 至 $8.7M",
+    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +540.7% 至 $10.6M",
+    "🌊 [链上TVL异动] Templar Precept (Lending) TVL 7日激增 +238.6% 至 $5.0M",
+    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +219.2% 至 $14.2M",
+    "📰 [媒体快讯] Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
     "📰 [媒体快讯] Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-    "📰 [媒体快讯] Coinbase chief Armstrong says crypto will become preferred currency of AI",
-    "📰 [媒体快讯] Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook"
+    "📰 [媒体快讯] Coinbase chief Armstrong says crypto will become preferred currency of AI"
   ],
   "tracks": [
-    {
-      "id": "fan-token",
-      "name": "Fan Token",
-      "source": "🔥早期资金点火",
-      "change_24h": 11.31,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "fan-token",
-      "赛道名称": "Fan Token",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 11.31,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
     {
       "id": "socialfi",
       "name": "SocialFi",
       "source": "🔥早期资金点火",
-      "change_24h": 10.84,
+      "change_24h": 8.81,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "socialfi",
       "赛道名称": "SocialFi",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 10.84,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "binance-buildkey-tge",
-      "name": "Binance Buildkey TGE",
-      "source": "🔥早期资金点火",
-      "change_24h": 9.35,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "binance-buildkey-tge",
-      "赛道名称": "Binance Buildkey TGE",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 9.35,
+      "24h涨幅(%)": 8.81,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -117,13 +88,41 @@
       "id": "identity",
       "name": "Decentralized Identifier (DID)",
       "source": "🔥早期资金点火",
-      "change_24h": 7.27,
+      "change_24h": 7.15,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "identity",
       "赛道名称": "Decentralized Identifier (DID)",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 7.27,
+      "24h涨幅(%)": 7.15,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "fan-token",
+      "name": "Fan Token",
+      "source": "🔥早期资金点火",
+      "change_24h": 6.79,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "fan-token",
+      "赛道名称": "Fan Token",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 6.79,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "binance-buildkey-tge",
+      "name": "Binance Buildkey TGE",
+      "source": "🔥早期资金点火",
+      "change_24h": 6.51,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "binance-buildkey-tge",
+      "赛道名称": "Binance Buildkey TGE",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 6.51,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -6430,33 +6429,33 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：Fan Token, SocialFi, Binance Buildkey TGE",
-    "time": "2026-12-13 18:02"
+    "content": "最新捕获赛道：SocialFi, Decentralized Identifier (DID), Fan Token",
+    "time": "2026-12-13 20:24"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Pudgy Penguins($PENGU), Hyperliquid($HYPE), Bitcoin($BTC), Pons($PONS), Apro($AT), Bitway($BTW), Quant($QNT), Predict.fun($PREDICT)"
+      "title": "全网热搜飙升: Pudgy Penguins($PENGU), Bitcoin($BTC), Pons($PONS), Bitway($BTW), Ethena($ENA), Kaspa($KAS), Hyperliquid($HYPE), BNB($BNB)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Twyne (Lending) TVL 7日激增 +579.3% 至 $8.8M"
+      "title": "Twyne (Lending) TVL 7日激增 +574.0% 至 $8.7M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +554.9% 至 $10.7M"
+      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +540.7% 至 $10.6M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Templar Precept (Lending) TVL 7日激增 +238.7% 至 $5.0M"
+      "title": "Templar Precept (Lending) TVL 7日激增 +238.6% 至 $5.0M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +225.1% 至 $14.3M"
+      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +219.2% 至 $14.2M"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "韩国投资者加仓杠杆ETF及Strategy股票"
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20"
     },
     {
       "type": "📰 媒体快讯",
@@ -6465,51 +6464,47 @@
     {
       "type": "📰 媒体快讯",
       "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook"
     }
   ],
   "hot_keywords": [
     {
-      "keyword": "#Fan Token",
-      "word": "#Fan Token",
-      "heat": 92,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
       "keyword": "#SocialFi",
       "word": "#SocialFi",
-      "heat": 90,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Binance Buildkey T",
-      "word": "#Binance Buildkey T",
-      "heat": 88,
+      "heat": 92,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Decentralized Iden",
       "word": "#Decentralized Iden",
+      "heat": 90,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Fan Token",
+      "word": "#Fan Token",
+      "heat": 88,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Binance Buildkey T",
+      "word": "#Binance Buildkey T",
       "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Storage",
+      "word": "#Storage",
+      "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Sports",
       "word": "#Sports",
-      "heat": 84,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Yield Farming",
-      "word": "#Yield Farming",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-13 20:21",
+  "updated_at": "2026-12-13 20:24:50 (UTC+8)",
   "evolution_state": {
     "generation": 1402,
     "last_evolved_at": "2026-12-13 20:20",
@@ -6522,7 +6517,7 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 60笔, 胜率26.7%, 中位-20.1%, 盈亏比2.44 | 🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-20.3%, 盈亏比1.39",
-    "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: entry_timing:2个, mc_above_guardrail:1个） | 错失标的主要因买盘占比未达阈值及市值上限限制，需优化买盘占比监控及市值评估。",
+    "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: entry_timing:2个, mc_above_guardrail:1个） | 错失标的主要因买盘占比未达阈值或市值超出上限，需优化买入时机和市值监控。",
     "best_generation": 1364,
     "best_expectancy_pct": -9.1,
     "consecutive_degradations": 0,
@@ -6689,23 +6684,16 @@
   },
   "trending_symbols": [
     "PENGU",
-    "HYPE",
     "BTC",
     "PONS",
-    "AT",
     "BTW",
-    "QNT",
-    "PREDICT"
+    "ENA",
+    "KAS",
+    "HYPE",
+    "BNB"
   ],
   "vc_entities": [],
   "allocation_matrix": [
-    {
-      "track": "Fan Token",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Fan Token 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
     {
       "track": "SocialFi",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
@@ -6714,16 +6702,23 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Binance Buildkey TGE",
+      "track": "Decentralized Identifier (DID)",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Binance Buildkey TGE 头部高流动性核心协议",
+      "leader": "Decentralized Identifier (DID) 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Decentralized Identifier (DID)",
+      "track": "Fan Token",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Decentralized Identifier (DID) 头部高流动性核心协议",
+      "leader": "Fan Token 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
+      "track": "Binance Buildkey TGE",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Binance Buildkey TGE 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
