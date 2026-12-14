@@ -564,7 +564,6 @@
       "live_roi_pct": 6.49,
       "max_drawdown_pct": -17.14,
       "roi_history": [
-        7.7,
         7.3,
         7.3,
         7.3,
@@ -573,6 +572,7 @@
         7.23,
         7.23,
         6.69,
+        6.49,
         6.49,
         6.49,
         6.49
@@ -6542,10 +6542,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 14:11",
+  "updated_at": "2026-12-14 14:21",
   "evolution_state": {
-    "generation": 1506,
-    "last_evolved_at": "2026-12-14 14:10",
+    "generation": 1507,
+    "last_evolved_at": "2026-12-14 14:20",
     "win_rate_pct": 22.5,
     "avg_roi_pct": -7.82,
     "payoff_ratio": 2.34,
@@ -6592,14 +6592,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 1492,
-        "at": "2026-12-14 11:50",
-        "win_rate_pct": 22.5,
-        "expectancy_pct": -7.83,
-        "payoff_ratio": 2.34,
-        "rolled_back": false
-      },
       {
         "generation": 1493,
         "at": "2026-12-14 12:02",
@@ -6711,13 +6703,21 @@
         "expectancy_pct": -7.85,
         "payoff_ratio": 2.34,
         "rolled_back": false
+      },
+      {
+        "generation": 1507,
+        "at": "2026-12-14 14:20",
+        "win_rate_pct": 22.5,
+        "expectancy_pct": -7.85,
+        "payoff_ratio": 2.34,
+        "rolled_back": false
       }
     ],
     "evolution_reason": "高波Meme胜率低，叙事价值胜率更低，整体期望收益为负，需调整策略。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于高波Meme，胜率低于25%时，限制其持仓比例不超过20%。",
-      "铁律2（含明确量化条件）：对于叙事价值，胜率低于10%时，限制其持仓比例不超过15%。",
-      "铁律3（含明确量化条件）：对于任何资产，若24小时内涨幅超过1000%，则自动触发止损机制。"
+      "铁律1（含明确量化条件）：对于高波Meme，胜率低于25%时，限制其仓位至总资金的10%以下。",
+      "铁律2（含明确量化条件）：对于叙事价值，胜率低于10%时，限制其仓位至总资金的5%以下。",
+      "铁律3（含明确量化条件）：当单笔交易24小时涨幅超过1000%时，自动触发止损机制。"
     ]
   },
   "trending_symbols": [
