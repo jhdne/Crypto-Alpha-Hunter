@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.000719,
+      "live_price": 0.0007161,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -7.49,
-      "max_drawdown_pct": -7.49,
+      "live_roi_pct": -7.86,
+      "max_drawdown_pct": -7.86,
       "roi_history": [
-        -0.63,
         -4.08,
         -3.54,
         -2.39,
@@ -277,7 +276,8 @@
         -5.19,
         -4.25,
         -4.75,
-        -7.49
+        -7.49,
+        -7.86
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -7.49,
+      "effective_roi_pct": -7.86,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 03:01",
+  "updated_at": "2026-12-15 03:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7779,6 +7779,32 @@
     },
     {
       "symbol": "",
+      "contract": "ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bycrft: ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH The first memecoin with fees routed directly "
+    },
+    {
+      "symbol": "",
+      "contract": "CWaPseDdaJ81iqofdHa8Cw3BgC3esFgFqpLwBn8dpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_cwapse: CWaPseDdaJ81iqofdHa8Cw3BgC3esFgFqpLwBn8dpump Open models are one law away from disappearin"
+    },
+    {
+      "symbol": "",
       "contract": "3JAcSCBcCHjhG7UAGXxVC1vwfCyTcU4X4Jv2GgHFupve",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7971,32 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_8zz48b: 8zZ48bNigTnYUaMCqdiv7fun1k1YyWukmWJG9ng9ETCH 1 XBT = 1 BTC Hold XBT, earn BTC."
-    },
-    {
-      "symbol": "",
-      "contract": "9yLeNFA1K8xaRsC4b23TcUhW4m5pR65mjuQfRZcXpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9ylenf: 9yLeNFA1K8xaRsC4b23TcUhW4m5pR65mjuQfRZcXpump"
-    },
-    {
-      "symbol": "",
-      "contract": "GvBHN5HGvGCircwrMAAinJddHp3JhmVo15G16pxBpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gvbhn5: GvBHN5HGvGCircwrMAAinJddHp3JhmVo15G16pxBpump Launch a coin. Fund a Bitcoin Core dev. Suppo"
     }
   ],
   "x_adapter_status": [
@@ -8020,7 +8020,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 26
     }
   ],
   "x_narratives": [],
