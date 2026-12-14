@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007393,
+      "live_price": 0.00074,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -4.88,
+      "live_roi_pct": -4.79,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        -0.51,
         -2.87,
         0.69,
         -1.75,
@@ -275,16 +274,17 @@
         -3.41,
         -1.71,
         -4.35,
-        -4.88
+        -4.88,
+        -4.79
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -4.88,
+      "effective_roi_pct": -4.79,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 21:50",
+  "updated_at": "2026-12-14 22:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7664,19 +7664,6 @@
   ],
   "x_hot_tokens": [
     {
-      "symbol": "TRUMP",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 80.1,
-      "unique_authors": 2,
-      "mentions": 2,
-      "velocity_tag": "⚡ X早期提及",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@defi0xjeff: 0xJeff on X: \"One thing is starting to become clear ​ Solana is winning the speculation &  | @kaffchad: Kaff 📊 on X: \"LOOKING B"
-    },
-    {
       "symbol": "AXIS",
       "contract": "",
       "chain_hint": "solana",
@@ -7755,6 +7742,110 @@
       "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
     },
     {
+      "symbol": "TRUMP",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@kaffchad: Kaff 📊 on X: \"LOOKING BACK THE MEMECOIN WAVE IN 2025. We started the year with $TRUMP turn"
+    },
+    {
+      "symbol": "SOLVR",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@x_search: Kripto Web3 (@KriptoWeb3id) # Kripto Web3 (@KriptoWeb3id) AI Agents on Base ecosystem lead"
+    },
+    {
+      "symbol": "CLERK",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@x_search: Kripto Web3 (@KriptoWeb3id) # Kripto Web3 (@KriptoWeb3id) AI Agents on Base ecosystem lead"
+    },
+    {
+      "symbol": "IRON",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@x_search: Kripto Web3 (@KriptoWeb3id) # Kripto Web3 (@KriptoWeb3id) AI Agents on Base ecosystem lead"
+    },
+    {
+      "symbol": "",
+      "contract": "CKoxbumpCdLURg5xFo2erTvHjwhnvxwypbEogkDHpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ckoxbu: CKoxbumpCdLURg5xFo2erTvHjwhnvxwypbEogkDHpump"
+    },
+    {
+      "symbol": "",
+      "contract": "D9QQzruSJXGDgzUzkzuuRVpBnPNdHsC3EBqeMzWtMoNf",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_d9qqzr: D9QQzruSJXGDgzUzkzuuRVpBnPNdHsC3EBqeMzWtMoNf"
+    },
+    {
+      "symbol": "",
+      "contract": "0x803DCd591D001c5d4B8076F3db988e463bAD7777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x803d: 0x803DCd591D001c5d4B8076F3db988e463bAD7777 One token, a basket of Chinese stocks on BNB Ch"
+    },
+    {
+      "symbol": "",
+      "contract": "6NcUsk4yVdFMDy1uLbTtxf6z7sNJjmiLqbS141qYXp8V",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6ncusk: 6NcUsk4yVdFMDy1uLbTtxf6z7sNJjmiLqbS141qYXp8V Onchain simmy"
+    },
+    {
       "symbol": "",
       "contract": "BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH",
       "chain_hint": "solana",
@@ -7805,19 +7896,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_2iswmu: 2iSwmuhvDomvhTNErCW1sMmoE9TUzmAoSbU2ZrUCdXFu 🥴 $HOBO is the token of HOBO: Alley Brawl, a "
-    },
-    {
-      "symbol": "",
-      "contract": "GmznRMK6rSVuxhusVuANSZFzWxmTiaqASdc89pM6pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gmznrm: GmznRMK6rSVuxhusVuANSZFzWxmTiaqASdc89pM6pump Describe a game. Fable 5.2 builds it while yo"
     },
     {
       "symbol": "",
@@ -7909,84 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_g8ensd: G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump $WIAP powers World in a Pocket, the travel ap"
-    },
-    {
-      "symbol": "WIAP",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_g8ensd: G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump $WIAP powers World in a Pocket, the travel ap"
-    },
-    {
-      "symbol": "",
-      "contract": "0x582104d884174c06F00CbEB5F0b7036fF4233F3f",
-      "chain_hint": "base",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x5821: 0x582104d884174c06F00CbEB5F0b7036fF4233F3f A prop firm with no firm. Built on @Base"
-    },
-    {
-      "symbol": "",
-      "contract": "C69Trh2PsDqoBdRzwD8aoZ3naLQvPco81YtunqgKpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_c69trh: C69Trh2PsDqoBdRzwD8aoZ3naLQvPco81YtunqgKpump The AI trained on pumpfun. Ask it anything ab"
-    },
-    {
-      "symbol": "",
-      "contract": "7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7xtmhn: 7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump the first launchpad where it lets you launch "
-    },
-    {
-      "symbol": "",
-      "contract": "0x5396D7be10c7F563A555172816494C559e75Ffff",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x5396: 0x5396D7be10c7F563A555172816494C559e75Ffff The quantum era is coming, and the future of BN"
-    },
-    {
-      "symbol": "",
-      "contract": "2rfqNmyo9rugijDtFhKkgzPaGDGMEYux6HVKRU9Jpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2rfqnm: 2rfqNmyo9rugijDtFhKkgzPaGDGMEYux6HVKRU9Jpump $BOWIE brings back a piece of Elon Musk’s ear"
     }
   ],
   "x_adapter_status": [
