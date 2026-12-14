@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007965,
+      "live_price": 0.0007777,
       "peak_price": 0.0007965,
       "peak_roi_pct": 2.48,
-      "live_roi_pct": 2.48,
+      "live_roi_pct": 0.06,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        -5.66,
         -3.41,
         -1.71,
         -4.35,
@@ -275,16 +274,17 @@
         -2.99,
         -0.58,
         -1.0,
-        2.48
+        2.48,
+        0.06
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 2.48,
+      "effective_roi_pct": 0.06,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 23:01",
+  "updated_at": "2026-12-14 23:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,7 +7447,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.69,
+    "avg_roi_pct": -6.72,
     "payoff_ratio": 2.4,
     "expectancy_pct": -6.74,
     "total_tested": 80,
@@ -7782,6 +7782,58 @@
     },
     {
       "symbol": "",
+      "contract": "DHoLTtC6dYryFKSnaLu81c2yUAdVmtdSUUYMRYFpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dholtt: DHoLTtC6dYryFKSnaLu81c2yUAdVmtdSUUYMRYFpump"
+    },
+    {
+      "symbol": "",
+      "contract": "G4DCYVjNN7AwnCQsshMhRA2kcTMNGzS4wNm6oy8hETCH",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_g4dcyv: G4DCYVjNN7AwnCQsshMhRA2kcTMNGzS4wNm6oy8hETCH On the Internet, nobody knows you're a dog."
+    },
+    {
+      "symbol": "",
+      "contract": "5dAtf9m4ibT8AExdz3RD1g6wukQz5rPtj9ovFZSzr8kZ",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_5datf9: 5dAtf9m4ibT8AExdz3RD1g6wukQz5rPtj9ovFZSzr8kZ Solana Cat, inscribed on the blockchain using"
+    },
+    {
+      "symbol": "",
+      "contract": "GCarbYn4HvE8cCbeYEPUwNpXoEcGR3QiQXAs9FLhyfEw",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gcarby: GCarbYn4HvE8cCbeYEPUwNpXoEcGR3QiQXAs9FLhyfEw"
+    },
+    {
+      "symbol": "",
       "contract": "BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7935,58 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_hwbjwa: HwBjWARB7iQ1qZ3PefwEb237v9z8DeWGyqVyEfQgpump A post-quantum second key for your Solana wal"
-    },
-    {
-      "symbol": "",
-      "contract": "CKoxbumpCdLURg5xFo2erTvHjwhnvxwypbEogkDHpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ckoxbu: CKoxbumpCdLURg5xFo2erTvHjwhnvxwypbEogkDHpump"
-    },
-    {
-      "symbol": "",
-      "contract": "D9QQzruSJXGDgzUzkzuuRVpBnPNdHsC3EBqeMzWtMoNf",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_d9qqzr: D9QQzruSJXGDgzUzkzuuRVpBnPNdHsC3EBqeMzWtMoNf"
-    },
-    {
-      "symbol": "",
-      "contract": "0x803DCd591D001c5d4B8076F3db988e463bAD7777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x803d: 0x803DCd591D001c5d4B8076F3db988e463bAD7777 One token, a basket of Chinese stocks on BNB Ch"
-    },
-    {
-      "symbol": "",
-      "contract": "6NcUsk4yVdFMDy1uLbTtxf6z7sNJjmiLqbS141qYXp8V",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6ncusk: 6NcUsk4yVdFMDy1uLbTtxf6z7sNJjmiLqbS141qYXp8V Onchain simmy"
     }
   ],
   "x_adapter_status": [
