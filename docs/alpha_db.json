@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007732,
+      "live_price": 0.0007549,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -0.51,
+      "live_roi_pct": -2.87,
       "max_drawdown_pct": -4.32,
       "roi_history": [
-        -4.32,
         -3.94,
         -2.32,
         0.39,
@@ -275,16 +274,17 @@
         -3.15,
         -0.1,
         -0.63,
-        -0.51
+        -0.51,
+        -2.87
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -0.51,
+      "effective_roi_pct": -2.87,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -709,13 +709,12 @@
       "catalyst": "多平台热点共振，合约安全审计通过",
       "found_at": "2026-12-11 20:41",
       "recommended_price": 0.001494,
-      "live_price": 0.001571,
+      "live_price": 0.001615,
       "peak_price": 0.001848,
       "peak_roi_pct": 23.69,
-      "live_roi_pct": 5.15,
+      "live_roi_pct": 8.1,
       "max_drawdown_pct": -17.14,
       "roi_history": [
-        6.09,
         6.09,
         6.09,
         5.62,
@@ -726,7 +725,8 @@
         3.75,
         3.95,
         4.28,
-        5.15
+        5.15,
+        8.1
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -734,7 +734,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 5.15,
+      "effective_roi_pct": 8.1,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 20:01",
+  "updated_at": "2026-12-14 20:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,9 +7447,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.74,
+    "avg_roi_pct": -6.73,
     "payoff_ratio": 2.44,
-    "expectancy_pct": -6.76,
+    "expectancy_pct": -6.75,
     "total_tested": 80,
     "closed_count": 76,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7678,6 +7678,45 @@
     },
     {
       "symbol": "",
+      "contract": "9A5Nf48kE9SwMsDVrsvZQfZPL5t9sbpSJ3ZvhjQ9pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9a5nf4: 9A5Nf48kE9SwMsDVrsvZQfZPL5t9sbpSJ3ZvhjQ9pump Bundle, layer, trade, build with AI. One scre"
+    },
+    {
+      "symbol": "VEGA",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9a5nf4: 9A5Nf48kE9SwMsDVrsvZQfZPL5t9sbpSJ3ZvhjQ9pump Bundle, layer, trade, build with AI. One scre"
+    },
+    {
+      "symbol": "",
+      "contract": "GK2bdf1cN3c9f1dHLQ5DLBdzJBb5ztUwx83gg6btpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gk2bdf: GK2bdf1cN3c9f1dHLQ5DLBdzJBb5ztUwx83gg6btpump Payment infrastructure for AI agents on Solan"
+    },
+    {
+      "symbol": "",
       "contract": "CcTWkmckQZRdJqw2cXApEnkkkimN45uR9URGQ6p9pump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7688,19 +7727,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_cctwkm: CcTWkmckQZRdJqw2cXApEnkkkimN45uR9URGQ6p9pump Your crypto, ready to cash out. We built NOVA"
-    },
-    {
-      "symbol": "",
-      "contract": "CfvJ83Dev3Ss8f6hZo754mzFBaUmip1WvU3NNrcepump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cfvj83: CfvJ83Dev3Ss8f6hZo754mzFBaUmip1WvU3NNrcepump See all of pumpfun at once"
     },
     {
       "symbol": "",
@@ -7961,32 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_zw5q64: Zw5q644SQSyLcdGBYJmp9FQDFNsJnhukRyT551oETCH Pizza coin with fee to the BTC wallet that pai"
-    },
-    {
-      "symbol": "",
-      "contract": "6aHC8b7ApYhYmcYg5D1aZGepjPnGhxS31c1b4P9Y3hub",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6ahc8b: 6aHC8b7ApYhYmcYg5D1aZGepjPnGhxS31c1b4P9Y3hub ZDX Coin ($ZDX) powers ZDX Hub: An All-in-One"
-    },
-    {
-      "symbol": "ZDX",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6ahc8b: 6aHC8b7ApYhYmcYg5D1aZGepjPnGhxS31c1b4P9Y3hub ZDX Coin ($ZDX) powers ZDX Hub: An All-in-One"
     }
   ],
   "x_adapter_status": [
