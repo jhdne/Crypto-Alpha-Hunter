@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007723,
+      "live_price": 0.0007455,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -0.63,
+      "live_roi_pct": -4.08,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        3.01,
         1.65,
         2.75,
         5.49,
@@ -277,16 +276,17 @@
         0.75,
         0.1,
         -1.07,
-        -0.63
+        -0.63,
+        -4.08
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -0.63,
+      "effective_roi_pct": -4.08,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 01:10",
+  "updated_at": "2026-12-15 01:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,14 +7457,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.73,
-    "payoff_ratio": 2.44,
-    "expectancy_pct": -6.75,
+    "avg_roi_pct": -6.77,
+    "payoff_ratio": 2.43,
+    "expectancy_pct": -6.79,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.62 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
+    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.61 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 6 个>24h币龄翻倍漏网热点（断点分布: entry_timing:5个, cio_veto:1个） | 错失的标的多数在24小时或7天内涨幅超过100%，但未能有效捕捉，主要因断点识别和买盘分析不足。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7674,6 +7674,32 @@
   ],
   "x_hot_tokens": [
     {
+      "symbol": "TRUMP",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 58.2,
+      "unique_authors": 1,
+      "mentions": 2,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@defi0xjeff: 0xJeff on X: \"One thing is starting to become clear ​ Solana is winning the speculation &  | @defi0xjeff: 0xJeff on X: \"Where t"
+    },
+    {
+      "symbol": "MELANIE",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 56.2,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@defi0xjeff: 0xJeff on X: \"Where the AI Agent Space Stands Right Now PT.11 ​ The market has been brutal"
+    },
+    {
       "symbol": "AXIS",
       "contract": "",
       "chain_hint": "solana",
@@ -7750,6 +7776,71 @@
         "tavily_x"
       ],
       "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "",
+      "contract": "HdHckU4MptBnCKcNrWoU8iMaXjg8h8RLWBeF2iDStide",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hdhcku: HdHckU4MptBnCKcNrWoU8iMaXjg8h8RLWBeF2iDStide Solana launchpad with a built-in market maker"
+    },
+    {
+      "symbol": "",
+      "contract": "DM7SrW9ywygB6dThNmDhz5oThynjnpzGwGJps8pGpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dm7srw: DM7SrW9ywygB6dThNmDhz5oThynjnpzGwGJps8pGpump A deadpan tabby runs a retro trading desk. Hi"
+    },
+    {
+      "symbol": "",
+      "contract": "51WXicZNA67A4jTwWmac99cPEC9tfYq5bY5F9Fgwpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_51wxic: 51WXicZNA67A4jTwWmac99cPEC9tfYq5bY5F9Fgwpump 100% of the creator fee's goes to Arbor Day F"
+    },
+    {
+      "symbol": "",
+      "contract": "99s367Se4v72Y91C6WcbSswtkASMM8wpTu71wVZMpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_99s367: 99s367Se4v72Y91C6WcbSswtkASMM8wpTu71wVZMpump For many months thousands of people have comp"
+    },
+    {
+      "symbol": "",
+      "contract": "0xa73A15eE7Aaf99FD05A8577FFba9A3b2ac947777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xa73a: 0xa73A15eE7Aaf99FD05A8577FFba9A3b2ac947777"
     },
     {
       "symbol": "",
@@ -7906,97 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_49owwx: 49owWXsLpJsJSqnYANyktJ3vQ8uLx25k4VpMjS7thiBg"
-    },
-    {
-      "symbol": "",
-      "contract": "7NNUpN8wDcnmytPJq5ZBeqCWufiL5kNCh9ZBTLVwpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7nnupn: 7NNUpN8wDcnmytPJq5ZBeqCWufiL5kNCh9ZBTLVwpump if one melts the other melts too. that's not "
-    },
-    {
-      "symbol": "",
-      "contract": "5Zzk5smrGAsAC8t52c2tPDVanCjkne2uVd9qXAHRETCH",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5zzk5s: 5Zzk5smrGAsAC8t52c2tPDVanCjkne2uVd9qXAHRETCH A world etched in stone."
-    },
-    {
-      "symbol": "",
-      "contract": "28qsRZYyX72qtdh56gymeyuRuj78RvyR44PAFNYKpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_28qsrz: 28qsRZYyX72qtdh56gymeyuRuj78RvyR44PAFNYKpump your PICO"
-    },
-    {
-      "symbol": "",
-      "contract": "GWdyPxmcKGGHhEiK7ErC2zGSFSNgT9Xzq4PkgEzWpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gwdypx: GWdyPxmcKGGHhEiK7ErC2zGSFSNgT9Xzq4PkgEzWpump Chiikawa is the small, white, timid protagoni"
-    },
-    {
-      "symbol": "",
-      "contract": "G1diKxUKY95SQBz1J4wbExrFYmiykg88ZEd5Cbyopump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_g1dikx: G1diKxUKY95SQBz1J4wbExrFYmiykg88ZEd5Cbyopump"
-    },
-    {
-      "symbol": "",
-      "contract": "Y8hCiF9e6KZxH3sj9MTfJKiUaFVFc1t9tphq7eUpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_y8hcif: Y8hCiF9e6KZxH3sj9MTfJKiUaFVFc1t9tphq7eUpump Behind every game is a community of players an"
-    },
-    {
-      "symbol": "",
-      "contract": "0xaBDC59e1305E4E6d37D189005eAA10a93f39cCCC",
-      "chain_hint": "base",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xabdc: 0xaBDC59e1305E4E6d37D189005eAA10a93f39cCCC Launchpad ontop of clanker V5"
     }
   ],
   "x_adapter_status": [
