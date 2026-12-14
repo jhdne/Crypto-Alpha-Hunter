@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007689,
+      "live_price": 0.0007723,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -1.07,
+      "live_roi_pct": -0.63,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        0.06,
         3.01,
         1.65,
         2.75,
@@ -277,16 +276,17 @@
         1.02,
         0.75,
         0.1,
-        -1.07
+        -1.07,
+        -0.63
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -1.07,
+      "effective_roi_pct": -0.63,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 01:01",
+  "updated_at": "2026-12-15 01:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,9 +7457,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.74,
+    "avg_roi_pct": -6.73,
     "payoff_ratio": 2.44,
-    "expectancy_pct": -6.76,
+    "expectancy_pct": -6.75,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7753,6 +7753,84 @@
     },
     {
       "symbol": "",
+      "contract": "A6DPr65WMagLkdv5D8hei7cZLoHQmJZTtM9FRaTFxt6v",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_a6dpr6: A6DPr65WMagLkdv5D8hei7cZLoHQmJZTtM9FRaTFxt6v santa hat cult"
+    },
+    {
+      "symbol": "",
+      "contract": "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_fbwrg2: FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa $ALPHA powers ALPHA, the multi-chain, multi-a"
+    },
+    {
+      "symbol": "ALPHA",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_fbwrg2: FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa $ALPHA powers ALPHA, the multi-chain, multi-a"
+    },
+    {
+      "symbol": "",
+      "contract": "E5eXA11G6HN6Dd4aNG7Tq5bzuimK9PzgqEj1Q2aR1unw",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_e5exa1: E5eXA11G6HN6Dd4aNG7Tq5bzuimK9PzgqEj1Q2aR1unw"
+    },
+    {
+      "symbol": "",
+      "contract": "8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8rinau: 8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump ($BEIGHTS) — open model weights living on-cha"
+    },
+    {
+      "symbol": "BEIGHTS",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8rinau: 8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump ($BEIGHTS) — open model weights living on-cha"
+    },
+    {
+      "symbol": "",
       "contract": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7919,84 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0xabdc: 0xaBDC59e1305E4E6d37D189005eAA10a93f39cCCC Launchpad ontop of clanker V5"
-    },
-    {
-      "symbol": "",
-      "contract": "Evk3fBN2LHdsSDj1mbufFsdavmnfXTzAyi7TrPNwtbpe",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_evk3fb: Evk3fBN2LHdsSDj1mbufFsdavmnfXTzAyi7TrPNwtbpe Steve Coin ($Steve) is a Payday coin. The tra"
-    },
-    {
-      "symbol": "STEVE",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_evk3fb: Evk3fBN2LHdsSDj1mbufFsdavmnfXTzAyi7TrPNwtbpe Steve Coin ($Steve) is a Payday coin. The tra"
-    },
-    {
-      "symbol": "",
-      "contract": "9c338XYQFvh1xXwrrmquwD5LudtKmhGLhDKE1DFAx927",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9c338x: 9c338XYQFvh1xXwrrmquwD5LudtKmhGLhDKE1DFAx927"
-    },
-    {
-      "symbol": "",
-      "contract": "CdVAzq6Q5Uuj1dkCnF8Zawpyyn6hAspSqhQ9zuQ2node",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cdvazq: CdVAzq6Q5Uuj1dkCnF8Zawpyyn6hAspSqhQ9zuQ2node Parallel computation powered by Merkle trees."
-    },
-    {
-      "symbol": "",
-      "contract": "3uKPTCRLJP1QaTscxJ7oLu31A1XVnp3PVA7KbsYxpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3ukptc: 3uKPTCRLJP1QaTscxJ7oLu31A1XVnp3PVA7KbsYxpump Fork, train and inscribe LLMs on Solana. Own "
-    },
-    {
-      "symbol": "",
-      "contract": "Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ft6gmr: Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH On the Internet, nobody knows you're a dog."
     }
   ],
   "x_adapter_status": [
@@ -8020,7 +8020,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 22
+      "count": 24
     }
   ],
   "x_narratives": [],
