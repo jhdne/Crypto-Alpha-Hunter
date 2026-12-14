@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.000778,
+      "live_price": 0.0007689,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": 0.1,
+      "live_roi_pct": -1.07,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        2.48,
         0.06,
         3.01,
         1.65,
@@ -277,7 +276,8 @@
         2.57,
         1.02,
         0.75,
-        0.1
+        0.1,
+        -1.07
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.1,
+      "effective_roi_pct": -1.07,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 00:50",
+  "updated_at": "2026-12-15 01:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,14 +7457,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.72,
-    "payoff_ratio": 2.4,
-    "expectancy_pct": -6.74,
+    "avg_roi_pct": -6.74,
+    "payoff_ratio": 2.44,
+    "expectancy_pct": -6.76,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.56 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
+    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.62 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 6 个>24h币龄翻倍漏网热点（断点分布: entry_timing:5个, cio_veto:1个） | 错失的标的多数在24小时或7天内涨幅超过100%，但未能有效捕捉，主要因断点识别和买盘分析不足。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7753,6 +7753,32 @@
     },
     {
       "symbol": "",
+      "contract": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_jnbq9i: jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY I am a clanker."
+    },
+    {
+      "symbol": "",
+      "contract": "GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gpr5ae: GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV Draw it. Etch it on Bitcoin."
+    },
+    {
+      "symbol": "",
       "contract": "FT1npYwBuiM6f3HL2ZuGurUPGBgbfjP6c2Eo5LMupump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7971,32 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_ft6gmr: Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH On the Internet, nobody knows you're a dog."
-    },
-    {
-      "symbol": "",
-      "contract": "DHoLTtC6dYryFKSnaLu81c2yUAdVmtdSUUYMRYFpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dholtt: DHoLTtC6dYryFKSnaLu81c2yUAdVmtdSUUYMRYFpump WAGMI"
-    },
-    {
-      "symbol": "",
-      "contract": "G4DCYVjNN7AwnCQsshMhRA2kcTMNGzS4wNm6oy8hETCH",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_g4dcyv: G4DCYVjNN7AwnCQsshMhRA2kcTMNGzS4wNm6oy8hETCH On the Internet, nobody knows you're a dog."
     }
   ],
   "x_adapter_status": [
@@ -8020,7 +8020,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 22
     }
   ],
   "x_narratives": [],
