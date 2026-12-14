@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007138,
+      "live_price": 0.000686,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -8.16,
+      "live_roi_pct": -11.73,
       "max_drawdown_pct": -15.63,
       "roi_history": [
-        -7.22,
         -10.19,
         -15.63,
         -9.84,
@@ -275,7 +274,8 @@
         -7.84,
         -10.32,
         -7.87,
-        -8.16
+        -8.16,
+        -11.73
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -8.16,
+      "effective_roi_pct": -11.73,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 06:20",
+  "updated_at": "2026-12-15 06:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,9 +7447,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.82,
-    "payoff_ratio": 2.43,
-    "expectancy_pct": -6.85,
+    "avg_roi_pct": -6.87,
+    "payoff_ratio": 2.42,
+    "expectancy_pct": -6.89,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
