@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007536,
+      "live_price": 0.0007527,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -3.04,
+      "live_roi_pct": -3.15,
       "max_drawdown_pct": -4.32,
       "roi_history": [
-        -2.6,
         0.5,
         -1.66,
         1.04,
@@ -275,7 +274,8 @@
         0.39,
         -2.33,
         -0.14,
-        -3.04
+        -3.04,
+        -3.15
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -3.04,
+      "effective_roi_pct": -3.15,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -722,10 +722,10 @@
         6.09,
         6.09,
         6.09,
-        6.09,
         5.62,
         5.62,
         5.62,
+        4.95,
         4.95
       ],
       "trend_status": "窄幅震荡",
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 19:10",
+  "updated_at": "2026-12-14 19:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,7 +7447,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.77,
+    "avg_roi_pct": -6.78,
     "payoff_ratio": 2.57,
     "expectancy_pct": -6.86,
     "total_tested": 80,
@@ -7664,6 +7664,19 @@
   ],
   "x_hot_tokens": [
     {
+      "symbol": "TRUMP",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 80.1,
+      "unique_authors": 2,
+      "mentions": 2,
+      "velocity_tag": "⚡ X早期提及",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@defi0xjeff: 0xJeff on X: \"One thing is starting to become clear ​ Solana is winning the speculation &  | @kaffchad: Kaff 📊 on X: \"LOOKING B"
+    },
+    {
       "symbol": "AXIS",
       "contract": "",
       "chain_hint": "solana",
@@ -7742,17 +7755,17 @@
       "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
     },
     {
-      "symbol": "TRUMP",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
+      "symbol": "",
+      "contract": "0x3ddd27821a3aabAC9cC8b96Fd0D2be12d5e47777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 X社交信号",
       "sources": [
-        "tavily_x"
+        "dex_x_profile"
       ],
-      "summary": "@kaffchad: Kaff 📊 on X: \"LOOKING BACK THE MEMECOIN WAVE IN 2025. We started the year with $TRUMP turn"
+      "summary": "@dex_x_profile_0x3ddd: 0x3ddd27821a3aabAC9cC8b96Fd0D2be12d5e47777 Galaxy Coin"
     },
     {
       "symbol": "",
@@ -7974,19 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_zw5q64: Zw5q644SQSyLcdGBYJmp9FQDFNsJnhukRyT551oETCH Pizza coin with fee to the BTC wallet that pai"
-    },
-    {
-      "symbol": "",
-      "contract": "6aHC8b7ApYhYmcYg5D1aZGepjPnGhxS31c1b4P9Y3hub",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6ahc8b: 6aHC8b7ApYhYmcYg5D1aZGepjPnGhxS31c1b4P9Y3hub ZDX Coin ($ZDX) powers ZDX Hub: An All-in-One"
     }
   ],
   "x_adapter_status": [
@@ -8010,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 23
+      "count": 22
     }
   ],
   "x_narratives": [],
