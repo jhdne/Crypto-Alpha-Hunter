@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007403,
+      "live_price": 0.000719,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -4.75,
-      "max_drawdown_pct": -7.4,
+      "live_roi_pct": -7.49,
+      "max_drawdown_pct": -7.49,
       "roi_history": [
-        -1.07,
         -0.63,
         -4.08,
         -3.54,
@@ -277,7 +276,8 @@
         -7.4,
         -5.19,
         -4.25,
-        -4.75
+        -4.75,
+        -7.49
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -4.75,
+      "effective_roi_pct": -7.49,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 02:50",
+  "updated_at": "2026-12-15 03:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,14 +7457,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.78,
+    "avg_roi_pct": -6.82,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.8,
+    "expectancy_pct": -6.84,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.61 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
+    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.6 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 6 个>24h币龄翻倍漏网热点（断点分布: entry_timing:5个, cio_veto:1个） | 错失的标的多数在24小时或7天内涨幅超过100%，但未能有效捕捉，主要因断点识别和买盘分析不足。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7674,7 +7674,33 @@
   ],
   "x_hot_tokens": [
     {
-      "symbol": "HTE",
+      "symbol": "TRUMP",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 58.2,
+      "unique_authors": 1,
+      "mentions": 2,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@defi0xjeff: 0xJeff on X: \"One thing is starting to become clear ​ Solana is winning the speculation &  | @defi0xjeff: 0xJeff on X: \"Where t"
+    },
+    {
+      "symbol": "MELANIE",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 56.2,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@defi0xjeff: 0xJeff on X: \"Where the AI Agent Space Stands Right Now PT.11 ​ The market has been brutal"
+    },
+    {
+      "symbol": "AXIS",
       "contract": "",
       "chain_hint": "solana",
       "mindshare_score": 23.8,
@@ -7684,7 +7710,98 @@
       "sources": [
         "tavily_x"
       ],
-      "summary": "@x_search: Alpha Insiders (@AlphaInsiders) # Alpha Insiders (@AlphaInsiders) ## Posts ### @AlphaInsid"
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $AXIS Name: "
+    },
+    {
+      "symbol": "TMX",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: T"
+    },
+    {
+      "symbol": "WARD",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $WARD Name: "
+    },
+    {
+      "symbol": "SIB",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@dacryptolady_: Crypto Lady on X: \"🕵️‍♂️ Alpha or Hype? Analyzing $SIB A new ERC-20 token has started gain"
+    },
+    {
+      "symbol": "NOT",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "SKR",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "",
+      "contract": "3JAcSCBcCHjhG7UAGXxVC1vwfCyTcU4X4Jv2GgHFupve",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3jacsc: 3JAcSCBcCHjhG7UAGXxVC1vwfCyTcU4X4Jv2GgHFupve p=ve"
+    },
+    {
+      "symbol": "",
+      "contract": "CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_cggcht: CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc The stock gacha on Solana. Pull real stocks, "
     },
     {
       "symbol": "",
@@ -7698,19 +7815,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_6acehl: 6acEHLRsGsEG6CNGeZK4dkLqsZ57EotrKTqahANwpump"
-    },
-    {
-      "symbol": "",
-      "contract": "DiDc4oHRAczDqwTSh61MAURf9GLPJTVB82fhaRC1pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_didc4o: DiDc4oHRAczDqwTSh61MAURf9GLPJTVB82fhaRC1pump Launch on Solana. Trade on Hyperliquid"
     },
     {
       "symbol": "",
@@ -7893,110 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_gvbhn5: GvBHN5HGvGCircwrMAAinJddHp3JhmVo15G16pxBpump Launch a coin. Fund a Bitcoin Core dev. Suppo"
-    },
-    {
-      "symbol": "",
-      "contract": "0x0A49F1762031cebCF27BF39E7fDc7eC6eD8E7777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x0a49: 0x0A49F1762031cebCF27BF39E7fDc7eC6eD8E7777"
-    },
-    {
-      "symbol": "",
-      "contract": "8Tb8v5MX1JyQ5JUEKXz5UoGDGwBh9KvfiYwoW6zzGR1w",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8tb8v5: 8Tb8v5MX1JyQ5JUEKXz5UoGDGwBh9KvfiYwoW6zzGR1w A privacy layer for Bitcoin. Deposit, pay, tr"
-    },
-    {
-      "symbol": "",
-      "contract": "8AbJcx3sfQtymi3fBFcXKkF5RXM9kgZJDv7u8p3Fpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8abjcx: 8AbJcx3sfQtymi3fBFcXKkF5RXM9kgZJDv7u8p3Fpump The fastest way in and out of a trade on Hype"
-    },
-    {
-      "symbol": "",
-      "contract": "9rVe8vQre3a5qm1kDWzGs2dADNxbArRzMhf5vEY3pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9rve8v: 9rVe8vQre3a5qm1kDWzGs2dADNxbArRzMhf5vEY3pump CALL is a Solana launchpad that rewards peopl"
-    },
-    {
-      "symbol": "",
-      "contract": "F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_f9gsas: F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump A golden pup runs a yellow-pages hotline. Dia"
-    },
-    {
-      "symbol": "",
-      "contract": "7ypbmixaH943vJo41mTGV487MposusBNv2Nt1kbmpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7ypbmi: 7ypbmixaH943vJo41mTGV487MposusBNv2Nt1kbmpump i only roll one way. the more i roll, the big"
-    },
-    {
-      "symbol": "",
-      "contract": "dtsAwYRwZ2oDrRBRUXKtqahq3hqnYSdLnvjfN2Lpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dtsawy: dtsAwYRwZ2oDrRBRUXKtqahq3hqnYSdLnvjfN2Lpump"
-    },
-    {
-      "symbol": "",
-      "contract": "8Uwf6S7R1BLciS9BgMaSqybnQXsVwUQF6xWqRrrzpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8uwf6s: 8Uwf6S7R1BLciS9BgMaSqybnQXsVwUQF6xWqRrrzpump"
     }
   ],
   "x_adapter_status": [
@@ -8020,7 +8020,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 28
+      "count": 27
     }
   ],
   "x_narratives": [],
