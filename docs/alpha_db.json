@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.000734,
+      "live_price": 0.0007372,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -5.56,
+      "live_roi_pct": -5.15,
       "max_drawdown_pct": -6.73,
       "roi_history": [
-        2.3,
         2.57,
         1.02,
         0.75,
@@ -277,7 +276,8 @@
         -3.54,
         -2.39,
         -6.73,
-        -5.56
+        -5.56,
+        -5.15
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -5.56,
+      "effective_roi_pct": -5.15,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 02:01",
+  "updated_at": "2026-12-15 02:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7714,6 +7714,32 @@
     },
     {
       "symbol": "",
+      "contract": "0x0A49F1762031cebCF27BF39E7fDc7eC6eD8E7777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x0a49: 0x0A49F1762031cebCF27BF39E7fDc7eC6eD8E7777"
+    },
+    {
+      "symbol": "",
+      "contract": "8Tb8v5MX1JyQ5JUEKXz5UoGDGwBh9KvfiYwoW6zzGR1w",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8tb8v5: 8Tb8v5MX1JyQ5JUEKXz5UoGDGwBh9KvfiYwoW6zzGR1w A privacy layer for Bitcoin. Deposit, pay, tr"
+    },
+    {
+      "symbol": "",
       "contract": "8AbJcx3sfQtymi3fBFcXKkF5RXM9kgZJDv7u8p3Fpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7971,32 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_fbwrg2: FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa $ALPHA powers ALPHA, the multi-chain, multi-a"
-    },
-    {
-      "symbol": "ALPHA",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_fbwrg2: FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa $ALPHA powers ALPHA, the multi-chain, multi-a"
-    },
-    {
-      "symbol": "",
-      "contract": "E5eXA11G6HN6Dd4aNG7Tq5bzuimK9PzgqEj1Q2aR1unw",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_e5exa1: E5eXA11G6HN6Dd4aNG7Tq5bzuimK9PzgqEj1Q2aR1unw"
     }
   ],
   "x_adapter_status": [
@@ -8020,7 +8020,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 26
     }
   ],
   "x_narratives": [],
