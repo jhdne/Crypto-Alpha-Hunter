@@ -255,25 +255,26 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007811,
+      "live_price": 0.0007643,
       "peak_price": 0.0007824,
       "peak_roi_pct": 0.67,
-      "live_roi_pct": 0.5,
+      "live_roi_pct": -1.66,
       "max_drawdown_pct": -2.6,
       "roi_history": [
         0.0,
         0.67,
         -2.6,
-        0.5
+        0.5,
+        -1.66
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.5,
+      "effective_roi_pct": -1.66,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -707,9 +708,9 @@
         7.03,
         7.03,
         7.03,
-        7.03,
         6.56,
         6.56,
+        6.09,
         6.09,
         6.09,
         6.09,
@@ -7416,7 +7417,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 17:30",
+  "updated_at": "2026-12-14 17:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7719,17 +7720,17 @@
       "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
     },
     {
-      "symbol": "NEON",
-      "contract": "",
+      "symbol": "",
+      "contract": "8uJgke5HUrBSqfUkN2dACgoRevg9mCeCXaczpXADpump",
       "chain_hint": "solana",
-      "mindshare_score": 23.8,
+      "mindshare_score": 23.4,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 X社交信号",
       "sources": [
-        "tavily_x"
+        "dex_x_profile"
       ],
-      "summary": "@cryptojournaal: CryptoJournaal on X: \"#NeonEVM ( $NEON ) - #Explainer 💡 What is Neon EVM ( $NEON )? Neon E"
+      "summary": "@dex_x_profile_8ujgke: 8uJgke5HUrBSqfUkN2dACgoRevg9mCeCXaczpXADpump Post-quantum backup keys for your Solana, Eth"
     },
     {
       "symbol": "",
