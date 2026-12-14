@@ -255,22 +255,23 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007772,
-      "peak_price": 0.0007772,
-      "peak_roi_pct": 0.0,
-      "live_roi_pct": 0.0,
+      "live_price": 0.0007824,
+      "peak_price": 0.0007824,
+      "peak_roi_pct": 0.67,
+      "live_roi_pct": 0.67,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        0.0
+        0.0,
+        0.67
       ],
-      "trend_status": "新入选",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.0,
+      "effective_roi_pct": 0.67,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -701,7 +702,6 @@
       "live_roi_pct": 6.09,
       "max_drawdown_pct": -17.14,
       "roi_history": [
-        6.49,
         7.03,
         7.03,
         7.03,
@@ -710,6 +710,7 @@
         7.03,
         6.56,
         6.56,
+        6.09,
         6.09,
         6.09,
         6.09
@@ -7413,22 +7414,22 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 17:01",
+  "updated_at": "2026-12-14 17:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
     "last_evolved_at": "2026-12-14 16:20",
     "last_evolved_closed_count": 77,
-    "win_rate_pct": 22.5,
-    "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -7.83,
-    "payoff_ratio": 2.34,
-    "expectancy_pct": -7.85,
-    "total_tested": 80,
-    "closed_count": 77,
+    "win_rate_pct": 22.8,
+    "mfe_win_rate_pct": 35.4,
+    "avg_roi_pct": -6.81,
+    "payoff_ratio": 2.4,
+    "expectancy_pct": -6.83,
+    "total_tested": 79,
+    "closed_count": 76,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-20.0%, 盈亏比2.47 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
+    "attribution_summary": "🌪️ 高波Meme: 60笔, 胜率26.7%, 中位-19.9%, 盈亏比2.56 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:4个） | 错失标的主要因买盘占比未达阈值，建议优化买盘占比监测及豁免条件。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7730,6 +7731,58 @@
     },
     {
       "symbol": "",
+      "contract": "Zw5q644SQSyLcdGBYJmp9FQDFNsJnhukRyT551oETCH",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_zw5q64: Zw5q644SQSyLcdGBYJmp9FQDFNsJnhukRyT551oETCH Pizza coin with fee to the BTC wallet that pai"
+    },
+    {
+      "symbol": "",
+      "contract": "6aHC8b7ApYhYmcYg5D1aZGepjPnGhxS31c1b4P9Y3hub",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6ahc8b: 6aHC8b7ApYhYmcYg5D1aZGepjPnGhxS31c1b4P9Y3hub ZDX Coin ($ZDX) powers ZDX Hub: An All-in-One"
+    },
+    {
+      "symbol": "ZDX",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6ahc8b: 6aHC8b7ApYhYmcYg5D1aZGepjPnGhxS31c1b4P9Y3hub ZDX Coin ($ZDX) powers ZDX Hub: An All-in-One"
+    },
+    {
+      "symbol": "",
+      "contract": "HWZPwtn75QzuCDVo7A42sgXEdfvAqXPSHcs7F4dTpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hwzpwt: HWZPwtn75QzuCDVo7A42sgXEdfvAqXPSHcs7F4dTpump"
+    },
+    {
+      "symbol": "",
       "contract": "ENB3dsCB5JUjUm3G1BKoJD4DQgHG7YzedUqW5pdfpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7909,58 +7962,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_d6no1w: D6no1WWcqFtWjnNtnpiie7rHHiAf1G2bmV5wz6hapump Computer Inu"
-    },
-    {
-      "symbol": "",
-      "contract": "uxenQuJ7kdXyqL9V2PYNK6U21EeitXtzR9xfFABnBNB",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_uxenqu: uxenQuJ7kdXyqL9V2PYNK6U21EeitXtzR9xfFABnBNB Launch a BNB token. Trade it at Solana speed. "
-    },
-    {
-      "symbol": "",
-      "contract": "DCwZ6UKRiCnRJtgqNRz3bcHzDB11onaQL1Znf1CBpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dcwz6u: DCwZ6UKRiCnRJtgqNRz3bcHzDB11onaQL1Znf1CBpump In this universe, Jerry Smith and Larry the l"
-    },
-    {
-      "symbol": "",
-      "contract": "83MN9Y9Fkb8yjvbBuSssf7do6QS2FJquj5RRTQTkpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_83mn9y: 83MN9Y9Fkb8yjvbBuSssf7do6QS2FJquj5RRTQTkpump The cat that runs with Brok. First LLM on Bit"
-    },
-    {
-      "symbol": "",
-      "contract": "GSr1skeMzDN21KoAndU31uLtQBLaEoGkA3YDcMA8pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gsr1sk: GSr1skeMzDN21KoAndU31uLtQBLaEoGkA3YDcMA8pump The official \"Elon Musk\" coin."
     }
   ],
   "x_adapter_status": [
