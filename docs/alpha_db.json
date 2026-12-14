@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 14 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": true,
@@ -258,11 +258,11 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007559,
+      "live_price": 0.0007436,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -2.74,
-      "max_drawdown_pct": -2.74,
+      "live_roi_pct": -4.32,
+      "max_drawdown_pct": -4.32,
       "roi_history": [
         0.0,
         0.67,
@@ -270,7 +270,8 @@
         0.5,
         -1.66,
         1.04,
-        -2.74
+        -2.74,
+        -4.32
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -279,7 +280,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -2.74,
+      "effective_roi_pct": -4.32,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -710,9 +711,9 @@
       "live_roi_pct": 6.09,
       "max_drawdown_pct": -17.14,
       "roi_history": [
-        7.03,
         6.56,
         6.56,
+        6.09,
         6.09,
         6.09,
         6.09,
@@ -7434,7 +7435,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 18:03",
+  "updated_at": "2026-12-14 18:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7659,6 +7660,19 @@
   ],
   "x_hot_tokens": [
     {
+      "symbol": "TRUMP",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 80.1,
+      "unique_authors": 2,
+      "mentions": 2,
+      "velocity_tag": "⚡ X早期提及",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@defi0xjeff: 0xJeff on X: \"One thing is starting to become clear ​ Solana is winning the speculation &  | @kaffchad: Kaff 📊 on X: \"LOOKING B"
+    },
+    {
       "symbol": "AXIS",
       "contract": "",
       "chain_hint": "solana",
@@ -7735,6 +7749,32 @@
         "tavily_x"
       ],
       "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "",
+      "contract": "0xc39F6805bAEc6907A436f34CACD8c143EB702D60",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xc39f: 0xc39F6805bAEc6907A436f34CACD8c143EB702D60 peacetime is over. ethereum is under siege and "
+    },
+    {
+      "symbol": "WARTIME",
+      "contract": "",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xc39f: 0xc39F6805bAEc6907A436f34CACD8c143EB702D60 peacetime is over. ethereum is under siege and "
     },
     {
       "symbol": "",
@@ -7943,45 +7983,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_aqe4te: AQe4teGpqWgxqKJQ3ZjygFFxNEX5kRFFL4EovrA5pump"
-    },
-    {
-      "symbol": "",
-      "contract": "CUnhXmFQVgr24erjzQLRr4SN3JeMcJ7ZhuuLuwiWpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cunhxm: CUnhXmFQVgr24erjzQLRr4SN3JeMcJ7ZhuuLuwiWpump"
-    },
-    {
-      "symbol": "",
-      "contract": "8q6anVjAfJZaoWm7tanEpP1DW6nfvZFQyBci2QeKpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8q6anv: 8q6anVjAfJZaoWm7tanEpP1DW6nfvZFQyBci2QeKpump"
-    },
-    {
-      "symbol": "",
-      "contract": "C1E9urbFHakBpbLmEAqzkb9VWmF2snc3cWNFK4Bapump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_c1e9ur: C1E9urbFHakBpbLmEAqzkb9VWmF2snc3cWNFK4Bapump the first inscribed LLM on solana. weights, m"
     }
   ],
   "x_adapter_status": [
@@ -7998,12 +7999,6 @@
       "msg": "未配置 X_BEARER_TOKEN"
     },
     {
-      "name": "grok_x",
-      "ok": false,
-      "skipped": true,
-      "msg": "未配置 XAI_API_KEY"
-    },
-    {
       "name": "tavily_x",
       "ok": true,
       "count": 12
@@ -8011,7 +8006,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 25
     }
   ],
   "x_narratives": [],
