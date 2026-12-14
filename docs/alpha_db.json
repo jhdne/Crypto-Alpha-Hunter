@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.000754,
+      "live_price": 0.0007727,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -2.99,
+      "live_roi_pct": -0.58,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        -1.62,
         -4.85,
         -2.73,
         -5.66,
@@ -275,7 +274,8 @@
         -4.79,
         -1.88,
         -3.78,
-        -2.99
+        -2.99,
+        -0.58
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -2.99,
+      "effective_roi_pct": -0.58,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 22:30",
+  "updated_at": "2026-12-14 22:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,14 +7447,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.76,
-    "payoff_ratio": 2.43,
-    "expectancy_pct": -6.78,
+    "avg_roi_pct": -6.73,
+    "payoff_ratio": 2.44,
+    "expectancy_pct": -6.75,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.61 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
+    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.62 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: cio_veto:1个, entry_timing:3个） | 错失的标的因断点如AI分低于门槛、买盘占比偏弱、高位放量派发迹象和涨幅过热等因素未被抓住，改进方向为优化断点识别和买盘分析。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7690,19 +7690,6 @@
       "summary": "@x_search: Alpha Radar X: AI Crypto Alpha Agents (@alpharadarbot) # Alpha Radar X: AI Crypto Alpha Ag"
     },
     {
-      "symbol": "TRUMP",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@kaffchad: Kaff 📊 on X: \"LOOKING BACK THE MEMECOIN WAVE IN 2025. We started the year with $TRUMP turn"
-    },
-    {
       "symbol": "SOLVR",
       "contract": "",
       "chain_hint": "solana",
@@ -7740,6 +7727,71 @@
         "tavily_x"
       ],
       "summary": "@x_search: Kripto Web3 (@KriptoWeb3id) # Kripto Web3 (@KriptoWeb3id) AI Agents on Base ecosystem lead"
+    },
+    {
+      "symbol": "",
+      "contract": "9uTkbSjZ3G8QkKJrunQ9seS6WcdWEar7Qr8V83SZU1Wk",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9utkbs: 9uTkbSjZ3G8QkKJrunQ9seS6WcdWEar7Qr8V83SZU1Wk"
+    },
+    {
+      "symbol": "",
+      "contract": "17CyL18PDkUEesHcTQjRSqVDTMQtzmXAe6sppuDpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_17cyl1: 17CyL18PDkUEesHcTQjRSqVDTMQtzmXAe6sppuDpump"
+    },
+    {
+      "symbol": "",
+      "contract": "G58usaYni9xQN7dH42MKCXzwBZ4mYSuzA3wCNMv6pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_g58usa: G58usaYni9xQN7dH42MKCXzwBZ4mYSuzA3wCNMv6pump"
+    },
+    {
+      "symbol": "",
+      "contract": "H44QVLABu1xJjfXMUvzTR5xCKwTwxERGjk1165Jfpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_h44qvl: H44QVLABu1xJjfXMUvzTR5xCKwTwxERGjk1165Jfpump A Rabbit (AR) paired to A Carrot (AC) paired "
+    },
+    {
+      "symbol": "",
+      "contract": "28qmEAvRVbuw33ZEv963vhZ6dyedM8TX1BnkE31Dpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_28qmea: 28qmEAvRVbuw33ZEv963vhZ6dyedM8TX1BnkE31Dpump THE TRENCHES VERY OWN ROBLOX GAME"
     },
     {
       "symbol": "",
@@ -7935,58 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_btcuo5: Btcuo5AfwRAhFKywcxZ7RwJbtV6hg3naEso1ygd2pump SATCHEL is a coin that pays bitcoin to the wa"
-    },
-    {
-      "symbol": "",
-      "contract": "0xb4eef39e02b60a29c46657ebd54b8f605efa7777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xb4ee: 0xb4eef39e02b60a29c46657ebd54b8f605efa7777 Yui"
-    },
-    {
-      "symbol": "",
-      "contract": "6RkSJ8oAYqaMLnLBYABmzjF4DScBq51ounrrx9PESRLb",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6rksj8: 6RkSJ8oAYqaMLnLBYABmzjF4DScBq51ounrrx9PESRLb Launch on pumpfun and LaunchLab at once. A ma"
-    },
-    {
-      "symbol": "",
-      "contract": "7PSyBqJwY518igpcD7zVrWWoaYCdaft3cs7CniwFFsmD",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7psybq: 7PSyBqJwY518igpcD7zVrWWoaYCdaft3cs7CniwFFsmD"
-    },
-    {
-      "symbol": "",
-      "contract": "5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5sig9z: 5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump OTC on X. Sell to one account, to anyone, or "
     }
   ],
   "x_adapter_status": [
@@ -8010,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 27
     }
   ],
   "x_narratives": [],
