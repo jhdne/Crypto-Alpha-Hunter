@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 15:21",
+  "updated_at": "2026-12-14 15:31",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -2897,7 +2897,7 @@
       "wins": 0,
       "win_rate": 0.5,
       "active": true,
-      "updated_at": "2026-12-14 12:49"
+      "updated_at": "2026-12-14 15:31"
     },
     {
       "id": "pb_defense_3",
@@ -29026,46 +29026,6 @@
     {
       "symbol": "IOTX",
       "chain": "coingecko",
-      "chg_24h": 127.02,
-      "chg_7d": 88.59,
-      "pool_age_hours": 48.0,
-      "stage": "mc_above_guardrail",
-      "detail": "市值 $4046.0万 已超出当前上限 $1000万",
-      "recorded_at": "2026-12-10 12:03"
-    },
-    {
-      "symbol": "SS",
-      "chain": "robinhood",
-      "chg_24h": 114.767,
-      "chg_7d": 0.0,
-      "pool_age_hours": 32.831805687348044,
-      "stage": "mc_liq",
-      "detail": "市值($2426.86万)或流动性($14.54万)超出当前闸门",
-      "recorded_at": "2026-12-10 12:03"
-    },
-    {
-      "symbol": "MEH",
-      "chain": "eth",
-      "chg_24h": 7109.741,
-      "chg_7d": 0.0,
-      "pool_age_hours": 18337.76600894259,
-      "stage": "entry_timing",
-      "detail": "高位放量派发迹象(24h+7657.5%, 1h-21.5%)",
-      "recorded_at": "2026-12-10 18:02"
-    },
-    {
-      "symbol": "CHUMP",
-      "chain": "robinhood",
-      "chg_24h": 172.859,
-      "chg_7d": 0.0,
-      "pool_age_hours": 3176.293574832082,
-      "stage": "entry_timing",
-      "detail": "高位放量派发迹象(24h+175.0%, 1h-4.2%)",
-      "recorded_at": "2026-12-10 18:02"
-    },
-    {
-      "symbol": "IOTX",
-      "chain": "coingecko",
       "chg_24h": 121.84,
       "chg_7d": 91.38,
       "pool_age_hours": 48.0,
@@ -30222,6 +30182,46 @@
       "stage": "mc_liq",
       "detail": "市值($23.09万)或流动性($3.67万)超出当前闸门",
       "recorded_at": "2026-12-14 12:48"
+    },
+    {
+      "symbol": "BROK",
+      "chain": "solana",
+      "chg_24h": 10886.885,
+      "chg_7d": 0.0,
+      "pool_age_hours": 47.33466633518537,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(57.2% < 58.0%)",
+      "recorded_at": "2026-12-14 15:31"
+    },
+    {
+      "symbol": "SNOWBALL",
+      "chain": "solana",
+      "chg_24h": 889.054,
+      "chg_7d": 0.0,
+      "pool_age_hours": 8653.544944122168,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(50.8% < 58.0%)",
+      "recorded_at": "2026-12-14 15:31"
+    },
+    {
+      "symbol": "PUNCH",
+      "chain": "solana",
+      "chg_24h": 857.877,
+      "chg_7d": 0.0,
+      "pool_age_hours": 69.13522191080781,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(55.4% < 58.0%)",
+      "recorded_at": "2026-12-14 15:31"
+    },
+    {
+      "symbol": "PUNCH",
+      "chain": "solana",
+      "chg_24h": 294.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 70.407507886423,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(56.4% < 58.0%)",
+      "recorded_at": "2026-12-14 15:31"
     }
   ]
 }

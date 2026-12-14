@@ -6,7 +6,7 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 14 条热搜、TVL与融资情报)"
+      "msg": "正常 (实时捕获 11 条热搜、TVL与融资情报)"
     },
     "llm": {
       "ok": false,
@@ -29,47 +29,44 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Fan Token",
-      "word": "#Fan Token",
+      "keyword": "#Parallelized EVM",
+      "word": "#Parallelized EVM",
       "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Binance Buildkey T",
-      "word": "#Binance Buildkey T",
+      "keyword": "#Entertainment",
+      "word": "#Entertainment",
       "heat": 88,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Fan Token",
+      "word": "#Fan Token",
+      "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#AI Applications",
+      "word": "#AI Applications",
+      "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Storage",
       "word": "#Storage",
-      "heat": 86,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Sports",
-      "word": "#Sports",
-      "heat": 84,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Rollup",
-      "word": "#Rollup",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "🔥 [全网热搜飙升] Taiko($TAIKO), Bitcoin($BTC), Pi Network($PI), Starknet($STRK), Uniswap($UNI), OpenEden($EDEN), Pons($PONS), Bitway($BTW)",
-    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +563.6% 至 $10.7M",
-    "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +553.4% 至 $8.8M",
+    "🔥 [全网热搜飙升] Taiko($TAIKO), Bitcoin($BTC), Pons($PONS), Pi Network($PI), Bitway($BTW), Solana($SOL), Ethena($ENA), Zcash($ZEC)",
+    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +564.9% 至 $10.7M",
+    "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +536.3% 至 $8.7M",
     "🌊 [链上TVL异动] Templar Precept (Lending) TVL 7日激增 +238.6% 至 $5.0M",
-    "🌊 [链上TVL异动] DAMM Capital (Risk Curators) TVL 7日激增 +212.5% 至 $14.2M",
-    "📰 [媒体快讯] XRP现货ETF上周净流出3169.13万美元，创历史第三高",
-    "📰 [媒体快讯] SOL现货 ETF 上周净流出 1481 万美元，连续三周净流出",
-    "📰 [媒体快讯] 以太坊现货 ETF 上周净流出 2178.09 万美元，连续十一周净流出",
-    "📰 [媒体快讯] 比特币现货 ETF 上周净流入 5.71 亿美元，终结连续六周净流出",
-    "📰 [媒体快讯] 加密板块涨跌互现，DeFi板块涨近2%，Layer2及NFT板块小幅下跌",
+    "🌊 [链上TVL异动] Lista DEX (Dexs) TVL 7日激增 +212.2% 至 $41.2M",
+    "📰 [媒体快讯] OnchainLens：因某平台误标地址曾多次错误报告以太坊基金会出售ETH",
+    "📰 [媒体快讯] Meta旗下Facebook、WhatsApp、Instagram及AI代理Muse集体死机，数万用户上报异常",
     "📰 [媒体快讯] Bitcoin snaps 9-week losing streak with nearly 3% gain",
     "📰 [媒体快讯] Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
     "📰 [媒体快讯] Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
@@ -80,13 +77,41 @@
       "id": "reality-ecosystem",
       "name": "Reality Ecosystem",
       "source": "🔥早期资金点火",
-      "change_24h": 14.38,
+      "change_24h": 14.54,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "reality-ecosystem",
       "赛道名称": "Reality Ecosystem",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 14.38,
+      "24h涨幅(%)": 14.54,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "parallel-evm",
+      "name": "Parallelized EVM",
+      "source": "🔥早期资金点火",
+      "change_24h": 4.1,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "parallel-evm",
+      "赛道名称": "Parallelized EVM",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 4.1,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "entertainment",
+      "name": "Entertainment",
+      "source": "🔥早期资金点火",
+      "change_24h": 3.85,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "entertainment",
+      "赛道名称": "Entertainment",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 3.85,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -94,13 +119,13 @@
       "id": "fan-token",
       "name": "Fan Token",
       "source": "🔥早期资金点火",
-      "change_24h": 6.68,
+      "change_24h": 3.2,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "fan-token",
       "赛道名称": "Fan Token",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 6.68,
+      "24h涨幅(%)": 3.2,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -157,34 +182,6 @@
       "赛道名称": "Venice Ecosystem",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 4.7,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "socialfi",
-      "name": "SocialFi",
-      "source": "🔥早期资金点火",
-      "change_24h": 7.81,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "socialfi",
-      "赛道名称": "SocialFi",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 7.81,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "identity",
-      "name": "Decentralized Identifier (DID)",
-      "source": "🔥早期资金点火",
-      "change_24h": 7.67,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "identity",
-      "赛道名称": "Decentralized Identifier (DID)",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 7.67,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -6443,21 +6440,21 @@
   ],
   "alert": {
     "title": "📡 趋势推演与龙头/黑马配置清单已更新",
-    "content": "最新捕获赛道：Reality Ecosystem, Fan Token, Binance Buildkey TGE",
-    "time": "2026-12-14 12:50"
+    "content": "最新捕获赛道：Reality Ecosystem, Parallelized EVM, Entertainment",
+    "time": "2026-12-14 15:31"
   },
   "vc_And_news": [
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Taiko($TAIKO), Bitcoin($BTC), Pi Network($PI), Starknet($STRK), Uniswap($UNI), OpenEden($EDEN), Pons($PONS), Bitway($BTW)"
+      "title": "全网热搜飙升: Taiko($TAIKO), Bitcoin($BTC), Pons($PONS), Pi Network($PI), Bitway($BTW), Solana($SOL), Ethena($ENA), Zcash($ZEC)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +563.6% 至 $10.7M"
+      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +564.9% 至 $10.7M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Twyne (Lending) TVL 7日激增 +553.4% 至 $8.8M"
+      "title": "Twyne (Lending) TVL 7日激增 +536.3% 至 $8.7M"
     },
     {
       "type": "🌊 TVL异动",
@@ -6465,27 +6462,15 @@
     },
     {
       "type": "🌊 TVL异动",
-      "title": "DAMM Capital (Risk Curators) TVL 7日激增 +212.5% 至 $14.2M"
+      "title": "Lista DEX (Dexs) TVL 7日激增 +212.2% 至 $41.2M"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "XRP现货ETF上周净流出3169.13万美元，创历史第三高"
+      "title": "OnchainLens：因某平台误标地址曾多次错误报告以太坊基金会出售ETH"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "SOL现货 ETF 上周净流出 1481 万美元，连续三周净流出"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "以太坊现货 ETF 上周净流出 2178.09 万美元，连续十一周净流出"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "比特币现货 ETF 上周净流入 5.71 亿美元，终结连续六周净流出"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "加密板块涨跌互现，DeFi板块涨近2%，Layer2及NFT板块小幅下跌"
+      "title": "Meta旗下Facebook、WhatsApp、Instagram及AI代理Muse集体死机，数万用户上报异常"
     },
     {
       "type": "📰 媒体快讯",
@@ -6512,37 +6497,37 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Fan Token",
-      "word": "#Fan Token",
+      "keyword": "#Parallelized EVM",
+      "word": "#Parallelized EVM",
       "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Binance Buildkey T",
-      "word": "#Binance Buildkey T",
+      "keyword": "#Entertainment",
+      "word": "#Entertainment",
       "heat": 88,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#Fan Token",
+      "word": "#Fan Token",
+      "heat": 86,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#AI Applications",
+      "word": "#AI Applications",
+      "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Storage",
       "word": "#Storage",
-      "heat": 86,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Sports",
-      "word": "#Sports",
-      "heat": 84,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Rollup",
-      "word": "#Rollup",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 15:21",
+  "updated_at": "2026-12-14 15:31:35 (UTC+8)",
   "evolution_state": {
     "generation": 1513,
     "last_evolved_at": "2026-12-14 15:20",
@@ -6555,7 +6540,7 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-20.0%, 盈亏比2.47 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
-    "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:3个, mc_liq:1个） | 错失标的主要因断点买盘占比偏弱或市值/流动性超出闸门，需优化买盘占比监控及调整闸门设置。",
+    "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:4个） | 错失标的主要因买盘占比未达阈值，建议优化买盘占比监测及豁免条件。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
     "consecutive_degradations": 0,
@@ -6723,12 +6708,12 @@
   "trending_symbols": [
     "TAIKO",
     "BTC",
-    "PI",
-    "STRK",
-    "UNI",
-    "EDEN",
     "PONS",
-    "BTW"
+    "PI",
+    "BTW",
+    "SOL",
+    "ENA",
+    "ZEC"
   ],
   "vc_entities": [],
   "allocation_matrix": [
@@ -6740,23 +6725,23 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
+      "track": "Parallelized EVM",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Parallelized EVM 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
+      "track": "Entertainment",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Entertainment 头部高流动性核心协议",
+      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
       "track": "Fan Token",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
       "leader": "Fan Token 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
-      "track": "Binance Buildkey TGE",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Binance Buildkey TGE 头部高流动性核心协议",
-      "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
-      "track": "Storage",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Storage 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
