@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007851,
+      "live_price": 0.000783,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": 1.02,
+      "live_roi_pct": 0.75,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        -0.58,
         -1.0,
         2.48,
         0.06,
@@ -277,7 +276,8 @@
         4.97,
         2.3,
         2.57,
-        1.02
+        1.02,
+        0.75
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 1.02,
+      "effective_roi_pct": 0.75,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 00:30",
+  "updated_at": "2026-12-15 00:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7673,6 +7673,97 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "AXIS",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $AXIS Name: "
+    },
+    {
+      "symbol": "TMX",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: T"
+    },
+    {
+      "symbol": "WARD",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $WARD Name: "
+    },
+    {
+      "symbol": "SIB",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@dacryptolady_: Crypto Lady on X: \"🕵️‍♂️ Alpha or Hype? Analyzing $SIB A new ERC-20 token has started gain"
+    },
+    {
+      "symbol": "NOT",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "SKR",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "",
+      "contract": "7NNUpN8wDcnmytPJq5ZBeqCWufiL5kNCh9ZBTLVwpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7nnupn: 7NNUpN8wDcnmytPJq5ZBeqCWufiL5kNCh9ZBTLVwpump if one melts the other melts too. that's not "
+    },
     {
       "symbol": "",
       "contract": "5Zzk5smrGAsAC8t52c2tPDVanCjkne2uVd9qXAHRETCH",
@@ -7906,97 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_fcdzpc: FCdzPcWxGNSNE4HJLeDNQeE773vJkpJM3Bu3fGWipump Auto LP farming and buybacks and burns"
-    },
-    {
-      "symbol": "",
-      "contract": "9uTkbSjZ3G8QkKJrunQ9seS6WcdWEar7Qr8V83SZU1Wk",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9utkbs: 9uTkbSjZ3G8QkKJrunQ9seS6WcdWEar7Qr8V83SZU1Wk"
-    },
-    {
-      "symbol": "",
-      "contract": "17CyL18PDkUEesHcTQjRSqVDTMQtzmXAe6sppuDpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_17cyl1: 17CyL18PDkUEesHcTQjRSqVDTMQtzmXAe6sppuDpump"
-    },
-    {
-      "symbol": "",
-      "contract": "G58usaYni9xQN7dH42MKCXzwBZ4mYSuzA3wCNMv6pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_g58usa: G58usaYni9xQN7dH42MKCXzwBZ4mYSuzA3wCNMv6pump"
-    },
-    {
-      "symbol": "",
-      "contract": "H44QVLABu1xJjfXMUvzTR5xCKwTwxERGjk1165Jfpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_h44qvl: H44QVLABu1xJjfXMUvzTR5xCKwTwxERGjk1165Jfpump A Rabbit (AR) paired to A Carrot (AC) paired "
-    },
-    {
-      "symbol": "",
-      "contract": "28qmEAvRVbuw33ZEv963vhZ6dyedM8TX1BnkE31Dpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_28qmea: 28qmEAvRVbuw33ZEv963vhZ6dyedM8TX1BnkE31Dpump THE TRENCHES VERY OWN ROBLOX GAME"
-    },
-    {
-      "symbol": "",
-      "contract": "0x343c00467996369306f1d3100947e5c5903b6a23",
-      "chain_hint": "base",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x343c: 0x343c00467996369306f1d3100947e5c5903b6a23 Share your photos and messages in memory of Pun"
-    },
-    {
-      "symbol": "",
-      "contract": "5taXap3NKj5Yiwi1rVuMhv8FoiWu7HJdEBBoxHhLpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5taxap: 5taXap3NKj5Yiwi1rVuMhv8FoiWu7HJdEBBoxHhLpump"
     }
   ],
   "x_adapter_status": [
