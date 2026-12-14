@@ -258,10 +258,10 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007436,
+      "live_price": 0.0007466,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -4.32,
+      "live_roi_pct": -3.94,
       "max_drawdown_pct": -4.32,
       "roi_history": [
         0.0,
@@ -271,16 +271,17 @@
         -1.66,
         1.04,
         -2.74,
-        -4.32
+        -4.32,
+        -3.94
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -4.32,
+      "effective_roi_pct": -3.94,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -712,7 +713,7 @@
       "max_drawdown_pct": -17.14,
       "roi_history": [
         6.56,
-        6.56,
+        6.09,
         6.09,
         6.09,
         6.09,
@@ -7435,7 +7436,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 18:10",
+  "updated_at": "2026-12-14 18:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7673,7 +7674,7 @@
       "summary": "@defi0xjeff: 0xJeff on X: \"One thing is starting to become clear ​ Solana is winning the speculation &  | @kaffchad: Kaff 📊 on X: \"LOOKING B"
     },
     {
-      "symbol": "AXIS",
+      "symbol": "ASTER",
       "contract": "",
       "chain_hint": "solana",
       "mindshare_score": 23.8,
@@ -7683,72 +7684,33 @@
       "sources": [
         "tavily_x"
       ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $AXIS Name: "
+      "summary": "@binance: Binance on X: \"New to crypto? Pro trader? Doesn't matter. You can now ... New to crypto? P"
     },
     {
-      "symbol": "TMX",
-      "contract": "",
+      "symbol": "",
+      "contract": "BNath1TFdx3V1oL6PM5h66Y97dkUe7hhQZEDPVzWpump",
       "chain_hint": "solana",
-      "mindshare_score": 23.8,
+      "mindshare_score": 23.4,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 X社交信号",
       "sources": [
-        "tavily_x"
+        "dex_x_profile"
       ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: T"
+      "summary": "@dex_x_profile_bnath1: BNath1TFdx3V1oL6PM5h66Y97dkUe7hhQZEDPVzWpump A free 3D battle royale in your browser, Chri"
     },
     {
-      "symbol": "WARD",
+      "symbol": "MERRYNITE",
       "contract": "",
       "chain_hint": "solana",
-      "mindshare_score": 23.8,
+      "mindshare_score": 23.4,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 X社交信号",
       "sources": [
-        "tavily_x"
+        "dex_x_profile"
       ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $WARD Name: "
-    },
-    {
-      "symbol": "SIB",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@dacryptolady_: Crypto Lady on X: \"🕵️‍♂️ Alpha or Hype? Analyzing $SIB A new ERC-20 token has started gain"
-    },
-    {
-      "symbol": "NOT",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
-    },
-    {
-      "symbol": "SKR",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+      "summary": "@dex_x_profile_bnath1: BNath1TFdx3V1oL6PM5h66Y97dkUe7hhQZEDPVzWpump A free 3D battle royale in your browser, Chri"
     },
     {
       "symbol": "",
@@ -7801,19 +7763,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_3vu7qy: 3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump Santa Claus reincarnated as AI. Good prompter"
-    },
-    {
-      "symbol": "",
-      "contract": "54MZd5KnXstiiau4c6hBsQpFLENU788fyqUaoDQEpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_54mzd5: 54MZd5KnXstiiau4c6hBsQpFLENU788fyqUaoDQEpump A pumpfun launchpad where every coin gets its"
     },
     {
       "symbol": "",
@@ -7983,6 +7932,58 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_aqe4te: AQe4teGpqWgxqKJQ3ZjygFFxNEX5kRFFL4EovrA5pump"
+    },
+    {
+      "symbol": "",
+      "contract": "CUnhXmFQVgr24erjzQLRr4SN3JeMcJ7ZhuuLuwiWpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_cunhxm: CUnhXmFQVgr24erjzQLRr4SN3JeMcJ7ZhuuLuwiWpump"
+    },
+    {
+      "symbol": "",
+      "contract": "8q6anVjAfJZaoWm7tanEpP1DW6nfvZFQyBci2QeKpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8q6anv: 8q6anVjAfJZaoWm7tanEpP1DW6nfvZFQyBci2QeKpump"
+    },
+    {
+      "symbol": "",
+      "contract": "C1E9urbFHakBpbLmEAqzkb9VWmF2snc3cWNFK4Bapump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_c1e9ur: C1E9urbFHakBpbLmEAqzkb9VWmF2snc3cWNFK4Bapump the first inscribed LLM on solana. weights, m"
+    },
+    {
+      "symbol": "",
+      "contract": "B5tQHdmCPWnq97qjm8EGwJbFzoBAyzxsb8ciHP1zpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_b5tqhd: B5tQHdmCPWnq97qjm8EGwJbFzoBAyzxsb8ciHP1zpump The first trading AI that lives on Solana."
     }
   ],
   "x_adapter_status": [
