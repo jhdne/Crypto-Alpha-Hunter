@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007174,
+      "live_price": 0.0007117,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -7.69,
-      "max_drawdown_pct": -7.86,
+      "live_roi_pct": -8.43,
+      "max_drawdown_pct": -8.43,
       "roi_history": [
-        -3.54,
         -2.39,
         -6.73,
         -5.56,
@@ -277,16 +276,17 @@
         -4.75,
         -7.49,
         -7.86,
-        -7.69
+        -7.69,
+        -8.43
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "破位回撤",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -7.69,
+      "effective_roi_pct": -8.43,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 03:20",
+  "updated_at": "2026-12-15 03:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,9 +7457,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.82,
+    "avg_roi_pct": -6.83,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.84,
+    "expectancy_pct": -6.85,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7779,6 +7779,45 @@
     },
     {
       "symbol": "",
+      "contract": "F8zoFxwnWUDpCoQ7KE3La5upVaa9aMqszWgxoCHeDCFe",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_f8zofx: F8zoFxwnWUDpCoQ7KE3La5upVaa9aMqszWgxoCHeDCFe"
+    },
+    {
+      "symbol": "",
+      "contract": "GV9Yzop2sPKVASwH4y6JagkUoCcaC2DY79mhBZvFpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gv9yzo: GV9Yzop2sPKVASwH4y6JagkUoCcaC2DY79mhBZvFpump"
+    },
+    {
+      "symbol": "",
+      "contract": "CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_crzk94: CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq The first social money. Your @ is your accoun"
+    },
+    {
+      "symbol": "",
       "contract": "Arm4NZeGGviwMZSWwUEU1UmSVyeYMDGtkFE9CvmLpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7958,45 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_8sjsqg: 8SJSqgyia75AHTMa9E8GQN4ZiKFwSdJkXG755fTHQqGW The cat with a short book."
-    },
-    {
-      "symbol": "",
-      "contract": "6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6z3u9t: 6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump A crowned hamster rules a tiny cloud kingdom."
-    },
-    {
-      "symbol": "",
-      "contract": "AtuLZSMn9R4q49o6mShjgiCLCbNSfnJ4B1ZLvoZdDuK",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_atulzs: AtuLZSMn9R4q49o6mShjgiCLCbNSfnJ4B1ZLvoZdDuK HODL on Etchy with fees to the original Bitcoi"
-    },
-    {
-      "symbol": "",
-      "contract": "HPtB7L65mfTwd4UQEKW3Fo5G1ASijF2iAXQEnDFnBTXh",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hptb7l: HPtB7L65mfTwd4UQEKW3Fo5G1ASijF2iAXQEnDFnBTXh"
     }
   ],
   "x_adapter_status": [
@@ -8020,7 +8020,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 25
     }
   ],
   "x_narratives": [],
