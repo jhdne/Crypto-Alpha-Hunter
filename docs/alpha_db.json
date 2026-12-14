@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.00079,
+      "live_price": 0.0007986,
       "peak_price": 0.0008006,
       "peak_roi_pct": 3.01,
-      "live_roi_pct": 1.65,
+      "live_roi_pct": 2.75,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        -4.35,
         -4.88,
         -4.79,
         -1.88,
@@ -275,16 +274,17 @@
         2.48,
         0.06,
         3.01,
-        1.65
+        1.65,
+        2.75
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 1.65,
+      "effective_roi_pct": 2.75,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 23:30",
+  "updated_at": "2026-12-14 23:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,7 +7447,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.7,
+    "avg_roi_pct": -6.69,
     "payoff_ratio": 2.4,
     "expectancy_pct": -6.74,
     "total_tested": 80,
@@ -7701,6 +7701,19 @@
         "tavily_x"
       ],
       "summary": "@x_search: Kripto Web3 (@KriptoWeb3id) # Kripto Web3 (@KriptoWeb3id) AI Agents on Base ecosystem lead"
+    },
+    {
+      "symbol": "",
+      "contract": "9c338XYQFvh1xXwrrmquwD5LudtKmhGLhDKE1DFAx927",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9c338x: 9c338XYQFvh1xXwrrmquwD5LudtKmhGLhDKE1DFAx927"
     },
     {
       "symbol": "",
@@ -7974,19 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_d9qqzr: D9QQzruSJXGDgzUzkzuuRVpBnPNdHsC3EBqeMzWtMoNf"
-    },
-    {
-      "symbol": "",
-      "contract": "0x803DCd591D001c5d4B8076F3db988e463bAD7777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x803d: 0x803DCd591D001c5d4B8076F3db988e463bAD7777 One token, a basket of Chinese stocks on BNB Ch"
     }
   ],
   "x_adapter_status": [
@@ -8010,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 27
     }
   ],
   "x_narratives": [],
