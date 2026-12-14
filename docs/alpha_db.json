@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007455,
+      "live_price": 0.0007497,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -4.08,
+      "live_roi_pct": -3.54,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        1.65,
         2.75,
         5.49,
         4.97,
@@ -277,16 +276,17 @@
         0.1,
         -1.07,
         -0.63,
-        -4.08
+        -4.08,
+        -3.54
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -4.08,
+      "effective_roi_pct": -3.54,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 01:20",
+  "updated_at": "2026-12-15 01:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7779,6 +7779,71 @@
     },
     {
       "symbol": "",
+      "contract": "0xe57eFC9A9308660fE0de20D7E00F70c321C87C8D",
+      "chain_hint": "base",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xe57e: 0xe57eFC9A9308660fE0de20D7E00F70c321C87C8D Real Bitcoin Runes, launched on every chain. Ev"
+    },
+    {
+      "symbol": "",
+      "contract": "JATMMoAWpy69zeqiFE2b5L9iqZJ56KvwuL3viMnepump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_jatmmo: JATMMoAWpy69zeqiFE2b5L9iqZJ56KvwuL3viMnepump The AI trained on pumpfun, written into Solan"
+    },
+    {
+      "symbol": "",
+      "contract": "HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hszjzh: HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump Runes, etched on Solana"
+    },
+    {
+      "symbol": "",
+      "contract": "FXnbVFe7VZHz2FaetZ61Fi4naCu6WmkEMMEihV38pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_fxnbvf: FXnbVFe7VZHz2FaetZ61Fi4naCu6WmkEMMEihV38pump Every 5 minutes, fees buy the most-called coi"
+    },
+    {
+      "symbol": "LEECH",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_fxnbvf: FXnbVFe7VZHz2FaetZ61Fi4naCu6WmkEMMEihV38pump Every 5 minutes, fees buy the most-called coi"
+    },
+    {
+      "symbol": "",
       "contract": "HdHckU4MptBnCKcNrWoU8iMaXjg8h8RLWBeF2iDStide",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7932,71 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_jnbq9i: jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY I am a clanker."
-    },
-    {
-      "symbol": "",
-      "contract": "GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gpr5ae: GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV Draw it. Etch it on Bitcoin."
-    },
-    {
-      "symbol": "",
-      "contract": "FT1npYwBuiM6f3HL2ZuGurUPGBgbfjP6c2Eo5LMupump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ft1npy: FT1npYwBuiM6f3HL2ZuGurUPGBgbfjP6c2Eo5LMupump"
-    },
-    {
-      "symbol": "",
-      "contract": "39gH2hWtB29K8y6DRioZQzgwFKFQ8pjsib9nMX2Mpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_39gh2h: 39gH2hWtB29K8y6DRioZQzgwFKFQ8pjsib9nMX2Mpump Where crypto people meet."
-    },
-    {
-      "symbol": "",
-      "contract": "59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_59norc: 59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump The launchpad that gives pumpfun coins a chan"
-    },
-    {
-      "symbol": "",
-      "contract": "49owWXsLpJsJSqnYANyktJ3vQ8uLx25k4VpMjS7thiBg",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_49owwx: 49owWXsLpJsJSqnYANyktJ3vQ8uLx25k4VpMjS7thiBg"
     }
   ],
   "x_adapter_status": [
