@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007395,
+      "live_price": 0.000756,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -4.85,
+      "live_roi_pct": -2.73,
       "max_drawdown_pct": -4.85,
       "roi_history": [
-        -0.14,
         -3.04,
         -3.15,
         -3.15,
@@ -275,16 +274,17 @@
         0.69,
         -1.75,
         -1.62,
-        -4.85
+        -4.85,
+        -2.73
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -4.85,
+      "effective_roi_pct": -2.73,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 20:50",
+  "updated_at": "2026-12-14 21:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,9 +7447,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.78,
-    "payoff_ratio": 2.43,
-    "expectancy_pct": -6.8,
+    "avg_roi_pct": -6.76,
+    "payoff_ratio": 2.44,
+    "expectancy_pct": -6.78,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7664,7 +7664,7 @@
   ],
   "x_hot_tokens": [
     {
-      "symbol": "ALPHA",
+      "symbol": "AXIS",
       "contract": "",
       "chain_hint": "solana",
       "mindshare_score": 23.8,
@@ -7674,7 +7674,72 @@
       "sources": [
         "tavily_x"
       ],
-      "summary": "@x_search: $ALPHA - Search / X CTO ALPHA BREAKOUT ⚡️ Token: ALPHA ($ALPHA) Venue: pool_ray (ray_v2) M"
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $AXIS Name: "
+    },
+    {
+      "symbol": "TMX",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: T"
+    },
+    {
+      "symbol": "WARD",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $WARD Name: "
+    },
+    {
+      "symbol": "SIB",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@dacryptolady_: Crypto Lady on X: \"🕵️‍♂️ Alpha or Hype? Analyzing $SIB A new ERC-20 token has started gain"
+    },
+    {
+      "symbol": "NOT",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "SKR",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
     },
     {
       "symbol": "TRUMP",
@@ -7688,6 +7753,32 @@
         "tavily_x"
       ],
       "summary": "@kaffchad: Kaff 📊 on X: \"LOOKING BACK THE MEMECOIN WAVE IN 2025. We started the year with $TRUMP turn"
+    },
+    {
+      "symbol": "",
+      "contract": "7PSyBqJwY518igpcD7zVrWWoaYCdaft3cs7CniwFFsmD",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7psybq: 7PSyBqJwY518igpcD7zVrWWoaYCdaft3cs7CniwFFsmD"
+    },
+    {
+      "symbol": "",
+      "contract": "5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_5sig9z: 5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump OTC on X. Sell to one account, to anyone, or "
     },
     {
       "symbol": "",
@@ -7896,97 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_7cp55s: 7cp55Sm9kdWKGmfNuTKv5oLHrxNxtqNxd8J36xP2pump Trench Theft Auto ($TTA) | An open-world crim"
-    },
-    {
-      "symbol": "TTA",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7cp55s: 7cp55Sm9kdWKGmfNuTKv5oLHrxNxtqNxd8J36xP2pump Trench Theft Auto ($TTA) | An open-world crim"
-    },
-    {
-      "symbol": "",
-      "contract": "0xAb5601982b7E3A04892171E151EB712F11A10B66",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xab56: 0xAb5601982b7E3A04892171E151EB712F11A10B66 $eSHRINCS: trading fees go straight to @jcp How"
-    },
-    {
-      "symbol": "ESHRINCS",
-      "contract": "",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xab56: 0xAb5601982b7E3A04892171E151EB712F11A10B66 $eSHRINCS: trading fees go straight to @jcp How"
-    },
-    {
-      "symbol": "",
-      "contract": "437JLi6vRptYUf18xQtE7EYQnqmvcosiphUFcy2Zpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_437jli: 437JLi6vRptYUf18xQtE7EYQnqmvcosiphUFcy2Zpump Runes, etched on Solana"
-    },
-    {
-      "symbol": "",
-      "contract": "9oCoYcUnqzrqE1qsX9CiB3smRfTzHq2kVdDeb1espump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9ocoyc: 9oCoYcUnqzrqE1qsX9CiB3smRfTzHq2kVdDeb1espump X, Truth Social, Instagram, TikTok. Every pos"
-    },
-    {
-      "symbol": "",
-      "contract": "DMDuDZWi1HsYM1xJtD2NFugUa4eNvGhrL44QopH8eAHf",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dmdudz: DMDuDZWi1HsYM1xJtD2NFugUa4eNvGhrL44QopH8eAHf"
-    },
-    {
-      "symbol": "",
-      "contract": "BccxVzbgDyfaHBVrupfmnvLBsHw2pbWp3pt4VLEiba11",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bccxvz: BccxVzbgDyfaHBVrupfmnvLBsHw2pbWp3pt4VLEiba11"
     }
   ],
   "x_adapter_status": [
@@ -8010,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 21
+      "count": 22
     }
   ],
   "x_narratives": [],
