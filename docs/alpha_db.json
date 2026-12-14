@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007117,
+      "live_price": 0.0006926,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -8.43,
-      "max_drawdown_pct": -8.43,
+      "live_roi_pct": -10.89,
+      "max_drawdown_pct": -10.89,
       "roi_history": [
-        -2.39,
         -6.73,
         -5.56,
         -5.15,
@@ -277,7 +276,8 @@
         -7.49,
         -7.86,
         -7.69,
-        -8.43
+        -8.43,
+        -10.89
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -8.43,
+      "effective_roi_pct": -10.89,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 03:30",
+  "updated_at": "2026-12-15 03:41",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,9 +7457,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.83,
+    "avg_roi_pct": -6.86,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.85,
+    "expectancy_pct": -6.88,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7779,6 +7779,84 @@
     },
     {
       "symbol": "",
+      "contract": "0xAcACe5bba81AA3e3d4f29F3da0E45047de3a7777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xacac: 0xAcACe5bba81AA3e3d4f29F3da0E45047de3a7777"
+    },
+    {
+      "symbol": "",
+      "contract": "28rMFMxErRrQ1qYbYB28R7btuuPQtmozGyAvVyPYpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_28rmfm: 28rMFMxErRrQ1qYbYB28R7btuuPQtmozGyAvVyPYpump FOCK ME FOCK YOU FOCK IT"
+    },
+    {
+      "symbol": "",
+      "contract": "0xB868e843338d4941a69B7C67f1ab9fBb7198f51A",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xb868: 0xB868e843338d4941a69B7C67f1ab9fBb7198f51A ReverseFun is the first launchpad where the cha"
+    },
+    {
+      "symbol": "",
+      "contract": "0x2BB3dA50567FB8271E2d982331afd8d05Aae6af2",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x2bb3: 0x2BB3dA50567FB8271E2d982331afd8d05Aae6af2 Veloce is a permissionless market maker on Ethe"
+    },
+    {
+      "symbol": "",
+      "contract": "6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6arrvx: 6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump flatline on the chart, flat face in the pic."
+    },
+    {
+      "symbol": "",
+      "contract": "9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9pdvj6: 9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P"
+    },
+    {
+      "symbol": "",
       "contract": "F8zoFxwnWUDpCoQ7KE3La5upVaa9aMqszWgxoCHeDCFe",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7919,84 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_bvxlzp: BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft Anime bitcoin."
-    },
-    {
-      "symbol": "",
-      "contract": "S1HfS6vHJSkik6C4F7i9J6W5kK4F9Wsw5x3cDURpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_s1hfs6: S1HfS6vHJSkik6C4F7i9J6W5kK4F9Wsw5x3cDURpump wen lambo? i asked 3 years ago. the chart said"
-    },
-    {
-      "symbol": "",
-      "contract": "2K728GJrWWXzhjRMGijLhGxpW7kL2hS8ZBVFpE7UzFAd",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2k728g: 2K728GJrWWXzhjRMGijLhGxpW7kL2hS8ZBVFpE7UzFAd"
-    },
-    {
-      "symbol": "",
-      "contract": "HXkwQ5abd28F7hrhmqZR7PDgDfEsD9ffW4K1dzULpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hxkwq5: HXkwQ5abd28F7hrhmqZR7PDgDfEsD9ffW4K1dzULpump This kitty has taken over reddit for the most"
-    },
-    {
-      "symbol": "",
-      "contract": "7x27PEUEU97eUesxdN7WKrkvvmGCD9f3BCGTmg2C5zuR",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7x27pe: 7x27PEUEU97eUesxdN7WKrkvvmGCD9f3BCGTmg2C5zuR Inspired by Michael Egorov's Yield Basis, INT"
-    },
-    {
-      "symbol": "",
-      "contract": "5a3tMqqj47d4GatHjsZXXy4y7NuMTHRaxYVRyU4gzec",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5a3tmq: 5a3tMqqj47d4GatHjsZXXy4y7NuMTHRaxYVRyU4gzec Explore Bitcoin Runes and onchain inscriptions"
-    },
-    {
-      "symbol": "",
-      "contract": "8SJSqgyia75AHTMa9E8GQN4ZiKFwSdJkXG755fTHQqGW",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8sjsqg: 8SJSqgyia75AHTMa9E8GQN4ZiKFwSdJkXG755fTHQqGW The cat with a short book."
     }
   ],
   "x_adapter_status": [
@@ -8020,7 +8020,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 26
     }
   ],
   "x_narratives": [],
