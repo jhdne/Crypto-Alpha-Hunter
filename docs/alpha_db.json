@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0006481,
+      "live_price": 0.0006518,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -16.61,
+      "live_roi_pct": -16.13,
       "max_drawdown_pct": -19.49,
       "roi_history": [
-        -11.0,
         -8.85,
         -7.84,
         -10.32,
@@ -275,7 +274,8 @@
         -19.49,
         -11.88,
         -15.45,
-        -16.61
+        -16.61,
+        -16.13
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -16.61,
+      "effective_roi_pct": -16.13,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 07:20",
+  "updated_at": "2026-12-15 07:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,7 +7447,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.93,
+    "avg_roi_pct": -6.92,
     "payoff_ratio": 2.42,
     "expectancy_pct": -6.95,
     "total_tested": 80,
@@ -7691,6 +7691,84 @@
     },
     {
       "symbol": "",
+      "contract": "9oCkeMpqiHdaJDuqeoNGvcDy4H9P1YNJEARyL2ybaiVE",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9ockem: 9oCkeMpqiHdaJDuqeoNGvcDy4H9P1YNJEARyL2ybaiVE Digital persistence infrastructure on Solana."
+    },
+    {
+      "symbol": "",
+      "contract": "6wJBzDYoe7Pxw2DaupFou4XFMUmnHAaRAzVXiy93pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6wjbzd: 6wJBzDYoe7Pxw2DaupFou4XFMUmnHAaRAzVXiy93pump"
+    },
+    {
+      "symbol": "",
+      "contract": "oQZM44fUc32JX2Mxv9wQKc22ndu1Ak2AhZ8zF1ipump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_oqzm44: oQZM44fUc32JX2Mxv9wQKc22ndu1Ak2AhZ8zF1ipump ◎ has been Solana's symbol since the start. Pa"
+    },
+    {
+      "symbol": "",
+      "contract": "0x0E3522f9AD1b92c9ecA26935CCf141DFdef57777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x0e35: 0x0E3522f9AD1b92c9ecA26935CCf141DFdef57777"
+    },
+    {
+      "symbol": "",
+      "contract": "wK197tdEUyZAvpiogkpNRDP5VSrqKpHnLqrYbn2pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_wk197t: wK197tdEUyZAvpiogkpNRDP5VSrqKpHnLqrYbn2pump A new way to host open AI models: inside Solan"
+    },
+    {
+      "symbol": "",
+      "contract": "3uQYkZWe74R7EpB1xqALksmuZ8YMcv8xEXnibhdqpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3uqykz: 3uQYkZWe74R7EpB1xqALksmuZ8YMcv8xEXnibhdqpump"
+    },
+    {
+      "symbol": "",
       "contract": "sniffWhHCwxD4ogcGk6E1mBcysByPWKHTLFXTxbyD2y",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7909,84 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_6bjph8: 6BJPH8VNVP7PkUMExiiUS6pz6ZVC1pkse4pvU5gRpump"
-    },
-    {
-      "symbol": "",
-      "contract": "Be5q5zY2j7FGh5uwDfcdvxz5v7agfj8oWXNGXq5Cpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_be5q5z: Be5q5zY2j7FGh5uwDfcdvxz5v7agfj8oWXNGXq5Cpump tek spelled backwards is ket"
-    },
-    {
-      "symbol": "",
-      "contract": "0x732a8F6c63e10EE99aD2C0c229d6607D0ac7e693",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x732a: 0x732a8F6c63e10EE99aD2C0c229d6607D0ac7e693 wQBT is the Ethereum-side wrapper for native QB"
-    },
-    {
-      "symbol": "",
-      "contract": "Dp8xWsHnaxUvpSRX156nY1hSKWJQqo76q82rXFdeYASu",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dp8xws: Dp8xWsHnaxUvpSRX156nY1hSKWJQqo76q82rXFdeYASu An orange rune stone carved with an infinity "
-    },
-    {
-      "symbol": "",
-      "contract": "276TTqowWNndJMpheqxFLvdhamSdhCUtCsW5Pxq8nHYX",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_276ttq: 276TTqowWNndJMpheqxFLvdhamSdhCUtCsW5Pxq8nHYX The intelligent holder acquisition and retent"
-    },
-    {
-      "symbol": "",
-      "contract": "Bf5tvZxrSoneZBtYaLXPRJi4msUeMbJypCB48UHWRxdw",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bf5tvz: Bf5tvZxrSoneZBtYaLXPRJi4msUeMbJypCB48UHWRxdw Terrazzo composites are fully backed basket t"
-    },
-    {
-      "symbol": "",
-      "contract": "9yzeeFKkRxmDvRaQ9SW5mFDFYtP1o4zYGQfw8vz2pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9yzeef: 9yzeeFKkRxmDvRaQ9SW5mFDFYtP1o4zYGQfw8vz2pump"
     }
   ],
   "x_adapter_status": [
