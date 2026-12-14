@@ -31,7 +31,7 @@ def check_func_params(mod_name: str, func_name: str, required_params: list) -> l
 
 
 def main():
-    print("🔍 [Preflight Check] 正在校验 V8.0 模块接口、函数签名与配置完整性...")
+    print("🔍 [Preflight Check] 正在校验 V9.0 模块接口、函数签名与配置完整性...")
     all_errors = []
 
     for pkg in ("requests", "feedparser"):
@@ -48,6 +48,11 @@ def main():
                 "LLM_ENDPOINTS",
                 "AGENT_MODEL_ROUTING",
                 "DEFAULT_EVOLUTION_STATE",
+                "ALLOWED_CHAINS",
+                "MIN_NEW_CLOSED_FOR_EVOLVE",
+                "TWITTERAPI_IO_KEY",
+                "X_BEARER_TOKEN",
+                "X_KOL_HANDLES",
                 "SCAN_INTERVAL_MINUTES",
                 "FEISHU_APP_ID",
                 "FEISHU_APP_SECRET",
@@ -67,8 +72,24 @@ def main():
     all_errors.extend(check_module_attrs("models", ["normalize_project", "project_unique_key"]))
     all_errors.extend(
         check_module_attrs(
+            "x_signal_engine",
+            ["collect_x_signals", "extract_entities_from_text", "aggregate_mindshare", "match_token_x_signal"],
+        )
+    )
+    all_errors.extend(
+        check_module_attrs(
             "memory_store",
-            ["load_memory", "save_memory", "record_case", "upsert_playbooks", "retrieve_relevant_context", "record_rejections"],
+            [
+                "load_memory",
+                "save_memory",
+                "record_case",
+                "upsert_playbooks",
+                "retrieve_relevant_context",
+                "record_rejections",
+                "sanitize_playbook",
+                "shadow_backtest_playbook",
+                "update_playbook_performance",
+            ],
         )
     )
     all_errors.extend(
@@ -105,7 +126,7 @@ def main():
             print(f"   - {err}")
         sys.exit(1)
 
-    print("✅ [Preflight Check] 所有 V8.0 模块接口、签名与配置自检通过！")
+    print("✅ [Preflight Check] 所有 V9.0 模块接口、签名与配置自检通过！")
 
 
 if __name__ == "__main__":

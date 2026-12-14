@@ -14,6 +14,7 @@ import memory_store
 import missed_alpha_retro
 import models
 import notifier
+import x_signal_engine
 
 
 class TestCorePipelineV72(unittest.TestCase):
@@ -391,6 +392,187 @@ class TestV8UpgradePipeline(unittest.TestCase):
             m3.assert_called_once()
             m2.assert_called_once()
             m4.assert_called_once()
+
+
+
+
+class TestV9UpgradePipeline(unittest.TestCase):
+    def test_x_signal_entity_extraction_and_mindshare_aggregation(self):
+        sol_ca = "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM"
+        evm_ca = "0x1234567890abcdef1234567890abcdef12345678"
+        text = f"Smart money rotating into $ALPHA and $AIXBT! CA: {sol_ca} and {evm_ca} #Solana"
+        ent = x_signal_engine.extract_entities_from_text(text)
+        self.assertIn("ALPHA", ent["tickers"])
+        self.assertIn("AIXBT", ent["tickers"])
+        found_cas = [c["contract"].lower() for c in ent["contracts"]]
+        self.assertIn(sol_ca.lower(), found_cas)
+        self.assertIn(evm_ca.lower(), found_cas)
+
+        posts = [
+            {"author": "ansem", "text": f"Bullish $ALPHA {sol_ca}", "likes": 120, "retweets": 40, "tier": "tier1"},
+            {"author": "blknoiz06", "text": f"$ALPHA breaking out {sol_ca}", "likes": 85, "retweets": 25, "tier": "tier1"},
+            {"author": "ansem", "text": f"$ALPHA duplicate author post", "likes": 10, "retweets": 2, "tier": "tier1"},
+        ]
+        hot = x_signal_engine.aggregate_mindshare(posts)
+        self.assertTrue(len(hot) >= 1)
+        top = next(t for t in hot if t["symbol"] == "ALPHA")
+        self.assertEqual(top["unique_authors"], 2)
+        self.assertGreater(top["mindshare_score"], 0)
+
+        matched = x_signal_engine.match_token_x_signal("ALPHA", sol_ca, hot)
+        self.assertGreater(matched["mindshare_score"], 0)
+        self.assertEqual(matched["unique_authors"], 2)
+
+    def test_x_signal_zero_key_degrades_gracefully(self):
+        fake_rss = [{"author": "lookonchain", "text": "$TESTGEM whale buy", "likes": 20, "retweets": 5, "source": "public_rss"}]
+        with patch.object(config, "TWITTERAPI_IO_KEY", ""), \
+             patch.object(config, "X_BEARER_TOKEN", ""), \
+             patch.dict(config.LLM_API_KEYS, {"xai": ""}), \
+             patch.object(config, "TAVILY_API_KEY", ""), \
+             patch.object(x_signal_engine, "_fetch_public_rss_and_social_bridge", return_value=(fake_rss, {"name": "public_rss", "ok": True, "count": 1})):
+            res = x_signal_engine.collect_x_signals(["AI"], fast_mode=True)
+            self.assertIn("public_rss", res["active_adapters"])
+            self.assertTrue(any(t["symbol"] == "TESTGEM" for t in res["x_hot_tokens"]))
+
+    def test_memory_playbook_sanitize_shadow_backtest_and_auto_disable(self):
+        broken = {
+            "title": "LLM幻觉字段与反转规则",
+            "condition_desc": "买盘超过55%且24h暴涨时触发",
+            "conditions": {
+                "max_24h_gain": 80.0,
+                "max_meme_mc_wan": 300.0,
+                "max_buy_ratio": 55.0,
+                "unknown_hallucinated_key": 999,
+            },
+            "action": "penalize",
+            "score_delta": -8.0,
+        }
+        cleaned = memory_store.sanitize_playbook(broken, mode="defense")
+        self.assertIsNotNone(cleaned)
+        conds = cleaned["conditions"]
+        self.assertIn("min_chg_24h", conds)
+        self.assertIn("min_mc_wan", conds)
+        self.assertNotIn("unknown_hallucinated_key", conds)
+        # 描述说“买盘超过55%”但误写了 max_buy_ratio -> 自动纠偏为 min_buy_ratio
+        self.assertIn("min_buy_ratio", conds)
+        self.assertNotIn("max_buy_ratio", conds)
+
+        # 影子回测：如果一条 defense 规则命中了过多历史赢家而几乎没拦住输家，应被拦截
+        mem = memory_store._default_memory()
+        for i in range(4):
+            mem["cases"].append({
+                "symbol": f"W{i}", "outcome": "win", "roi_pct": 80.0,
+                "mc_wan": 100.0, "buy_ratio": 60.0, "chg_24h": 20.0,
+            })
+        bad_rule = {
+            "id": "pb_bad", "title": "误杀赢家规则", "mode": "defense",
+            "conditions": {"min_mc_wan": 50.0, "max_mc_wan": 200.0},
+            "action": "penalize", "score_delta": -10.0, "active": True,
+        }
+        ok, _ = memory_store.shadow_backtest_playbook(mem, bad_rule)
+        self.assertFalse(ok)
+
+        # 真实记账与自动停用：命中 5 次且胜率 < 30% 自动 active=False
+        mem["playbooks"].append({
+            "id": "pb_track", "title": "测试追踪规则", "mode": "offense",
+            "conditions": {"min_mc_wan": 50.0}, "action": "boost", "score_delta": 5.0,
+            "hits": 4, "wins": 1, "active": True,
+        })
+        proj = {"symbol": "L5", "matched_playbook_ids": ["pb_track"]}
+        updated = memory_store.update_playbook_performance(mem, proj, roi_pct=-20.0)
+        self.assertEqual(updated, 1)
+        pb = next(p for p in mem["playbooks"] if p["id"] == "pb_track")
+        self.assertEqual(pb["hits"], 5)
+        self.assertEqual(pb["wins"], 1)
+        self.assertFalse(pb["active"])
+
+    def test_job2_fail_closed_security_and_strict_value_classification(self):
+        # 1. 微盘 (<100万刀) 安全接口异常应 fail-closed 拦截
+        with patch.object(job2._SESSION, "get", side_effect=RuntimeError("timeout")):
+            ok, msg = job2.check_token_security("solana", "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM", mc_usd=500_000.0)
+            self.assertFalse(ok)
+            self.assertIn("微盘", msg)
+
+        # 2. 无真实基本面 (无TVL/无Fees/无GitHub/无VC) 的代币不得被误标为 🏛️ 叙事价值
+        fake_value = {
+            "name": "AI Protocol Agent",
+            "symbol": "AIPA",
+            "mc_usd": 4_000_000.0,
+            "liq_usd": 300_000.0,
+            "pool_age_hours": 200.0,
+            "commits_4w": 0,
+            "tvl_usd": 0.0,
+            "protocol_fees_24h": 0.0,
+            "vc_hits": [],
+        }
+        p_type, _ = job2.classify_project_and_track(fake_value, ["AI Agent"], ["ai"])
+        self.assertEqual(p_type, "🌪️ 高波Meme")
+
+        # 有真实 DeFiLlama TVL/Fees 的协议才可归类为 🏛️ 叙事价值
+        real_value = dict(fake_value, tvl_usd=15_000_000.0, protocol_fees_24h=45_000.0)
+        p_type2, _ = job2.classify_project_and_track(real_value, ["AI Agent"], ["ai"])
+        self.assertEqual(p_type2, "🏛️ 叙事价值")
+
+    def test_job3_trailing_take_profit_breakeven_and_v8_unsticking(self):
+        with tempfile.TemporaryDirectory() as tmpdir:
+            orig_cwd = os.getcwd()
+            try:
+                os.chdir(tmpdir)
+                os.makedirs("docs", exist_ok=True)
+                sample_db = {
+                    "evolution_state": {
+                        **config.DEFAULT_EVOLUTION_STATE,
+                        "schema_version": 8,
+                        "generation": 1500,
+                        "last_evolved_closed_count": 0,
+                        "guardrails": {
+                            **config.DEFAULT_EVOLUTION_STATE["guardrails"],
+                            "max_meme_mc_wan": 200.0,
+                            "min_score_threshold": 75.0,
+                            "max_24h_pump_limit": 50.0,
+                        },
+                    },
+                    "projects": [
+                        # 峰值 +80%，回落至 +55% (回撤 25% >= 15%) -> 触发移动止盈 trailing_take_profit
+                        {
+                            "symbol": "TRAIL1", "chain": "solana", "contract": "0xtrail1",
+                            "price": 1.0, "recommended_price": 1.0, "peak_price": 1.80, "peak_roi_pct": 80.0,
+                            "take_profit_pct": 120.0, "stop_loss_pct": -18.0, "mc_wan": 80.0,
+                            "found_at": "2026-12-01 10:00",
+                        },
+                        # 峰值 +40% (>= 35%)，回落至 +2% (<= +3%) -> 触发保本平仓 breakeven_stop
+                        {
+                            "symbol": "BE1", "chain": "solana", "contract": "0xbe1",
+                            "price": 1.0, "recommended_price": 1.0, "peak_price": 1.40, "peak_roi_pct": 40.0,
+                            "take_profit_pct": 120.0, "stop_loss_pct": -18.0, "mc_wan": 80.0,
+                            "found_at": "2026-12-01 10:00",
+                        },
+                    ],
+                }
+                with open("docs/alpha_db.json", "w", encoding="utf-8") as f:
+                    json.dump(sample_db, f)
+
+                quotes = {
+                    ("solana", "0xtrail1"): (1.55, 100000.0),
+                    ("solana", "0xbe1"): (1.02, 100000.0),
+                }
+                with patch.object(job3, "_batch_fetch_dexscreener_prices", return_value=quotes),                      patch.object(config, "TABLE_ID_ALPHA", ""),                      patch.object(config, "TABLE_ID_CONFIG", ""):
+                    job3.run(skip_llm=True)
+
+                with open("docs/alpha_db.json", "r", encoding="utf-8") as f:
+                    out = json.load(f)
+
+                p_trail = next(p for p in out["projects"] if p["symbol"] == "TRAIL1")
+                p_be = next(p for p in out["projects"] if p["symbol"] == "BE1")
+                self.assertEqual(p_trail["status"], "closed")
+                self.assertEqual(p_trail["close_reason"], "trailing_take_profit")
+                self.assertEqual(p_be["status"], "closed")
+                self.assertEqual(p_be["close_reason"], "breakeven_stop")
+                # 验证 V8 贴墙护栏已自动解冻并升级至 schema_version=9
+                self.assertEqual(out["evolution_state"]["schema_version"], 9)
+                self.assertGreater(out["evolution_state"]["guardrails"]["max_meme_mc_wan"], 200.0)
+            finally:
+                os.chdir(orig_cwd)
 
 
 if __name__ == "__main__":

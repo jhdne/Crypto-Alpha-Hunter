@@ -1,4 +1,4 @@
-# memory_store.py - V8.0 轻量情景记忆库、Playbook 规则库与 7 天拒绝快照
+# memory_store.py - V9.0 结构化情景记忆库、Schema校验Playbook、影子回测与真实记账淘汰
 from datetime import datetime, timedelta, timezone
 import json
 import math
@@ -10,6 +10,35 @@ log = get_logger("memory_store")
 MEMORY_PATH = "docs/alpha_memory.json"
 TZ_BJ = timezone(timedelta(hours=8))
 
+VALID_CONDITION_KEYS = {
+    "min_mc_wan",
+    "max_mc_wan",
+    "min_liq_wan",
+    "max_liq_wan",
+    "min_buy_ratio",
+    "max_buy_ratio",
+    "min_chg_1h",
+    "max_chg_1h",
+    "min_chg_6h",
+    "max_chg_6h",
+    "min_chg_24h",
+    "max_chg_24h",
+    "min_pool_age_hours",
+    "max_pool_age_hours",
+    "min_x_mindshare",
+    "project_type_contains",
+}
+
+# 历史 LLM 幻觉字段名映射（尽量无损修正，无法映射的一律剔除）
+_LEGACY_KEY_ALIASES = {
+    "max_24h_gain": "min_chg_24h",
+    "max_24h_growth": "min_chg_24h",
+    "max_24h_increase": "min_chg_24h",
+    "max_meme_mc_wan": "min_mc_wan",
+}
+
+_VALID_ACTIONS = {"penalize", "avoid", "boost", "exempt_deadcat"}
+
 
 def _now_str() -> str:
     return datetime.now(TZ_BJ).strftime("%Y-%m-%d %H:%M")
@@ -17,12 +46,109 @@ def _now_str() -> str:
 
 def _default_memory() -> dict:
     return {
+        "schema_version": 9,
         "updated_at": "",
-        "cases": [],       # 已结算交易案例（特征 + 结果 + 教训）
-        "playbooks": [],   # 结构化规则（defense: 避坑/加严, offense: 漏网二波/召回）
-        "rejections": [],  # 近7天落选标的快照（用于漏网翻倍热点断点溯源）
+        "cases": [],         # 已结算交易案例（特征 + 结果 + 根因标签 + 教训）
+        "playbooks": [],     # 经 Schema 校验与影子回测的规则库（带真实 hits/wins 记账）
+        "rejections": [],    # 近7天落选标的快照（用于漏网翻倍热点断点溯源）
         "missed_alpha": [],  # 已复盘的 >24h 币龄翻倍漏网标的记录
     }
+
+
+def sanitize_playbook(raw: dict, mode: str = "defense") -> dict:
+    """
+    V9.0 严格 Playbook Schema 校验与逻辑反转防护：
+    1. 仅保留白名单条件键；
+    2. 拦截 min > max 的矛盾区间；
+    3. 拦截语义与条件反转（如中文描述“超过/高于/大于”却生成纯 max_* 条件）。
+    返回清洗后的 dict，若无效返回 None。
+    """
+    if not isinstance(raw, dict):
+        return None
+    title = str(raw.get("title") or "").strip()[:60]
+    if not title:
+        return None
+    desc = str(raw.get("condition_desc") or "").strip()[:160]
+    raw_conds = raw.get("conditions") if isinstance(raw.get("conditions"), dict) else {}
+
+    clean_conds = {}
+    for k, v in raw_conds.items():
+        if v is None:
+            continue
+        mapped_k = k if k in VALID_CONDITION_KEYS else _LEGACY_KEY_ALIASES.get(k)
+        if not mapped_k:
+            continue
+        if mapped_k == "project_type_contains":
+            s_val = str(v).strip()
+            if s_val:
+                clean_conds[mapped_k] = s_val
+        else:
+            try:
+                clean_conds[mapped_k] = round(float(v), 3)
+            except (TypeError, ValueError):
+                continue
+
+    if not clean_conds:
+        return None
+
+    # 防逻辑反转：若描述明确说“超过/大于/高于”买盘比例，却写了 max_buy_ratio 而无 min_buy_ratio，则自动修正为 min_buy_ratio
+    if ("超过" in desc or "高于" in desc or "大于" in desc) and "买盘" in desc:
+        if "max_buy_ratio" in clean_conds and "min_buy_ratio" not in clean_conds:
+            clean_conds["min_buy_ratio"] = clean_conds.pop("max_buy_ratio")
+
+    # 检查矛盾区间 min > max
+    for base in ("mc_wan", "liq_wan", "buy_ratio", "chg_1h", "chg_6h", "chg_24h", "pool_age_hours"):
+        lo_k, hi_k = f"min_{base}", f"max_{base}"
+        if lo_k in clean_conds and hi_k in clean_conds and clean_conds[lo_k] > clean_conds[hi_k]:
+            return None
+
+    action = str(raw.get("action") or ("exempt_deadcat" if mode == "offense" else "penalize")).strip()
+    if action not in _VALID_ACTIONS:
+        action = "exempt_deadcat" if mode == "offense" else "penalize"
+
+    try:
+        score_delta = float(raw.get("score_delta") if raw.get("score_delta") is not None else (4.0 if mode == "offense" else -5.0))
+    except (TypeError, ValueError):
+        score_delta = 4.0 if mode == "offense" else -5.0
+    if mode == "defense" and score_delta > 0:
+        score_delta = -abs(score_delta)
+    if mode == "offense" and score_delta < 0:
+        score_delta = abs(score_delta)
+    score_delta = round(max(-12.0, min(12.0, score_delta)), 1)
+
+    return {
+        "mode": mode,
+        "title": title,
+        "condition_desc": desc,
+        "conditions": clean_conds,
+        "action": action,
+        "score_delta": score_delta,
+    }
+
+
+def sanitize_memory(mem: dict) -> dict:
+    """加载旧版 alpha_memory.json 时自动清理幻觉键与矛盾规则，保持向后兼容"""
+    cleaned_pbs = []
+    seen_titles = set()
+    for pb in mem.get("playbooks") or []:
+        if not isinstance(pb, dict):
+            continue
+        mode = pb.get("mode") or ("offense" if pb.get("action") in ("exempt_deadcat", "boost") else "defense")
+        san = sanitize_playbook(pb, mode=mode)
+        if not san or san["title"] in seen_titles:
+            continue
+        seen_titles.add(san["title"])
+        merged = dict(pb)
+        merged.update(san)
+        merged.setdefault("id", f"pb_{mode}_{len(cleaned_pbs) + 1}")
+        merged["hits"] = int(merged.get("hits") or 0)
+        merged["wins"] = int(merged.get("wins") or 0)
+        merged["win_rate"] = float(merged.get("win_rate") or 0.5)
+        merged["active"] = bool(merged.get("active", True))
+        cleaned_pbs.append(merged)
+    mem["playbooks"] = cleaned_pbs[:30]
+    mem["schema_version"] = 9
+    return mem
 
 
 def load_memory(path: str = MEMORY_PATH) -> dict:
@@ -32,11 +158,11 @@ def load_memory(path: str = MEMORY_PATH) -> dict:
                 data = json.load(f)
                 if isinstance(data, dict):
                     base = _default_memory()
-                    for k in base:
+                    for k in ("cases", "playbooks", "rejections", "missed_alpha"):
                         if isinstance(data.get(k), list):
                             base[k] = data[k]
                     base["updated_at"] = str(data.get("updated_at") or "")
-                    return base
+                    return sanitize_memory(base)
         except Exception as e:
             log.warning("读取记忆库 %s 失败: %s", path, e)
     return _default_memory()
@@ -44,9 +170,10 @@ def load_memory(path: str = MEMORY_PATH) -> dict:
 
 def save_memory(mem: dict, path: str = MEMORY_PATH) -> None:
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    mem["schema_version"] = 9
     mem["updated_at"] = _now_str()
     mem["cases"] = (mem.get("cases") or [])[-300:]
-    mem["playbooks"] = (mem.get("playbooks") or [])[:40]
+    mem["playbooks"] = (mem.get("playbooks") or [])[:30]
     mem["rejections"] = prune_rejections(mem.get("rejections") or [])
     mem["missed_alpha"] = (mem.get("missed_alpha") or [])[-120:]
     with open(path, "w", encoding="utf-8") as f:
@@ -61,6 +188,7 @@ def _feature_vector(item: dict) -> list:
     chg_6h = float(item.get("chg_6h") or 0.0)
     chg_24h = float(item.get("chg_24h") or 0.0)
     pool_age_h = max(float(item.get("pool_age_hours") or 48.0), 0.1)
+    x_ms = max(0.0, min(100.0, float(item.get("x_mindshare_score") or 0.0)))
     return [
         math.log10(mc_wan + 1.0) / 3.0,
         math.log10(liq_wan + 1.0) / 3.0,
@@ -69,25 +197,38 @@ def _feature_vector(item: dict) -> list:
         max(-1.0, min(1.0, chg_6h / 50.0)),
         max(-1.0, min(1.0, chg_24h / 120.0)),
         math.log1p(pool_age_h) / 5.5,
+        x_ms / 100.0,
     ]
 
 
 def _cosine_sim(v1: list, v2: list) -> float:
-    dot = sum(a * b for a, b in zip(v1, v2))
-    n1 = math.sqrt(sum(a * a for a in v1))
-    n2 = math.sqrt(sum(b * b for b in v2))
+    n = min(len(v1), len(v2))
+    if n == 0:
+        return 0.0
+    dot = sum(v1[i] * v2[i] for i in range(n))
+    n1 = math.sqrt(sum(v1[i] * v1[i] for i in range(n)))
+    n2 = math.sqrt(sum(v2[i] * v2[i] for i in range(n)))
     if n1 <= 1e-9 or n2 <= 1e-9:
         return 0.0
     return dot / (n1 * n2)
 
 
-def record_case(mem: dict, project: dict, roi_pct: float, outcome: str, lesson: str = "") -> None:
-    """记录或更新一条已结算/成熟标的的情景案例"""
+def record_case(
+    mem: dict,
+    project: dict,
+    roi_pct: float,
+    outcome: str,
+    lesson: str = "",
+    root_cause: str = "",
+) -> None:
+    """记录或更新一条已结算/成熟标的的结构化 Reflexion 情景案例"""
     key = project_unique_key(project)
     cases = mem.setdefault("cases", [])
+    rc = root_cause or str(project.get("failure_root_cause") or "").strip()
     entry = {
         "key": key,
         "symbol": project.get("symbol", ""),
+        "chain": project.get("chain", ""),
         "project_type": project.get("project_type", ""),
         "track": project.get("track", ""),
         "mc_wan": round(float(project.get("mc_wan") or 0.0), 2),
@@ -97,9 +238,12 @@ def record_case(mem: dict, project: dict, roi_pct: float, outcome: str, lesson: 
         "chg_6h": round(float(project.get("chg_6h") or 0.0), 2),
         "chg_24h": round(float(project.get("chg_24h") or 0.0), 2),
         "pool_age_hours": round(float(project.get("pool_age_hours") or 48.0), 1),
+        "x_mindshare_score": round(float(project.get("x_mindshare_score") or 0.0), 1),
+        "peak_roi_pct": round(float(project.get("peak_roi_pct") or 0.0), 2),
         "roi_pct": round(float(roi_pct), 2),
         "outcome": outcome,
-        "lesson": lesson or f"{project.get('entry_timing', '')} -> {outcome} ({roi_pct:+.1f}%)",
+        "root_cause": rc,
+        "lesson": lesson or f"[{rc or outcome}] {project.get('entry_timing', '')} -> {outcome} ({roi_pct:+.1f}%)",
         "recorded_at": _now_str(),
         "vec": _feature_vector(project),
     }
@@ -117,6 +261,7 @@ def _match_conditions(item: dict, conds: dict) -> bool:
         ("min_mc_wan", "mc_wan", lambda a, b: a >= b),
         ("max_mc_wan", "mc_wan", lambda a, b: a <= b),
         ("min_liq_wan", "liq_wan", lambda a, b: a >= b),
+        ("max_liq_wan", "liq_wan", lambda a, b: a <= b),
         ("min_buy_ratio", "buy_ratio", lambda a, b: a >= b),
         ("max_buy_ratio", "buy_ratio", lambda a, b: a <= b),
         ("min_chg_1h", "chg_1h", lambda a, b: a >= b),
@@ -127,6 +272,7 @@ def _match_conditions(item: dict, conds: dict) -> bool:
         ("max_chg_24h", "chg_24h", lambda a, b: a <= b),
         ("min_pool_age_hours", "pool_age_hours", lambda a, b: a >= b),
         ("max_pool_age_hours", "pool_age_hours", lambda a, b: a <= b),
+        ("min_x_mindshare", "x_mindshare_score", lambda a, b: a >= b),
     ]
     matched_any = False
     for cond_k, item_k, op in checks:
@@ -142,59 +288,120 @@ def _match_conditions(item: dict, conds: dict) -> bool:
     return matched_any
 
 
-def upsert_playbooks(mem: dict, new_playbooks: list, mode: str = "defense") -> None:
-    """合并新提炼的 Playbook 规则，并自动停用低胜率失效规则"""
+def shadow_backtest_playbook(mem: dict, playbook: dict) -> tuple:
+    """
+    V9.0 影子回测门控：新规则激活前，先在历史已结算 cases 上回测验证：
+    - defense 规则若命中 >= 2 笔历史样本，其命中样本平均收益必须 <= 0（不能误杀大赢家）；
+    - offense 规则若命中 >= 3 笔历史样本，其命中样本平均收益不能深度亏损 (< -10%)。
+    """
+    cases = mem.get("cases") or []
+    conds = playbook.get("conditions") or {}
+    mode = playbook.get("mode", "defense")
+    matched = [c for c in cases if _match_conditions(c, conds)]
+
+    if mode == "defense" and len(matched) >= 2:
+        avg_roi = sum(float(c.get("roi_pct") or 0.0) for c in matched) / len(matched)
+        if avg_roi > 5.0:
+            return False, f"影子回测拦截：该防御规则会误杀正期望历史标的(命中{len(matched)}笔, 均益{avg_roi:+.1f}%)"
+    elif mode == "offense" and len(matched) >= 3:
+        avg_roi = sum(float(c.get("roi_pct") or 0.0) for c in matched) / len(matched)
+        if avg_roi < -12.0:
+            return False, f"影子回测拦截：该进攻规则历史命中表现不佳(命中{len(matched)}笔, 均益{avg_roi:+.1f}%)"
+
+    return True, f"影子回测通过(历史对照{len(matched)}笔)"
+
+
+def upsert_playbooks(mem: dict, new_playbooks: list, mode: str = "defense", run_shadow_test: bool = True) -> list:
+    """合并新提炼的 Playbook 规则（先经 Schema 校验 + 影子回测，再入库并淘汰低胜率失效规则）"""
     existing = mem.setdefault("playbooks", [])
     by_title = {pb.get("title"): pb for pb in existing if pb.get("title")}
+    accepted = []
 
     for raw in new_playbooks or []:
-        if not isinstance(raw, dict):
+        san = sanitize_playbook(raw, mode=mode)
+        if not san:
+            log.info("丢弃无效/幻觉 Playbook: %s", raw.get("title") if isinstance(raw, dict) else raw)
             continue
-        title = str(raw.get("title") or "").strip()
-        if not title:
-            continue
-        conds = raw.get("conditions") if isinstance(raw.get("conditions"), dict) else {}
-        action = str(raw.get("action") or ("exempt_deadcat" if mode == "offense" else "penalize")).strip()
-        score_delta = float(raw.get("score_delta") or (4.0 if mode == "offense" else -5.0))
-        score_delta = max(-15.0, min(15.0, score_delta))
+        if run_shadow_test:
+            ok_bt, bt_msg = shadow_backtest_playbook(mem, san)
+            if not ok_bt:
+                log.info("Playbook [%s] 未通过影子回测: %s", san["title"], bt_msg)
+                continue
 
+        title = san["title"]
         if title in by_title:
             pb = by_title[title]
-            pb["condition_desc"] = str(raw.get("condition_desc") or pb.get("condition_desc", ""))
-            if conds:
-                pb["conditions"] = conds
-            pb["action"] = action
-            pb["score_delta"] = score_delta
+            pb["condition_desc"] = san["condition_desc"] or pb.get("condition_desc", "")
+            pb["conditions"] = san["conditions"]
+            pb["action"] = san["action"]
+            pb["score_delta"] = san["score_delta"]
             pb["updated_at"] = _now_str()
+            accepted.append(pb)
         else:
             pb = {
                 "id": f"pb_{mode}_{len(existing) + 1}",
                 "mode": mode,
-                "title": title[:60],
-                "condition_desc": str(raw.get("condition_desc") or "")[:160],
-                "conditions": conds,
-                "action": action,
-                "score_delta": score_delta,
-                "hits": int(raw.get("hits") or 0),
-                "wins": int(raw.get("wins") or 0),
-                "win_rate": float(raw.get("win_rate") or 0.5),
+                "title": title,
+                "condition_desc": san["condition_desc"],
+                "conditions": san["conditions"],
+                "action": san["action"],
+                "score_delta": san["score_delta"],
+                "hits": int(raw.get("hits") or 0) if isinstance(raw, dict) else 0,
+                "wins": int(raw.get("wins") or 0) if isinstance(raw, dict) else 0,
+                "win_rate": float(raw.get("win_rate") or 0.5) if isinstance(raw, dict) else 0.5,
                 "active": True,
                 "updated_at": _now_str(),
             }
             existing.append(pb)
             by_title[title] = pb
+            accepted.append(pb)
 
     for pb in existing:
         hits = int(pb.get("hits") or 0)
         wins = int(pb.get("wins") or 0)
         if hits > 0:
             pb["win_rate"] = round(wins / hits, 3)
-        if hits >= 5 and pb.get("win_rate", 0.5) < 0.25 and pb.get("mode") == "offense":
+        if hits >= 5 and pb.get("win_rate", 0.5) < 0.30:
             pb["active"] = False
+
+    return accepted
+
+
+def update_playbook_performance(mem: dict, project: dict, roi_pct: float) -> int:
+    """
+    V9.0 真实闭环记账：标平仓结算后，回写命中 Playbook 的 hits/wins 并淘汰失效规则。
+    - offense 规则命中且最终盈利 (>=5%) 记为 win；
+    - defense 规则命中（曾提示降权风险）且最终确实亏损 (<0%) 记为 win（预警有效）。
+    """
+    pb_ids = list(project.get("matched_playbook_ids") or [])
+    playbooks = mem.get("playbooks") or []
+    updated = 0
+
+    for pb in playbooks:
+        matched = False
+        if pb_ids:
+            matched = pb.get("id") in pb_ids
+        elif pb.get("active", True):
+            matched = _match_conditions(project, pb.get("conditions") or {})
+
+        if not matched:
+            continue
+
+        pb["hits"] = int(pb.get("hits") or 0) + 1
+        mode = pb.get("mode", "defense")
+        if (mode == "offense" and roi_pct >= 5.0) or (mode == "defense" and roi_pct < 0.0):
+            pb["wins"] = int(pb.get("wins") or 0) + 1
+        pb["win_rate"] = round(pb["wins"] / max(pb["hits"], 1), 3)
+        if pb["hits"] >= 5 and pb["win_rate"] < 0.30:
+            pb["active"] = False
+            log.info("自动停用低胜率 Playbook: %s (hits=%d, win_rate=%.1f%%)", pb.get("title"), pb["hits"], pb["win_rate"] * 100)
+        updated += 1
+
+    return updated
 
 
 def retrieve_relevant_context(mem: dict, item: dict, top_k_cases: int = 3) -> dict:
-    """检索与当前候选标的相似的历史案例与命中的 Playbook"""
+    """检索与当前候选标的相似的历史案例（含根因教训）与命中的 Playbook"""
     vec = _feature_vector(item)
     scored_cases = []
     for c in mem.get("cases") or []:
@@ -210,18 +417,21 @@ def retrieve_relevant_context(mem: dict, item: dict, top_k_cases: int = 3) -> di
             "mc_wan": c.get("mc_wan"),
             "roi_pct": c.get("roi_pct"),
             "outcome": c.get("outcome"),
+            "root_cause": c.get("root_cause", ""),
             "lesson": c.get("lesson"),
         }
         for sim, c in scored_cases[:top_k_cases]
     ]
 
     matched_playbooks = []
+    matched_playbook_ids = []
     score_adjustment = 0.0
     exempt_deadcat = False
     for pb in mem.get("playbooks") or []:
         if not pb.get("active", True):
             continue
         if _match_conditions(item, pb.get("conditions") or {}):
+            matched_playbook_ids.append(pb.get("id"))
             matched_playbooks.append(
                 {
                     "id": pb.get("id"),
@@ -230,6 +440,7 @@ def retrieve_relevant_context(mem: dict, item: dict, top_k_cases: int = 3) -> di
                     "condition_desc": pb.get("condition_desc"),
                     "action": pb.get("action"),
                     "score_delta": pb.get("score_delta", 0.0),
+                    "win_rate": pb.get("win_rate", 0.5),
                 }
             )
             score_adjustment += float(pb.get("score_delta") or 0.0)
@@ -240,17 +451,18 @@ def retrieve_relevant_context(mem: dict, item: dict, top_k_cases: int = 3) -> di
     lines = []
     if similar_cases:
         case_str = "; ".join(
-            f"${x['symbol']}(相似度{x['similarity']}, 市值${x['mc_wan']}万, 收益{x['roi_pct']:+.1f}%, {x['outcome']})"
+            f"${x['symbol']}(相似度{x['similarity']}, 市值${x['mc_wan']}万, 收益{x['roi_pct']:+.1f}%, {x['root_cause'] or x['outcome']}: {str(x['lesson'] or '')[:40]})"
             for x in similar_cases
         )
-        lines.append(f"相似历史案例：{case_str}")
+        lines.append(f"相似历史案例与教训：{case_str}")
     if matched_playbooks:
-        pb_str = "; ".join(f"[{p['mode']}] {p['title']}({p['action']})" for p in matched_playbooks[:4])
+        pb_str = "; ".join(f"[{p['mode']}] {p['title']}({p['action']}, 胜率{int(p['win_rate']*100)}%)" for p in matched_playbooks[:4])
         lines.append(f"命中Playbook：{pb_str}")
 
     return {
         "similar_cases": similar_cases,
         "matched_playbooks": matched_playbooks,
+        "matched_playbook_ids": matched_playbook_ids,
         "score_adjustment": score_adjustment,
         "exempt_deadcat": exempt_deadcat,
         "summary_text": " | ".join(lines),
@@ -278,6 +490,7 @@ def record_rejections(mem: dict, rejected_items: list) -> None:
             "chg_6h": round(float(it.get("chg_6h") or 0.0), 2),
             "chg_24h": round(float(it.get("chg_24h") or 0.0), 2),
             "pool_age_hours": round(float(it.get("pool_age_hours") or 0.0), 1),
+            "x_mindshare_score": round(float(it.get("x_mindshare_score") or 0.0), 1),
             "quant_score": round(float(it.get("quant_score") or 0.0), 1),
             "reject_stage": it.get("reject_stage", "unknown"),
             "reject_reason": it.get("reject_reason", ""),

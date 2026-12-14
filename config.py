@@ -1,4 +1,4 @@
-# config.py - V8.0 统一配置中心（多模型分级路由 + 确定性进化护栏 + 常驻高频调度）
+# config.py - V9.0 统一配置中心（多模型分级路由 + 可插拔X引擎 + 门控进化护栏 + GitHub/cron-job兼容）
 import os
 
 
@@ -21,6 +21,13 @@ def _env_int(key, default):
         return int(float(v)) if v != "" else int(default)
     except Exception:
         return int(default)
+
+
+def _env_list(key, default_list):
+    raw = _env(key)
+    if not raw:
+        return list(default_list)
+    return [x.strip() for x in raw.split(",") if x.strip()]
 
 
 # ================= 1. 大模型配置中心（多厂商 / 聚合网关 / 自定义兼容接口） =================
@@ -81,9 +88,6 @@ def _parse_model_spec(env_val: str, default_provider: str, default_model: str) -
     return {"provider": default_provider, "model": raw}
 
 
-# 快慢模型分级路由：
-# - 轻量高频角色（macro_analyst / bull_agent / bear_agent）优先高速低成本模型
-# - 核心决策与深度复盘角色（cio_judge / evolver_agent / missed_alpha_agent）优先强推理模型
 _FAST_DEFAULT = _parse_model_spec(_env("FAST_LLM_MODEL"), "glm", "glm-4-flash")
 _STRONG_DEFAULT = _parse_model_spec(_env("STRONG_LLM_MODEL"), "deepseek", "deepseek-chat")
 
@@ -99,11 +103,23 @@ AGENT_MODEL_ROUTING = {
     "fallback": _parse_model_spec(_env("FALLBACK_LLM_MODEL"), "groq", "llama-3.3-70b-versatile"),
 }
 
-# ================= 2. 进化默认基因参数（V8.0: 确定性优化 + 精英回滚 + 记忆库） =================
+# ================= 2. 链白名单与双轨风控参数 =================
+ALLOWED_CHAINS = set(
+    c.lower()
+    for c in _env_list(
+        "ALLOWED_CHAINS",
+        ["solana", "base", "ethereum", "eth", "bsc", "arbitrum", "optimism", "polygon", "avax", "avalanche", "sui", "ton"],
+    )
+)
+
+# ================= 3. 进化默认基因参数（V9.0: 门控进化 + 移动止盈 + 影子回测 + Reflexion） =================
 DEFAULT_EVOLUTION_STATE = {
+    "schema_version": 9,
     "generation": 1,
     "last_evolved_at": "尚未触发回测",
+    "last_evolved_closed_count": 0,
     "win_rate_pct": 0.0,
+    "mfe_win_rate_pct": 0.0,
     "avg_roi_pct": 0.0,
     "payoff_ratio": 1.0,
     "expectancy_pct": 0.0,
@@ -117,47 +133,47 @@ DEFAULT_EVOLUTION_STATE = {
     "best_expectancy_pct": 0.0,
     "consecutive_degradations": 0,
     "guardrails": {
-        "min_mc_wan": 5.0,
+        "min_mc_wan": 8.0,
         "max_meme_mc_wan": 500.0,
-        "max_narrative_mc_wan": 500.0,
+        "max_narrative_mc_wan": 5000.0,
         "max_24h_pump_limit": 120.0,
         "sweet_spot_24h_max": 48.0,
         "min_buy_ratio_pct": 53.0,
         "min_score_threshold": 68.0,
     },
     "weights": {
-        "early_timing": 0.30,
-        "buy_pressure": 0.25,
-        "mc_odds": 0.20,
-        "track_heat": 0.15,
-        "fundamentals": 0.10,
+        "early_timing": 0.28,
+        "buy_pressure": 0.24,
+        "mc_odds": 0.18,
+        "track_heat": 0.18,
+        "fundamentals": 0.12,
     },
     "best_guardrails": {
-        "min_mc_wan": 5.0,
+        "min_mc_wan": 8.0,
         "max_meme_mc_wan": 500.0,
-        "max_narrative_mc_wan": 500.0,
+        "max_narrative_mc_wan": 5000.0,
         "max_24h_pump_limit": 120.0,
         "sweet_spot_24h_max": 48.0,
         "min_buy_ratio_pct": 53.0,
         "min_score_threshold": 68.0,
     },
     "best_weights": {
-        "early_timing": 0.30,
-        "buy_pressure": 0.25,
-        "mc_odds": 0.20,
-        "track_heat": 0.15,
-        "fundamentals": 0.10,
+        "early_timing": 0.28,
+        "buy_pressure": 0.24,
+        "mc_odds": 0.18,
+        "track_heat": 0.18,
+        "fundamentals": 0.12,
     },
     "history": [],
-    "evolution_reason": "V8.0 初始基因：确定性统计优化 + 虚拟止盈止损结算 + 案例/Playbook记忆库 + 漏网翻倍热点独立复盘。",
+    "evolution_reason": "V9.0 进化基因：X热点优先信号链 + 价值基本面深挖双轨 + 门控进化 + 移动止盈 + 影子回测Playbook。",
     "tactical_rules": [
-        "【微盘高赔率区间】核心聚焦市值 $5万~$500万 的极早期新盘与价值黑马，由统计优化器根据结算期望收益动态微调。",
-        "【弹性动量评估】24h 涨幅高并非绝对否决项；仅当 24h 涨幅过热且伴随 1h 转跌或买盘占比跌破 55% 的派发迹象时才一票否决。",
-        "【多维交叉验真】优先放行同时命中链上真实放量、安全审计通过、热搜/VC 资金面共振的高置信度标的。",
+        "【主流链双轨过滤】仅聚焦 Solana/Base/ETH/BSC/Sui 等高流动性主链；Meme聚焦$8万~$500万，真价值协议放宽至$100万~$5000万。",
+        "【X心智与链上共振】优先放行 X 独立高质量账号热议且链上买盘放量、安全审计通过的早期标的；审计超时默认拦截微盘土狗。",
+        "【移动止盈保护利润】浮盈达+35%抬升保本止损，达+60%启动15%回撤移动止盈，避免大幅利润回吐。",
     ],
 }
 
-# ================= 3. 调度与常驻运行参数 =================
+# ================= 4. 调度、移动止盈与门控进化参数 =================
 SCAN_INTERVAL_MINUTES = _env_int("SCAN_INTERVAL_MINUTES", 10)
 TRACK_INTERVAL_MINUTES = _env_int("TRACK_INTERVAL_MINUTES", 180)
 EVOLVE_INTERVAL_MINUTES = _env_int("EVOLVE_INTERVAL_MINUTES", 60)
@@ -165,7 +181,46 @@ MISSED_ALPHA_INTERVAL_MINUTES = _env_int("MISSED_ALPHA_INTERVAL_MINUTES", 360)
 MAX_HOLD_HOURS = _env_float("MAX_HOLD_HOURS", 72.0)
 MIN_MATURITY_HOURS = _env_float("MIN_MATURITY_HOURS", 2.0)
 
-# ================= 4. 飞书与外部数据源密钥 =================
+MIN_NEW_CLOSED_FOR_EVOLVE = _env_int("MIN_NEW_CLOSED_FOR_EVOLVE", 5)
+EVOLVE_ROLLING_WINDOW = _env_int("EVOLVE_ROLLING_WINDOW", 40)
+TRAILING_BREAKEVEN_TRIGGER_PCT = _env_float("TRAILING_BREAKEVEN_TRIGGER_PCT", 35.0)
+TRAILING_STOP_TRIGGER_PCT = _env_float("TRAILING_STOP_TRIGGER_PCT", 60.0)
+TRAILING_STOP_RETRACE_PCT = _env_float("TRAILING_STOP_RETRACE_PCT", 15.0)
+EXPLORATION_SLOT_COUNT = _env_int("EXPLORATION_SLOT_COUNT", 1)
+
+# ================= 5. 可插拔 X (Twitter) 混合接入配置（有 Key 用实时 API，无 Key 自动降级） =================
+TWITTERAPI_IO_KEY = _env("TWITTERAPI_IO_KEY")
+X_BEARER_TOKEN = _env("X_BEARER_TOKEN")
+GITHUB_TOKEN = _env("GITHUB_TOKEN")
+
+DEFAULT_X_KOL_HANDLES = [
+    # Tier 1: 研究员 / AI Agent / 生态核心建设者
+    "aixbt_agent",
+    "Defi0xJeff",
+    "0xPrismatic",
+    "HighCoinviction",
+    "shawmakesmagic",
+    "aeyakovenko",
+    "VitalikButerin",
+    "S4mmyEth",
+    # Tier 2: 链上 Alpha / 叙事与聪明钱雷达
+    "lookonchain",
+    "embercn",
+    "ai_9684xtpa",
+    "spotonchain",
+    "cookiedotfun",
+    "_kaitoai",
+]
+X_KOL_HANDLES = _env_list("X_KOL_HANDLES", DEFAULT_X_KOL_HANDLES)
+
+DEFAULT_NITTER_RSS_BASES = [
+    "https://rsshub.app/twitter/user",
+    "https://nitter.poast.org",
+    "https://xcancel.com",
+]
+NITTER_RSS_BASES = _env_list("NITTER_RSS_BASES", DEFAULT_NITTER_RSS_BASES)
+
+# ================= 6. 飞书与外部数据源密钥 =================
 FEISHU_APP_ID = _env("FEISHU_APP_ID")
 FEISHU_APP_SECRET = _env("FEISHU_APP_SECRET")
 FEISHU_APP_TOKEN = _env("FEISHU_APP_TOKEN")

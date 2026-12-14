@@ -31,7 +31,8 @@ def project_unique_key(item: Dict[str, Any]) -> str:
 
 def normalize_project(raw: Dict[str, Any]) -> Dict[str, Any]:
     """
-    Normalize a project dictionary across V5/V6/V7/V8 schemas into a single canonical format.
+    Normalize a project dictionary across V5/V6/V7/V8/V9 schemas into a single canonical format.
+    Backward-compatible with all existing docs/alpha_db.json records.
     """
     p = dict(raw or {})
 
@@ -97,7 +98,7 @@ def normalize_project(raw: Dict[str, Any]) -> Dict[str, Any]:
     roi_history = p.get("roi_history") if isinstance(p.get("roi_history"), list) else []
     trend_status = str(p.get("trend_status") or ("待跟踪" if live_roi_pct == 0 else ("走强" if live_roi_pct > 0 else "回撤")))
 
-    # V8.0 虚拟平仓结算字段
+    # V8/V9 虚拟平仓与移动止盈结算字段
     status = str(p.get("status") or "open").strip().lower()
     if status not in ("open", "closed"):
         status = "open"
@@ -117,6 +118,19 @@ def normalize_project(raw: Dict[str, Any]) -> Dict[str, Any]:
     position_tier = str(p.get("position_tier") or "轻仓试错(1-2%)")
     stop_loss_pct = _to_float(p.get("stop_loss_pct"), -18.0)
     take_profit_pct = _to_float(p.get("take_profit_pct"), 60.0)
+
+    # V9.0 新增：X 心智热度、真实基本面、Playbook 归因与 Reflexion 错因
+    x_mindshare_score = _to_float(p.get("x_mindshare_score"), 0.0)
+    x_authors_count = _to_int(p.get("x_authors_count"), 0)
+    x_signal_summary = str(p.get("x_signal_summary") or "")
+    tvl_usd = _to_float(p.get("tvl_usd"), 0.0)
+    tvl_change_7d = _to_float(p.get("tvl_change_7d"), 0.0)
+    protocol_fees_24h = _to_float(p.get("protocol_fees_24h"), 0.0)
+    holder_top10_pct = _to_float(p.get("holder_top10_pct"), 0.0)
+    matched_playbook_ids = p.get("matched_playbook_ids") if isinstance(p.get("matched_playbook_ids"), list) else []
+    failure_root_cause = str(p.get("failure_root_cause") or "")
+    is_exploration = bool(p.get("is_exploration", False))
+    playbook_attributed = bool(p.get("playbook_attributed", False))
 
     dex_url = str(p.get("dex_url") or "")
     if not dex_url:
@@ -180,5 +194,16 @@ def normalize_project(raw: Dict[str, Any]) -> Dict[str, Any]:
         "position_tier": position_tier,
         "stop_loss_pct": stop_loss_pct,
         "take_profit_pct": take_profit_pct,
+        "x_mindshare_score": x_mindshare_score,
+        "x_authors_count": x_authors_count,
+        "x_signal_summary": x_signal_summary,
+        "tvl_usd": tvl_usd,
+        "tvl_change_7d": tvl_change_7d,
+        "protocol_fees_24h": protocol_fees_24h,
+        "holder_top10_pct": holder_top10_pct,
+        "matched_playbook_ids": matched_playbook_ids,
+        "failure_root_cause": failure_root_cause,
+        "is_exploration": is_exploration,
+        "playbook_attributed": playbook_attributed,
     })
     return p

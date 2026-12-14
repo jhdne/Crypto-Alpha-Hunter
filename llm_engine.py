@@ -1,4 +1,4 @@
-# llm_engine.py - V8.0 多协议大模型引擎（多厂商/网关/自定义接口 + 推理模型适配 + 节点熔断）
+# llm_engine.py - V9.0 多协议大模型引擎（多厂商/网关/自定义接口 + X心智与Reflexion投委会）
 from concurrent.futures import ThreadPoolExecutor
 import json
 import re
@@ -78,7 +78,6 @@ def _build_candidate_chain(agent_role: str) -> list:
         seen.add((prov, mod))
         endpoint = LLM_ENDPOINTS.get(prov)
         api_key = LLM_API_KEYS.get(prov)
-        # custom 本地 Ollama/vLLM 可能不需要 api_key，只要配了 endpoint 即可
         if prov == "custom":
             if endpoint:
                 ordered.append((prov, mod))
@@ -304,13 +303,13 @@ def extract_json(text: str):
 
 def _run_bull_bear_debate(project_summary: str) -> tuple:
     """
-    V8.0 多智能体并行辩论：Bull Agent（多头进攻视角）与 Bear Agent（空头排雷视角）并行推演
+    V9.0 多智能体并行辩论：Bull Agent（进攻视角）与 Bear Agent（结合历史翻车教训的空头排雷视角）
     """
     if not has_any_llm_key():
         return "", ""
 
-    bull_sys = "你是激进但严谨的链上 Alpha 多头猎手，只寻找该项目具备高赔率爆发力、早期点火与资金共识的核心理由（60字以内）。"
-    bear_sys = "你是冷酷的机构级风控审计官，专门挑刺该项目的高位派发、流动性不足、假买盘或叙事证伪风险（60字以内）。"
+    bull_sys = "你是激进但严谨的链上 Alpha 多头猎手，重点挖掘该标的的 X 心智共振、基本面拐点与早期高赔率爆发理由（60字以内）。"
+    bear_sys = "你是冷酷的机构级风控审计官，必须重点对照历史翻车案例教训，挑刺无X叙事、假量刷单、筹码集中或高位派发风险（60字以内）。"
 
     with ThreadPoolExecutor(max_workers=2) as pool:
         f_bull = pool.submit(call_llm, "bull_agent", bull_sys, project_summary, 0.35, 1, False)
@@ -320,7 +319,7 @@ def _run_bull_bear_debate(project_summary: str) -> tuple:
 
 def multi_agent_evaluate(project_data: dict, evolution_state: dict = None, *args, **kwargs) -> tuple:
     """
-    V8.0 类脑多智能体投研委员会（记忆召回 + Bull/Bear 并行辩论 -> CIO 终审官决策）：
+    V9.0 类脑多智能体投研委员会（X心智 + 真基本面 + Reflexion历史教训召回 + Bull/Bear 辩论 -> CIO 终审）：
     返回: (ai_score, report, verified_type, verified_track, catalyst, entry_timing)
     """
     evo = evolution_state or DEFAULT_EVOLUTION_STATE
@@ -349,29 +348,38 @@ def multi_agent_evaluate(project_data: dict, evolution_state: dict = None, *args
     mc_fdv = float(project_data.get("mc_fdv_ratio", 0.0) or 0.0)
     commits_4w = int(project_data.get("commits_4w", 0) or 0)
     vc_hits = ", ".join(project_data.get("vc_hits") or []) or "暂无"
+    x_ms = float(project_data.get("x_mindshare_score", 0.0) or 0.0)
+    x_authors = int(project_data.get("x_authors_count", 0) or 0)
+    x_summary = str(project_data.get("x_signal_summary") or "暂无X共振").strip()
+    tvl_m = float(project_data.get("tvl_usd", 0.0) or 0.0) / 1e6
+    tvl_chg = float(project_data.get("tvl_change_7d", 0.0) or 0.0)
+    fees_24h = float(project_data.get("protocol_fees_24h", 0.0) or 0.0)
+    top10_pct = float(project_data.get("holder_top10_pct", 0.0) or 0.0)
     memory_summary = str(project_data.get("memory_summary") or "").strip()
 
-    project_summary = f"""标的：{name} ({symbol}) | 公链：{chain} | 初判赛道：{track}
+    project_summary = f"""标的：{name} ({symbol}) | 公链：{chain} | 初判类型：{project_data.get('project_type', '🌪️ 高波Meme')} | 赛道：{track}
 上线时长：{pool_age_h:.1f}h ({age_label}) | 买点阶段：{quant_timing}
 市值：${mc_wan:.2f}万 | 流动性：${liq_wan:.2f}万 | 24h量：${vol_wan:.2f}万 (量/市值比: {(vol_wan / max(mc_wan, 1.0)):.2f})
 动量：1h {chg_1h:+.2f}% | 6h {chg_6h:+.2f}% | 24h {chg_24h:+.2f}% | 24h买盘占比：{buy_ratio:.1f}%
-多维交叉验证：{cv_score:.0f}分 ({cv_signals})
-基本面穿透：MC/FDV={mc_fdv:.1f}% | GitHub月提交={commits_4w}次 | VC背书={vc_hits}
+X(Twitter)心智：热度{x_ms:.0f}分 | 独立提及账号{x_authors}个 | 摘要：{x_summary}
+多维交叉验证：{cv_score:.0f}分 ({cv_signals}) | Top10筹码：{top10_pct:.1f}%
+基本面穿透：MC/FDV={mc_fdv:.1f}% | TVL=${tvl_m:.2f}M (7d {tvl_chg:+.1f}%) | 24h协议收入=${fees_24h:,.0f} | GitHub月提交={commits_4w}次 | VC背书={vc_hits}
 外部情报：{news_context}"""
 
     if memory_summary:
-        project_summary += f"\n历史记忆与Playbook召回：{memory_summary}"
+        project_summary += f"\n历史相似翻车/盈利教训与Playbook召回：{memory_summary}"
 
     bull_view, bear_view = _run_bull_bear_debate(project_summary)
 
     system_prompt = f"""你是顶级 Web3 全周期 Alpha 基金的投资总监（CIO）。
-你的核心目标是：**结合多空辩论、历史记忆召回与多维交叉验证，在极早期高赔率位置或二波启动点介入，追求胜率与盈亏比的极致平衡！**
+你的核心目标是：**结合 X 热点心智、真实基本面、多空辩论与历史翻车教训，精准筛选高胜率升值标的，宁缺毋滥！**
 
 【系统第 #{evo.get('generation', 1)} 代实盘进化记忆与强制纪律】
-当前实盘统计：胜率 {evo.get('win_rate_pct', 0)}% | 盈亏比 {evo.get('payoff_ratio', 1.0)} | 期望收益 {evo.get('expectancy_pct', 0):+.1f}% | 进化复盘：{evo_reason}
+当前实盘统计：结算胜率 {evo.get('win_rate_pct', 0)}% | 选币MFE命中率 {evo.get('mfe_win_rate_pct', 0)}% | 盈亏比 {evo.get('payoff_ratio', 1.0)} | 期望收益 {evo.get('expectancy_pct', 0):+.1f}% | 进化复盘：{evo_reason}
 强制铁律（违反任意一条必须将 ai_score 打到 55 分以下直接否决）：
 {rules_text}
-- 风控阈值：Meme市值上限 ${guardrails.get('max_meme_mc_wan', 500)}万，价值币市值上限 ${guardrails.get('max_narrative_mc_wan', 500)}万，24h最大允许涨幅 +{guardrails.get('max_24h_pump_limit', 120)}%。
+- 分类铁律：只有具备真实 TVL/协议收入/GitHub开发/VC融资背书的标的才可标为 "🏛️ 叙事价值"，无基本面证据的代币一律标为 "🌪️ 高波Meme"。
+- 风控阈值：Meme市值上限 ${guardrails.get('max_meme_mc_wan', 500)}万，价值币市值上限 ${guardrails.get('max_narrative_mc_wan', 5000)}万，24h最大允许涨幅 +{guardrails.get('max_24h_pump_limit', 120)}%。
 
 请严格输出 JSON 格式：
 {{
@@ -383,7 +391,7 @@ def multi_agent_evaluate(project_data: dict, evolution_state: dict = None, *args
   "position_tier": "建议仓位（如：重仓狙击(3-5%) / 标准建仓(2-3%) / 轻仓试错(1%)）",
   "stop_loss_pct": -18.0,
   "take_profit_pct": 80.0,
-  "report": "综合多空辩论与历史相似案例的投研简评：明确买点逻辑、赔率空间与止盈止损位（100字以内）"
+  "report": "综合X热度、基本面、多空辩论与历史教训的投研简评：明确买点逻辑与风险点（100字以内）"
 }}"""
 
     debate_block = ""
@@ -399,11 +407,15 @@ def multi_agent_evaluate(project_data: dict, evolution_state: dict = None, *args
         except Exception:
             ai_score = 70.0
         verified_type = str(parsed.get("verified_type") or project_data.get("project_type", "🌪️ 高波Meme"))
-        verified_type = "🏛️ 叙事价值" if ("叙事" in verified_type or "价值" in verified_type) else "🌪️ 高波Meme"
+        has_real_fund = bool(tvl_m >= 1.0 or fees_24h >= 1000.0 or commits_4w >= 5 or project_data.get("vc_hits") or (mc_wan >= 200.0 and mc_fdv > 0 and liq_wan >= 10.0))
+        if ("叙事" in verified_type or "价值" in verified_type) and has_real_fund:
+            verified_type = "🏛️ 叙事价值"
+        else:
+            verified_type = "🌪️ 高波Meme"
 
         verified_track = str(parsed.get("verified_track") or track)[:24]
         entry_timing = str(parsed.get("entry_timing") or quant_timing)[:28]
-        catalyst = str(parsed.get("catalyst") or f"交叉验证{cv_score:.0f}分，买盘占比{buy_ratio:.0f}%")[:45]
+        catalyst = str(parsed.get("catalyst") or f"X热度{x_ms:.0f}分，交叉验证{cv_score:.0f}分")[:45]
         report = str(
             parsed.get("report")
             or f"上线{age_label}，市值${mc_wan:.1f}万，买盘占比{buy_ratio:.0f}%，处于{quant_timing}。"
@@ -425,17 +437,18 @@ def multi_agent_evaluate(project_data: dict, evolution_state: dict = None, *args
 
     # 本地量化兜底评分（当所有 LLM API 不可用时保证流水线正常产出）
     mem_adj = float(project_data.get("memory_score_adj") or 0.0)
-    fallback_score = 70.0 + (cv_score - 65.0) * 0.2 + mem_adj * 0.5
+    x_bonus = min(10.0, x_ms * 0.12)
+    fallback_score = 68.0 + (cv_score - 65.0) * 0.22 + mem_adj * 0.5 + x_bonus
     if pool_age_h <= 48 and mc_wan <= 500 and buy_ratio >= 56:
-        fallback_score += 8.0
+        fallback_score += 6.0
     if chg_24h > guardrails.get("max_24h_pump_limit", 120.0):
         fallback_score -= 20.0
     fallback_score = min(max(fallback_score, 0.0), 96.0)
     fallback_type = project_data.get("project_type", "🌪️ 高波Meme")
     project_data["position_tier"] = "标准建仓(2-3%)" if fallback_score >= 78 else "轻仓试错(1%)"
-    project_data["stop_loss_pct"] = -15.0 if "价值" in fallback_type else -22.0
-    project_data["take_profit_pct"] = 60.0 if "价值" in fallback_type else 120.0
-    fallback_catalyst = f"上线{age_label}，买盘{buy_ratio:.1f}%，交叉验证{cv_score:.0f}分"
+    project_data["stop_loss_pct"] = -15.0 if "价值" in fallback_type else -20.0
+    project_data["take_profit_pct"] = 60.0 if "价值" in fallback_type else 100.0
+    fallback_catalyst = f"X热度{x_ms:.0f}分，买盘{buy_ratio:.1f}%，交叉验证{cv_score:.0f}分"
     fallback_report = (
         f"[量化引擎直评] 市值${mc_wan:.1f}万，上线{age_label}，"
         f"1h({chg_1h:+.1f}%)/24h({chg_24h:+.1f}%)处于{quant_timing}，{cv_signals}，建议{project_data['position_tier']}。"

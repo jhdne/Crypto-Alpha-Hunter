@@ -1,4 +1,4 @@
-# notifier.py - V7.1 机构专业版量化投研终端（今日聚焦 · 历史按日折叠走势跟踪 · SVG Sparkline）
+# notifier.py - V9.0 机构专业版量化投研终端（X心智共振 · MFE命中率 · 今日聚焦 · 历史折叠走势）
 import html
 import json
 import os
@@ -103,12 +103,14 @@ def _normalize_news_items(local_data):
                 "title": str(item.get("title", "")),
             })
         elif isinstance(item, str):
-            if "热搜" in item:
+            if "X热点" in item or "X叙事" in item:
+                normalized.append({"type": "𝕏 X热点", "title": item})
+            elif "热搜" in item:
                 normalized.append({"type": "热搜", "title": item})
             elif "融资" in item or "VC" in item:
                 normalized.append({"type": "VC融资", "title": item})
-            elif "TVL" in item:
-                normalized.append({"type": "TVL异动", "title": item})
+            elif "TVL" in item or "营收" in item:
+                normalized.append({"type": "基本面", "title": item})
             else:
                 normalized.append({"type": "快讯", "title": item})
     return normalized
@@ -153,6 +155,13 @@ def _render_project_card(p: dict, now_str: str) -> str:
         else ""
     )
 
+    x_ms = float(p.get("x_mindshare_score") or 0.0)
+    x_chip = (
+        f'<span class="font-mono text-[11px] px-2 py-0.5 rounded border border-sky-500/40 bg-sky-500/10 text-sky-300">𝕏 {x_ms:.0f}分</span>'
+        if x_ms > 0
+        else ""
+    )
+
     buys_24h, sells_24h = p["buys_24h"], p["sells_24h"]
     buy_ratio = p["buy_ratio"]
     tx_display = (
@@ -181,6 +190,7 @@ def _render_project_card(p: dict, now_str: str) -> str:
                         <span class="text-[11px] font-mono px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">{_esc(chain)}</span>
                         <span class="text-[11px] px-2 py-0.5 rounded border {type_cls}">{_esc(opp_type)}</span>
                         <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800/90 text-slate-300 border border-slate-700/80">{_esc(p['cv_confidence'])}</span>
+                        {x_chip}
                         {roi_chip}
                     </div>
                     <div class="flex items-center gap-2 mt-1.5 text-xs text-slate-400 flex-wrap">
@@ -241,12 +251,12 @@ def _render_project_card(p: dict, now_str: str) -> str:
 
 def _render_history_archive(history_by_date: dict) -> str:
     if not history_by_date:
-        return '<div class="inst-card rounded-xl p-6 text-center text-xs text-slate-500">暂无历史日期归档数据，随着每日 1H 扫描运行将自动按日归档并跟踪走势。</div>'
+        return '<div class="inst-card rounded-xl p-6 text-center text-xs text-slate-500">暂无历史日期归档数据，随着定时扫描运行将自动按日归档并跟踪走势。</div>'
 
     blocks = []
     for date_str in sorted(history_by_date.keys(), reverse=True):
         items = history_by_date[date_str]
-        rois = [p["live_roi_pct"] for p in items]
+        rois = [p["effective_roi_pct"] for p in items]
         avg_roi = round(sum(rois) / len(rois), 1) if rois else 0.0
         wins = sum(1 for r in rois if r >= 5.0)
         win_rate = round((wins / len(rois)) * 100, 1) if rois else 0.0
@@ -255,15 +265,15 @@ def _render_history_archive(history_by_date: dict) -> str:
 
         rows_html = ""
         for p in items:
-            roi = p["live_roi_pct"]
+            roi = p["effective_roi_pct"]
             peak_roi = p["peak_roi_pct"]
             dd = p["max_drawdown_pct"]
             roi_cls = "text-emerald-400" if roi >= 0 else "text-rose-400"
             spark_svg = _build_sparkline_svg(p.get("roi_history", []), roi)
             trend_st = p.get("trend_status", "待跟踪")
-            if "主升" in trend_st or "走强" in trend_st or "反弹" in trend_st:
+            if "主升" in trend_st or "走强" in trend_st or "反弹" in trend_st or "止盈" in trend_st:
                 st_cls = "bg-emerald-500/10 text-emerald-300 border-emerald-500/30"
-            elif "回撤" in trend_st:
+            elif "回撤" in trend_st or "止损" in trend_st:
                 st_cls = "bg-rose-500/10 text-rose-300 border-rose-500/30"
             else:
                 st_cls = "bg-slate-800 text-slate-300 border-slate-700"
@@ -336,7 +346,7 @@ def _render_history_archive(history_by_date: dict) -> str:
 
 
 def build_dashboard(latest_alert_title="", latest_alert_md=""):
-    log.info("正在构建机构专业版投研看板 V7.1 (docs/index.html)...")
+    log.info("正在构建机构专业版投研看板 V9.0 (docs/index.html)...")
     local_data = load_local_db()
     feishu_ok = False
 
@@ -363,7 +373,6 @@ def build_dashboard(latest_alert_title="", latest_alert_md=""):
     allocation_matrix = local_data.get("allocation_matrix", [])
     all_projects = [normalize_project(p) for p in (local_data.get("projects") or [])]
 
-    # 按北京时间日期切分：当日标的 vs 历史归档
     today_projects = []
     history_by_date = {}
     for p in all_projects:
@@ -387,11 +396,12 @@ def build_dashboard(latest_alert_title="", latest_alert_md=""):
     with open(LATEST_ALERT_PATH, "w", encoding="utf-8") as f:
         json.dump(alert_payload, f, ensure_ascii=False, indent=2)
 
-    # 顶部紧凑状态指示灯
+    x_radar_ok = bool((local_data.get("api_status") or {}).get("x_radar", {}).get("ok"))
+    any_llm = any(bool(v) for v in LLM_API_KEYS.values())
     engine_pills = [
-        ("GLM/Groq AI", bool(LLM_API_KEYS.get("glm") or LLM_API_KEYS.get("groq"))),
-        ("1H 扫描雷达", True),
-        ("多维交叉验证", True),
+        ("多模型AI", any_llm),
+        ("𝕏混合雷达", x_radar_ok),
+        ("移动止盈+门控进化", True),
         ("飞书同步" if feishu_ok else "本地闭环", True),
     ]
     pills_html = "".join([
@@ -404,8 +414,10 @@ def build_dashboard(latest_alert_title="", latest_alert_md=""):
     roi_cls = "text-emerald-400" if avg_roi >= 0 else "text-rose-400"
     payoff_ratio = float(evo.get("payoff_ratio", 1.0))
     expectancy_pct = float(evo.get("expectancy_pct", 0.0))
-    min_mc = float(guardrails.get("min_mc_wan", 5.0))
+    mfe_wr = float(evo.get("mfe_win_rate_pct", 0.0))
+    min_mc = float(guardrails.get("min_mc_wan", 8.0))
     max_mc = float(guardrails.get("max_meme_mc_wan", 500.0))
+    max_val_mc = float(guardrails.get("max_narrative_mc_wan", 5000.0))
 
     rules_html = "".join([
         f'<li class="text-xs text-slate-300 flex items-start gap-2"><span class="text-emerald-400 font-mono">›</span><span>{_esc(r)}</span></li>'
@@ -452,8 +464,8 @@ def build_dashboard(latest_alert_title="", latest_alert_md=""):
         if today_projects
         else f"""
         <div class="col-span-2 inst-card rounded-xl p-8 text-center">
-            <div class="text-sm font-medium text-slate-300 mb-1">今日 ({_esc(today_str)}) 暂未触发符合 $5W~$500W 高赔率标准的标的</div>
-            <div class="text-xs text-slate-500">系统每 1 小时自动扫描一次，宁缺毋滥；历史扫描标的与走势跟踪请在下方按日期展开查看。</div>
+            <div class="text-sm font-medium text-slate-300 mb-1">今日 ({_esc(today_str)}) 暂未触发符合 V9.0 双轨标准的标的</div>
+            <div class="text-xs text-slate-500">系统由 cron-job.org / GitHub Actions 定时触发，宁缺毋滥；历史扫描标的与走势跟踪请在下方按日期展开查看。</div>
         </div>
         """
     )
@@ -470,7 +482,7 @@ def build_dashboard(latest_alert_title="", latest_alert_md=""):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Crypto Alpha Hunter V7.1 | 机构级全周期量化投研终端</title>
+    <title>Crypto Alpha Hunter V9.0 | X热点×价值深挖自进化投研终端</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         body {{
@@ -499,9 +511,9 @@ def build_dashboard(latest_alert_title="", latest_alert_md=""):
                 <div>
                     <div class="flex items-center gap-2">
                         <h1 class="text-base font-bold text-slate-100 tracking-tight">Crypto Alpha Hunter</h1>
-                        <span class="font-mono text-[10px] px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-300 border border-emerald-500/30">V7.1 PRO</span>
+                        <span class="font-mono text-[10px] px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-300 border border-emerald-500/30">V9.0 PRO</span>
                     </div>
-                    <p class="text-[11px] text-slate-500">1H 高频全周期扫描 · 类脑自主进化 · 多维交叉验证</p>
+                    <p class="text-[11px] text-slate-500">𝕏热点直连 · 真价值基本面深挖 · Reflexion门控自进化</p>
                 </div>
             </div>
             <div class="flex items-center gap-2 flex-wrap">
@@ -518,15 +530,15 @@ def build_dashboard(latest_alert_title="", latest_alert_md=""):
             <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-4 border-b border-slate-800/80">
                 <div class="flex items-center gap-2.5">
                     <span class="font-mono text-xs px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-300 border border-emerald-500/30 font-semibold">GEN #{int(evo.get('generation', 1))}</span>
-                    <h2 class="text-sm font-bold text-slate-100">自主进化风控中枢（动态参数与策略归因）</h2>
+                    <h2 class="text-sm font-bold text-slate-100">自主进化风控中枢（门控进化 · MFE解耦 · Playbook影子回测）</h2>
                 </div>
                 <span class="font-mono text-[11px] text-slate-500">上次进化: {_esc(evo.get('last_evolved_at', '待触发'))}</span>
             </div>
 
             <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mb-4 font-mono">
                 <div class="p-3 rounded-lg bg-[#090d16] border border-slate-800/90">
-                    <div class="text-[11px] text-slate-500 font-sans">实盘胜率</div>
-                    <div class="text-base font-bold text-emerald-400 mt-0.5">{float(evo.get('win_rate_pct', 0)):.1f}% <span class="text-[11px] text-slate-500 font-normal">({int(evo.get('total_tested', 0))})</span></div>
+                    <div class="text-[11px] text-slate-500 font-sans">结算胜率 / MFE命中</div>
+                    <div class="text-base font-bold text-emerald-400 mt-0.5">{float(evo.get('win_rate_pct', 0)):.1f}% <span class="text-[11px] text-sky-400 font-normal">/ {mfe_wr:.1f}%</span></div>
                 </div>
                 <div class="p-3 rounded-lg bg-[#090d16] border border-slate-800/90">
                     <div class="text-[11px] text-slate-500 font-sans">均益 / 期望</div>
@@ -537,8 +549,8 @@ def build_dashboard(latest_alert_title="", latest_alert_md=""):
                     <div class="text-base font-bold text-amber-300 mt-0.5">{payoff_ratio:.2f} : 1</div>
                 </div>
                 <div class="p-3 rounded-lg bg-[#090d16] border border-slate-800/90">
-                    <div class="text-[11px] text-slate-500 font-sans">目标市值区间</div>
-                    <div class="text-sm font-bold text-sky-300 mt-1">${min_mc:.0f}W ~ ${max_mc:.0f}W</div>
+                    <div class="text-[11px] text-slate-500 font-sans">Meme / 价值市值上限</div>
+                    <div class="text-sm font-bold text-sky-300 mt-1">${min_mc:.0f}W~${max_mc:.0f}W / ${max_val_mc:.0f}W</div>
                 </div>
                 <div class="p-3 rounded-lg bg-[#090d16] border border-slate-800/90">
                     <div class="text-[11px] text-slate-500 font-sans">弹性动量参考</div>
@@ -584,7 +596,7 @@ def build_dashboard(latest_alert_title="", latest_alert_md=""):
                     <div class="grid grid-cols-2 gap-2">{tracks_html}</div>
                 </div>
                 <div>
-                    <div class="text-xs font-semibold text-slate-300 mb-1.5">一级 VC / TVL 资金快讯</div>
+                    <div class="text-xs font-semibold text-slate-300 mb-1.5">𝕏热点 / 协议营收 / VC 快讯</div>
                     <div class="max-h-36 overflow-y-auto pr-1">{news_html}</div>
                 </div>
             </div>
@@ -595,7 +607,7 @@ def build_dashboard(latest_alert_title="", latest_alert_md=""):
             <div class="flex flex-wrap items-center justify-between gap-3 mb-3.5">
                 <div>
                     <h2 class="text-base font-bold text-slate-100">今日 Alpha 狙击池 <span class="font-mono text-xs text-emerald-400 ml-1">{_esc(today_str)}</span></h2>
-                    <p class="text-xs text-slate-500">仅展示今日新增捕获标的（每 1 小时刷新），历史标的已按日期归档至下方</p>
+                    <p class="text-xs text-slate-500">仅展示今日新增捕获标的，历史标的已按日期归档至下方</p>
                 </div>
                 <div class="flex flex-wrap gap-1.5">
                     <button onclick="filterProjects('all', this)" class="filter-btn px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 text-slate-900 transition">全部 ({len(today_projects)})</button>
@@ -647,7 +659,7 @@ def build_dashboard(latest_alert_title="", latest_alert_md=""):
 """
     with open("docs/index.html", "w", encoding="utf-8") as f:
         f.write(html_content)
-    log.info("机构专业版投研看板 V7.1 已生成: docs/index.html")
+    log.info("机构专业版投研看板 V9.0 已生成: docs/index.html")
 
 
 def send_wechat(title, md_content):
