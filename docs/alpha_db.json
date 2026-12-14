@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.000716,
+      "live_price": 0.0007138,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -7.87,
+      "live_roi_pct": -8.16,
       "max_drawdown_pct": -15.63,
       "roi_history": [
-        -10.07,
         -7.22,
         -10.19,
         -15.63,
@@ -275,16 +274,17 @@
         -8.85,
         -7.84,
         -10.32,
-        -7.87
+        -7.87,
+        -8.16
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "破位回撤",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -7.87,
+      "effective_roi_pct": -8.16,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 06:15",
+  "updated_at": "2026-12-15 06:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7449,7 +7449,7 @@
     "mfe_win_rate_pct": 35.0,
     "avg_roi_pct": -6.82,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.84,
+    "expectancy_pct": -6.85,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7688,6 +7688,32 @@
         "tavily_x"
       ],
       "summary": "@defi0xjeff: 0xJeff on X: \"Where the AI Agent Space Stands Right Now PT.11 ​ The market has been brutal"
+    },
+    {
+      "symbol": "",
+      "contract": "AVikxjuUBT3FDE7wAkv95iGuhx6XVfqdZY45WvMWpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_avikxj: AVikxjuUBT3FDE7wAkv95iGuhx6XVfqdZY45WvMWpump $FULCRUM Fulcrum, come in. The original archi"
+    },
+    {
+      "symbol": "FULCRUM",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_avikxj: AVikxjuUBT3FDE7wAkv95iGuhx6XVfqdZY45WvMWpump $FULCRUM Fulcrum, come in. The original archi"
     },
     {
       "symbol": "",
@@ -7961,32 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_28rghh: 28rgHHYdJznK3w8dRRBBqPgsgRWfPuvf2LDw6B2ipump Buy keys to your frens. Every key is a seat i"
-    },
-    {
-      "symbol": "FREN",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_28rghh: 28rgHHYdJznK3w8dRRBBqPgsgRWfPuvf2LDw6B2ipump Buy keys to your frens. Every key is a seat i"
-    },
-    {
-      "symbol": "",
-      "contract": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5o84ya: 5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump i made a website where the whole world votes "
     }
   ],
   "x_adapter_status": [
