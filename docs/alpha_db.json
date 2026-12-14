@@ -561,13 +561,13 @@
       "live_roi_pct": 7.03,
       "max_drawdown_pct": -17.14,
       "roi_history": [
-        6.69,
         6.49,
         6.49,
         6.49,
         6.49,
         6.49,
         6.49,
+        7.03,
         7.03,
         7.03,
         7.03,
@@ -6527,10 +6527,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 15:33",
+  "updated_at": "2026-12-14 15:41",
   "evolution_state": {
     "generation": 1513,
-    "last_evolved_at": "2026-12-14 15:32",
+    "last_evolved_at": "2026-12-14 15:40",
     "win_rate_pct": 22.5,
     "avg_roi_pct": -7.82,
     "payoff_ratio": 2.34,
@@ -6577,14 +6577,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 1500,
-        "at": "2026-12-14 13:10",
-        "win_rate_pct": 22.5,
-        "expectancy_pct": -7.84,
-        "payoff_ratio": 2.34,
-        "rolled_back": false
-      },
       {
         "generation": 1501,
         "at": "2026-12-14 13:20",
@@ -6692,6 +6684,14 @@
       {
         "generation": 1513,
         "at": "2026-12-14 15:32",
+        "win_rate_pct": 22.5,
+        "expectancy_pct": -7.84,
+        "payoff_ratio": 2.34,
+        "rolled_back": false
+      },
+      {
+        "generation": 1513,
+        "at": "2026-12-14 15:40",
         "win_rate_pct": 22.5,
         "expectancy_pct": -7.84,
         "payoff_ratio": 2.34,
