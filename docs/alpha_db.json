@@ -258,10 +258,10 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007466,
+      "live_price": 0.0007592,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -3.94,
+      "live_roi_pct": -2.32,
       "max_drawdown_pct": -4.32,
       "roi_history": [
         0.0,
@@ -272,7 +272,8 @@
         1.04,
         -2.74,
         -4.32,
-        -3.94
+        -3.94,
+        -2.32
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -281,7 +282,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -3.94,
+      "effective_roi_pct": -2.32,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -712,7 +713,7 @@
       "live_roi_pct": 6.09,
       "max_drawdown_pct": -17.14,
       "roi_history": [
-        6.56,
+        6.09,
         6.09,
         6.09,
         6.09,
@@ -7436,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 18:20",
+  "updated_at": "2026-12-14 18:31",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7688,6 +7689,45 @@
     },
     {
       "symbol": "",
+      "contract": "HcLziFboTT5WB2QYAAPGTCpafsn8xi9NczKTFtwRpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hclzif: HcLziFboTT5WB2QYAAPGTCpafsn8xi9NczKTFtwRpump Build games with Fable 5.2 for free. All it t"
+    },
+    {
+      "symbol": "TYCOON",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hclzif: HcLziFboTT5WB2QYAAPGTCpafsn8xi9NczKTFtwRpump Build games with Fable 5.2 for free. All it t"
+    },
+    {
+      "symbol": "",
+      "contract": "BccxVzbgDyfaHBVrupfmnvLBsHw2pbWp3pt4VLEiba11",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bccxvz: BccxVzbgDyfaHBVrupfmnvLBsHw2pbWp3pt4VLEiba11"
+    },
+    {
+      "symbol": "",
       "contract": "BNath1TFdx3V1oL6PM5h66Y97dkUe7hhQZEDPVzWpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7831,19 +7871,6 @@
     },
     {
       "symbol": "",
-      "contract": "HWZPwtn75QzuCDVo7A42sgXEdfvAqXPSHcs7F4dTpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hwzpwt: HWZPwtn75QzuCDVo7A42sgXEdfvAqXPSHcs7F4dTpump"
-    },
-    {
-      "symbol": "",
       "contract": "ENB3dsCB5JUjUm3G1BKoJD4DQgHG7YzedUqW5pdfpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7958,32 +7985,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_8q6anv: 8q6anVjAfJZaoWm7tanEpP1DW6nfvZFQyBci2QeKpump"
-    },
-    {
-      "symbol": "",
-      "contract": "C1E9urbFHakBpbLmEAqzkb9VWmF2snc3cWNFK4Bapump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_c1e9ur: C1E9urbFHakBpbLmEAqzkb9VWmF2snc3cWNFK4Bapump the first inscribed LLM on solana. weights, m"
-    },
-    {
-      "symbol": "",
-      "contract": "B5tQHdmCPWnq97qjm8EGwJbFzoBAyzxsb8ciHP1zpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_b5tqhd: B5tQHdmCPWnq97qjm8EGwJbFzoBAyzxsb8ciHP1zpump The first trading AI that lives on Solana."
     }
   ],
   "x_adapter_status": [
