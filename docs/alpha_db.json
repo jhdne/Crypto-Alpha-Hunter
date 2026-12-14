@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007434,
+      "live_price": 0.0007393,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -4.35,
+      "live_roi_pct": -4.88,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        -0.63,
         -0.51,
         -2.87,
         0.69,
@@ -275,7 +274,8 @@
         -5.66,
         -3.41,
         -1.71,
-        -4.35
+        -4.35,
+        -4.88
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -4.35,
+      "effective_roi_pct": -4.88,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 21:40",
+  "updated_at": "2026-12-14 21:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7756,6 +7756,71 @@
     },
     {
       "symbol": "",
+      "contract": "BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_binsgh: BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH Private balances for Bitcoin Runes and Solana"
+    },
+    {
+      "symbol": "",
+      "contract": "BTMoS9bQfNitPpZQkBrLW4Njd4G3GW7ESZyA7cxnETCH",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_btmos9: BTMoS9bQfNitPpZQkBrLW4Njd4G3GW7ESZyA7cxnETCH Launch a numbered coin signed with post-quant"
+    },
+    {
+      "symbol": "",
+      "contract": "2iSwmuhvDomvhTNErCW1sMmoE9TUzmAoSbU2ZrUCdXFu",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_2iswmu: 2iSwmuhvDomvhTNErCW1sMmoE9TUzmAoSbU2ZrUCdXFu 🥴 $HOBO is the token of HOBO: Alley Brawl, a "
+    },
+    {
+      "symbol": "HOBO",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_2iswmu: 2iSwmuhvDomvhTNErCW1sMmoE9TUzmAoSbU2ZrUCdXFu 🥴 $HOBO is the token of HOBO: Alley Brawl, a "
+    },
+    {
+      "symbol": "",
+      "contract": "GmznRMK6rSVuxhusVuANSZFzWxmTiaqASdc89pM6pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gmznrm: GmznRMK6rSVuxhusVuANSZFzWxmTiaqASdc89pM6pump Describe a game. Fable 5.2 builds it while yo"
+    },
+    {
+      "symbol": "",
       "contract": "HK3m2Xu9aXuySDNeVrXaFsf9cGE8jng7yz5Mg7u8pump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7922,71 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_2rfqnm: 2rfqNmyo9rugijDtFhKkgzPaGDGMEYux6HVKRU9Jpump $BOWIE brings back a piece of Elon Musk’s ear"
-    },
-    {
-      "symbol": "BOWIE",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2rfqnm: 2rfqNmyo9rugijDtFhKkgzPaGDGMEYux6HVKRU9Jpump $BOWIE brings back a piece of Elon Musk’s ear"
-    },
-    {
-      "symbol": "",
-      "contract": "9A5Nf48kE9SwMsDVrsvZQfZPL5t9sbpSJ3ZvhjQ9pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9a5nf4: 9A5Nf48kE9SwMsDVrsvZQfZPL5t9sbpSJ3ZvhjQ9pump Bundle, layer, trade, build with AI. One scre"
-    },
-    {
-      "symbol": "VEGA",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9a5nf4: 9A5Nf48kE9SwMsDVrsvZQfZPL5t9sbpSJ3ZvhjQ9pump Bundle, layer, trade, build with AI. One scre"
-    },
-    {
-      "symbol": "",
-      "contract": "GK2bdf1cN3c9f1dHLQ5DLBdzJBb5ztUwx83gg6btpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gk2bdf: GK2bdf1cN3c9f1dHLQ5DLBdzJBb5ztUwx83gg6btpump Payment infrastructure for AI agents on Solan"
-    },
-    {
-      "symbol": "",
-      "contract": "CcTWkmckQZRdJqw2cXApEnkkkimN45uR9URGQ6p9pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cctwkm: CcTWkmckQZRdJqw2cXApEnkkkimN45uR9URGQ6p9pump Your crypto, ready to cash out. We built NOVA"
     }
   ],
   "x_adapter_status": [
@@ -8010,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 23
+      "count": 24
     }
   ],
   "x_narratives": [],
