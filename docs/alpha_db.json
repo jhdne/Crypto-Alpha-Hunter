@@ -566,11 +566,11 @@
       "roi_history": [
         7.3,
         7.3,
-        7.3,
         7.23,
         7.23,
         7.23,
         6.69,
+        6.49,
         6.49,
         6.49,
         6.49,
@@ -6542,10 +6542,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 14:31",
+  "updated_at": "2026-12-14 14:41",
   "evolution_state": {
-    "generation": 1508,
-    "last_evolved_at": "2026-12-14 14:30",
+    "generation": 1509,
+    "last_evolved_at": "2026-12-14 14:40",
     "win_rate_pct": 22.5,
     "avg_roi_pct": -7.82,
     "payoff_ratio": 2.34,
@@ -6592,14 +6592,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 1494,
-        "at": "2026-12-14 12:10",
-        "win_rate_pct": 22.5,
-        "expectancy_pct": -7.83,
-        "payoff_ratio": 2.34,
-        "rolled_back": false
-      },
       {
         "generation": 1495,
         "at": "2026-12-14 12:20",
@@ -6711,13 +6703,21 @@
         "expectancy_pct": -7.85,
         "payoff_ratio": 2.34,
         "rolled_back": false
+      },
+      {
+        "generation": 1509,
+        "at": "2026-12-14 14:40",
+        "win_rate_pct": 22.5,
+        "expectancy_pct": -7.85,
+        "payoff_ratio": 2.34,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率低且中位数亏损，叙事价值胜率更低，整体期望收益为负，需调整策略。",
+    "evolution_reason": "高波Meme胜率低且盈亏比不佳，叙事价值类样本表现略好，整体期望收益持续为负。",
     "tactical_rules": [
       "铁律1（含明确量化条件）：对于高波Meme，胜率低于25%时，收紧max_meme_mc_wan至200.0。",
-      "铁律2（含明确量化条件）：对于极微盘，市值低于15万时，提高min_mc_wan至25.0。",
-      "铁律3（含明确量化条件）：对于24小时涨幅超过1000%的样本，收紧24小时涨幅上限，避免高风险交易。"
+      "铁律2（含明确量化条件）：对于极微盘，市值低于15万且表现不佳时，提高min_mc_wan至25.0。",
+      "铁律3（含明确量化条件）：对于24小时内涨幅超过1000%的样本，收紧24h涨幅上限，避免高风险投机行为。"
     ]
   },
   "trending_symbols": [
