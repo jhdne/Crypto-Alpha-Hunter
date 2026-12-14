@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007636,
+      "live_price": 0.0007646,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -1.75,
+      "live_roi_pct": -1.62,
       "max_drawdown_pct": -4.32,
       "roi_history": [
-        0.39,
         -2.33,
         -0.14,
         -3.04,
@@ -275,16 +274,17 @@
         -0.51,
         -2.87,
         0.69,
-        -1.75
+        -1.75,
+        -1.62
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -1.75,
+      "effective_roi_pct": -1.62,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -709,13 +709,12 @@
       "catalyst": "多平台热点共振，合约安全审计通过",
       "found_at": "2026-12-11 20:41",
       "recommended_price": 0.001494,
-      "live_price": 0.001646,
+      "live_price": 0.001595,
       "peak_price": 0.001848,
       "peak_roi_pct": 23.69,
-      "live_roi_pct": 10.17,
+      "live_roi_pct": 6.76,
       "max_drawdown_pct": -17.14,
       "roi_history": [
-        5.62,
         5.62,
         5.62,
         4.95,
@@ -726,7 +725,8 @@
         5.15,
         8.1,
         10.17,
-        10.17
+        10.17,
+        6.76
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -734,7 +734,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 10.17,
+      "effective_roi_pct": 6.76,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 20:30",
+  "updated_at": "2026-12-14 20:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,9 +7447,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.69,
+    "avg_roi_pct": -6.73,
     "payoff_ratio": 2.44,
-    "expectancy_pct": -6.71,
+    "expectancy_pct": -6.76,
     "total_tested": 80,
     "closed_count": 76,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7664,19 +7664,6 @@
   ],
   "x_hot_tokens": [
     {
-      "symbol": "TRUMP",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 80.1,
-      "unique_authors": 2,
-      "mentions": 2,
-      "velocity_tag": "⚡ X早期提及",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@defi0xjeff: 0xJeff on X: \"One thing is starting to become clear ​ Solana is winning the speculation &  | @kaffchad: Kaff 📊 on X: \"LOOKING B"
-    },
-    {
       "symbol": "ALPHA",
       "contract": "",
       "chain_hint": "solana",
@@ -7688,6 +7675,32 @@
         "tavily_x"
       ],
       "summary": "@x_search: $ALPHA - Search / X CTO ALPHA BREAKOUT ⚡️ Token: ALPHA ($ALPHA) Venue: pool_ray (ray_v2) M"
+    },
+    {
+      "symbol": "TRUMP",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@kaffchad: Kaff 📊 on X: \"LOOKING BACK THE MEMECOIN WAVE IN 2025. We started the year with $TRUMP turn"
+    },
+    {
+      "symbol": "",
+      "contract": "Df13mdMwYtEArZmSmiHXMeRP9YFUVPntyNXag2yxpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_df13md: Df13mdMwYtEArZmSmiHXMeRP9YFUVPntyNXag2yxpump Free Chrome tools for Solana traders. Trade o"
     },
     {
       "symbol": "",
@@ -7965,19 +7978,6 @@
     {
       "symbol": "",
       "contract": "0xc39F6805bAEc6907A436f34CACD8c143EB702D60",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xc39f: 0xc39F6805bAEc6907A436f34CACD8c143EB702D60 peacetime is over. ethereum is under siege and "
-    },
-    {
-      "symbol": "WARTIME",
-      "contract": "",
       "chain_hint": "ethereum",
       "mindshare_score": 23.4,
       "unique_authors": 1,
