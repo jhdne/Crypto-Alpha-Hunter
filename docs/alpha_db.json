@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007007,
+      "live_price": 0.0006901,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -9.84,
+      "live_roi_pct": -11.21,
       "max_drawdown_pct": -15.63,
       "roi_history": [
-        -7.69,
         -8.43,
         -10.89,
         -7.91,
@@ -277,7 +276,8 @@
         -7.22,
         -10.19,
         -15.63,
-        -9.84
+        -9.84,
+        -11.21
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -9.84,
+      "effective_roi_pct": -11.21,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 05:10",
+  "updated_at": "2026-12-15 05:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,9 +7457,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.85,
+    "avg_roi_pct": -6.86,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.87,
+    "expectancy_pct": -6.88,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7698,6 +7698,32 @@
         "tavily_x"
       ],
       "summary": "@x_search: Alpha Radar X: AI Crypto Alpha Agents (@alpharadarbot) # Alpha Radar X: AI Crypto Alpha Ag"
+    },
+    {
+      "symbol": "",
+      "contract": "9yzeeFKkRxmDvRaQ9SW5mFDFYtP1o4zYGQfw8vz2pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9yzeef: 9yzeeFKkRxmDvRaQ9SW5mFDFYtP1o4zYGQfw8vz2pump"
+    },
+    {
+      "symbol": "",
+      "contract": "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_f9b1wd: F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump DRKT is the official token by the developer o"
     },
     {
       "symbol": "",
@@ -7971,32 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x2bb3: 0x2BB3dA50567FB8271E2d982331afd8d05Aae6af2 Veloce is a permissionless market maker on Ethe"
-    },
-    {
-      "symbol": "",
-      "contract": "6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6arrvx: 6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump flatline on the chart, flat face in the pic."
-    },
-    {
-      "symbol": "",
-      "contract": "9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9pdvj6: 9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P"
     }
   ],
   "x_adapter_status": [
@@ -8020,7 +8020,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 29
+      "count": 30
     }
   ],
   "x_narratives": [],
