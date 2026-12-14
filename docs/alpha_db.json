@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0006518,
+      "live_price": 0.0006791,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -16.13,
+      "live_roi_pct": -12.62,
       "max_drawdown_pct": -19.49,
       "roi_history": [
-        -8.85,
         -7.84,
         -10.32,
         -7.87,
@@ -275,7 +274,8 @@
         -11.88,
         -15.45,
         -16.61,
-        -16.13
+        -16.13,
+        -12.62
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -16.13,
+      "effective_roi_pct": -12.62,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 07:30",
+  "updated_at": "2026-12-15 07:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,14 +7447,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.92,
+    "avg_roi_pct": -6.88,
     "payoff_ratio": 2.42,
-    "expectancy_pct": -6.95,
+    "expectancy_pct": -6.9,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.59 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
+    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.6 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: entry_timing:2个） | 错失$BUNKER和$SKYNET主要因未考虑买盘占比和短期暴跌风险，需加强断点识别和豁免策略。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7688,6 +7688,32 @@
         "tavily_x"
       ],
       "summary": "@x_search: Alpha Radar X: AI Crypto Alpha Agents (@alpharadarbot) # Alpha Radar X: AI Crypto Alpha Ag"
+    },
+    {
+      "symbol": "",
+      "contract": "HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hwaz8n: HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump The best Stupid trader in this world Cupsey! "
+    },
+    {
+      "symbol": "",
+      "contract": "8Rx4Pi7fj3rgpXWkzAUWWAWAU5L76o7eN2VJ3pMYpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8rx4pi: 8Rx4Pi7fj3rgpXWkzAUWWAWAU5L76o7eN2VJ3pMYpump Sell any pumpfun coin with one post, or one c"
     },
     {
       "symbol": "",
@@ -7961,32 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_grenvs: GReNVstXgNKaGp43BLC8xD9bsLa7JpvwioTFQCyB3iYm Brok ($BROK) is a Payday coin. The trading fe"
-    },
-    {
-      "symbol": "",
-      "contract": "4QqLKEN7XtthD3Ug9F32n16NgWMaKGE69bC1hBRWpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4qqlke: 4QqLKEN7XtthD3Ug9F32n16NgWMaKGE69bC1hBRWpump Market-making infrastructure, built into the "
-    },
-    {
-      "symbol": "",
-      "contract": "6BJPH8VNVP7PkUMExiiUS6pz6ZVC1pkse4pvU5gRpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6bjph8: 6BJPH8VNVP7PkUMExiiUS6pz6ZVC1pkse4pvU5gRpump"
     }
   ],
   "x_adapter_status": [
