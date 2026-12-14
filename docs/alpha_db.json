@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.000686,
+      "live_price": 0.0006833,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -11.73,
+      "live_roi_pct": -12.08,
       "max_drawdown_pct": -15.63,
       "roi_history": [
-        -10.19,
         -15.63,
         -9.84,
         -11.21,
@@ -275,7 +274,8 @@
         -10.32,
         -7.87,
         -8.16,
-        -11.73
+        -11.73,
+        -12.08
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -11.73,
+      "effective_roi_pct": -12.08,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 06:30",
+  "updated_at": "2026-12-15 06:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7690,6 +7690,97 @@
       "summary": "@defi0xjeff: 0xJeff on X: \"Where the AI Agent Space Stands Right Now PT.11 ​ The market has been brutal"
     },
     {
+      "symbol": "AXIS",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $AXIS Name: "
+    },
+    {
+      "symbol": "TMX",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: T"
+    },
+    {
+      "symbol": "WARD",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $WARD Name: "
+    },
+    {
+      "symbol": "SIB",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@dacryptolady_: Crypto Lady on X: \"🕵️‍♂️ Alpha or Hype? Analyzing $SIB A new ERC-20 token has started gain"
+    },
+    {
+      "symbol": "NOT",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "SKR",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "",
+      "contract": "BecvMtA2jh7W5NPqQQgM1PtpT6J9CXSknqgJ5T4cRCbX",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_becvmt: BecvMtA2jh7W5NPqQQgM1PtpT6J9CXSknqgJ5T4cRCbX skydive"
+    },
+    {
       "symbol": "",
       "contract": "AVikxjuUBT3FDE7wAkv95iGuhx6XVfqdZY45WvMWpump",
       "chain_hint": "solana",
@@ -7896,97 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_9yzeef: 9yzeeFKkRxmDvRaQ9SW5mFDFYtP1o4zYGQfw8vz2pump"
-    },
-    {
-      "symbol": "",
-      "contract": "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_f9b1wd: F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump DRKT is the official token by the developer o"
-    },
-    {
-      "symbol": "",
-      "contract": "E6cdUGjrtDN3v5zE1cS2ukvfqvP4JmeM7mA8NqMAUJ7b",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_e6cdug: E6cdUGjrtDN3v5zE1cS2ukvfqvP4JmeM7mA8NqMAUJ7b An index for Etchy whose trading fees buy the"
-    },
-    {
-      "symbol": "",
-      "contract": "4CPtXcZVMdwtaSLKkFsvMaQr62Bkp2nqHhG23qTqpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4cptxc: 4CPtXcZVMdwtaSLKkFsvMaQr62Bkp2nqHhG23qTqpump Bloxwork"
-    },
-    {
-      "symbol": "",
-      "contract": "BxJhwDbGf3PkHeNk6pbuZmjfD4sypLWfEB5V6Nkgpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bxjhwd: BxJhwDbGf3PkHeNk6pbuZmjfD4sypLWfEB5V6Nkgpump Get your 2026 Battle Record from the Trenches"
-    },
-    {
-      "symbol": "",
-      "contract": "BjZboRV3wbLRcrNhYxix3RnkTXAqht9WXw1oou293MwA",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bjzbor: BjZboRV3wbLRcrNhYxix3RnkTXAqht9WXw1oou293MwA He enrolled an AI agent in college and it gra"
-    },
-    {
-      "symbol": "",
-      "contract": "7BkrR6ys9eEpW9JPetT7YyYiS58d4cZD7PhvEYGr1Q8K",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7bkrr6: 7BkrR6ys9eEpW9JPetT7YyYiS58d4cZD7PhvEYGr1Q8K"
-    },
-    {
-      "symbol": "",
-      "contract": "28rgHHYdJznK3w8dRRBBqPgsgRWfPuvf2LDw6B2ipump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_28rghh: 28rgHHYdJznK3w8dRRBBqPgsgRWfPuvf2LDw6B2ipump Buy keys to your frens. Every key is a seat i"
     }
   ],
   "x_adapter_status": [
