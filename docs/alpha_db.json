@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007527,
+      "live_price": 0.0007764,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -3.15,
+      "live_roi_pct": -0.1,
       "max_drawdown_pct": -4.32,
       "roi_history": [
-        -1.66,
         1.04,
         -2.74,
         -4.32,
@@ -275,16 +274,17 @@
         -0.14,
         -3.04,
         -3.15,
-        -3.15
+        -3.15,
+        -0.1
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -3.15,
+      "effective_roi_pct": -0.1,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -709,10 +709,10 @@
       "catalyst": "多平台热点共振，合约安全审计通过",
       "found_at": "2026-12-11 20:41",
       "recommended_price": 0.001494,
-      "live_price": 0.00155,
+      "live_price": 0.001553,
       "peak_price": 0.001848,
       "peak_roi_pct": 23.69,
-      "live_roi_pct": 3.75,
+      "live_roi_pct": 3.95,
       "max_drawdown_pct": -17.14,
       "roi_history": [
         6.09,
@@ -720,21 +720,21 @@
         6.09,
         6.09,
         6.09,
-        6.09,
         5.62,
         5.62,
         5.62,
         4.95,
         4.95,
-        3.75
+        3.75,
+        3.95
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 3.75,
+      "effective_roi_pct": 3.95,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 19:30",
+  "updated_at": "2026-12-14 19:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,14 +7447,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.79,
+    "avg_roi_pct": -6.75,
     "payoff_ratio": 2.57,
-    "expectancy_pct": -6.86,
+    "expectancy_pct": -6.82,
     "total_tested": 80,
     "closed_count": 76,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率24.6%, 中位-19.8%, 盈亏比2.77 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
+    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率24.6%, 中位-19.8%, 盈亏比2.78 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: cio_veto:1个, entry_timing:3个） | 错失的标的因断点如AI分低于门槛、买盘占比偏弱、高位放量派发迹象和涨幅过热等因素未被抓住，改进方向为优化断点识别和买盘分析。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7677,82 +7677,30 @@
       "summary": "@defi0xjeff: 0xJeff on X: \"One thing is starting to become clear ​ Solana is winning the speculation &  | @kaffchad: Kaff 📊 on X: \"LOOKING B"
     },
     {
-      "symbol": "AXIS",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
+      "symbol": "",
+      "contract": "0xE8E7BdF6994ce3F5B0D9bf8b3b58ADAA5B449759",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 X社交信号",
       "sources": [
-        "tavily_x"
+        "dex_x_profile"
       ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $AXIS Name: "
+      "summary": "@dex_x_profile_0xe8e7: 0xE8E7BdF6994ce3F5B0D9bf8b3b58ADAA5B449759"
     },
     {
-      "symbol": "TMX",
-      "contract": "",
+      "symbol": "",
+      "contract": "BjQA8Aca5XXxuWxExfzxNrFMc8dRHbY72UXv1fcETCH",
       "chain_hint": "solana",
-      "mindshare_score": 23.8,
+      "mindshare_score": 23.4,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 X社交信号",
       "sources": [
-        "tavily_x"
+        "dex_x_profile"
       ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: T"
-    },
-    {
-      "symbol": "WARD",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $WARD Name: "
-    },
-    {
-      "symbol": "SIB",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@dacryptolady_: Crypto Lady on X: \"🕵️‍♂️ Alpha or Hype? Analyzing $SIB A new ERC-20 token has started gain"
-    },
-    {
-      "symbol": "NOT",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
-    },
-    {
-      "symbol": "SKR",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+      "summary": "@dex_x_profile_bjqa8a: BjQA8Aca5XXxuWxExfzxNrFMc8dRHbY72UXv1fcETCH brok and inscribe the powerful quotes into the"
     },
     {
       "symbol": "",
@@ -7765,7 +7713,7 @@
       "sources": [
         "dex_x_profile"
       ],
-      "summary": "@dex_x_profile_0x3ddd: 0x3ddd27821a3aabAC9cC8b96Fd0D2be12d5e47777 Galaxy Coin"
+      "summary": "@dex_x_profile_0x3ddd: 0x3ddd27821a3aabAC9cC8b96Fd0D2be12d5e47777 GalaxyCoin/SPCXB Beyond Mars, the galaxy is ine"
     },
     {
       "symbol": "",
@@ -7987,6 +7935,58 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_zw5q64: Zw5q644SQSyLcdGBYJmp9FQDFNsJnhukRyT551oETCH Pizza coin with fee to the BTC wallet that pai"
+    },
+    {
+      "symbol": "",
+      "contract": "6aHC8b7ApYhYmcYg5D1aZGepjPnGhxS31c1b4P9Y3hub",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6ahc8b: 6aHC8b7ApYhYmcYg5D1aZGepjPnGhxS31c1b4P9Y3hub ZDX Coin ($ZDX) powers ZDX Hub: An All-in-One"
+    },
+    {
+      "symbol": "ZDX",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6ahc8b: 6aHC8b7ApYhYmcYg5D1aZGepjPnGhxS31c1b4P9Y3hub ZDX Coin ($ZDX) powers ZDX Hub: An All-in-One"
+    },
+    {
+      "symbol": "",
+      "contract": "ENB3dsCB5JUjUm3G1BKoJD4DQgHG7YzedUqW5pdfpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_enb3ds: ENB3dsCB5JUjUm3G1BKoJD4DQgHG7YzedUqW5pdfpump 64 AI agents growing their own language, one "
+    },
+    {
+      "symbol": "",
+      "contract": "2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_2mqkk2: 2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump One of the biggest AI breakthroughs in modern"
     }
   ],
   "x_adapter_status": [
