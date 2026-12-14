@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 11 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": true,
@@ -564,13 +564,13 @@
         6.49,
         6.49,
         6.49,
-        6.49,
         7.03,
         7.03,
         7.03,
         7.03,
         7.03,
         7.03,
+        6.56,
         6.56,
         6.56
       ],
@@ -6527,10 +6527,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 16:02",
+  "updated_at": "2026-12-14 16:11",
   "evolution_state": {
     "generation": 1513,
-    "last_evolved_at": "2026-12-14 16:00",
+    "last_evolved_at": "2026-12-14 16:10",
     "win_rate_pct": 22.5,
     "avg_roi_pct": -7.82,
     "payoff_ratio": 2.34,
@@ -6577,14 +6577,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 1503,
-        "at": "2026-12-14 13:40",
-        "win_rate_pct": 22.5,
-        "expectancy_pct": -7.84,
-        "payoff_ratio": 2.34,
-        "rolled_back": false
-      },
       {
         "generation": 1504,
         "at": "2026-12-14 13:50",
@@ -6692,6 +6684,14 @@
       {
         "generation": 1513,
         "at": "2026-12-14 16:00",
+        "win_rate_pct": 22.5,
+        "expectancy_pct": -7.85,
+        "payoff_ratio": 2.34,
+        "rolled_back": false
+      },
+      {
+        "generation": 1513,
+        "at": "2026-12-14 16:10",
         "win_rate_pct": 22.5,
         "expectancy_pct": -7.85,
         "payoff_ratio": 2.34,
