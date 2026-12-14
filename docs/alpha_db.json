@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007057,
+      "live_price": 0.0006917,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -9.2,
+      "live_roi_pct": -11.0,
       "max_drawdown_pct": -15.63,
       "roi_history": [
-        -10.89,
         -7.91,
         -12.66,
         -11.71,
@@ -277,7 +276,8 @@
         -15.63,
         -9.84,
         -11.21,
-        -9.2
+        -9.2,
+        -11.0
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -9.2,
+      "effective_roi_pct": -11.0,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 05:30",
+  "updated_at": "2026-12-15 05:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,9 +7457,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.84,
+    "avg_roi_pct": -6.86,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.86,
+    "expectancy_pct": -6.88,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7674,6 +7674,32 @@
   ],
   "x_hot_tokens": [
     {
+      "symbol": "TRUMP",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 58.2,
+      "unique_authors": 1,
+      "mentions": 2,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@defi0xjeff: 0xJeff on X: \"One thing is starting to become clear ​ Solana is winning the speculation &  | @defi0xjeff: 0xJeff on X: \"Where t"
+    },
+    {
+      "symbol": "MELANIE",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 56.2,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@defi0xjeff: 0xJeff on X: \"Where the AI Agent Space Stands Right Now PT.11 ​ The market has been brutal"
+    },
+    {
       "symbol": "AXIS",
       "contract": "",
       "chain_hint": "solana",
@@ -7750,6 +7776,45 @@
         "tavily_x"
       ],
       "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "",
+      "contract": "6BJPH8VNVP7PkUMExiiUS6pz6ZVC1pkse4pvU5gRpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6bjph8: 6BJPH8VNVP7PkUMExiiUS6pz6ZVC1pkse4pvU5gRpump"
+    },
+    {
+      "symbol": "",
+      "contract": "Be5q5zY2j7FGh5uwDfcdvxz5v7agfj8oWXNGXq5Cpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_be5q5z: Be5q5zY2j7FGh5uwDfcdvxz5v7agfj8oWXNGXq5Cpump tek spelled backwards is ket"
+    },
+    {
+      "symbol": "",
+      "contract": "0x732a8F6c63e10EE99aD2C0c229d6607D0ac7e693",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x732a: 0x732a8F6c63e10EE99aD2C0c229d6607D0ac7e693 wQBT is the Ethereum-side wrapper for native QB"
     },
     {
       "symbol": "",
@@ -7932,71 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_5o84ya: 5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump i made a website where the whole world votes "
-    },
-    {
-      "symbol": "",
-      "contract": "2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2ts79q: 2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump Super Inu"
-    },
-    {
-      "symbol": "",
-      "contract": "HxKZ81JZepBDs56cfLZ5zJWyaqxAsbyRVB3qsHNiQHxf",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hxkz81: HxKZ81JZepBDs56cfLZ5zJWyaqxAsbyRVB3qsHNiQHxf Powered by a growing ecosystem of specialized"
-    },
-    {
-      "symbol": "",
-      "contract": "0xC35e3869639E94F78Df7B0f364F699CA4FDf7777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xc35e: 0xC35e3869639E94F78Df7B0f364F699CA4FDf7777 Launch Bitcoin Runes with bInscription. Bridge "
-    },
-    {
-      "symbol": "",
-      "contract": "GX4mL8sVDJdCLtcvpTiaGGsCjxpQ9EY1foD1yMDACNXu",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gx4ml8: GX4mL8sVDJdCLtcvpTiaGGsCjxpQ9EY1foD1yMDACNXu"
-    },
-    {
-      "symbol": "",
-      "contract": "0x54BB59dBEfF11cedE784Eaf3E672440C0495BE86",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x54bb: 0x54BB59dBEfF11cedE784Eaf3E672440C0495BE86 Mined first, then traded. Priced in Bitcoin on "
     }
   ],
   "x_adapter_status": [
