@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007157,
+      "live_price": 0.0006788,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -7.91,
-      "max_drawdown_pct": -10.89,
+      "live_roi_pct": -12.66,
+      "max_drawdown_pct": -12.66,
       "roi_history": [
-        -5.56,
         -5.15,
         -7.4,
         -5.19,
@@ -277,16 +276,17 @@
         -7.69,
         -8.43,
         -10.89,
-        -7.91
+        -7.91,
+        -12.66
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "破位回撤",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -7.91,
+      "effective_roi_pct": -12.66,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 03:50",
+  "updated_at": "2026-12-15 04:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,9 +7457,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.82,
-    "payoff_ratio": 2.43,
-    "expectancy_pct": -6.84,
+    "avg_roi_pct": -6.88,
+    "payoff_ratio": 2.42,
+    "expectancy_pct": -6.9,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7779,6 +7779,19 @@
     },
     {
       "symbol": "",
+      "contract": "8U5EjhJV8pr8Vx9swBpD2dRmE1dnDB1jAVRMR6mqpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8u5ejh: 8U5EjhJV8pr8Vx9swBpD2dRmE1dnDB1jAVRMR6mqpump It’s Jeater season! Let’s run it up!"
+    },
+    {
+      "symbol": "",
       "contract": "0xAcACe5bba81AA3e3d4f29F3da0E45047de3a7777",
       "chain_hint": "bsc",
       "mindshare_score": 23.4,
@@ -7984,19 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_6acehl: 6acEHLRsGsEG6CNGeZK4dkLqsZ57EotrKTqahANwpump"
-    },
-    {
-      "symbol": "",
-      "contract": "BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bvxlzp: BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft Anime bitcoin."
     }
   ],
   "x_adapter_status": [
