@@ -559,7 +559,6 @@
       "live_roi_pct": 7.03,
       "max_drawdown_pct": -17.14,
       "roi_history": [
-        10.51,
         8.17,
         8.17,
         8.17,
@@ -567,6 +566,7 @@
         8.17,
         7.16,
         7.3,
+        7.03,
         7.03,
         7.03,
         7.03,
@@ -6517,10 +6517,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 10:11",
+  "updated_at": "2026-12-14 10:21",
   "evolution_state": {
-    "generation": 1482,
-    "last_evolved_at": "2026-12-14 10:10",
+    "generation": 1483,
+    "last_evolved_at": "2026-12-14 10:20",
     "win_rate_pct": 22.5,
     "avg_roi_pct": -7.82,
     "payoff_ratio": 2.34,
@@ -6531,7 +6531,7 @@
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-20.0%, 盈亏比2.47 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:2个, mc_above_guardrail:1个, mc_liq:1个） | 错失标的主要因断点包括买盘占比偏弱、市值超出上限和流动性超出闸门，改进方向为优化买盘占比监测、调整市值和流动性阈值。",
-    "best_generation": 1481,
+    "best_generation": 1482,
     "best_expectancy_pct": -7.84,
     "consecutive_degradations": 0,
     "guardrails": {
@@ -6567,14 +6567,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 1468,
-        "at": "2026-12-14 07:50",
-        "win_rate_pct": 22.5,
-        "expectancy_pct": -8.39,
-        "payoff_ratio": 2.28,
-        "rolled_back": false
-      },
       {
         "generation": 1469,
         "at": "2026-12-14 08:00",
@@ -6686,13 +6678,21 @@
         "expectancy_pct": -7.84,
         "payoff_ratio": 2.34,
         "rolled_back": false
+      },
+      {
+        "generation": 1483,
+        "at": "2026-12-14 10:20",
+        "win_rate_pct": 22.5,
+        "expectancy_pct": -7.84,
+        "payoff_ratio": 2.34,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "高波Meme胜率低，但盈亏比尚可；叙事价值胜率更低，盈亏比略逊。期望收益持续改善，但需关注极端亏损样本。",
+    "evolution_reason": "高波Meme胜率低，叙事价值胜率更低，整体期望收益持续为负。",
     "tactical_rules": [
-      "铁律1（含明确量化条件）：对于高波Meme，仅当胜率超过30%时考虑投资。",
-      "铁律2（含明确量化条件）：对于叙事价值，仅当胜率超过15%时考虑投资。",
-      "铁律3（含明确量化条件）：对于任何投资，若24小时内涨幅超过1000%，则自动止损。"
+      "铁律1（含明确量化条件）：对于高波Meme，胜率低于25%时，限制仓位至10%。",
+      "铁律2（含明确量化条件）：对于叙事价值，胜率低于10%时，限制仓位至5%。",
+      "铁律3（含明确量化条件）：当单笔交易24小时涨幅超过1000%时，自动触发止损机制。"
     ]
   },
   "trending_symbols": [
