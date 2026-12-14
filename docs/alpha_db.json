@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.000783,
+      "live_price": 0.000778,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": 0.75,
+      "live_roi_pct": 0.1,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        -1.0,
         2.48,
         0.06,
         3.01,
@@ -277,7 +276,8 @@
         2.3,
         2.57,
         1.02,
-        0.75
+        0.75,
+        0.1
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.75,
+      "effective_roi_pct": 0.1,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 00:40",
+  "updated_at": "2026-12-15 00:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,7 +7457,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.71,
+    "avg_roi_pct": -6.72,
     "payoff_ratio": 2.4,
     "expectancy_pct": -6.74,
     "total_tested": 80,
@@ -7753,6 +7753,58 @@
     },
     {
       "symbol": "",
+      "contract": "FT1npYwBuiM6f3HL2ZuGurUPGBgbfjP6c2Eo5LMupump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ft1npy: FT1npYwBuiM6f3HL2ZuGurUPGBgbfjP6c2Eo5LMupump"
+    },
+    {
+      "symbol": "",
+      "contract": "39gH2hWtB29K8y6DRioZQzgwFKFQ8pjsib9nMX2Mpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_39gh2h: 39gH2hWtB29K8y6DRioZQzgwFKFQ8pjsib9nMX2Mpump Where crypto people meet."
+    },
+    {
+      "symbol": "",
+      "contract": "59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_59norc: 59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump The launchpad that gives pumpfun coins a chan"
+    },
+    {
+      "symbol": "",
+      "contract": "49owWXsLpJsJSqnYANyktJ3vQ8uLx25k4VpMjS7thiBg",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_49owwx: 49owWXsLpJsJSqnYANyktJ3vQ8uLx25k4VpMjS7thiBg"
+    },
+    {
+      "symbol": "",
       "contract": "7NNUpN8wDcnmytPJq5ZBeqCWufiL5kNCh9ZBTLVwpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7945,58 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_g4dcyv: G4DCYVjNN7AwnCQsshMhRA2kcTMNGzS4wNm6oy8hETCH On the Internet, nobody knows you're a dog."
-    },
-    {
-      "symbol": "",
-      "contract": "5dAtf9m4ibT8AExdz3RD1g6wukQz5rPtj9ovFZSzr8kZ",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5datf9: 5dAtf9m4ibT8AExdz3RD1g6wukQz5rPtj9ovFZSzr8kZ Solana Cat, inscribed on the blockchain using"
-    },
-    {
-      "symbol": "",
-      "contract": "GCarbYn4HvE8cCbeYEPUwNpXoEcGR3QiQXAs9FLhyfEw",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gcarby: GCarbYn4HvE8cCbeYEPUwNpXoEcGR3QiQXAs9FLhyfEw"
-    },
-    {
-      "symbol": "",
-      "contract": "BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bqhruz: BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump zerging, its swarming, but 10x value"
-    },
-    {
-      "symbol": "",
-      "contract": "FCdzPcWxGNSNE4HJLeDNQeE773vJkpJM3Bu3fGWipump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_fcdzpc: FCdzPcWxGNSNE4HJLeDNQeE773vJkpJM3Bu3fGWipump Auto LP farming and buybacks and burns"
     }
   ],
   "x_adapter_status": [
