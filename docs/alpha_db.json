@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 11 条热搜、TVL与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": true,
@@ -19,6 +19,10 @@
     "tavily": {
       "ok": true,
       "msg": "正常 (链上换手率+热搜动量双擎已启用)"
+    },
+    "x_radar": {
+      "ok": true,
+      "msg": "活跃(tavily_x, public_x_bridge) | 捕获25个X热点"
     }
   },
   "keywords": [
@@ -266,7 +270,18 @@
       "effective_roi_pct": -18.56,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "junk_chain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Chewnald Trump",
@@ -341,7 +356,18 @@
       "effective_roi_pct": -39.47,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "exit_too_late_mfe",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "AgenC",
@@ -422,7 +448,18 @@
       "closed_roi_pct": 97.2,
       "close_reason": "take_profit",
       "effective_roi_pct": 97.2,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "healthy_runner",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "OffRouter",
@@ -502,7 +539,18 @@
       "closed_roi_pct": -22.62,
       "close_reason": "stop_loss",
       "effective_roi_pct": -22.62,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "junk_chain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "DoShiPepe",
@@ -555,10 +603,10 @@
       "catalyst": "多平台热点共振，合约安全审计通过",
       "found_at": "2026-12-11 20:41",
       "recommended_price": 0.001494,
-      "live_price": 0.001599,
+      "live_price": 0.001592,
       "peak_price": 0.001848,
       "peak_roi_pct": 23.69,
-      "live_roi_pct": 7.03,
+      "live_roi_pct": 6.56,
       "max_drawdown_pct": -17.14,
       "roi_history": [
         6.49,
@@ -566,13 +614,13 @@
         6.49,
         6.49,
         6.49,
-        6.49,
         7.03,
         7.03,
         7.03,
         7.03,
         7.03,
-        7.03
+        7.03,
+        6.56
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -580,10 +628,21 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 7.03,
+      "effective_roi_pct": 6.56,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "healthy_runner",
+      "is_exploration": false,
+      "playbook_attributed": false
     },
     {
       "name": "Justice For Poppy",
@@ -665,7 +724,18 @@
       "effective_roi_pct": -18.57,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "exit_too_late_mfe",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Iceberg",
@@ -748,7 +818,18 @@
       "closed_roi_pct": -24.62,
       "close_reason": "stop_loss",
       "effective_roi_pct": -24.62,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "junk_chain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Quantum Pepe",
@@ -828,7 +909,18 @@
       "effective_roi_pct": -18.13,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "chasing_top",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Blob",
@@ -911,7 +1003,18 @@
       "closed_roi_pct": -19.28,
       "close_reason": "stop_loss",
       "effective_roi_pct": -19.28,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "junk_chain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Quantum Claudia",
@@ -984,7 +1087,18 @@
       "effective_roi_pct": 81.24,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "healthy_runner",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Chump Coin",
@@ -1064,7 +1178,18 @@
       "closed_roi_pct": -24.86,
       "close_reason": "stop_loss",
       "effective_roi_pct": -24.86,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "junk_chain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Meh",
@@ -1140,7 +1265,18 @@
       "effective_roi_pct": 90.3,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "healthy_runner",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Agent ID",
@@ -1222,7 +1358,18 @@
       "effective_roi_pct": -18.36,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "no_x_narrative",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Priors Agents",
@@ -1303,7 +1450,18 @@
       "closed_roi_pct": -18.02,
       "close_reason": "stop_loss",
       "effective_roi_pct": -18.02,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "junk_chain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "HOLD Act",
@@ -1386,7 +1544,18 @@
       "closed_roi_pct": 104.86,
       "close_reason": "take_profit",
       "effective_roi_pct": 104.86,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "healthy_runner",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "KALOS",
@@ -1467,7 +1636,18 @@
       "effective_roi_pct": -21.64,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "junk_chain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "ZOGE",
@@ -1549,7 +1729,18 @@
       "effective_roi_pct": -20.74,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "no_x_narrative",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "RATS",
@@ -1629,7 +1820,18 @@
       "effective_roi_pct": -18.54,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "no_x_narrative",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Catecoin",
@@ -1709,7 +1911,18 @@
       "effective_roi_pct": 83.79,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "healthy_runner",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "MiaoMiaoCoin",
@@ -1785,7 +1998,18 @@
       "effective_roi_pct": -22.44,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "chasing_top",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Universal Epic Income",
@@ -1861,7 +2085,18 @@
       "effective_roi_pct": -27.82,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "chasing_top",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Troy Protocol",
@@ -1941,7 +2176,18 @@
       "effective_roi_pct": -21.32,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "junk_chain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Nigga Its Over",
@@ -2021,7 +2267,18 @@
       "effective_roi_pct": -20.28,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "chasing_top",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "LC SHIB",
@@ -2103,7 +2360,18 @@
       "effective_roi_pct": 80.04,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "healthy_runner",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "PsyopAnime",
@@ -2183,7 +2451,18 @@
       "effective_roi_pct": -18.89,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "no_x_narrative",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Floki Santa",
@@ -2265,7 +2544,18 @@
       "effective_roi_pct": -31.41,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "exit_too_late_mfe",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Lil' Shrub",
@@ -2335,7 +2625,18 @@
       "closed_roi_pct": 112.98,
       "close_reason": "take_profit",
       "effective_roi_pct": 112.98,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "healthy_runner",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Chadmas",
@@ -2416,7 +2717,18 @@
       "effective_roi_pct": -19.04,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "no_x_narrative",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Blip",
@@ -2496,7 +2808,18 @@
       "effective_roi_pct": -21.39,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "chasing_top",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Satoshi Inu",
@@ -2566,7 +2889,18 @@
       "effective_roi_pct": 209.82,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "healthy_runner",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Schrodinger",
@@ -2638,7 +2972,18 @@
       "effective_roi_pct": -18.35,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "chasing_top",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Purple Bitcoin",
@@ -2720,7 +3065,18 @@
       "closed_roi_pct": -19.78,
       "close_reason": "stop_loss",
       "effective_roi_pct": -19.78,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "no_x_narrative",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Quantum Troll",
@@ -2794,7 +3150,18 @@
       "effective_roi_pct": -25.65,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "chasing_top",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "MoonBoy",
@@ -2876,7 +3243,18 @@
       "effective_roi_pct": -19.96,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "no_x_narrative",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Quantum Stonk",
@@ -2955,7 +3333,18 @@
       "effective_roi_pct": -20.47,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "chasing_top",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "p=nis",
@@ -3035,7 +3424,18 @@
       "effective_roi_pct": -21.02,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "no_x_narrative",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Memestonk",
@@ -3109,7 +3509,18 @@
       "effective_roi_pct": -26.88,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "chasing_top",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "So Did Jesus",
@@ -3182,7 +3593,18 @@
       "effective_roi_pct": 107.89,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "healthy_runner",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "So Did Jesus",
@@ -3262,7 +3684,18 @@
       "effective_roi_pct": -27.75,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "exit_too_late_mfe",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "ni hao cat",
@@ -3343,7 +3776,18 @@
       "closed_roi_pct": 21.19,
       "close_reason": "time_expiry",
       "effective_roi_pct": 21.19,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "healthy_runner",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Quantum Aura",
@@ -3414,7 +3858,18 @@
       "effective_roi_pct": -21.48,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "chasing_top",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "OMNI",
@@ -3496,7 +3951,18 @@
       "effective_roi_pct": -22.84,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "no_x_narrative",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "DebtReliefBot",
@@ -3577,7 +4043,18 @@
       "closed_roi_pct": 0.96,
       "close_reason": "time_expiry",
       "effective_roi_pct": 0.96,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "no_x_narrative",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "P=U55Y",
@@ -3659,7 +4136,18 @@
       "effective_roi_pct": -69.92,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "chasing_top",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "memestock",
@@ -3741,7 +4229,18 @@
       "effective_roi_pct": 8.07,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "healthy_runner",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "HyperMomentum",
@@ -3823,7 +4322,18 @@
       "effective_roi_pct": -35.5,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "junk_chain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "miao biao",
@@ -3899,7 +4409,18 @@
       "effective_roi_pct": -18.42,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "chasing_top",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "So Did Jesus",
@@ -3980,7 +4501,18 @@
       "closed_roi_pct": 0.0,
       "close_reason": "",
       "effective_roi_pct": 42.32,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "healthy_runner",
+      "is_exploration": false,
+      "playbook_attributed": false
     },
     {
       "name": "Pois",
@@ -4061,7 +4593,18 @@
       "closed_roi_pct": -19.12,
       "close_reason": "stop_loss",
       "effective_roi_pct": -19.12,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "chasing_top",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Seg",
@@ -4138,7 +4681,18 @@
       "effective_roi_pct": -23.62,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "chasing_top",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "SCHIFFY",
@@ -4220,7 +4774,18 @@
       "closed_roi_pct": -20.47,
       "close_reason": "stop_loss",
       "effective_roi_pct": -20.47,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "junk_chain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Emmy the QuantumDog",
@@ -4302,7 +4867,18 @@
       "effective_roi_pct": -99.91,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "rug_or_liq_drain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Pepe Intelligence",
@@ -4382,7 +4958,18 @@
       "effective_roi_pct": 85.08,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "healthy_runner",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "PumpMas",
@@ -4464,7 +5051,18 @@
       "effective_roi_pct": -18.55,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "no_x_narrative",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Minerva",
@@ -4543,7 +5141,18 @@
       "effective_roi_pct": -21.48,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "exit_too_late_mfe",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "LKG",
@@ -4625,7 +5234,18 @@
       "effective_roi_pct": -18.1,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "no_x_narrative",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "SUPER QUANTUM INU",
@@ -4698,7 +5318,18 @@
       "effective_roi_pct": -23.85,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "chasing_top",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "BB84",
@@ -4780,7 +5411,18 @@
       "effective_roi_pct": -30.63,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "exit_too_late_mfe",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "pqc.market",
@@ -4854,7 +5496,18 @@
       "effective_roi_pct": -18.72,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "chasing_top",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Santa Ai",
@@ -4926,7 +5579,18 @@
       "effective_roi_pct": -74.88,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
-      "commits_4w": 0
+      "commits_4w": 0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "junk_chain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "microduck",
@@ -5007,7 +5671,18 @@
       "closed_roi_pct": -18.08,
       "close_reason": "stop_loss",
       "effective_roi_pct": -18.08,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "junk_chain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "SI Claudia",
@@ -5077,7 +5752,18 @@
       "closed_roi_pct": -99.88,
       "close_reason": "stop_loss",
       "effective_roi_pct": -99.88,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "rug_or_liq_drain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "LONGCAT",
@@ -5148,7 +5834,18 @@
       "closed_roi_pct": 317.31,
       "close_reason": "take_profit",
       "effective_roi_pct": 317.31,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "healthy_runner",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Cartoon Money",
@@ -5221,7 +5918,18 @@
       "closed_roi_pct": -38.83,
       "close_reason": "stop_loss",
       "effective_roi_pct": -38.83,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "no_x_narrative",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Fortnite 2",
@@ -5291,7 +5999,18 @@
       "closed_roi_pct": -91.88,
       "close_reason": "stop_loss",
       "effective_roi_pct": -91.88,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "rug_or_liq_drain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Melyon",
@@ -5365,7 +6084,18 @@
       "closed_roi_pct": -93.91,
       "close_reason": "stop_loss",
       "effective_roi_pct": -93.91,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "junk_chain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "MOSTO",
@@ -5438,7 +6168,18 @@
       "closed_roi_pct": -12.34,
       "close_reason": "time_expiry",
       "effective_roi_pct": -12.34,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "exit_too_late_mfe",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Longbow",
@@ -5513,7 +6254,18 @@
       "closed_roi_pct": 47.3,
       "close_reason": "time_expiry",
       "effective_roi_pct": 47.3,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "healthy_runner",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "XRP1000",
@@ -5589,7 +6341,18 @@
       "closed_roi_pct": -94.71,
       "close_reason": "stop_loss",
       "effective_roi_pct": -94.71,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "exit_too_late_mfe",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Staked POL",
@@ -5669,7 +6432,18 @@
       "closed_roi_pct": -2.38,
       "close_reason": "time_expiry",
       "effective_roi_pct": -2.38,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "no_x_narrative",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Fireball",
@@ -5749,7 +6523,18 @@
       "closed_roi_pct": -99.6,
       "close_reason": "stop_loss",
       "effective_roi_pct": -99.6,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "rug_or_liq_drain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Bitcoin Inu",
@@ -5821,7 +6606,18 @@
       "closed_roi_pct": -99.85,
       "close_reason": "stop_loss",
       "effective_roi_pct": -99.85,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "rug_or_liq_drain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Fiona the Hippo",
@@ -5888,7 +6684,18 @@
       "closed_roi_pct": 0.0,
       "close_reason": "",
       "effective_roi_pct": 0.0,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "junk_chain",
+      "is_exploration": false,
+      "playbook_attributed": false
     },
     {
       "name": "Texel",
@@ -5965,7 +6772,18 @@
       "closed_roi_pct": -79.09,
       "close_reason": "stop_loss",
       "effective_roi_pct": -79.09,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "junk_chain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Universal High Income",
@@ -6037,7 +6855,18 @@
       "closed_roi_pct": -99.87,
       "close_reason": "stop_loss",
       "effective_roi_pct": -99.87,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "exit_too_late_mfe",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Santa Coin",
@@ -6117,7 +6946,18 @@
       "closed_roi_pct": -96.77,
       "close_reason": "stop_loss",
       "effective_roi_pct": -96.77,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "exit_too_late_mfe",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "ROBINCAT",
@@ -6196,7 +7036,18 @@
       "closed_roi_pct": 0.77,
       "close_reason": "time_expiry",
       "effective_roi_pct": 0.77,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "junk_chain",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "A Meme Coin",
@@ -6277,7 +7128,18 @@
       "closed_roi_pct": 66.43,
       "close_reason": "time_expiry",
       "effective_roi_pct": 66.43,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "healthy_runner",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Greatest Meme Ever",
@@ -6356,7 +7218,18 @@
       "closed_roi_pct": 5.01,
       "close_reason": "time_expiry",
       "effective_roi_pct": 5.01,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "healthy_runner",
+      "is_exploration": false,
+      "playbook_attributed": true
     },
     {
       "name": "Fiona the Hippo",
@@ -6435,7 +7308,18 @@
       "closed_roi_pct": -88.56,
       "close_reason": "stop_loss",
       "effective_roi_pct": -88.56,
-      "chg_7d": 0.0
+      "chg_7d": 0.0,
+      "x_mindshare_score": 0.0,
+      "x_authors_count": 0,
+      "x_signal_summary": "",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 0.0,
+      "protocol_fees_24h": 0.0,
+      "holder_top10_pct": 0.0,
+      "matched_playbook_ids": [],
+      "failure_root_cause": "rug_or_liq_drain",
+      "is_exploration": false,
+      "playbook_attributed": true
     }
   ],
   "alert": {
@@ -6527,14 +7411,17 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 15:41",
+  "updated_at": "2026-12-14 16:21",
   "evolution_state": {
-    "generation": 1513,
-    "last_evolved_at": "2026-12-14 15:40",
+    "schema_version": 9,
+    "generation": 1514,
+    "last_evolved_at": "2026-12-14 16:20",
+    "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
+    "mfe_win_rate_pct": 35.0,
     "avg_roi_pct": -7.82,
     "payoff_ratio": 2.34,
-    "expectancy_pct": -7.84,
+    "expectancy_pct": -7.85,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -6545,20 +7432,20 @@
     "best_expectancy_pct": -7.83,
     "consecutive_degradations": 0,
     "guardrails": {
-      "min_mc_wan": 25.0,
-      "max_meme_mc_wan": 200.0,
-      "max_narrative_mc_wan": 1000.0,
-      "max_24h_pump_limit": 50.0,
-      "sweet_spot_24h_max": 25.0,
-      "min_buy_ratio_pct": 58.0,
-      "min_score_threshold": 75.0
+      "min_mc_wan": 8.0,
+      "max_meme_mc_wan": 500.0,
+      "max_narrative_mc_wan": 5000.0,
+      "max_24h_pump_limit": 120.0,
+      "sweet_spot_24h_max": 48.0,
+      "min_buy_ratio_pct": 53.4,
+      "min_score_threshold": 68.6
     },
     "weights": {
-      "early_timing": 0.183,
-      "buy_pressure": 0.45,
-      "mc_odds": 0.181,
-      "track_heat": 0.08,
-      "fundamentals": 0.107
+      "early_timing": 0.276,
+      "buy_pressure": 0.251,
+      "mc_odds": 0.177,
+      "track_heat": 0.177,
+      "fundamentals": 0.118
     },
     "best_guardrails": {
       "min_mc_wan": 25.0,
@@ -6577,14 +7464,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 1501,
-        "at": "2026-12-14 13:20",
-        "win_rate_pct": 22.5,
-        "expectancy_pct": -7.84,
-        "payoff_ratio": 2.34,
-        "rolled_back": false
-      },
       {
         "generation": 1502,
         "at": "2026-12-14 13:30",
@@ -6696,9 +7575,18 @@
         "expectancy_pct": -7.84,
         "payoff_ratio": 2.34,
         "rolled_back": false
+      },
+      {
+        "generation": 1514,
+        "at": "2026-12-14 16:20",
+        "win_rate_pct": 22.5,
+        "mfe_win_rate_pct": 35.0,
+        "expectancy_pct": -7.85,
+        "payoff_ratio": 2.34,
+        "rolled_back": false
       }
     ],
-    "evolution_reason": "[统计优化] Meme高市值段均值亏损，收紧max_meme_mc_wan至200.0; 极微盘(<15W)表现不佳，提高min_mc_wan至25.0; 高追样本亏损，收紧24h涨幅上限",
+    "evolution_reason": "[统计优化] 检测到V8历史参数撞墙锁死，已自动解冻并重置至V9双轨探索基线; 滚动窗口绩效平稳，仅做小幅权重校准",
     "tactical_rules": [
       "铁律1（含明确量化条件）：对于高波Meme，胜率低于25%时，限制仓位至10%。",
       "铁律2（含明确量化条件）：对于叙事价值，胜率低于10%时，限制仓位至5%。",
@@ -6744,6 +7632,357 @@
       "leader": "Fan Token 头部高流动性核心协议",
       "dark_horse": "市值 <$500万 且买盘占比 >55% 的早期新池标的",
       "ratio_hint": "龙头 55% / 黑马 45%"
+    }
+  ],
+  "x_hot_tokens": [
+    {
+      "symbol": "TRUMP",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 56.2,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@defi0xjeff: 0xJeff on X: \"One thing is starting to become clear ​ Solana is winning the speculation & "
+    },
+    {
+      "symbol": "AXIS",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $AXIS Name: "
+    },
+    {
+      "symbol": "TMX",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: T"
+    },
+    {
+      "symbol": "WARD",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $WARD Name: "
+    },
+    {
+      "symbol": "SIB",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@dacryptolady_: Crypto Lady on X: \"🕵️‍♂️ Alpha or Hype? Analyzing $SIB A new ERC-20 token has started gain"
+    },
+    {
+      "symbol": "NOT",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "SKR",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "MON",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@nelsonpaul_tez: crypto_mit ( 🗽/ Acc ) on X: \"Quick comparison: Monad vs. Sui vs. Solana Wrote a detailed a"
+    },
+    {
+      "symbol": "",
+      "contract": "4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4f3gzg: 4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump First cat that comes up when you google cat"
+    },
+    {
+      "symbol": "",
+      "contract": "AQe4teGpqWgxqKJQ3ZjygFFxNEX5kRFFL4EovrA5pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_aqe4te: AQe4teGpqWgxqKJQ3ZjygFFxNEX5kRFFL4EovrA5pump"
+    },
+    {
+      "symbol": "",
+      "contract": "CUnhXmFQVgr24erjzQLRr4SN3JeMcJ7ZhuuLuwiWpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_cunhxm: CUnhXmFQVgr24erjzQLRr4SN3JeMcJ7ZhuuLuwiWpump"
+    },
+    {
+      "symbol": "",
+      "contract": "4haqnsB5EcdwzzMSETN1pvpXJcTakn21sUcNXGbcpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4haqns: 4haqnsB5EcdwzzMSETN1pvpXJcTakn21sUcNXGbcpump OTC on X. Sell to one account, to anyone, or "
+    },
+    {
+      "symbol": "",
+      "contract": "8q6anVjAfJZaoWm7tanEpP1DW6nfvZFQyBci2QeKpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8q6anv: 8q6anVjAfJZaoWm7tanEpP1DW6nfvZFQyBci2QeKpump"
+    },
+    {
+      "symbol": "",
+      "contract": "C1E9urbFHakBpbLmEAqzkb9VWmF2snc3cWNFK4Bapump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_c1e9ur: C1E9urbFHakBpbLmEAqzkb9VWmF2snc3cWNFK4Bapump the first inscribed LLM on solana. weights, m"
+    },
+    {
+      "symbol": "",
+      "contract": "B5tQHdmCPWnq97qjm8EGwJbFzoBAyzxsb8ciHP1zpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_b5tqhd: B5tQHdmCPWnq97qjm8EGwJbFzoBAyzxsb8ciHP1zpump The first trading AI that lives on Solana."
+    },
+    {
+      "symbol": "",
+      "contract": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9vv3ft: 9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump Open weight models are free speech"
+    },
+    {
+      "symbol": "",
+      "contract": "4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4e3xk8: 4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump"
+    },
+    {
+      "symbol": "",
+      "contract": "D6no1WWcqFtWjnNtnpiie7rHHiAf1G2bmV5wz6hapump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_d6no1w: D6no1WWcqFtWjnNtnpiie7rHHiAf1G2bmV5wz6hapump Computer Inu"
+    },
+    {
+      "symbol": "",
+      "contract": "uxenQuJ7kdXyqL9V2PYNK6U21EeitXtzR9xfFABnBNB",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_uxenqu: uxenQuJ7kdXyqL9V2PYNK6U21EeitXtzR9xfFABnBNB Launch a BNB token. Trade it at Solana speed. "
+    },
+    {
+      "symbol": "",
+      "contract": "DCwZ6UKRiCnRJtgqNRz3bcHzDB11onaQL1Znf1CBpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dcwz6u: DCwZ6UKRiCnRJtgqNRz3bcHzDB11onaQL1Znf1CBpump In this universe, Jerry Smith and Larry the l"
+    },
+    {
+      "symbol": "",
+      "contract": "83MN9Y9Fkb8yjvbBuSssf7do6QS2FJquj5RRTQTkpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_83mn9y: 83MN9Y9Fkb8yjvbBuSssf7do6QS2FJquj5RRTQTkpump The cat that runs with Brok. First LLM on Bit"
+    },
+    {
+      "symbol": "",
+      "contract": "GSr1skeMzDN21KoAndU31uLtQBLaEoGkA3YDcMA8pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gsr1sk: GSr1skeMzDN21KoAndU31uLtQBLaEoGkA3YDcMA8pump The official \"Elon Musk\" coin."
+    },
+    {
+      "symbol": "",
+      "contract": "DrQ13Xe4j6Ja2eG4JHaV3jFuXLPKAU7iE6chyRyMpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_drq13x: DrQ13Xe4j6Ja2eG4JHaV3jFuXLPKAU7iE6chyRyMpump"
+    },
+    {
+      "symbol": "",
+      "contract": "4U2zMUuXnVryuh2jVC2kgYNhy3igLXKRbaE6CrWepump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4u2zmu: 4U2zMUuXnVryuh2jVC2kgYNhy3igLXKRbaE6CrWepump Illusion template by GPT Astra"
+    },
+    {
+      "symbol": "",
+      "contract": "Fi14axrwGvsvJ6AJadzvwLs1S8Hoz8BnZ8nVKyBKpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_fi14ax: Fi14axrwGvsvJ6AJadzvwLs1S8Hoz8BnZ8nVKyBKpump the first open-weight llm inscribed directly "
+    }
+  ],
+  "x_adapter_status": [
+    {
+      "name": "twitterapi.io",
+      "ok": false,
+      "skipped": true,
+      "msg": "未配置 TWITTERAPI_IO_KEY"
+    },
+    {
+      "name": "x_api_v2",
+      "ok": false,
+      "skipped": true,
+      "msg": "未配置 X_BEARER_TOKEN"
+    },
+    {
+      "name": "tavily_x",
+      "ok": true,
+      "count": 12
+    },
+    {
+      "name": "public_x_bridge",
+      "ok": true,
+      "count": 24
     }
   ]
 }
