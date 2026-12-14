@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007646,
+      "live_price": 0.0007395,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -1.62,
-      "max_drawdown_pct": -4.32,
+      "live_roi_pct": -4.85,
+      "max_drawdown_pct": -4.85,
       "roi_history": [
-        -2.33,
         -0.14,
         -3.04,
         -3.15,
@@ -275,16 +274,17 @@
         -2.87,
         0.69,
         -1.75,
-        -1.62
+        -1.62,
+        -4.85
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -1.62,
+      "effective_roi_pct": -4.85,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -709,13 +709,12 @@
       "catalyst": "多平台热点共振，合约安全审计通过",
       "found_at": "2026-12-11 20:41",
       "recommended_price": 0.001494,
-      "live_price": 0.001595,
+      "live_price": 0.001585,
       "peak_price": 0.001848,
       "peak_roi_pct": 23.69,
-      "live_roi_pct": 6.76,
+      "live_roi_pct": 6.09,
       "max_drawdown_pct": -17.14,
       "roi_history": [
-        5.62,
         5.62,
         4.95,
         4.95,
@@ -726,15 +725,16 @@
         8.1,
         10.17,
         10.17,
-        6.76
+        6.76,
+        6.09
       ],
-      "trend_status": "稳步走强",
-      "status": "open",
-      "closed_at": "",
-      "closed_price": 0.0,
-      "closed_roi_pct": 0.0,
-      "close_reason": "",
-      "effective_roi_pct": 6.76,
+      "trend_status": "⏱️ 到期结算",
+      "status": "closed",
+      "closed_at": "2026-12-14 20:50",
+      "closed_price": 0.001585,
+      "closed_roi_pct": 6.09,
+      "close_reason": "time_expiry",
+      "effective_roi_pct": 6.09,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -748,7 +748,7 @@
       "matched_playbook_ids": [],
       "failure_root_cause": "healthy_runner",
       "is_exploration": false,
-      "playbook_attributed": false
+      "playbook_attributed": true
     },
     {
       "name": "Justice For Poppy",
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 20:40",
+  "updated_at": "2026-12-14 20:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,14 +7447,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.73,
-    "payoff_ratio": 2.44,
-    "expectancy_pct": -6.76,
+    "avg_roi_pct": -6.78,
+    "payoff_ratio": 2.43,
+    "expectancy_pct": -6.8,
     "total_tested": 80,
-    "closed_count": 76,
+    "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.62 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
+    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.61 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: cio_veto:1个, entry_timing:3个） | 错失的标的因断点如AI分低于门槛、买盘占比偏弱、高位放量派发迹象和涨幅过热等因素未被抓住，改进方向为优化断点识别和买盘分析。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7691,7 +7691,7 @@
     },
     {
       "symbol": "",
-      "contract": "Df13mdMwYtEArZmSmiHXMeRP9YFUVPntyNXag2yxpump",
+      "contract": "G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
       "unique_authors": 1,
@@ -7700,7 +7700,46 @@
       "sources": [
         "dex_x_profile"
       ],
-      "summary": "@dex_x_profile_df13md: Df13mdMwYtEArZmSmiHXMeRP9YFUVPntyNXag2yxpump Free Chrome tools for Solana traders. Trade o"
+      "summary": "@dex_x_profile_g8ensd: G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump $WIAP powers World in a Pocket, the travel ap"
+    },
+    {
+      "symbol": "WIAP",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_g8ensd: G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump $WIAP powers World in a Pocket, the travel ap"
+    },
+    {
+      "symbol": "",
+      "contract": "0x582104d884174c06F00CbEB5F0b7036fF4233F3f",
+      "chain_hint": "base",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x5821: 0x582104d884174c06F00CbEB5F0b7036fF4233F3f A prop firm with no firm. Built on @Base"
+    },
+    {
+      "symbol": "",
+      "contract": "C69Trh2PsDqoBdRzwD8aoZ3naLQvPco81YtunqgKpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_c69trh: C69Trh2PsDqoBdRzwD8aoZ3naLQvPco81YtunqgKpump The AI trained on pumpfun. Ask it anything ab"
     },
     {
       "symbol": "",
@@ -7948,45 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_bccxvz: BccxVzbgDyfaHBVrupfmnvLBsHw2pbWp3pt4VLEiba11"
-    },
-    {
-      "symbol": "",
-      "contract": "BNath1TFdx3V1oL6PM5h66Y97dkUe7hhQZEDPVzWpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bnath1: BNath1TFdx3V1oL6PM5h66Y97dkUe7hhQZEDPVzWpump A free 3D battle royale in your browser, Chri"
-    },
-    {
-      "symbol": "MERRYNITE",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bnath1: BNath1TFdx3V1oL6PM5h66Y97dkUe7hhQZEDPVzWpump A free 3D battle royale in your browser, Chri"
-    },
-    {
-      "symbol": "",
-      "contract": "0xc39F6805bAEc6907A436f34CACD8c143EB702D60",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xc39f: 0xc39F6805bAEc6907A436f34CACD8c143EB702D60 peacetime is over. ethereum is under siege and "
     }
   ],
   "x_adapter_status": [
