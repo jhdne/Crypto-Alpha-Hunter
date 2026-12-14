@@ -258,27 +258,28 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007853,
+      "live_price": 0.0007559,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": 1.04,
-      "max_drawdown_pct": -2.6,
+      "live_roi_pct": -2.74,
+      "max_drawdown_pct": -2.74,
       "roi_history": [
         0.0,
         0.67,
         -2.6,
         0.5,
         -1.66,
-        1.04
+        1.04,
+        -2.74
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 1.04,
+      "effective_roi_pct": -2.74,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -710,9 +711,9 @@
       "max_drawdown_pct": -17.14,
       "roi_history": [
         7.03,
-        7.03,
         6.56,
         6.56,
+        6.09,
         6.09,
         6.09,
         6.09,
@@ -7433,7 +7434,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 18:02:47 (UTC+8)",
+  "updated_at": "2026-12-14 18:03",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7737,6 +7738,32 @@
     },
     {
       "symbol": "",
+      "contract": "3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3vu7qy: 3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump Santa Claus reincarnated as AI. Good prompter"
+    },
+    {
+      "symbol": "SANTA",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3vu7qy: 3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump Santa Claus reincarnated as AI. Good prompter"
+    },
+    {
+      "symbol": "",
       "contract": "54MZd5KnXstiiau4c6hBsQpFLENU788fyqUaoDQEpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7955,32 +7982,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_c1e9ur: C1E9urbFHakBpbLmEAqzkb9VWmF2snc3cWNFK4Bapump the first inscribed LLM on solana. weights, m"
-    },
-    {
-      "symbol": "",
-      "contract": "B5tQHdmCPWnq97qjm8EGwJbFzoBAyzxsb8ciHP1zpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_b5tqhd: B5tQHdmCPWnq97qjm8EGwJbFzoBAyzxsb8ciHP1zpump The first trading AI that lives on Solana."
-    },
-    {
-      "symbol": "",
-      "contract": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9vv3ft: 9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump Open weight models are free speech"
     }
   ],
   "x_adapter_status": [
