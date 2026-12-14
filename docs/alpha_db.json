@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007951,
+      "live_price": 0.0007972,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": 2.3,
+      "live_roi_pct": 2.57,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        -3.78,
         -2.99,
         -0.58,
         -1.0,
@@ -277,16 +276,17 @@
         2.75,
         5.49,
         4.97,
-        2.3
+        2.3,
+        2.57
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 2.3,
+      "effective_roi_pct": 2.57,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 00:10",
+  "updated_at": "2026-12-15 00:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7675,6 +7675,19 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "28qsRZYyX72qtdh56gymeyuRuj78RvyR44PAFNYKpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_28qsrz: 28qsRZYyX72qtdh56gymeyuRuj78RvyR44PAFNYKpump your PICO"
+    },
+    {
+      "symbol": "",
       "contract": "GWdyPxmcKGGHhEiK7ErC2zGSFSNgT9Xzq4PkgEzWpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7814,7 +7827,7 @@
       "sources": [
         "dex_x_profile"
       ],
-      "summary": "@dex_x_profile_dholtt: DHoLTtC6dYryFKSnaLu81c2yUAdVmtdSUUYMRYFpump"
+      "summary": "@dex_x_profile_dholtt: DHoLTtC6dYryFKSnaLu81c2yUAdVmtdSUUYMRYFpump WAGMI"
     },
     {
       "symbol": "",
@@ -7984,19 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x3bb3: 0x3bb3FfE67a16925e8EfeB645af502A396f7Aa1AF 2/2 tax. Auto buys Milady of floor, lists 20% a"
-    },
-    {
-      "symbol": "",
-      "contract": "2hM7oVt4zMmtC6jGnk9hQc1Mqjc5MXeYTnLDGN9ypump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2hm7ov: 2hM7oVt4zMmtC6jGnk9hQc1Mqjc5MXeYTnLDGN9ypump"
     }
   ],
   "x_adapter_status": [
@@ -8020,7 +8020,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 25
     }
   ],
   "x_narratives": [],
