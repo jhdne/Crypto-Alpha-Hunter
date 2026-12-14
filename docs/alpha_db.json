@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007764,
+      "live_price": 0.0007723,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -0.1,
+      "live_roi_pct": -0.63,
       "max_drawdown_pct": -4.32,
       "roi_history": [
-        1.04,
         -2.74,
         -4.32,
         -3.94,
@@ -275,16 +274,17 @@
         -3.04,
         -3.15,
         -3.15,
-        -0.1
+        -0.1,
+        -0.63
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -0.1,
+      "effective_roi_pct": -0.63,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -709,13 +709,12 @@
       "catalyst": "多平台热点共振，合约安全审计通过",
       "found_at": "2026-12-11 20:41",
       "recommended_price": 0.001494,
-      "live_price": 0.001553,
+      "live_price": 0.001558,
       "peak_price": 0.001848,
       "peak_roi_pct": 23.69,
-      "live_roi_pct": 3.95,
+      "live_roi_pct": 4.28,
       "max_drawdown_pct": -17.14,
       "roi_history": [
-        6.09,
         6.09,
         6.09,
         6.09,
@@ -726,7 +725,8 @@
         4.95,
         4.95,
         3.75,
-        3.95
+        3.95,
+        4.28
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -734,7 +734,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 3.95,
+      "effective_roi_pct": 4.28,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 19:40",
+  "updated_at": "2026-12-14 19:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7449,7 +7449,7 @@
     "mfe_win_rate_pct": 35.0,
     "avg_roi_pct": -6.75,
     "payoff_ratio": 2.57,
-    "expectancy_pct": -6.82,
+    "expectancy_pct": -6.83,
     "total_tested": 80,
     "closed_count": 76,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7675,6 +7675,19 @@
         "tavily_x"
       ],
       "summary": "@defi0xjeff: 0xJeff on X: \"One thing is starting to become clear ​ Solana is winning the speculation &  | @kaffchad: Kaff 📊 on X: \"LOOKING B"
+    },
+    {
+      "symbol": "",
+      "contract": "CfvJ83Dev3Ss8f6hZo754mzFBaUmip1WvU3NNrcepump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_cfvj83: CfvJ83Dev3Ss8f6hZo754mzFBaUmip1WvU3NNrcepump See all of pumpfun at once"
     },
     {
       "symbol": "",
@@ -7974,19 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_enb3ds: ENB3dsCB5JUjUm3G1BKoJD4DQgHG7YzedUqW5pdfpump 64 AI agents growing their own language, one "
-    },
-    {
-      "symbol": "",
-      "contract": "2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2mqkk2: 2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump One of the biggest AI breakthroughs in modern"
     }
   ],
   "x_adapter_status": [
