@@ -1,6 +1,6 @@
 {
   "schema_version": 9,
-  "updated_at": "2026-12-14 17:51",
+  "updated_at": "2026-12-14 18:02",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -3655,7 +3655,7 @@
       "score_delta": -6.0,
       "hits": 1,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": true,
       "updated_at": "2026-12-06 02:10"
     },
@@ -29412,46 +29412,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "IOTX",
-      "chain": "coingecko",
-      "chg_24h": 121.84,
-      "chg_7d": 91.38,
-      "pool_age_hours": 48.0,
-      "stage": "mc_above_guardrail",
-      "detail": "市值 $4010.6万 已超出当前上限 $1000万",
-      "recorded_at": "2026-12-10 18:02"
-    },
-    {
-      "symbol": "TWO",
-      "chain": "solana",
-      "chg_24h": 524.007,
-      "chg_7d": 0.0,
-      "pool_age_hours": 25.550107995735274,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(54.4% < 58.0%)",
-      "recorded_at": "2026-12-10 21:43"
-    },
-    {
-      "symbol": "PRUSD",
-      "chain": "bsc",
-      "chg_24h": 279.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 499.1004583434264,
-      "stage": "mc_liq",
-      "detail": "市值($3823.11万)或流动性($1.41万)超出当前闸门",
-      "recorded_at": "2026-12-10 21:43"
-    },
-    {
-      "symbol": "CHUMP",
-      "chain": "robinhood",
-      "chg_24h": 106.556,
-      "chg_7d": 0.0,
-      "pool_age_hours": 3179.9784413409234,
-      "stage": "cio_veto",
-      "detail": "AI分 45.0 / 综合分 57.3 低于门槛(75.0)",
-      "recorded_at": "2026-12-10 21:43"
-    },
-    {
       "symbol": "TWO",
       "chain": "solana",
       "chg_24h": 958.562,
@@ -30610,6 +30570,50 @@
       "stage": "entry_timing",
       "detail": "买盘占比偏弱(56.4% < 58.0%)",
       "recorded_at": "2026-12-14 15:31"
+    },
+    {
+      "symbol": "BROK",
+      "chain": "solana",
+      "chg_24h": 13082.492,
+      "chg_7d": 0.0,
+      "pool_age_hours": 49.847429080340596,
+      "stage": "cio_veto",
+      "detail": "AI分 45.0 / 综合分 56.7 低于门槛(68.6)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-14 18:02"
+    },
+    {
+      "symbol": "SNOWBALL",
+      "chain": "solana",
+      "chg_24h": 1690.602,
+      "chg_7d": 0.0,
+      "pool_age_hours": 8656.057706874013,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(50.5% < 53.4%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-14 18:02"
+    },
+    {
+      "symbol": "BCAT",
+      "chain": "solana",
+      "chg_24h": 1087.762,
+      "chg_7d": 0.0,
+      "pool_age_hours": 65.89244639396668,
+      "stage": "entry_timing",
+      "detail": "高位放量派发迹象(24h+1005.3%, 1h-12.9%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-14 18:02"
+    },
+    {
+      "symbol": "PUNCH",
+      "chain": "solana",
+      "chg_24h": 166.999,
+      "chg_7d": 0.0,
+      "pool_age_hours": 71.64798466569847,
+      "stage": "entry_timing",
+      "detail": "涨幅过热且买盘衰减(24h+137.6%, 1h+5.8%, 买盘55.2%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-14 18:02"
     }
   ]
 }
