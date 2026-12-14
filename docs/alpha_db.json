@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007507,
+      "live_price": 0.0007639,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -3.41,
+      "live_roi_pct": -1.71,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        -3.15,
         -0.1,
         -0.63,
         -0.51,
@@ -275,7 +274,8 @@
         -4.85,
         -2.73,
         -5.66,
-        -3.41
+        -3.41,
+        -1.71
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -3.41,
+      "effective_roi_pct": -1.71,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 21:20",
+  "updated_at": "2026-12-14 21:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,14 +7447,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.76,
-    "payoff_ratio": 2.43,
-    "expectancy_pct": -6.79,
+    "avg_roi_pct": -6.74,
+    "payoff_ratio": 2.44,
+    "expectancy_pct": -6.77,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.61 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
+    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.62 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: cio_veto:1个, entry_timing:3个） | 错失的标的因断点如AI分低于门槛、买盘占比偏弱、高位放量派发迹象和涨幅过热等因素未被抓住，改进方向为优化断点识别和买盘分析。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7756,6 +7756,19 @@
     },
     {
       "symbol": "",
+      "contract": "0xb4eef39e02b60a29c46657ebd54b8f605efa7777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xb4ee: 0xb4eef39e02b60a29c46657ebd54b8f605efa7777 Yui"
+    },
+    {
+      "symbol": "",
       "contract": "6RkSJ8oAYqaMLnLBYABmzjF4DScBq51ounrrx9PESRLb",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7974,19 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_bjqa8a: BjQA8Aca5XXxuWxExfzxNrFMc8dRHbY72UXv1fcETCH brok and inscribe the powerful quotes into the"
-    },
-    {
-      "symbol": "",
-      "contract": "0x3ddd27821a3aabAC9cC8b96Fd0D2be12d5e47777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x3ddd: 0x3ddd27821a3aabAC9cC8b96Fd0D2be12d5e47777 GalaxyCoin/SPCXB Beyond Mars, the galaxy is ine"
     }
   ],
   "x_adapter_status": [
