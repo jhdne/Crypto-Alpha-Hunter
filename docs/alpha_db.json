@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0006989,
+      "live_price": 0.0007211,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -10.07,
+      "live_roi_pct": -7.22,
       "max_drawdown_pct": -12.66,
       "roi_history": [
-        -4.25,
         -4.75,
         -7.49,
         -7.86,
@@ -277,16 +276,17 @@
         -12.66,
         -11.71,
         -10.78,
-        -10.07
+        -10.07,
+        -7.22
       ],
-      "trend_status": "破位回撤",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -10.07,
+      "effective_roi_pct": -7.22,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 04:31",
+  "updated_at": "2026-12-15 04:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,14 +7457,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.85,
+    "avg_roi_pct": -6.81,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.87,
+    "expectancy_pct": -6.83,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.6 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
+    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.61 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 6 个>24h币龄翻倍漏网热点（断点分布: entry_timing:5个, cio_veto:1个） | 错失的标的多数在24小时或7天内涨幅超过100%，但未能有效捕捉，主要因断点识别和买盘分析不足。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7673,6 +7673,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0xC35e3869639E94F78Df7B0f364F699CA4FDf7777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xc35e: 0xC35e3869639E94F78Df7B0f364F699CA4FDf7777 Launch Bitcoin Runes with bInscription. Bridge "
+    },
+    {
+      "symbol": "",
+      "contract": "GX4mL8sVDJdCLtcvpTiaGGsCjxpQ9EY1foD1yMDACNXu",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gx4ml8: GX4mL8sVDJdCLtcvpTiaGGsCjxpQ9EY1foD1yMDACNXu"
+    },
     {
       "symbol": "",
       "contract": "0x54BB59dBEfF11cedE784Eaf3E672440C0495BE86",
@@ -7971,32 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_s1hfs6: S1HfS6vHJSkik6C4F7i9J6W5kK4F9Wsw5x3cDURpump wen lambo? i asked 3 years ago. the chart said"
-    },
-    {
-      "symbol": "",
-      "contract": "2K728GJrWWXzhjRMGijLhGxpW7kL2hS8ZBVFpE7UzFAd",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2k728g: 2K728GJrWWXzhjRMGijLhGxpW7kL2hS8ZBVFpE7UzFAd"
-    },
-    {
-      "symbol": "",
-      "contract": "HXkwQ5abd28F7hrhmqZR7PDgDfEsD9ffW4K1dzULpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hxkwq5: HXkwQ5abd28F7hrhmqZR7PDgDfEsD9ffW4K1dzULpump This kitty has taken over reddit for the most"
     }
   ],
   "x_adapter_status": [
