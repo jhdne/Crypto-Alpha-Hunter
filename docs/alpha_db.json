@@ -258,10 +258,10 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007592,
+      "live_price": 0.0007802,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -2.32,
+      "live_roi_pct": 0.39,
       "max_drawdown_pct": -4.32,
       "roi_history": [
         0.0,
@@ -273,7 +273,8 @@
         -2.74,
         -4.32,
         -3.94,
-        -2.32
+        -2.32,
+        0.39
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -282,7 +283,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -2.32,
+      "effective_roi_pct": 0.39,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -707,10 +708,10 @@
       "catalyst": "多平台热点共振，合约安全审计通过",
       "found_at": "2026-12-11 20:41",
       "recommended_price": 0.001494,
-      "live_price": 0.001585,
+      "live_price": 0.001578,
       "peak_price": 0.001848,
       "peak_roi_pct": 23.69,
-      "live_roi_pct": 6.09,
+      "live_roi_pct": 5.62,
       "max_drawdown_pct": -17.14,
       "roi_history": [
         6.09,
@@ -724,7 +725,7 @@
         6.09,
         6.09,
         6.09,
-        6.09
+        5.62
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -732,7 +733,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 6.09,
+      "effective_roi_pct": 5.62,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7437,7 +7438,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 18:31",
+  "updated_at": "2026-12-14 18:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,7 +7448,7 @@
     "mfe_win_rate_pct": 35.4,
     "avg_roi_pct": -6.81,
     "payoff_ratio": 2.4,
-    "expectancy_pct": -6.83,
+    "expectancy_pct": -6.84,
     "total_tested": 79,
     "closed_count": 76,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -8008,7 +8009,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 22
     }
   ],
   "x_narratives": [],
