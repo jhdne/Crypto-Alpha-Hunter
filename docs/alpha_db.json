@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.00074,
+      "live_price": 0.0007626,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -4.79,
+      "live_roi_pct": -1.88,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        -2.87,
         0.69,
         -1.75,
         -1.62,
@@ -275,7 +274,8 @@
         -1.71,
         -4.35,
         -4.88,
-        -4.79
+        -4.79,
+        -1.88
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -4.79,
+      "effective_roi_pct": -1.88,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 22:01",
+  "updated_at": "2026-12-14 22:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,14 +7447,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.78,
-    "payoff_ratio": 2.43,
-    "expectancy_pct": -6.8,
+    "avg_roi_pct": -6.75,
+    "payoff_ratio": 2.44,
+    "expectancy_pct": -6.77,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.61 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
+    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.62 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: cio_veto:1个, entry_timing:3个） | 错失的标的因断点如AI分低于门槛、买盘占比偏弱、高位放量派发迹象和涨幅过热等因素未被抓住，改进方向为优化断点识别和买盘分析。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7664,8 +7664,8 @@
   ],
   "x_hot_tokens": [
     {
-      "symbol": "AXIS",
-      "contract": "",
+      "symbol": "",
+      "contract": "EJ1RbQZs1r1eTAnMTVfgGekgWt6nbHjNGqcn8prxpump",
       "chain_hint": "solana",
       "mindshare_score": 23.8,
       "unique_authors": 1,
@@ -7674,10 +7674,10 @@
       "sources": [
         "tavily_x"
       ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $AXIS Name: "
+      "summary": "@x_search: Alpha Radar X: AI Crypto Alpha Agents (@alpharadarbot) # Alpha Radar X: AI Crypto Alpha Ag"
     },
     {
-      "symbol": "TMX",
+      "symbol": "IRENE",
       "contract": "",
       "chain_hint": "solana",
       "mindshare_score": 23.8,
@@ -7687,59 +7687,7 @@
       "sources": [
         "tavily_x"
       ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: T"
-    },
-    {
-      "symbol": "WARD",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $WARD Name: "
-    },
-    {
-      "symbol": "SIB",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@dacryptolady_: Crypto Lady on X: \"🕵️‍♂️ Alpha or Hype? Analyzing $SIB A new ERC-20 token has started gain"
-    },
-    {
-      "symbol": "NOT",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
-    },
-    {
-      "symbol": "SKR",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+      "summary": "@x_search: Alpha Radar X: AI Crypto Alpha Agents (@alpharadarbot) # Alpha Radar X: AI Crypto Alpha Ag"
     },
     {
       "symbol": "TRUMP",
@@ -7792,6 +7740,45 @@
         "tavily_x"
       ],
       "summary": "@x_search: Kripto Web3 (@KriptoWeb3id) # Kripto Web3 (@KriptoWeb3id) AI Agents on Base ecosystem lead"
+    },
+    {
+      "symbol": "",
+      "contract": "0x3bb3FfE67a16925e8EfeB645af502A396f7Aa1AF",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x3bb3: 0x3bb3FfE67a16925e8EfeB645af502A396f7Aa1AF 2/2 tax. Auto buys Milady of floor, lists 20% a"
+    },
+    {
+      "symbol": "",
+      "contract": "2hM7oVt4zMmtC6jGnk9hQc1Mqjc5MXeYTnLDGN9ypump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_2hm7ov: 2hM7oVt4zMmtC6jGnk9hQc1Mqjc5MXeYTnLDGN9ypump"
+    },
+    {
+      "symbol": "",
+      "contract": "HwBjWARB7iQ1qZ3PefwEb237v9z8DeWGyqVyEfQgpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hwbjwa: HwBjWARB7iQ1qZ3PefwEb237v9z8DeWGyqVyEfQgpump A post-quantum second key for your Solana wal"
     },
     {
       "symbol": "",
@@ -7987,6 +7974,19 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_g8ensd: G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump $WIAP powers World in a Pocket, the travel ap"
+    },
+    {
+      "symbol": "WIAP",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_g8ensd: G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump $WIAP powers World in a Pocket, the travel ap"
     }
   ],
   "x_adapter_status": [
@@ -8010,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 27
     }
   ],
   "x_narratives": [],
