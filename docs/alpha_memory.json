@@ -1,6 +1,6 @@
 {
   "schema_version": 9,
-  "updated_at": "2026-12-15 00:01",
+  "updated_at": "2026-12-15 00:03",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -3655,7 +3655,7 @@
       "score_delta": -6.0,
       "hits": 1,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": true,
       "updated_at": "2026-12-06 02:10"
     },
@@ -29601,66 +29601,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "TWO",
-      "chain": "solana",
-      "chg_24h": 958.562,
-      "chg_7d": 0.0,
-      "pool_age_hours": 27.89000536084175,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(54.5% < 58.0%)",
-      "recorded_at": "2026-12-11 00:03"
-    },
-    {
-      "symbol": "VEPE",
-      "chain": "eth",
-      "chg_24h": 6764.791,
-      "chg_7d": 0.0,
-      "pool_age_hours": 24.947535573442778,
-      "stage": "mc_liq",
-      "detail": "市值($973.33万)或流动性($23.61万)超出当前闸门",
-      "recorded_at": "2026-12-11 06:03"
-    },
-    {
-      "symbol": "EDEN",
-      "chain": "coingecko",
-      "chg_24h": 14.26,
-      "chg_7d": 212.65,
-      "pool_age_hours": 48.0,
-      "stage": "mc_above_guardrail",
-      "detail": "市值 $4910.7万 已超出当前上限 $1000万",
-      "recorded_at": "2026-12-11 06:03"
-    },
-    {
-      "symbol": "TWO",
-      "chain": "solana",
-      "chg_24h": 128.995,
-      "chg_7d": 0.0,
-      "pool_age_hours": 33.88364669104417,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(54.5% < 58.0%)",
-      "recorded_at": "2026-12-11 06:03"
-    },
-    {
-      "symbol": "POWER",
-      "chain": "coingecko",
-      "chg_24h": 34.21,
-      "chg_7d": 122.8,
-      "pool_age_hours": 48.0,
-      "stage": "mc_liq",
-      "detail": "市值($2673.37万)或流动性($53.83万)超出当前闸门",
-      "recorded_at": "2026-12-11 06:03"
-    },
-    {
-      "symbol": "VEPE",
-      "chain": "eth",
-      "chg_24h": 1414.006,
-      "chg_7d": 0.0,
-      "pool_age_hours": 30.929441871444386,
-      "stage": "mc_liq",
-      "detail": "市值($1127.7万)或流动性($25.37万)超出当前闸门",
-      "recorded_at": "2026-12-11 12:02"
-    },
-    {
       "symbol": "POPPY",
       "chain": "solana",
       "chg_24h": 177.0,
@@ -30803,6 +30743,72 @@
       "detail": "涨幅过热且买盘衰减(24h+137.6%, 1h+5.8%, 买盘55.2%)",
       "had_x_signal": false,
       "recorded_at": "2026-12-14 18:02"
+    },
+    {
+      "symbol": "BROK",
+      "chain": "solana",
+      "chg_24h": 3031.173,
+      "chg_7d": 0.0,
+      "pool_age_hours": 55.86631855560674,
+      "stage": "entry_timing",
+      "detail": "高位放量派发迹象(24h+3527.5%, 1h-6.1%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-15 00:03"
+    },
+    {
+      "symbol": "BCAT",
+      "chain": "solana",
+      "chg_24h": 2800.569,
+      "chg_7d": 0.0,
+      "pool_age_hours": 71.91131857309077,
+      "stage": "entry_timing",
+      "detail": "涨幅过热且买盘衰减(24h+2345.2%, 1h-2.3%, 买盘58.1%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-15 00:03"
+    },
+    {
+      "symbol": "SNOWBALL",
+      "chain": "solana",
+      "chg_24h": 1468.379,
+      "chg_7d": 0.0,
+      "pool_age_hours": 8662.076596337623,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(51.2% < 53.4%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-15 00:03"
+    },
+    {
+      "symbol": "BUNKER",
+      "chain": "base",
+      "chg_24h": 946.765,
+      "chg_7d": 0.0,
+      "pool_age_hours": 7594.737985233929,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(26.8% < 53.4%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-15 00:03"
+    },
+    {
+      "symbol": "TWO",
+      "chain": "solana",
+      "chg_24h": 162.925,
+      "chg_7d": 0.0,
+      "pool_age_hours": 123.88242967685063,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(53.0% < 53.4%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-15 00:03"
+    },
+    {
+      "symbol": "VIBED",
+      "chain": "solana",
+      "chg_24h": 107.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 25.140805492003757,
+      "stage": "cio_veto",
+      "detail": "AI分 45.0 / 综合分 57.2 低于门槛(68.6)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-15 00:03"
     }
   ]
 }
