@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0006934,
+      "live_price": 0.0006989,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -10.78,
+      "live_roi_pct": -10.07,
       "max_drawdown_pct": -12.66,
       "roi_history": [
-        -5.19,
         -4.25,
         -4.75,
         -7.49,
@@ -277,7 +276,8 @@
         -7.91,
         -12.66,
         -11.71,
-        -10.78
+        -10.78,
+        -10.07
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -10.78,
+      "effective_roi_pct": -10.07,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 04:20",
+  "updated_at": "2026-12-15 04:31",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,9 +7457,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.86,
+    "avg_roi_pct": -6.85,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.88,
+    "expectancy_pct": -6.87,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7673,6 +7673,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0x54BB59dBEfF11cedE784Eaf3E672440C0495BE86",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x54bb: 0x54BB59dBEfF11cedE784Eaf3E672440C0495BE86 Mined first, then traded. Priced in Bitcoin on "
+    },
     {
       "symbol": "",
       "contract": "61eCmRZFekFPiduA5g5w3AnDyk7uzgE8Dhmu5gbfpump",
@@ -7984,19 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_hxkwq5: HXkwQ5abd28F7hrhmqZR7PDgDfEsD9ffW4K1dzULpump This kitty has taken over reddit for the most"
-    },
-    {
-      "symbol": "",
-      "contract": "7x27PEUEU97eUesxdN7WKrkvvmGCD9f3BCGTmg2C5zuR",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7x27pe: 7x27PEUEU97eUesxdN7WKrkvvmGCD9f3BCGTmg2C5zuR Inspired by Michael Egorov's Yield Basis, INT"
     }
   ],
   "x_adapter_status": [
