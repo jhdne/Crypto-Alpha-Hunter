@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007639,
+      "live_price": 0.0007434,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -1.71,
+      "live_roi_pct": -4.35,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        -0.1,
         -0.63,
         -0.51,
         -2.87,
@@ -275,16 +274,17 @@
         -2.73,
         -5.66,
         -3.41,
-        -1.71
+        -1.71,
+        -4.35
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -1.71,
+      "effective_roi_pct": -4.35,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 21:30",
+  "updated_at": "2026-12-14 21:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,14 +7447,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.74,
-    "payoff_ratio": 2.44,
-    "expectancy_pct": -6.77,
+    "avg_roi_pct": -6.78,
+    "payoff_ratio": 2.43,
+    "expectancy_pct": -6.8,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.62 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
+    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.61 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: cio_veto:1个, entry_timing:3个） | 错失的标的因断点如AI分低于门槛、买盘占比偏弱、高位放量派发迹象和涨幅过热等因素未被抓住，改进方向为优化断点识别和买盘分析。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7756,6 +7756,32 @@
     },
     {
       "symbol": "",
+      "contract": "HK3m2Xu9aXuySDNeVrXaFsf9cGE8jng7yz5Mg7u8pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hk3m2x: HK3m2Xu9aXuySDNeVrXaFsf9cGE8jng7yz5Mg7u8pump"
+    },
+    {
+      "symbol": "",
+      "contract": "Btcuo5AfwRAhFKywcxZ7RwJbtV6hg3naEso1ygd2pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_btcuo5: Btcuo5AfwRAhFKywcxZ7RwJbtV6hg3naEso1ygd2pump SATCHEL is a coin that pays bitcoin to the wa"
+    },
+    {
+      "symbol": "",
       "contract": "0xb4eef39e02b60a29c46657ebd54b8f605efa7777",
       "chain_hint": "bsc",
       "mindshare_score": 23.4,
@@ -7961,32 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_cctwkm: CcTWkmckQZRdJqw2cXApEnkkkimN45uR9URGQ6p9pump Your crypto, ready to cash out. We built NOVA"
-    },
-    {
-      "symbol": "",
-      "contract": "0xE8E7BdF6994ce3F5B0D9bf8b3b58ADAA5B449759",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xe8e7: 0xE8E7BdF6994ce3F5B0D9bf8b3b58ADAA5B449759"
-    },
-    {
-      "symbol": "",
-      "contract": "BjQA8Aca5XXxuWxExfzxNrFMc8dRHbY72UXv1fcETCH",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bjqa8a: BjQA8Aca5XXxuWxExfzxNrFMc8dRHbY72UXv1fcETCH brok and inscribe the powerful quotes into the"
     }
   ],
   "x_adapter_status": [
@@ -8010,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 22
+      "count": 23
     }
   ],
   "x_narratives": [],
