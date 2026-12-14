@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007372,
+      "live_price": 0.0007197,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -5.15,
-      "max_drawdown_pct": -6.73,
+      "live_roi_pct": -7.4,
+      "max_drawdown_pct": -7.4,
       "roi_history": [
-        2.57,
         1.02,
         0.75,
         0.1,
@@ -277,16 +276,17 @@
         -2.39,
         -6.73,
         -5.56,
-        -5.15
+        -5.15,
+        -7.4
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -5.15,
+      "effective_roi_pct": -7.4,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 02:10",
+  "updated_at": "2026-12-15 02:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,9 +7457,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.79,
+    "avg_roi_pct": -6.81,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.81,
+    "expectancy_pct": -6.84,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7714,6 +7714,45 @@
     },
     {
       "symbol": "",
+      "contract": "8zZ48bNigTnYUaMCqdiv7fun1k1YyWukmWJG9ng9ETCH",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8zz48b: 8zZ48bNigTnYUaMCqdiv7fun1k1YyWukmWJG9ng9ETCH 1 XBT = 1 BTC Hold XBT, earn BTC."
+    },
+    {
+      "symbol": "",
+      "contract": "9yLeNFA1K8xaRsC4b23TcUhW4m5pR65mjuQfRZcXpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9ylenf: 9yLeNFA1K8xaRsC4b23TcUhW4m5pR65mjuQfRZcXpump"
+    },
+    {
+      "symbol": "",
+      "contract": "GvBHN5HGvGCircwrMAAinJddHp3JhmVo15G16pxBpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gvbhn5: GvBHN5HGvGCircwrMAAinJddHp3JhmVo15G16pxBpump Launch a coin. Fund a Bitcoin Core dev. Suppo"
+    },
+    {
+      "symbol": "",
       "contract": "0x0A49F1762031cebCF27BF39E7fDc7eC6eD8E7777",
       "chain_hint": "bsc",
       "mindshare_score": 23.4,
@@ -7958,45 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_99s367: 99s367Se4v72Y91C6WcbSswtkASMM8wpTu71wVZMpump For many months thousands of people have comp"
-    },
-    {
-      "symbol": "",
-      "contract": "0xa73A15eE7Aaf99FD05A8577FFba9A3b2ac947777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xa73a: 0xa73A15eE7Aaf99FD05A8577FFba9A3b2ac947777"
-    },
-    {
-      "symbol": "",
-      "contract": "A6DPr65WMagLkdv5D8hei7cZLoHQmJZTtM9FRaTFxt6v",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_a6dpr6: A6DPr65WMagLkdv5D8hei7cZLoHQmJZTtM9FRaTFxt6v santa hat cult"
-    },
-    {
-      "symbol": "",
-      "contract": "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_fbwrg2: FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa $ALPHA powers ALPHA, the multi-chain, multi-a"
     }
   ],
   "x_adapter_status": [
@@ -8020,7 +8020,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 27
     }
   ],
   "x_narratives": [],
