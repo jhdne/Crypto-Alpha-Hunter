@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 14 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": true,
@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007163,
+      "live_price": 0.000697,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -7.84,
+      "live_roi_pct": -10.32,
       "max_drawdown_pct": -15.63,
       "roi_history": [
-        -11.71,
         -10.78,
         -10.07,
         -7.22,
@@ -275,16 +274,17 @@
         -9.2,
         -11.0,
         -8.85,
-        -7.84
+        -7.84,
+        -10.32
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "破位回撤",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -7.84,
+      "effective_roi_pct": -10.32,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 06:03:12 (UTC+8)",
+  "updated_at": "2026-12-15 06:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,9 +7447,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.82,
+    "avg_roi_pct": -6.85,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.84,
+    "expectancy_pct": -6.87,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7691,6 +7691,19 @@
     },
     {
       "symbol": "",
+      "contract": "Do6GzF6d5uMmVuLaKGqkzyjxmtpLybi9dLfBhyK2pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_do6gzf: Do6GzF6d5uMmVuLaKGqkzyjxmtpLybi9dLfBhyK2pump"
+    },
+    {
+      "symbol": "",
       "contract": "59UVan4VydCJZUcXnbeaSNeAu6boizENB9iKrKagpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7714,6 +7727,19 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_qs37pw: Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump Small creature. Big missions. The future is be"
+    },
+    {
+      "symbol": "",
+      "contract": "6g8Qo7TBjxCyy4tzpPkdMuKo6NbdQWHQ5uwqMqNipump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6g8qo7: 6g8Qo7TBjxCyy4tzpPkdMuKo6NbdQWHQ5uwqMqNipump BOGLINS is a Solana memecoin built around fou"
     },
     {
       "symbol": "",
@@ -7961,32 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_5o84ya: 5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump i made a website where the whole world votes "
-    },
-    {
-      "symbol": "",
-      "contract": "2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2ts79q: 2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump Super Inu"
-    },
-    {
-      "symbol": "",
-      "contract": "HxKZ81JZepBDs56cfLZ5zJWyaqxAsbyRVB3qsHNiQHxf",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hxkz81: HxKZ81JZepBDs56cfLZ5zJWyaqxAsbyRVB3qsHNiQHxf Powered by a growing ecosystem of specialized"
     }
   ],
   "x_adapter_status": [
@@ -8003,12 +8003,6 @@
       "msg": "未配置 X_BEARER_TOKEN"
     },
     {
-      "name": "grok_x",
-      "ok": false,
-      "skipped": true,
-      "msg": "未配置 XAI_API_KEY"
-    },
-    {
       "name": "tavily_x",
       "ok": true,
       "count": 12
@@ -8016,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 29
+      "count": 30
     }
   ],
   "x_narratives": [],
