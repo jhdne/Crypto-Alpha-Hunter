@@ -255,23 +255,24 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007824,
+      "live_price": 0.000757,
       "peak_price": 0.0007824,
       "peak_roi_pct": 0.67,
-      "live_roi_pct": 0.67,
-      "max_drawdown_pct": 0.0,
+      "live_roi_pct": -2.6,
+      "max_drawdown_pct": -2.6,
       "roi_history": [
         0.0,
-        0.67
+        0.67,
+        -2.6
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.67,
+      "effective_roi_pct": -2.6,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -707,9 +708,9 @@
         7.03,
         7.03,
         7.03,
-        7.03,
         6.56,
         6.56,
+        6.09,
         6.09,
         6.09,
         6.09,
@@ -7414,7 +7415,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 17:10",
+  "updated_at": "2026-12-14 17:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7731,6 +7732,19 @@
     },
     {
       "symbol": "",
+      "contract": "g4SChKHFnmqgcWDXExSyR8xYauoP6Q7zPshVmAdpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_g4schk: g4SChKHFnmqgcWDXExSyR8xYauoP6Q7zPshVmAdpump Six AI models. Six memecoin devs. One scoreboa"
+    },
+    {
+      "symbol": "",
       "contract": "Zw5q644SQSyLcdGBYJmp9FQDFNsJnhukRyT551oETCH",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7949,19 +7963,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_4e3xk8: 4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump"
-    },
-    {
-      "symbol": "",
-      "contract": "D6no1WWcqFtWjnNtnpiie7rHHiAf1G2bmV5wz6hapump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_d6no1w: D6no1WWcqFtWjnNtnpiie7rHHiAf1G2bmV5wz6hapump Computer Inu"
     }
   ],
   "x_adapter_status": [
