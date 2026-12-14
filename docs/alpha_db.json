@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007497,
+      "live_price": 0.0007586,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -3.54,
+      "live_roi_pct": -2.39,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        2.75,
         5.49,
         4.97,
         2.3,
@@ -277,7 +276,8 @@
         -1.07,
         -0.63,
         -4.08,
-        -3.54
+        -3.54,
+        -2.39
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -3.54,
+      "effective_roi_pct": -2.39,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 01:30",
+  "updated_at": "2026-12-15 01:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,9 +7457,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.77,
-    "payoff_ratio": 2.43,
-    "expectancy_pct": -6.79,
+    "avg_roi_pct": -6.75,
+    "payoff_ratio": 2.44,
+    "expectancy_pct": -6.77,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7779,6 +7779,45 @@
     },
     {
       "symbol": "",
+      "contract": "8Uwf6S7R1BLciS9BgMaSqybnQXsVwUQF6xWqRrrzpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8uwf6s: 8Uwf6S7R1BLciS9BgMaSqybnQXsVwUQF6xWqRrrzpump"
+    },
+    {
+      "symbol": "",
+      "contract": "Dc8Hkiai2zA4c4SrE3t253EJszW5eShWJuBafrYipump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dc8hki: Dc8Hkiai2zA4c4SrE3t253EJszW5eShWJuBafrYipump The cat that runs with Brok. First LLM on Bit"
+    },
+    {
+      "symbol": "",
+      "contract": "C8D73R3SPjRawsg41hdfyryuEniM5vPUbh9opa19pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_c8d73r: C8D73R3SPjRawsg41hdfyryuEniM5vPUbh9opa19pump"
+    },
+    {
+      "symbol": "",
       "contract": "0xe57eFC9A9308660fE0de20D7E00F70c321C87C8D",
       "chain_hint": "base",
       "mindshare_score": 23.4,
@@ -7958,45 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_e5exa1: E5eXA11G6HN6Dd4aNG7Tq5bzuimK9PzgqEj1Q2aR1unw"
-    },
-    {
-      "symbol": "",
-      "contract": "8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8rinau: 8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump ($BEIGHTS) — open model weights living on-cha"
-    },
-    {
-      "symbol": "BEIGHTS",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8rinau: 8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump ($BEIGHTS) — open model weights living on-cha"
-    },
-    {
-      "symbol": "",
-      "contract": "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_jnbq9i: jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY I am a clanker."
     }
   ],
   "x_adapter_status": [
@@ -8020,7 +8020,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 25
     }
   ],
   "x_narratives": [],
