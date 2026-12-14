@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007826,
+      "live_price": 0.0007636,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": 0.69,
+      "live_roi_pct": -1.75,
       "max_drawdown_pct": -4.32,
       "roi_history": [
-        -2.32,
         0.39,
         -2.33,
         -0.14,
@@ -275,16 +274,17 @@
         -0.63,
         -0.51,
         -2.87,
-        0.69
+        0.69,
+        -1.75
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.69,
+      "effective_roi_pct": -1.75,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -715,7 +715,6 @@
       "live_roi_pct": 10.17,
       "max_drawdown_pct": -17.14,
       "roi_history": [
-        6.09,
         5.62,
         5.62,
         5.62,
@@ -726,6 +725,7 @@
         4.28,
         5.15,
         8.1,
+        10.17,
         10.17
       ],
       "trend_status": "稳步走强",
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 20:20",
+  "updated_at": "2026-12-14 20:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,14 +7447,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.66,
-    "payoff_ratio": 2.4,
-    "expectancy_pct": -6.69,
+    "avg_roi_pct": -6.69,
+    "payoff_ratio": 2.44,
+    "expectancy_pct": -6.71,
     "total_tested": 80,
     "closed_count": 76,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.57 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
+    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.62 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: cio_veto:1个, entry_timing:3个） | 错失的标的因断点如AI分低于门槛、买盘占比偏弱、高位放量派发迹象和涨幅过热等因素未被抓住，改进方向为优化断点识别和买盘分析。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7688,6 +7688,32 @@
         "tavily_x"
       ],
       "summary": "@x_search: $ALPHA - Search / X CTO ALPHA BREAKOUT ⚡️ Token: ALPHA ($ALPHA) Venue: pool_ray (ray_v2) M"
+    },
+    {
+      "symbol": "",
+      "contract": "7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7xtmhn: 7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump the first launchpad where it lets you launch "
+    },
+    {
+      "symbol": "",
+      "contract": "0x5396D7be10c7F563A555172816494C559e75Ffff",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x5396: 0x5396D7be10c7F563A555172816494C559e75Ffff The quantum era is coming, and the future of BN"
     },
     {
       "symbol": "",
@@ -7961,32 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0xc39f: 0xc39F6805bAEc6907A436f34CACD8c143EB702D60 peacetime is over. ethereum is under siege and "
-    },
-    {
-      "symbol": "",
-      "contract": "3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3vu7qy: 3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump Santa Claus reincarnated as AI. Good prompter"
-    },
-    {
-      "symbol": "SANTA",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3vu7qy: 3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump Santa Claus reincarnated as AI. Good prompter"
     }
   ],
   "x_adapter_status": [
@@ -8010,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 20
+      "count": 21
     }
   ],
   "x_narratives": [],
