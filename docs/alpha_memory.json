@@ -1,6 +1,6 @@
 {
   "schema_version": 9,
-  "updated_at": "2026-12-15 06:01",
+  "updated_at": "2026-12-15 06:03",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -3686,7 +3686,7 @@
       "score_delta": -6.0,
       "hits": 1,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": true,
       "updated_at": "2026-12-06 02:10"
     },
@@ -29799,26 +29799,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "POPPY",
-      "chain": "solana",
-      "chg_24h": 177.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 84.6059156650967,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(57.5% < 58.0%)",
-      "recorded_at": "2026-12-11 12:02"
-    },
-    {
-      "symbol": "EDEN",
-      "chain": "coingecko",
-      "chg_24h": -24.8,
-      "chg_7d": 148.97,
-      "pool_age_hours": 48.0,
-      "stage": "mc_above_guardrail",
-      "detail": "市值 $3809.1万 已超出当前上限 $1000万",
-      "recorded_at": "2026-12-11 12:02"
-    },
-    {
       "symbol": "POWER",
       "chain": "coingecko",
       "chg_24h": 61.75,
@@ -31007,6 +30987,28 @@
       "detail": "AI分 45.0 / 综合分 57.2 低于门槛(68.6)",
       "had_x_signal": false,
       "recorded_at": "2026-12-15 00:03"
+    },
+    {
+      "symbol": "BUNKER",
+      "chain": "base",
+      "chg_24h": 504.862,
+      "chg_7d": 0.0,
+      "pool_age_hours": 7600.734150237308,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(26.1% < 53.4%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-15 06:02"
+    },
+    {
+      "symbol": "SKYNET",
+      "chain": "solana",
+      "chg_24h": 143.699,
+      "chg_7d": 0.0,
+      "pool_age_hours": 2310.571372472909,
+      "stage": "entry_timing",
+      "detail": "6h暴跌崩盘走势(-29.5%)，拒绝接飞刀/死猫跳",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-15 06:02"
     }
   ]
 }

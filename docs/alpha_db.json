@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 16 条X/TVL/营收与融资情报)"
+      "msg": "正常 (实时捕获 14 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": true,
@@ -39,60 +39,58 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#PolitiFi",
-      "word": "#PolitiFi",
+      "keyword": "#BTCfi Protocol",
+      "word": "#BTCfi Protocol",
       "heat": 88,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#SocialFi",
+      "word": "#SocialFi",
+      "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Parallelized EVM",
       "word": "#Parallelized EVM",
-      "heat": 86,
+      "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Fan Token",
       "word": "#Fan Token",
-      "heat": 84,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Layer 2 (L2)",
-      "word": "#Layer 2 (L2)",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "𝕏 [X热点共振] X实时心智飙升: $TRUMP(1KOL), $HUNTER(1KOL), $GWdyPx(1KOL), $G1diKx(1KOL), $Y8hCiF(1KOL), $0xaBDC(1KOL)",
-    "🔥 [全网热搜飙升] OpenEden($EDEN), Pi Network($PI), Pudgy Penguins($PENGU), Bitcoin($BTC), Zcash($ZEC), Hyperliquid($HYPE), Mira($MIRA), Solana($SOL)",
-    "🌊 [链上TVL异动] Zora Bridge (Canonical Bridge) TVL 7日激增 +3759.3% 至 $2.9M",
-    "🌊 [链上TVL异动] Kipseli (Dexs) TVL 7日激增 +562.2% 至 $3.6M",
-    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +556.6% 至 $10.8M",
-    "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +540.4% 至 $8.6M",
-    "💎 [协议营收飙升] Ethena USDe 24h协议营收 $18,421 (7日增长 +4551.8%)",
-    "💎 [协议营收飙升] Ave.ai 24h协议营收 $38,728 (7日增长 +3663.7%)",
-    "💎 [协议营收飙升] NEMO Trading 24h协议营收 $13,372 (7日增长 +2067.3%)",
+    "𝕏 [X热点共振] X实时心智飙升: $TRUMP(1KOL), $MELANIE(1KOL), $59UVan(1KOL), $Qs37PW(1KOL), $GReNVs(1KOL), $BROK(1KOL)",
+    "🔥 [全网热搜飙升] Bitcoin($BTC), Zcash($ZEC), Solana($SOL), Mira($MIRA), Pudgy Penguins($PENGU), NEAR Protocol($NEAR), Bittensor($TAO), XRP($XRP)",
+    "🌊 [链上TVL异动] Zora Bridge (Canonical Bridge) TVL 7日激增 +3695.0% 至 $2.8M",
+    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +569.0% 至 $10.9M",
+    "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +427.7% 至 $8.5M",
+    "🌊 [链上TVL异动] Mode Bridge (Canonical Bridge) TVL 7日激增 +298.0% 至 $2.9M",
+    "💎 [协议营收飙升] Gamma Research 24h协议营收 $10,071 (7日增长 +2650163.2%)",
+    "💎 [协议营收飙升] Midas RWA 24h协议营收 $50,045 (7日增长 +1283105.1%)",
+    "💎 [协议营收飙升] Ethena USDe 24h协议营收 $35,488 (7日增长 +8861.6%)",
+    "📰 [媒体快讯] 美股收盘Neocloud、半导体与存储普跌，C3.ai跌超7%",
     "📰 [媒体快讯] ClickHouse完成5亿美元E轮融资，投后估值达255亿美元",
-    "📰 [媒体快讯] 报告：2026年加密盗窃近90亿美元创新高，AI加速黑客攻击",
     "📰 [媒体快讯] Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
     "📰 [媒体快讯] UK launches inquiry into stablecoins, digital pound and tokenization",
-    "📰 [媒体快讯] Bitwise lines up 10 crypto ETPs for Italy’s retail market",
-    "📰 [媒体快讯] Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
-    "📰 [媒体快讯] Bitcoin snaps 9-week losing streak with nearly 3% gain"
+    "📰 [媒体快讯] Bitwise lines up 10 crypto ETPs for Italy’s retail market"
   ],
   "tracks": [
     {
       "id": "reality-ecosystem",
       "name": "Reality Ecosystem",
       "source": "🔥早期资金点火",
-      "change_24h": 18.42,
+      "change_24h": 16.12,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "reality-ecosystem",
       "赛道名称": "Reality Ecosystem",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 18.42,
+      "24h涨幅(%)": 16.12,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -100,13 +98,41 @@
       "id": "made-in-usa",
       "name": "Made in USA",
       "source": "🔥早期资金点火",
-      "change_24h": 12.59,
+      "change_24h": 11.06,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "made-in-usa",
       "赛道名称": "Made in USA",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 12.59,
+      "24h涨幅(%)": 11.06,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "btcfi",
+      "name": "BTCfi Protocol",
+      "source": "🔥早期资金点火",
+      "change_24h": 4.24,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "btcfi",
+      "赛道名称": "BTCfi Protocol",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 4.24,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "socialfi",
+      "name": "SocialFi",
+      "source": "🔥早期资金点火",
+      "change_24h": 2.17,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "socialfi",
+      "赛道名称": "SocialFi",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 2.17,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -163,34 +189,6 @@
       "赛道名称": "Entertainment",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 3.85,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "fan-token",
-      "name": "Fan Token",
-      "source": "🔥早期资金点火",
-      "change_24h": 3.2,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "fan-token",
-      "赛道名称": "Fan Token",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 3.2,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "binance-buildkey-tge",
-      "name": "Binance Buildkey TGE",
-      "source": "🔥早期资金点火",
-      "change_24h": 4.31,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "binance-buildkey-tge",
-      "赛道名称": "Binance Buildkey TGE",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 4.31,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -7342,53 +7340,53 @@
   ],
   "alert": {
     "title": "📡 V9.0 X热点与价值资金面雷达已更新",
-    "content": "最新捕获赛道：Reality Ecosystem, Made in USA, PolitiFi | X热点标的：25个",
-    "time": "2026-12-15 00:03"
+    "content": "最新捕获赛道：Reality Ecosystem, Made in USA, BTCfi Protocol | X热点标的：25个",
+    "time": "2026-12-15 06:02"
   },
   "vc_And_news": [
     {
       "type": "𝕏 X热点",
-      "title": "X实时心智飙升: $TRUMP(1KOL), $HUNTER(1KOL), $GWdyPx(1KOL), $G1diKx(1KOL), $Y8hCiF(1KOL), $0xaBDC(1KOL)"
+      "title": "X实时心智飙升: $TRUMP(1KOL), $MELANIE(1KOL), $59UVan(1KOL), $Qs37PW(1KOL), $GReNVs(1KOL), $BROK(1KOL)"
     },
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: OpenEden($EDEN), Pi Network($PI), Pudgy Penguins($PENGU), Bitcoin($BTC), Zcash($ZEC), Hyperliquid($HYPE), Mira($MIRA), Solana($SOL)"
+      "title": "全网热搜飙升: Bitcoin($BTC), Zcash($ZEC), Solana($SOL), Mira($MIRA), Pudgy Penguins($PENGU), NEAR Protocol($NEAR), Bittensor($TAO), XRP($XRP)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Zora Bridge (Canonical Bridge) TVL 7日激增 +3759.3% 至 $2.9M"
+      "title": "Zora Bridge (Canonical Bridge) TVL 7日激增 +3695.0% 至 $2.8M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Kipseli (Dexs) TVL 7日激增 +562.2% 至 $3.6M"
+      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +569.0% 至 $10.9M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +556.6% 至 $10.8M"
+      "title": "Twyne (Lending) TVL 7日激增 +427.7% 至 $8.5M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Twyne (Lending) TVL 7日激增 +540.4% 至 $8.6M"
+      "title": "Mode Bridge (Canonical Bridge) TVL 7日激增 +298.0% 至 $2.9M"
     },
     {
       "type": "💎 协议营收",
-      "title": "Ethena USDe 24h协议营收 $18,421 (7日增长 +4551.8%)"
+      "title": "Gamma Research 24h协议营收 $10,071 (7日增长 +2650163.2%)"
     },
     {
       "type": "💎 协议营收",
-      "title": "Ave.ai 24h协议营收 $38,728 (7日增长 +3663.7%)"
+      "title": "Midas RWA 24h协议营收 $50,045 (7日增长 +1283105.1%)"
     },
     {
       "type": "💎 协议营收",
-      "title": "NEMO Trading 24h协议营收 $13,372 (7日增长 +2067.3%)"
+      "title": "Ethena USDe 24h协议营收 $35,488 (7日增长 +8861.6%)"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "美股收盘Neocloud、半导体与存储普跌，C3.ai跌超7%"
     },
     {
       "type": "📰 媒体快讯",
       "title": "ClickHouse完成5亿美元E轮融资，投后估值达255亿美元"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "报告：2026年加密盗窃近90亿美元创新高，AI加速黑客攻击"
     },
     {
       "type": "📰 媒体快讯",
@@ -7401,14 +7399,6 @@
     {
       "type": "📰 媒体快讯",
       "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain"
     }
   ],
   "hot_keywords": [
@@ -7425,31 +7415,31 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#PolitiFi",
-      "word": "#PolitiFi",
+      "keyword": "#BTCfi Protocol",
+      "word": "#BTCfi Protocol",
       "heat": 88,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
+      "keyword": "#SocialFi",
+      "word": "#SocialFi",
+      "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Parallelized EVM",
       "word": "#Parallelized EVM",
-      "heat": 86,
+      "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Fan Token",
       "word": "#Fan Token",
-      "heat": 84,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Layer 2 (L2)",
-      "word": "#Layer 2 (L2)",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 06:01",
+  "updated_at": "2026-12-15 06:03:12 (UTC+8)",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7465,7 +7455,7 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.6 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
-    "missed_alpha_summary": "捕获 6 个>24h币龄翻倍漏网热点（断点分布: entry_timing:5个, cio_veto:1个） | 错失的标的多数在24小时或7天内涨幅超过100%，但未能有效捕捉，主要因断点识别和买盘分析不足。",
+    "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: entry_timing:2个） | 错失$BUNKER和$SKYNET主要因未考虑买盘占比和短期暴跌风险，需加强断点识别和豁免策略。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
     "consecutive_degradations": 0,
@@ -7632,14 +7622,14 @@
     ]
   },
   "trending_symbols": [
-    "EDEN",
-    "PI",
-    "PENGU",
     "BTC",
     "ZEC",
-    "HYPE",
+    "SOL",
     "MIRA",
-    "SOL"
+    "PENGU",
+    "NEAR",
+    "TAO",
+    "XRP"
   ],
   "vc_entities": [],
   "allocation_matrix": [
@@ -7658,16 +7648,16 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "PolitiFi",
+      "track": "BTCfi Protocol",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "PolitiFi 头部高流动性核心协议",
+      "leader": "BTCfi Protocol 头部高流动性核心协议",
       "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Parallelized EVM",
+      "track": "SocialFi",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Parallelized EVM 头部高流动性核心协议",
+      "leader": "SocialFi 头部高流动性核心协议",
       "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
@@ -7698,6 +7688,19 @@
         "tavily_x"
       ],
       "summary": "@defi0xjeff: 0xJeff on X: \"Where the AI Agent Space Stands Right Now PT.11 ​ The market has been brutal"
+    },
+    {
+      "symbol": "",
+      "contract": "59UVan4VydCJZUcXnbeaSNeAu6boizENB9iKrKagpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_59uvan: 59UVan4VydCJZUcXnbeaSNeAu6boizENB9iKrKagpump Launch on two launchpads at once. One market "
     },
     {
       "symbol": "",
@@ -7896,19 +7899,6 @@
     },
     {
       "symbol": "",
-      "contract": "7tZvPidNZywJLwGs75Dqubkoofwi4FQZLorAzuUppump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7tzvpi: 7tZvPidNZywJLwGs75Dqubkoofwi4FQZLorAzuUppump The trading terminal you talk to"
-    },
-    {
-      "symbol": "",
       "contract": "BjZboRV3wbLRcrNhYxix3RnkTXAqht9WXw1oou293MwA",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -8013,6 +8003,12 @@
       "msg": "未配置 X_BEARER_TOKEN"
     },
     {
+      "name": "grok_x",
+      "ok": false,
+      "skipped": true,
+      "msg": "未配置 XAI_API_KEY"
+    },
+    {
       "name": "tavily_x",
       "ok": true,
       "count": 12
@@ -8029,8 +8025,8 @@
       "name": "Zora Bridge",
       "symbol": "ZORA",
       "category": "Canonical Bridge",
-      "tvl_usd": 2860092.5,
-      "tvl_change_7d": 3759.28,
+      "tvl_usd": 2812332.48,
+      "tvl_change_7d": 3695.0,
       "protocol_fees_24h": 0.0,
       "address": "base:0x1111111111166b7fe7bd91427724b487980afc69",
       "chains": [
@@ -8041,8 +8037,8 @@
       "name": "XGLD",
       "symbol": "UP",
       "category": "Stablecoin Wrapper",
-      "tvl_usd": 10786042.26,
-      "tvl_change_7d": 556.56,
+      "tvl_usd": 10887415.51,
+      "tvl_change_7d": 569.02,
       "protocol_fees_24h": 0.0,
       "address": "solana:7Zhxshgt7Ft6pHFYMrHE1epWdWre7sJ1Af1GhEUnitas",
       "chains": [
@@ -8055,8 +8051,8 @@
       "name": "Mode Bridge",
       "symbol": "MODE",
       "category": "Canonical Bridge",
-      "tvl_usd": 2951733.24,
-      "tvl_change_7d": 306.25,
+      "tvl_usd": 2893781.13,
+      "tvl_change_7d": 297.96,
       "protocol_fees_24h": 0.0,
       "address": "",
       "chains": [
@@ -8064,12 +8060,39 @@
       ]
     },
     {
+      "name": "Zircuit Bridge",
+      "symbol": "ZRC",
+      "category": "Canonical Bridge",
+      "tvl_usd": 2776754.07,
+      "tvl_change_7d": 60.06,
+      "protocol_fees_24h": 0.0,
+      "address": "ethereum:0xfd418e42783382e86ae91e445406600ba144d162",
+      "chains": [
+        "ethereum"
+      ]
+    },
+    {
+      "name": "Midas RWA",
+      "symbol": "MIDAS RWA",
+      "category": "RWA",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 1283105.13,
+      "protocol_fees_24h": 50045.0,
+      "address": "",
+      "chains": [
+        "base",
+        "op mainnet",
+        "ethereum",
+        "plume mainnet"
+      ]
+    },
+    {
       "name": "Ethena USDe",
       "symbol": "ETHENA USDE",
       "category": "Basis Trading",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 4551.77,
-      "protocol_fees_24h": 18421.0,
+      "tvl_change_7d": 8861.62,
+      "protocol_fees_24h": 35488.0,
       "address": "",
       "chains": [
         "ethereum"
@@ -8091,81 +8114,44 @@
       ]
     },
     {
+      "name": "Bitwise USCC",
+      "symbol": "BITWISE USCC",
+      "category": "Basis Trading",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 2829.4,
+      "protocol_fees_24h": 25105.0,
+      "address": "",
+      "chains": [
+        "ethereum",
+        "solana",
+        "plume mainnet"
+      ]
+    },
+    {
       "name": "NEMO Trading",
       "symbol": "NEMO TRADING",
       "category": "Risk Curators",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 2067.26,
-      "protocol_fees_24h": 13372.0,
+      "tvl_change_7d": 2179.58,
+      "protocol_fees_24h": 14065.0,
       "address": "",
       "chains": [
         "ethereum"
       ]
     },
     {
-      "name": "Papertrade",
-      "symbol": "PAPERTRADE",
-      "category": "Derivatives",
+      "name": "Spiko",
+      "symbol": "SPIKO",
+      "category": "RWA",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 592.44,
-      "protocol_fees_24h": 254348.0,
+      "tvl_change_7d": 1488.84,
+      "protocol_fees_24h": 348194.0,
       "address": "",
       "chains": [
-        "off chain"
-      ]
-    },
-    {
-      "name": "Rocket Pool",
-      "symbol": "ROCKET POOL",
-      "category": "Liquid Staking",
-      "tvl_usd": 0.0,
-      "tvl_change_7d": 375.36,
-      "protocol_fees_24h": 116312.0,
-      "address": "",
-      "chains": [
-        "ethereum"
-      ]
-    },
-    {
-      "name": "o1 Launchpad",
-      "symbol": "O1 LAUNCHPAD",
-      "category": "Launchpad",
-      "tvl_usd": 0.0,
-      "tvl_change_7d": 268.8,
-      "protocol_fees_24h": 11053.0,
-      "address": "",
-      "chains": [
-        "base",
-        "robinhood chain",
-        "monad",
-        "arc"
-      ]
-    },
-    {
-      "name": "Concrete",
-      "symbol": "CONCRETE",
-      "category": "Onchain Capital Allocator",
-      "tvl_usd": 0.0,
-      "tvl_change_7d": 267.48,
-      "protocol_fees_24h": 26462.0,
-      "address": "",
-      "chains": [
+        "polygon",
         "ethereum",
-        "morph",
-        "berachain",
-        "katana"
-      ]
-    },
-    {
-      "name": "Closer",
-      "symbol": "CLOSER",
-      "category": "Prediction Market",
-      "tvl_usd": 0.0,
-      "tvl_change_7d": 245.61,
-      "protocol_fees_24h": 29204.0,
-      "address": "",
-      "chains": [
-        "solana"
+        "arbitrum",
+        "base"
       ]
     }
   ]
