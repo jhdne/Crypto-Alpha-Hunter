@@ -264,7 +264,6 @@
       "live_roi_pct": -3.15,
       "max_drawdown_pct": -4.32,
       "roi_history": [
-        0.5,
         -1.66,
         1.04,
         -2.74,
@@ -275,6 +274,7 @@
         -2.33,
         -0.14,
         -3.04,
+        -3.15,
         -3.15
       ],
       "trend_status": "窄幅震荡",
@@ -709,13 +709,12 @@
       "catalyst": "多平台热点共振，合约安全审计通过",
       "found_at": "2026-12-11 20:41",
       "recommended_price": 0.001494,
-      "live_price": 0.001568,
+      "live_price": 0.00155,
       "peak_price": 0.001848,
       "peak_roi_pct": 23.69,
-      "live_roi_pct": 4.95,
+      "live_roi_pct": 3.75,
       "max_drawdown_pct": -17.14,
       "roi_history": [
-        6.09,
         6.09,
         6.09,
         6.09,
@@ -726,7 +725,8 @@
         5.62,
         5.62,
         4.95,
-        4.95
+        4.95,
+        3.75
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -734,7 +734,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 4.95,
+      "effective_roi_pct": 3.75,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 19:20",
+  "updated_at": "2026-12-14 19:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,7 +7447,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.78,
+    "avg_roi_pct": -6.79,
     "payoff_ratio": 2.57,
     "expectancy_pct": -6.86,
     "total_tested": 80,
