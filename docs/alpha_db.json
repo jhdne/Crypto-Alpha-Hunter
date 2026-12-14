@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007369,
+      "live_price": 0.0007442,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -5.19,
+      "live_roi_pct": -4.25,
       "max_drawdown_pct": -7.4,
       "roi_history": [
-        0.75,
         0.1,
         -1.07,
         -0.63,
@@ -277,7 +276,8 @@
         -5.56,
         -5.15,
         -7.4,
-        -5.19
+        -5.19,
+        -4.25
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -5.19,
+      "effective_roi_pct": -4.25,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 02:30",
+  "updated_at": "2026-12-15 02:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,9 +7457,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.79,
+    "avg_roi_pct": -6.78,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.81,
+    "expectancy_pct": -6.8,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7685,6 +7685,45 @@
         "tavily_x"
       ],
       "summary": "@x_search: Alpha Insiders (@AlphaInsiders) # Alpha Insiders (@AlphaInsiders) ## Posts ### @AlphaInsid"
+    },
+    {
+      "symbol": "",
+      "contract": "S1HfS6vHJSkik6C4F7i9J6W5kK4F9Wsw5x3cDURpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_s1hfs6: S1HfS6vHJSkik6C4F7i9J6W5kK4F9Wsw5x3cDURpump wen lambo? i asked 3 years ago. the chart said"
+    },
+    {
+      "symbol": "",
+      "contract": "2K728GJrWWXzhjRMGijLhGxpW7kL2hS8ZBVFpE7UzFAd",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_2k728g: 2K728GJrWWXzhjRMGijLhGxpW7kL2hS8ZBVFpE7UzFAd"
+    },
+    {
+      "symbol": "",
+      "contract": "HXkwQ5abd28F7hrhmqZR7PDgDfEsD9ffW4K1dzULpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hxkwq5: HXkwQ5abd28F7hrhmqZR7PDgDfEsD9ffW4K1dzULpump This kitty has taken over reddit for the most"
     },
     {
       "symbol": "",
@@ -7958,45 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0xe57e: 0xe57eFC9A9308660fE0de20D7E00F70c321C87C8D Real Bitcoin Runes, launched on every chain. Ev"
-    },
-    {
-      "symbol": "",
-      "contract": "JATMMoAWpy69zeqiFE2b5L9iqZJ56KvwuL3viMnepump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_jatmmo: JATMMoAWpy69zeqiFE2b5L9iqZJ56KvwuL3viMnepump The AI trained on pumpfun, written into Solan"
-    },
-    {
-      "symbol": "",
-      "contract": "HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hszjzh: HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump Runes, etched on Solana"
-    },
-    {
-      "symbol": "",
-      "contract": "FXnbVFe7VZHz2FaetZ61Fi4naCu6WmkEMMEihV38pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_fxnbvf: FXnbVFe7VZHz2FaetZ61Fi4naCu6WmkEMMEihV38pump Every 5 minutes, fees buy the most-called coi"
     }
   ],
   "x_adapter_status": [
