@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0006257,
+      "live_price": 0.0006849,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -19.49,
+      "live_roi_pct": -11.88,
       "max_drawdown_pct": -19.49,
       "roi_history": [
-        -9.84,
         -11.21,
         -9.2,
         -11.0,
@@ -275,7 +274,8 @@
         -8.16,
         -11.73,
         -12.08,
-        -19.49
+        -19.49,
+        -11.88
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -19.49,
+      "effective_roi_pct": -11.88,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 06:50",
+  "updated_at": "2026-12-15 07:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,14 +7447,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.97,
+    "avg_roi_pct": -6.87,
     "payoff_ratio": 2.42,
-    "expectancy_pct": -6.99,
+    "expectancy_pct": -6.89,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.58 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
+    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.6 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: entry_timing:2个） | 错失$BUNKER和$SKYNET主要因未考虑买盘占比和短期暴跌风险，需加强断点识别和豁免策略。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7769,6 +7769,32 @@
     },
     {
       "symbol": "",
+      "contract": "3JQFbt8kqT93twtptwmVyjN34yg3jc3Hw4ASAJ5zpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3jqfbt: 3JQFbt8kqT93twtptwmVyjN34yg3jc3Hw4ASAJ5zpump Launch with 20% of your supply already secure"
+    },
+    {
+      "symbol": "",
+      "contract": "BHnjTE8J5G415Bcj1tFjjLPGazqLj6xPCAz1dV8EMTx4",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bhnjte: BHnjTE8J5G415Bcj1tFjjLPGazqLj6xPCAz1dV8EMTx4"
+    },
+    {
+      "symbol": "",
       "contract": "BecvMtA2jh7W5NPqQQgM1PtpT6J9CXSknqgJ5T4cRCbX",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7961,32 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_276ttq: 276TTqowWNndJMpheqxFLvdhamSdhCUtCsW5Pxq8nHYX The intelligent holder acquisition and retent"
-    },
-    {
-      "symbol": "",
-      "contract": "Bf5tvZxrSoneZBtYaLXPRJi4msUeMbJypCB48UHWRxdw",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bf5tvz: Bf5tvZxrSoneZBtYaLXPRJi4msUeMbJypCB48UHWRxdw Terrazzo composites are fully backed basket t"
-    },
-    {
-      "symbol": "",
-      "contract": "9yzeeFKkRxmDvRaQ9SW5mFDFYtP1o4zYGQfw8vz2pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9yzeef: 9yzeeFKkRxmDvRaQ9SW5mFDFYtP1o4zYGQfw8vz2pump"
     }
   ],
   "x_adapter_status": [
