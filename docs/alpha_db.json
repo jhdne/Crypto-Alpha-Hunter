@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007972,
+      "live_price": 0.0007851,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": 2.57,
+      "live_roi_pct": 1.02,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        -2.99,
         -0.58,
         -1.0,
         2.48,
@@ -277,16 +276,17 @@
         5.49,
         4.97,
         2.3,
-        2.57
+        2.57,
+        1.02
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 2.57,
+      "effective_roi_pct": 1.02,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 00:20",
+  "updated_at": "2026-12-15 00:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,7 +7457,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.69,
+    "avg_roi_pct": -6.71,
     "payoff_ratio": 2.4,
     "expectancy_pct": -6.74,
     "total_tested": 80,
@@ -7673,6 +7673,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "5Zzk5smrGAsAC8t52c2tPDVanCjkne2uVd9qXAHRETCH",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_5zzk5s: 5Zzk5smrGAsAC8t52c2tPDVanCjkne2uVd9qXAHRETCH A world etched in stone."
+    },
     {
       "symbol": "",
       "contract": "28qsRZYyX72qtdh56gymeyuRuj78RvyR44PAFNYKpump",
@@ -7984,19 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_5taxap: 5taXap3NKj5Yiwi1rVuMhv8FoiWu7HJdEBBoxHhLpump"
-    },
-    {
-      "symbol": "",
-      "contract": "0x3bb3FfE67a16925e8EfeB645af502A396f7Aa1AF",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x3bb3: 0x3bb3FfE67a16925e8EfeB645af502A396f7Aa1AF 2/2 tax. Auto buys Milady of floor, lists 20% a"
     }
   ],
   "x_adapter_status": [
