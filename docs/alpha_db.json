@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007777,
-      "peak_price": 0.0007965,
-      "peak_roi_pct": 2.48,
-      "live_roi_pct": 0.06,
+      "live_price": 0.0008006,
+      "peak_price": 0.0008006,
+      "peak_roi_pct": 3.01,
+      "live_roi_pct": 3.01,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        -3.41,
         -1.71,
         -4.35,
         -4.88,
@@ -275,16 +274,17 @@
         -0.58,
         -1.0,
         2.48,
-        0.06
+        0.06,
+        3.01
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.06,
+      "effective_roi_pct": 3.01,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 23:10",
+  "updated_at": "2026-12-14 23:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,7 +7447,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.72,
+    "avg_roi_pct": -6.68,
     "payoff_ratio": 2.4,
     "expectancy_pct": -6.74,
     "total_tested": 80,
@@ -7782,6 +7782,32 @@
     },
     {
       "symbol": "",
+      "contract": "3uKPTCRLJP1QaTscxJ7oLu31A1XVnp3PVA7KbsYxpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3ukptc: 3uKPTCRLJP1QaTscxJ7oLu31A1XVnp3PVA7KbsYxpump Fork, train and inscribe LLMs on Solana. Own "
+    },
+    {
+      "symbol": "",
+      "contract": "Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ft6gmr: Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH On the Internet, nobody knows you're a dog."
+    },
+    {
+      "symbol": "",
       "contract": "DHoLTtC6dYryFKSnaLu81c2yUAdVmtdSUUYMRYFpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7961,32 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x3bb3: 0x3bb3FfE67a16925e8EfeB645af502A396f7Aa1AF 2/2 tax. Auto buys Milady of floor, lists 20% a"
-    },
-    {
-      "symbol": "",
-      "contract": "2hM7oVt4zMmtC6jGnk9hQc1Mqjc5MXeYTnLDGN9ypump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2hm7ov: 2hM7oVt4zMmtC6jGnk9hQc1Mqjc5MXeYTnLDGN9ypump"
-    },
-    {
-      "symbol": "",
-      "contract": "HwBjWARB7iQ1qZ3PefwEb237v9z8DeWGyqVyEfQgpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hwbjwa: HwBjWARB7iQ1qZ3PefwEb237v9z8DeWGyqVyEfQgpump A post-quantum second key for your Solana wal"
     }
   ],
   "x_adapter_status": [
@@ -8010,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 26
     }
   ],
   "x_narratives": [],
