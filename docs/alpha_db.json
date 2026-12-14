@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007478,
+      "live_price": 0.000754,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -3.78,
+      "live_roi_pct": -2.99,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        -1.75,
         -1.62,
         -4.85,
         -2.73,
@@ -275,16 +274,17 @@
         -4.88,
         -4.79,
         -1.88,
-        -3.78
+        -3.78,
+        -2.99
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -3.78,
+      "effective_roi_pct": -2.99,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 22:20",
+  "updated_at": "2026-12-14 22:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,9 +7447,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.77,
+    "avg_roi_pct": -6.76,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.79,
+    "expectancy_pct": -6.78,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7743,6 +7743,19 @@
     },
     {
       "symbol": "",
+      "contract": "0x343c00467996369306f1d3100947e5c5903b6a23",
+      "chain_hint": "base",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x343c: 0x343c00467996369306f1d3100947e5c5903b6a23 Share your photos and messages in memory of Pun"
+    },
+    {
+      "symbol": "",
       "contract": "5taXap3NKj5Yiwi1rVuMhv8FoiWu7HJdEBBoxHhLpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7974,19 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_5sig9z: 5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump OTC on X. Sell to one account, to anyone, or "
-    },
-    {
-      "symbol": "",
-      "contract": "G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_g8ensd: G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump $WIAP powers World in a Pocket, the travel ap"
     }
   ],
   "x_adapter_status": [
@@ -8010,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 26
     }
   ],
   "x_narratives": [],
