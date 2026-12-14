@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0006849,
+      "live_price": 0.0006571,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -11.88,
+      "live_roi_pct": -15.45,
       "max_drawdown_pct": -19.49,
       "roi_history": [
-        -11.21,
         -9.2,
         -11.0,
         -8.85,
@@ -275,7 +274,8 @@
         -11.73,
         -12.08,
         -19.49,
-        -11.88
+        -11.88,
+        -15.45
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -11.88,
+      "effective_roi_pct": -15.45,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 07:01",
+  "updated_at": "2026-12-15 07:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,14 +7447,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.87,
+    "avg_roi_pct": -6.92,
     "payoff_ratio": 2.42,
-    "expectancy_pct": -6.89,
+    "expectancy_pct": -6.94,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.6 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
+    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.59 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: entry_timing:2个） | 错失$BUNKER和$SKYNET主要因未考虑买盘占比和短期暴跌风险，需加强断点识别和豁免策略。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7769,6 +7769,32 @@
     },
     {
       "symbol": "",
+      "contract": "8A16CbETL6h3vV3ygzbUd4C7pwsbVxFDPrN7GE3wpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8a16cb: 8A16CbETL6h3vV3ygzbUd4C7pwsbVxFDPrN7GE3wpump Justice for HamX"
+    },
+    {
+      "symbol": "",
+      "contract": "Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ary73s: Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump enlisted at the top, still saluting the chart"
+    },
+    {
+      "symbol": "",
       "contract": "3JQFbt8kqT93twtptwmVyjN34yg3jc3Hw4ASAJ5zpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7961,32 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x732a: 0x732a8F6c63e10EE99aD2C0c229d6607D0ac7e693 wQBT is the Ethereum-side wrapper for native QB"
-    },
-    {
-      "symbol": "",
-      "contract": "Dp8xWsHnaxUvpSRX156nY1hSKWJQqo76q82rXFdeYASu",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dp8xws: Dp8xWsHnaxUvpSRX156nY1hSKWJQqo76q82rXFdeYASu An orange rune stone carved with an infinity "
-    },
-    {
-      "symbol": "",
-      "contract": "276TTqowWNndJMpheqxFLvdhamSdhCUtCsW5Pxq8nHYX",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_276ttq: 276TTqowWNndJMpheqxFLvdhamSdhCUtCsW5Pxq8nHYX The intelligent holder acquisition and retent"
     }
   ],
   "x_adapter_status": [
@@ -8010,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 30
+      "count": 29
     }
   ],
   "x_narratives": [],
