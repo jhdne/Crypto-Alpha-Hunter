@@ -258,10 +258,10 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007802,
+      "live_price": 0.0007591,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": 0.39,
+      "live_roi_pct": -2.33,
       "max_drawdown_pct": -4.32,
       "roi_history": [
         0.0,
@@ -274,16 +274,17 @@
         -4.32,
         -3.94,
         -2.32,
-        0.39
+        0.39,
+        -2.33
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.39,
+      "effective_roi_pct": -2.33,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -724,7 +725,7 @@
         6.09,
         6.09,
         6.09,
-        6.09,
+        5.62,
         5.62
       ],
       "trend_status": "稳步走强",
@@ -7438,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 18:40",
+  "updated_at": "2026-12-14 18:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7663,19 +7664,6 @@
   ],
   "x_hot_tokens": [
     {
-      "symbol": "TRUMP",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 80.1,
-      "unique_authors": 2,
-      "mentions": 2,
-      "velocity_tag": "⚡ X早期提及",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@defi0xjeff: 0xJeff on X: \"One thing is starting to become clear ​ Solana is winning the speculation &  | @kaffchad: Kaff 📊 on X: \"LOOKING B"
-    },
-    {
       "symbol": "ASTER",
       "contract": "",
       "chain_hint": "solana",
@@ -7687,6 +7675,32 @@
         "tavily_x"
       ],
       "summary": "@binance: Binance on X: \"New to crypto? Pro trader? Doesn't matter. You can now ... New to crypto? P"
+    },
+    {
+      "symbol": "TRUMP",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@kaffchad: Kaff 📊 on X: \"LOOKING BACK THE MEMECOIN WAVE IN 2025. We started the year with $TRUMP turn"
+    },
+    {
+      "symbol": "",
+      "contract": "DMDuDZWi1HsYM1xJtD2NFugUa4eNvGhrL44QopH8eAHf",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dmdudz: DMDuDZWi1HsYM1xJtD2NFugUa4eNvGhrL44QopH8eAHf"
     },
     {
       "symbol": "",
@@ -7973,19 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_cunhxm: CUnhXmFQVgr24erjzQLRr4SN3JeMcJ7ZhuuLuwiWpump"
-    },
-    {
-      "symbol": "",
-      "contract": "8q6anVjAfJZaoWm7tanEpP1DW6nfvZFQyBci2QeKpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8q6anv: 8q6anVjAfJZaoWm7tanEpP1DW6nfvZFQyBci2QeKpump"
     }
   ],
   "x_adapter_status": [
@@ -8009,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 22
+      "count": 21
     }
   ],
   "x_narratives": [],
