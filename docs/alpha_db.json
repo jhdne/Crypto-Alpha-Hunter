@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007727,
+      "live_price": 0.0007694,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -0.58,
+      "live_roi_pct": -1.0,
       "max_drawdown_pct": -5.66,
       "roi_history": [
-        -4.85,
         -2.73,
         -5.66,
         -3.41,
@@ -275,16 +274,17 @@
         -1.88,
         -3.78,
         -2.99,
-        -0.58
+        -0.58,
+        -1.0
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -0.58,
+      "effective_roi_pct": -1.0,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 22:40",
+  "updated_at": "2026-12-14 22:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7449,7 +7449,7 @@
     "mfe_win_rate_pct": 35.0,
     "avg_roi_pct": -6.73,
     "payoff_ratio": 2.44,
-    "expectancy_pct": -6.75,
+    "expectancy_pct": -6.76,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7664,20 +7664,7 @@
   ],
   "x_hot_tokens": [
     {
-      "symbol": "",
-      "contract": "EJ1RbQZs1r1eTAnMTVfgGekgWt6nbHjNGqcn8prxpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@x_search: Alpha Radar X: AI Crypto Alpha Agents (@alpharadarbot) # Alpha Radar X: AI Crypto Alpha Ag"
-    },
-    {
-      "symbol": "IRENE",
+      "symbol": "AXIS",
       "contract": "",
       "chain_hint": "solana",
       "mindshare_score": 23.8,
@@ -7687,7 +7674,72 @@
       "sources": [
         "tavily_x"
       ],
-      "summary": "@x_search: Alpha Radar X: AI Crypto Alpha Agents (@alpharadarbot) # Alpha Radar X: AI Crypto Alpha Ag"
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $AXIS Name: "
+    },
+    {
+      "symbol": "TMX",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: T"
+    },
+    {
+      "symbol": "WARD",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $WARD Name: "
+    },
+    {
+      "symbol": "SIB",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@dacryptolady_: Crypto Lady on X: \"🕵️‍♂️ Alpha or Hype? Analyzing $SIB A new ERC-20 token has started gain"
+    },
+    {
+      "symbol": "NOT",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "SKR",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
     },
     {
       "symbol": "SOLVR",
@@ -7727,6 +7779,32 @@
         "tavily_x"
       ],
       "summary": "@x_search: Kripto Web3 (@KriptoWeb3id) # Kripto Web3 (@KriptoWeb3id) AI Agents on Base ecosystem lead"
+    },
+    {
+      "symbol": "",
+      "contract": "BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bqhruz: BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump zerging, its swarming, but 10x value"
+    },
+    {
+      "symbol": "",
+      "contract": "FCdzPcWxGNSNE4HJLeDNQeE773vJkpJM3Bu3fGWipump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_fcdzpc: FCdzPcWxGNSNE4HJLeDNQeE773vJkpJM3Bu3fGWipump Auto LP farming and buybacks and burns"
     },
     {
       "symbol": "",
@@ -7909,84 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_6ncusk: 6NcUsk4yVdFMDy1uLbTtxf6z7sNJjmiLqbS141qYXp8V Onchain simmy"
-    },
-    {
-      "symbol": "",
-      "contract": "BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_binsgh: BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH Private balances for Bitcoin Runes and Solana"
-    },
-    {
-      "symbol": "",
-      "contract": "BTMoS9bQfNitPpZQkBrLW4Njd4G3GW7ESZyA7cxnETCH",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_btmos9: BTMoS9bQfNitPpZQkBrLW4Njd4G3GW7ESZyA7cxnETCH Launch a numbered coin signed with post-quant"
-    },
-    {
-      "symbol": "",
-      "contract": "2iSwmuhvDomvhTNErCW1sMmoE9TUzmAoSbU2ZrUCdXFu",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2iswmu: 2iSwmuhvDomvhTNErCW1sMmoE9TUzmAoSbU2ZrUCdXFu 🥴 $HOBO is the token of HOBO: Alley Brawl, a "
-    },
-    {
-      "symbol": "HOBO",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2iswmu: 2iSwmuhvDomvhTNErCW1sMmoE9TUzmAoSbU2ZrUCdXFu 🥴 $HOBO is the token of HOBO: Alley Brawl, a "
-    },
-    {
-      "symbol": "",
-      "contract": "HK3m2Xu9aXuySDNeVrXaFsf9cGE8jng7yz5Mg7u8pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hk3m2x: HK3m2Xu9aXuySDNeVrXaFsf9cGE8jng7yz5Mg7u8pump"
-    },
-    {
-      "symbol": "",
-      "contract": "Btcuo5AfwRAhFKywcxZ7RwJbtV6hg3naEso1ygd2pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_btcuo5: Btcuo5AfwRAhFKywcxZ7RwJbtV6hg3naEso1ygd2pump SATCHEL is a coin that pays bitcoin to the wa"
     }
   ],
   "x_adapter_status": [
@@ -8010,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 26
     }
   ],
   "x_narratives": [],
