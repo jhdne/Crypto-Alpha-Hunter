@@ -559,7 +559,6 @@
       "live_roi_pct": 7.7,
       "max_drawdown_pct": -17.14,
       "roi_history": [
-        7.3,
         7.03,
         7.03,
         7.03,
@@ -567,6 +566,7 @@
         7.03,
         7.03,
         7.03,
+        7.7,
         7.7,
         7.7,
         7.7,
@@ -6517,10 +6517,10 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 11:21",
+  "updated_at": "2026-12-14 11:31",
   "evolution_state": {
-    "generation": 1489,
-    "last_evolved_at": "2026-12-14 11:20",
+    "generation": 1490,
+    "last_evolved_at": "2026-12-14 11:30",
     "win_rate_pct": 22.5,
     "avg_roi_pct": -7.81,
     "payoff_ratio": 2.34,
@@ -6531,7 +6531,7 @@
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-20.0%, 盈亏比2.47 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:2个, mc_above_guardrail:1个, mc_liq:1个） | 错失标的主要因断点包括买盘占比偏弱、市值超出上限和流动性超出闸门，改进方向为优化买盘占比监测、调整市值和流动性阈值。",
-    "best_generation": 1488,
+    "best_generation": 1489,
     "best_expectancy_pct": -7.83,
     "consecutive_degradations": 0,
     "guardrails": {
@@ -6567,14 +6567,6 @@
       "fundamentals": 0.107
     },
     "history": [
-      {
-        "generation": 1475,
-        "at": "2026-12-14 09:00",
-        "win_rate_pct": 22.5,
-        "expectancy_pct": -8.62,
-        "payoff_ratio": 2.25,
-        "rolled_back": false
-      },
       {
         "generation": 1476,
         "at": "2026-12-14 09:10",
@@ -6686,13 +6678,21 @@
         "expectancy_pct": -7.83,
         "payoff_ratio": 2.34,
         "rolled_back": false
+      },
+      {
+        "generation": 1490,
+        "at": "2026-12-14 11:30",
+        "win_rate_pct": 22.5,
+        "expectancy_pct": -7.83,
+        "payoff_ratio": 2.34,
+        "rolled_back": false
       }
     ],
     "evolution_reason": "高波Meme胜率低，叙事价值胜率更低，整体期望收益为负，需调整策略。",
     "tactical_rules": [
       "铁律1（含明确量化条件）：高波Meme胜率低于25%，降低其持仓比例至10%以下。",
       "铁律2（含明确量化条件）：叙事价值胜率低于10%，避免投资此类资产。",
-      "铁律3（含明确量化条件）：单笔交易盈亏比低于2.0，取消该笔交易。"
+      "铁律3（含明确量化条件）：单笔交易期望收益低于-5%，取消该交易机会。"
     ]
   },
   "trending_symbols": [
