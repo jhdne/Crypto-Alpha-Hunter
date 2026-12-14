@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0006557,
+      "live_price": 0.0007007,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -15.63,
+      "live_roi_pct": -9.84,
       "max_drawdown_pct": -15.63,
       "roi_history": [
-        -7.86,
         -7.69,
         -8.43,
         -10.89,
@@ -277,7 +276,8 @@
         -10.07,
         -7.22,
         -10.19,
-        -15.63
+        -15.63,
+        -9.84
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -15.63,
+      "effective_roi_pct": -9.84,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 05:01",
+  "updated_at": "2026-12-15 05:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,14 +7457,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.92,
-    "payoff_ratio": 2.42,
-    "expectancy_pct": -6.94,
+    "avg_roi_pct": -6.85,
+    "payoff_ratio": 2.43,
+    "expectancy_pct": -6.87,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.59 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
+    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-19.8%, 盈亏比2.6 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 6 个>24h币龄翻倍漏网热点（断点分布: entry_timing:5个, cio_veto:1个） | 错失的标的多数在24小时或7天内涨幅超过100%，但未能有效捕捉，主要因断点识别和买盘分析不足。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7698,6 +7698,58 @@
         "tavily_x"
       ],
       "summary": "@x_search: Alpha Radar X: AI Crypto Alpha Agents (@alpharadarbot) # Alpha Radar X: AI Crypto Alpha Ag"
+    },
+    {
+      "symbol": "",
+      "contract": "E6cdUGjrtDN3v5zE1cS2ukvfqvP4JmeM7mA8NqMAUJ7b",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_e6cdug: E6cdUGjrtDN3v5zE1cS2ukvfqvP4JmeM7mA8NqMAUJ7b An index for Etchy whose trading fees buy the"
+    },
+    {
+      "symbol": "",
+      "contract": "4CPtXcZVMdwtaSLKkFsvMaQr62Bkp2nqHhG23qTqpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4cptxc: 4CPtXcZVMdwtaSLKkFsvMaQr62Bkp2nqHhG23qTqpump Bloxwork"
+    },
+    {
+      "symbol": "",
+      "contract": "BxJhwDbGf3PkHeNk6pbuZmjfD4sypLWfEB5V6Nkgpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bxjhwd: BxJhwDbGf3PkHeNk6pbuZmjfD4sypLWfEB5V6Nkgpump Get your 2026 Battle Record from the Trenches"
+    },
+    {
+      "symbol": "",
+      "contract": "7tZvPidNZywJLwGs75Dqubkoofwi4FQZLorAzuUppump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7tzvpi: 7tZvPidNZywJLwGs75Dqubkoofwi4FQZLorAzuUppump The trading terminal you talk to"
     },
     {
       "symbol": "",
@@ -7945,58 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_9pdvj6: 9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P"
-    },
-    {
-      "symbol": "",
-      "contract": "F8zoFxwnWUDpCoQ7KE3La5upVaa9aMqszWgxoCHeDCFe",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_f8zofx: F8zoFxwnWUDpCoQ7KE3La5upVaa9aMqszWgxoCHeDCFe"
-    },
-    {
-      "symbol": "",
-      "contract": "GV9Yzop2sPKVASwH4y6JagkUoCcaC2DY79mhBZvFpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gv9yzo: GV9Yzop2sPKVASwH4y6JagkUoCcaC2DY79mhBZvFpump"
-    },
-    {
-      "symbol": "",
-      "contract": "CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_crzk94: CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq The first social money. Your @ is your accoun"
-    },
-    {
-      "symbol": "",
-      "contract": "Arm4NZeGGviwMZSWwUEU1UmSVyeYMDGtkFE9CvmLpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_arm4nz: Arm4NZeGGviwMZSWwUEU1UmSVyeYMDGtkFE9CvmLpump Defib brings dead pumpfun coins back to life."
     }
   ],
   "x_adapter_status": [
@@ -8020,7 +8020,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 29
     }
   ],
   "x_narratives": [],
