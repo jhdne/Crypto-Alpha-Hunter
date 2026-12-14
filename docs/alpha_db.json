@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007249,
+      "live_price": 0.000734,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -6.73,
+      "live_roi_pct": -5.56,
       "max_drawdown_pct": -6.73,
       "roi_history": [
-        4.97,
         2.3,
         2.57,
         1.02,
@@ -277,16 +276,17 @@
         -4.08,
         -3.54,
         -2.39,
-        -6.73
+        -6.73,
+        -5.56
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -6.73,
+      "effective_roi_pct": -5.56,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 01:50",
+  "updated_at": "2026-12-15 02:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,9 +7457,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.81,
+    "avg_roi_pct": -6.79,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.83,
+    "expectancy_pct": -6.81,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7714,6 +7714,32 @@
     },
     {
       "symbol": "",
+      "contract": "8AbJcx3sfQtymi3fBFcXKkF5RXM9kgZJDv7u8p3Fpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8abjcx: 8AbJcx3sfQtymi3fBFcXKkF5RXM9kgZJDv7u8p3Fpump The fastest way in and out of a trade on Hype"
+    },
+    {
+      "symbol": "",
+      "contract": "9rVe8vQre3a5qm1kDWzGs2dADNxbArRzMhf5vEY3pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9rve8v: 9rVe8vQre3a5qm1kDWzGs2dADNxbArRzMhf5vEY3pump CALL is a Solana launchpad that rewards peopl"
+    },
+    {
+      "symbol": "",
       "contract": "F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7737,19 +7763,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_7ypbmi: 7ypbmixaH943vJo41mTGV487MposusBNv2Nt1kbmpump i only roll one way. the more i roll, the big"
-    },
-    {
-      "symbol": "",
-      "contract": "4ebw8nzFKEj45kEReyBgpTSTdjvSShjaZVcXAuBzpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4ebw8n: 4ebw8nzFKEj45kEReyBgpTSTdjvSShjaZVcXAuBzpump A prop firm for Solana traders. Pass the chal"
     },
     {
       "symbol": "",
@@ -7984,19 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_e5exa1: E5eXA11G6HN6Dd4aNG7Tq5bzuimK9PzgqEj1Q2aR1unw"
-    },
-    {
-      "symbol": "",
-      "contract": "8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8rinau: 8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump ($BEIGHTS) — open model weights living on-cha"
     }
   ],
   "x_adapter_status": [
@@ -8020,7 +8020,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 27
     }
   ],
   "x_narratives": [],
