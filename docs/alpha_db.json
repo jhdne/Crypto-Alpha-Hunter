@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007197,
+      "live_price": 0.0007369,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -7.4,
+      "live_roi_pct": -5.19,
       "max_drawdown_pct": -7.4,
       "roi_history": [
-        1.02,
         0.75,
         0.1,
         -1.07,
@@ -277,16 +276,17 @@
         -6.73,
         -5.56,
         -5.15,
-        -7.4
+        -7.4,
+        -5.19
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -7.4,
+      "effective_roi_pct": -5.19,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 02:20",
+  "updated_at": "2026-12-15 02:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,9 +7457,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.81,
+    "avg_roi_pct": -6.79,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.84,
+    "expectancy_pct": -6.81,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7674,7 +7674,7 @@
   ],
   "x_hot_tokens": [
     {
-      "symbol": "PORT3",
+      "symbol": "HTE",
       "contract": "",
       "chain_hint": "solana",
       "mindshare_score": 23.8,
@@ -7684,33 +7684,98 @@
       "sources": [
         "tavily_x"
       ],
-      "summary": "@binance: \"A new batch of Binance Alpha Projects added today! Discover the latest ... A new batch of"
+      "summary": "@x_search: Alpha Insiders (@AlphaInsiders) # Alpha Insiders (@AlphaInsiders) ## Posts ### @AlphaInsid"
     },
     {
-      "symbol": "BLUE",
-      "contract": "",
+      "symbol": "",
+      "contract": "7x27PEUEU97eUesxdN7WKrkvvmGCD9f3BCGTmg2C5zuR",
       "chain_hint": "solana",
-      "mindshare_score": 23.8,
+      "mindshare_score": 23.4,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 X社交信号",
       "sources": [
-        "tavily_x"
+        "dex_x_profile"
       ],
-      "summary": "@binance: \"A new batch of Binance Alpha Projects added today! Discover the latest ... A new batch of"
+      "summary": "@dex_x_profile_7x27pe: 7x27PEUEU97eUesxdN7WKrkvvmGCD9f3BCGTmg2C5zuR Inspired by Michael Egorov's Yield Basis, INT"
     },
     {
-      "symbol": "HIPPO",
-      "contract": "",
+      "symbol": "",
+      "contract": "5a3tMqqj47d4GatHjsZXXy4y7NuMTHRaxYVRyU4gzec",
       "chain_hint": "solana",
-      "mindshare_score": 23.8,
+      "mindshare_score": 23.4,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 X社交信号",
       "sources": [
-        "tavily_x"
+        "dex_x_profile"
       ],
-      "summary": "@binance: \"A new batch of Binance Alpha Projects added today! Discover the latest ... A new batch of"
+      "summary": "@dex_x_profile_5a3tmq: 5a3tMqqj47d4GatHjsZXXy4y7NuMTHRaxYVRyU4gzec Explore Bitcoin Runes and onchain inscriptions"
+    },
+    {
+      "symbol": "",
+      "contract": "8SJSqgyia75AHTMa9E8GQN4ZiKFwSdJkXG755fTHQqGW",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8sjsqg: 8SJSqgyia75AHTMa9E8GQN4ZiKFwSdJkXG755fTHQqGW The cat with a short book."
+    },
+    {
+      "symbol": "",
+      "contract": "6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6z3u9t: 6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump A crowned hamster rules a tiny cloud kingdom."
+    },
+    {
+      "symbol": "",
+      "contract": "AtuLZSMn9R4q49o6mShjgiCLCbNSfnJ4B1ZLvoZdDuK",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_atulzs: AtuLZSMn9R4q49o6mShjgiCLCbNSfnJ4B1ZLvoZdDuK HODL on Etchy with fees to the original Bitcoi"
+    },
+    {
+      "symbol": "",
+      "contract": "HPtB7L65mfTwd4UQEKW3Fo5G1ASijF2iAXQEnDFnBTXh",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hptb7l: HPtB7L65mfTwd4UQEKW3Fo5G1ASijF2iAXQEnDFnBTXh"
+    },
+    {
+      "symbol": "",
+      "contract": "Bn31Hm4QWnZormMibGHCUEXKXJG56f2MV8zhcR1ipump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bn31hm: Bn31Hm4QWnZormMibGHCUEXKXJG56f2MV8zhcR1ipump A duckling runs a retro trading desk. Try the"
     },
     {
       "symbol": "",
@@ -7932,71 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_fxnbvf: FXnbVFe7VZHz2FaetZ61Fi4naCu6WmkEMMEihV38pump Every 5 minutes, fees buy the most-called coi"
-    },
-    {
-      "symbol": "LEECH",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_fxnbvf: FXnbVFe7VZHz2FaetZ61Fi4naCu6WmkEMMEihV38pump Every 5 minutes, fees buy the most-called coi"
-    },
-    {
-      "symbol": "",
-      "contract": "HdHckU4MptBnCKcNrWoU8iMaXjg8h8RLWBeF2iDStide",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hdhcku: HdHckU4MptBnCKcNrWoU8iMaXjg8h8RLWBeF2iDStide Solana launchpad with a built-in market maker"
-    },
-    {
-      "symbol": "",
-      "contract": "DM7SrW9ywygB6dThNmDhz5oThynjnpzGwGJps8pGpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dm7srw: DM7SrW9ywygB6dThNmDhz5oThynjnpzGwGJps8pGpump A deadpan tabby runs a retro trading desk. Hi"
-    },
-    {
-      "symbol": "",
-      "contract": "51WXicZNA67A4jTwWmac99cPEC9tfYq5bY5F9Fgwpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_51wxic: 51WXicZNA67A4jTwWmac99cPEC9tfYq5bY5F9Fgwpump 100% of the creator fee's goes to Arbor Day F"
-    },
-    {
-      "symbol": "",
-      "contract": "99s367Se4v72Y91C6WcbSswtkASMM8wpTu71wVZMpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_99s367: 99s367Se4v72Y91C6WcbSswtkASMM8wpTu71wVZMpump For many months thousands of people have comp"
     }
   ],
   "x_adapter_status": [
@@ -8020,7 +8020,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 29
     }
   ],
   "x_narratives": [],
