@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007442,
+      "live_price": 0.0007403,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -4.25,
+      "live_roi_pct": -4.75,
       "max_drawdown_pct": -7.4,
       "roi_history": [
-        0.1,
         -1.07,
         -0.63,
         -4.08,
@@ -277,16 +276,17 @@
         -5.15,
         -7.4,
         -5.19,
-        -4.25
+        -4.25,
+        -4.75
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -4.25,
+      "effective_roi_pct": -4.75,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 02:40",
+  "updated_at": "2026-12-15 02:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7685,6 +7685,45 @@
         "tavily_x"
       ],
       "summary": "@x_search: Alpha Insiders (@AlphaInsiders) # Alpha Insiders (@AlphaInsiders) ## Posts ### @AlphaInsid"
+    },
+    {
+      "symbol": "",
+      "contract": "6acEHLRsGsEG6CNGeZK4dkLqsZ57EotrKTqahANwpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6acehl: 6acEHLRsGsEG6CNGeZK4dkLqsZ57EotrKTqahANwpump"
+    },
+    {
+      "symbol": "",
+      "contract": "DiDc4oHRAczDqwTSh61MAURf9GLPJTVB82fhaRC1pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_didc4o: DiDc4oHRAczDqwTSh61MAURf9GLPJTVB82fhaRC1pump Launch on Solana. Trade on Hyperliquid"
+    },
+    {
+      "symbol": "",
+      "contract": "BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bvxlzp: BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft Anime bitcoin."
     },
     {
       "symbol": "",
@@ -7958,45 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_8uwf6s: 8Uwf6S7R1BLciS9BgMaSqybnQXsVwUQF6xWqRrrzpump"
-    },
-    {
-      "symbol": "",
-      "contract": "Dc8Hkiai2zA4c4SrE3t253EJszW5eShWJuBafrYipump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dc8hki: Dc8Hkiai2zA4c4SrE3t253EJszW5eShWJuBafrYipump The cat that runs with Brok. First LLM on Bit"
-    },
-    {
-      "symbol": "",
-      "contract": "C8D73R3SPjRawsg41hdfyryuEniM5vPUbh9opa19pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_c8d73r: C8D73R3SPjRawsg41hdfyryuEniM5vPUbh9opa19pump"
-    },
-    {
-      "symbol": "",
-      "contract": "0xe57eFC9A9308660fE0de20D7E00F70c321C87C8D",
-      "chain_hint": "base",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xe57e: 0xe57eFC9A9308660fE0de20D7E00F70c321C87C8D Real Bitcoin Runes, launched on every chain. Ev"
     }
   ],
   "x_adapter_status": [
@@ -8020,7 +8020,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 29
+      "count": 28
     }
   ],
   "x_narratives": [],
