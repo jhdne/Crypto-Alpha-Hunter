@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007586,
+      "live_price": 0.0007249,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -2.39,
-      "max_drawdown_pct": -5.66,
+      "live_roi_pct": -6.73,
+      "max_drawdown_pct": -6.73,
       "roi_history": [
-        5.49,
         4.97,
         2.3,
         2.57,
@@ -277,16 +276,17 @@
         -0.63,
         -4.08,
         -3.54,
-        -2.39
+        -2.39,
+        -6.73
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -2.39,
+      "effective_roi_pct": -6.73,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 01:40",
+  "updated_at": "2026-12-15 01:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,9 +7457,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.75,
-    "payoff_ratio": 2.44,
-    "expectancy_pct": -6.77,
+    "avg_roi_pct": -6.81,
+    "payoff_ratio": 2.43,
+    "expectancy_pct": -6.83,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7674,33 +7674,7 @@
   ],
   "x_hot_tokens": [
     {
-      "symbol": "TRUMP",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 58.2,
-      "unique_authors": 1,
-      "mentions": 2,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@defi0xjeff: 0xJeff on X: \"One thing is starting to become clear ​ Solana is winning the speculation &  | @defi0xjeff: 0xJeff on X: \"Where t"
-    },
-    {
-      "symbol": "MELANIE",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 56.2,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@defi0xjeff: 0xJeff on X: \"Where the AI Agent Space Stands Right Now PT.11 ​ The market has been brutal"
-    },
-    {
-      "symbol": "AXIS",
+      "symbol": "PORT3",
       "contract": "",
       "chain_hint": "solana",
       "mindshare_score": 23.8,
@@ -7710,10 +7684,10 @@
       "sources": [
         "tavily_x"
       ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $AXIS Name: "
+      "summary": "@binance: \"A new batch of Binance Alpha Projects added today! Discover the latest ... A new batch of"
     },
     {
-      "symbol": "TMX",
+      "symbol": "BLUE",
       "contract": "",
       "chain_hint": "solana",
       "mindshare_score": 23.8,
@@ -7723,10 +7697,10 @@
       "sources": [
         "tavily_x"
       ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: T"
+      "summary": "@binance: \"A new batch of Binance Alpha Projects added today! Discover the latest ... A new batch of"
     },
     {
-      "symbol": "WARD",
+      "symbol": "HIPPO",
       "contract": "",
       "chain_hint": "solana",
       "mindshare_score": 23.8,
@@ -7736,46 +7710,59 @@
       "sources": [
         "tavily_x"
       ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $WARD Name: "
+      "summary": "@binance: \"A new batch of Binance Alpha Projects added today! Discover the latest ... A new batch of"
     },
     {
-      "symbol": "SIB",
-      "contract": "",
+      "symbol": "",
+      "contract": "F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump",
       "chain_hint": "solana",
-      "mindshare_score": 23.8,
+      "mindshare_score": 23.4,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 X社交信号",
       "sources": [
-        "tavily_x"
+        "dex_x_profile"
       ],
-      "summary": "@dacryptolady_: Crypto Lady on X: \"🕵️‍♂️ Alpha or Hype? Analyzing $SIB A new ERC-20 token has started gain"
+      "summary": "@dex_x_profile_f9gsas: F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump A golden pup runs a yellow-pages hotline. Dia"
     },
     {
-      "symbol": "NOT",
-      "contract": "",
+      "symbol": "",
+      "contract": "7ypbmixaH943vJo41mTGV487MposusBNv2Nt1kbmpump",
       "chain_hint": "solana",
-      "mindshare_score": 23.8,
+      "mindshare_score": 23.4,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 X社交信号",
       "sources": [
-        "tavily_x"
+        "dex_x_profile"
       ],
-      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+      "summary": "@dex_x_profile_7ypbmi: 7ypbmixaH943vJo41mTGV487MposusBNv2Nt1kbmpump i only roll one way. the more i roll, the big"
     },
     {
-      "symbol": "SKR",
-      "contract": "",
+      "symbol": "",
+      "contract": "4ebw8nzFKEj45kEReyBgpTSTdjvSShjaZVcXAuBzpump",
       "chain_hint": "solana",
-      "mindshare_score": 23.8,
+      "mindshare_score": 23.4,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 X社交信号",
       "sources": [
-        "tavily_x"
+        "dex_x_profile"
       ],
-      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+      "summary": "@dex_x_profile_4ebw8n: 4ebw8nzFKEj45kEReyBgpTSTdjvSShjaZVcXAuBzpump A prop firm for Solana traders. Pass the chal"
+    },
+    {
+      "symbol": "",
+      "contract": "dtsAwYRwZ2oDrRBRUXKtqahq3hqnYSdLnvjfN2Lpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dtsawy: dtsAwYRwZ2oDrRBRUXKtqahq3hqnYSdLnvjfN2Lpump"
     },
     {
       "symbol": "",
@@ -7997,6 +7984,19 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_e5exa1: E5eXA11G6HN6Dd4aNG7Tq5bzuimK9PzgqEj1Q2aR1unw"
+    },
+    {
+      "symbol": "",
+      "contract": "8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8rinau: 8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump ($BEIGHTS) — open model weights living on-cha"
     }
   ],
   "x_adapter_status": [
@@ -8020,7 +8020,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 26
     }
   ],
   "x_narratives": [],
