@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       job_type:
-        description: '手动运行哪个任务？(all / track / project / evolve / missed_alpha / dashboard)'
+        description: '手动/cron-job.org触发任务类型 (all / track / project / evolve / missed_alpha / dashboard)'
         required: true
         default: 'all'
         type: choice
@@ -17,7 +17,7 @@ on:
           - dashboard
   schedule:
     - cron: '0 0,6,12,18 * * *'   # 每 6 小时更新宏观赛道与漏网翻倍热点复盘
-    - cron: '5 * * * *'            # 每 1 小时保底运行：进化回测 + 项目狙击（高频建议改用 daemon_runner.py）
+    - cron: '5 * * * *'            # 每 1 小时保底运行：价格追踪/移动止盈/门控进化 + 项目狙击（推荐由 cron-job.org 高频触发 project）
     - cron: '0 14 * * 0'           # 每周日北京时间 22:00：全量深度复盘
 
 permissions:
@@ -64,6 +64,12 @@ jobs:
           EVOLVER_MODEL: ${{ secrets.EVOLVER_MODEL }}
           CIO_JUDGE_MODEL: ${{ secrets.CIO_JUDGE_MODEL }}
           MISSED_ALPHA_MODEL: ${{ secrets.MISSED_ALPHA_MODEL }}
+          TWITTERAPI_IO_KEY: ${{ secrets.TWITTERAPI_IO_KEY }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          X_KOL_HANDLES: ${{ secrets.X_KOL_HANDLES }}
+          NITTER_RSS_BASES: ${{ secrets.NITTER_RSS_BASES }}
+          ALLOWED_CHAINS: ${{ secrets.ALLOWED_CHAINS }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
           FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
           FEISHU_APP_TOKEN: ${{ secrets.FEISHU_APP_TOKEN }}
@@ -103,6 +109,12 @@ jobs:
           EVOLVER_MODEL: ${{ secrets.EVOLVER_MODEL }}
           CIO_JUDGE_MODEL: ${{ secrets.CIO_JUDGE_MODEL }}
           MISSED_ALPHA_MODEL: ${{ secrets.MISSED_ALPHA_MODEL }}
+          TWITTERAPI_IO_KEY: ${{ secrets.TWITTERAPI_IO_KEY }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          X_KOL_HANDLES: ${{ secrets.X_KOL_HANDLES }}
+          NITTER_RSS_BASES: ${{ secrets.NITTER_RSS_BASES }}
+          ALLOWED_CHAINS: ${{ secrets.ALLOWED_CHAINS }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
           FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
           FEISHU_APP_TOKEN: ${{ secrets.FEISHU_APP_TOKEN }}
