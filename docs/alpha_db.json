@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007161,
+      "live_price": 0.0007174,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -7.86,
+      "live_roi_pct": -7.69,
       "max_drawdown_pct": -7.86,
       "roi_history": [
-        -4.08,
         -3.54,
         -2.39,
         -6.73,
@@ -277,7 +276,8 @@
         -4.25,
         -4.75,
         -7.49,
-        -7.86
+        -7.86,
+        -7.69
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -7.86,
+      "effective_roi_pct": -7.69,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 03:10",
+  "updated_at": "2026-12-15 03:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7779,6 +7779,32 @@
     },
     {
       "symbol": "",
+      "contract": "Arm4NZeGGviwMZSWwUEU1UmSVyeYMDGtkFE9CvmLpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_arm4nz: Arm4NZeGGviwMZSWwUEU1UmSVyeYMDGtkFE9CvmLpump Defib brings dead pumpfun coins back to life."
+    },
+    {
+      "symbol": "",
+      "contract": "6g8DRgKxVjEPx9B5C1WpVronQwqP7aDXYCqpTeqJpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6g8drg: 6g8DRgKxVjEPx9B5C1WpVronQwqP7aDXYCqpTeqJpump Construct is a no-code game engine that turns"
+    },
+    {
+      "symbol": "",
       "contract": "ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7971,32 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_hptb7l: HPtB7L65mfTwd4UQEKW3Fo5G1ASijF2iAXQEnDFnBTXh"
-    },
-    {
-      "symbol": "",
-      "contract": "Bn31Hm4QWnZormMibGHCUEXKXJG56f2MV8zhcR1ipump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bn31hm: Bn31Hm4QWnZormMibGHCUEXKXJG56f2MV8zhcR1ipump A duckling runs a retro trading desk. Try the"
-    },
-    {
-      "symbol": "",
-      "contract": "8zZ48bNigTnYUaMCqdiv7fun1k1YyWukmWJG9ng9ETCH",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8zz48b: 8zZ48bNigTnYUaMCqdiv7fun1k1YyWukmWJG9ng9ETCH 1 XBT = 1 BTC Hold XBT, earn BTC."
     }
   ],
   "x_adapter_status": [
