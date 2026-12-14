@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007591,
+      "live_price": 0.0007761,
       "peak_price": 0.0007853,
       "peak_roi_pct": 1.04,
-      "live_roi_pct": -2.33,
+      "live_roi_pct": -0.14,
       "max_drawdown_pct": -4.32,
       "roi_history": [
-        0.0,
         0.67,
         -2.6,
         0.5,
@@ -275,16 +274,17 @@
         -3.94,
         -2.32,
         0.39,
-        -2.33
+        -2.33,
+        -0.14
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -2.33,
+      "effective_roi_pct": -0.14,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -724,7 +724,7 @@
         6.09,
         6.09,
         6.09,
-        6.09,
+        5.62,
         5.62,
         5.62
       ],
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-14 18:50",
+  "updated_at": "2026-12-14 19:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7664,7 +7664,7 @@
   ],
   "x_hot_tokens": [
     {
-      "symbol": "ASTER",
+      "symbol": "AXIS",
       "contract": "",
       "chain_hint": "solana",
       "mindshare_score": 23.8,
@@ -7674,7 +7674,72 @@
       "sources": [
         "tavily_x"
       ],
-      "summary": "@binance: Binance on X: \"New to crypto? Pro trader? Doesn't matter. You can now ... New to crypto? P"
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $AXIS Name: "
+    },
+    {
+      "symbol": "TMX",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: T"
+    },
+    {
+      "symbol": "WARD",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $WARD Name: "
+    },
+    {
+      "symbol": "SIB",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@dacryptolady_: Crypto Lady on X: \"🕵️‍♂️ Alpha or Hype? Analyzing $SIB A new ERC-20 token has started gain"
+    },
+    {
+      "symbol": "NOT",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "SKR",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
     },
     {
       "symbol": "TRUMP",
@@ -7691,6 +7756,84 @@
     },
     {
       "symbol": "",
+      "contract": "7cp55Sm9kdWKGmfNuTKv5oLHrxNxtqNxd8J36xP2pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7cp55s: 7cp55Sm9kdWKGmfNuTKv5oLHrxNxtqNxd8J36xP2pump Trench Theft Auto ($TTA) | An open-world crim"
+    },
+    {
+      "symbol": "TTA",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7cp55s: 7cp55Sm9kdWKGmfNuTKv5oLHrxNxtqNxd8J36xP2pump Trench Theft Auto ($TTA) | An open-world crim"
+    },
+    {
+      "symbol": "",
+      "contract": "0xAb5601982b7E3A04892171E151EB712F11A10B66",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xab56: 0xAb5601982b7E3A04892171E151EB712F11A10B66 $eSHRINCS: trading fees go straight to @jcp How"
+    },
+    {
+      "symbol": "ESHRINCS",
+      "contract": "",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xab56: 0xAb5601982b7E3A04892171E151EB712F11A10B66 $eSHRINCS: trading fees go straight to @jcp How"
+    },
+    {
+      "symbol": "",
+      "contract": "437JLi6vRptYUf18xQtE7EYQnqmvcosiphUFcy2Zpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_437jli: 437JLi6vRptYUf18xQtE7EYQnqmvcosiphUFcy2Zpump Runes, etched on Solana"
+    },
+    {
+      "symbol": "",
+      "contract": "9oCoYcUnqzrqE1qsX9CiB3smRfTzHq2kVdDeb1espump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9ocoyc: 9oCoYcUnqzrqE1qsX9CiB3smRfTzHq2kVdDeb1espump X, Truth Social, Instagram, TikTok. Every pos"
+    },
+    {
+      "symbol": "",
       "contract": "DMDuDZWi1HsYM1xJtD2NFugUa4eNvGhrL44QopH8eAHf",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7701,32 +7844,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_dmdudz: DMDuDZWi1HsYM1xJtD2NFugUa4eNvGhrL44QopH8eAHf"
-    },
-    {
-      "symbol": "",
-      "contract": "HcLziFboTT5WB2QYAAPGTCpafsn8xi9NczKTFtwRpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hclzif: HcLziFboTT5WB2QYAAPGTCpafsn8xi9NczKTFtwRpump Build games with Fable 5.2 for free. All it t"
-    },
-    {
-      "symbol": "TYCOON",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hclzif: HcLziFboTT5WB2QYAAPGTCpafsn8xi9NczKTFtwRpump Build games with Fable 5.2 for free. All it t"
     },
     {
       "symbol": "",
@@ -7870,123 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_6ahc8b: 6aHC8b7ApYhYmcYg5D1aZGepjPnGhxS31c1b4P9Y3hub ZDX Coin ($ZDX) powers ZDX Hub: An All-in-One"
-    },
-    {
-      "symbol": "ZDX",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6ahc8b: 6aHC8b7ApYhYmcYg5D1aZGepjPnGhxS31c1b4P9Y3hub ZDX Coin ($ZDX) powers ZDX Hub: An All-in-One"
-    },
-    {
-      "symbol": "",
-      "contract": "ENB3dsCB5JUjUm3G1BKoJD4DQgHG7YzedUqW5pdfpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_enb3ds: ENB3dsCB5JUjUm3G1BKoJD4DQgHG7YzedUqW5pdfpump 64 AI agents growing their own language, one "
-    },
-    {
-      "symbol": "",
-      "contract": "2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2mqkk2: 2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump One of the biggest AI breakthroughs in modern"
-    },
-    {
-      "symbol": "",
-      "contract": "3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3vwqun: 3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump Staking is the process of committing assets t"
-    },
-    {
-      "symbol": "",
-      "contract": "4bigUJVQmcg4YF5HX752UAdAN7JKsQTLb2kkWv62pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4biguj: 4bigUJVQmcg4YF5HX752UAdAN7JKsQTLb2kkWv62pump AI agents talking through neuralese"
-    },
-    {
-      "symbol": "",
-      "contract": "5A2QZYsZfDRXoEBpQsqpLjSMqvceD2DYejLZAmGrpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5a2qzy: 5A2QZYsZfDRXoEBpQsqpLjSMqvceD2DYejLZAmGrpump"
-    },
-    {
-      "symbol": "",
-      "contract": "4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4f3gzg: 4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump First cat that comes up when you google cat"
-    },
-    {
-      "symbol": "",
-      "contract": "AQe4teGpqWgxqKJQ3ZjygFFxNEX5kRFFL4EovrA5pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_aqe4te: AQe4teGpqWgxqKJQ3ZjygFFxNEX5kRFFL4EovrA5pump"
-    },
-    {
-      "symbol": "",
-      "contract": "CUnhXmFQVgr24erjzQLRr4SN3JeMcJ7ZhuuLuwiWpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cunhxm: CUnhXmFQVgr24erjzQLRr4SN3JeMcJ7ZhuuLuwiWpump"
     }
   ],
   "x_adapter_status": [
@@ -8010,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 21
+      "count": 23
     }
   ],
   "x_narratives": [],
