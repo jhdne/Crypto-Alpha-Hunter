@@ -260,13 +260,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0006901,
+      "live_price": 0.0007057,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -11.21,
+      "live_roi_pct": -9.2,
       "max_drawdown_pct": -15.63,
       "roi_history": [
-        -8.43,
         -10.89,
         -7.91,
         -12.66,
@@ -277,7 +276,8 @@
         -10.19,
         -15.63,
         -9.84,
-        -11.21
+        -11.21,
+        -9.2
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -11.21,
+      "effective_roi_pct": -9.2,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7449,7 +7449,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 05:20",
+  "updated_at": "2026-12-15 05:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7457,9 +7457,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.86,
+    "avg_roi_pct": -6.84,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.88,
+    "expectancy_pct": -6.86,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7674,20 +7674,7 @@
   ],
   "x_hot_tokens": [
     {
-      "symbol": "",
-      "contract": "EJ1RbQZs1r1eTAnMTVfgGekgWt6nbHjNGqcn8prxpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@x_search: Alpha Radar X: AI Crypto Alpha Agents (@alpharadarbot) # Alpha Radar X: AI Crypto Alpha Ag"
-    },
-    {
-      "symbol": "IRENE",
+      "symbol": "AXIS",
       "contract": "",
       "chain_hint": "solana",
       "mindshare_score": 23.8,
@@ -7697,7 +7684,111 @@
       "sources": [
         "tavily_x"
       ],
-      "summary": "@x_search: Alpha Radar X: AI Crypto Alpha Agents (@alpharadarbot) # Alpha Radar X: AI Crypto Alpha Ag"
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $AXIS Name: "
+    },
+    {
+      "symbol": "TMX",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: T"
+    },
+    {
+      "symbol": "WARD",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $WARD Name: "
+    },
+    {
+      "symbol": "SIB",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@dacryptolady_: Crypto Lady on X: \"🕵️‍♂️ Alpha or Hype? Analyzing $SIB A new ERC-20 token has started gain"
+    },
+    {
+      "symbol": "NOT",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "SKR",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "",
+      "contract": "Dp8xWsHnaxUvpSRX156nY1hSKWJQqo76q82rXFdeYASu",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dp8xws: Dp8xWsHnaxUvpSRX156nY1hSKWJQqo76q82rXFdeYASu An orange rune stone carved with an infinity "
+    },
+    {
+      "symbol": "",
+      "contract": "276TTqowWNndJMpheqxFLvdhamSdhCUtCsW5Pxq8nHYX",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_276ttq: 276TTqowWNndJMpheqxFLvdhamSdhCUtCsW5Pxq8nHYX The intelligent holder acquisition and retent"
+    },
+    {
+      "symbol": "",
+      "contract": "Bf5tvZxrSoneZBtYaLXPRJi4msUeMbJypCB48UHWRxdw",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bf5tvz: Bf5tvZxrSoneZBtYaLXPRJi4msUeMbJypCB48UHWRxdw Terrazzo composites are fully backed basket t"
     },
     {
       "symbol": "",
@@ -7906,97 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x54bb: 0x54BB59dBEfF11cedE784Eaf3E672440C0495BE86 Mined first, then traded. Priced in Bitcoin on "
-    },
-    {
-      "symbol": "",
-      "contract": "61eCmRZFekFPiduA5g5w3AnDyk7uzgE8Dhmu5gbfpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_61ecmr: 61eCmRZFekFPiduA5g5w3AnDyk7uzgE8Dhmu5gbfpump MEMEWAR."
-    },
-    {
-      "symbol": "",
-      "contract": "5aowA6yU8SWSzUTgukNK4P3MfFwRrUfVmQwdy6P3SwkL",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5aowa6: 5aowA6yU8SWSzUTgukNK4P3MfFwRrUfVmQwdy6P3SwkL A launchpad built for runners, where every co"
-    },
-    {
-      "symbol": "",
-      "contract": "0xc4F84C12599817e39b0D30454266c40aA0760e38",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xc4f8: 0xc4F84C12599817e39b0D30454266c40aA0760e38 IBM Post-Q Mascot & 1st Post-Q Launchpad"
-    },
-    {
-      "symbol": "",
-      "contract": "8U5EjhJV8pr8Vx9swBpD2dRmE1dnDB1jAVRMR6mqpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8u5ejh: 8U5EjhJV8pr8Vx9swBpD2dRmE1dnDB1jAVRMR6mqpump It’s Jeater season! Let’s run it up!"
-    },
-    {
-      "symbol": "",
-      "contract": "0xAcACe5bba81AA3e3d4f29F3da0E45047de3a7777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xacac: 0xAcACe5bba81AA3e3d4f29F3da0E45047de3a7777"
-    },
-    {
-      "symbol": "",
-      "contract": "0xB868e843338d4941a69B7C67f1ab9fBb7198f51A",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xb868: 0xB868e843338d4941a69B7C67f1ab9fBb7198f51A ReverseFun is the first launchpad where the cha"
-    },
-    {
-      "symbol": "",
-      "contract": "0x2BB3dA50567FB8271E2d982331afd8d05Aae6af2",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x2bb3: 0x2BB3dA50567FB8271E2d982331afd8d05Aae6af2 Veloce is a permissionless market maker on Ethe"
     }
   ],
   "x_adapter_status": [
