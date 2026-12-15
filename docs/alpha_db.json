@@ -265,7 +265,6 @@
       "max_drawdown_pct": -1.92,
       "roi_history": [
         0.85,
-        0.85,
         0.43,
         0.43,
         0.75,
@@ -274,6 +273,7 @@
         0.75,
         0.75,
         0.75,
+        2.06,
         2.06,
         2.06
       ],
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 21:20",
+  "updated_at": "2026-12-15 21:31",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7661,6 +7661,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x6bbc: 0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777 The yellow goat"
+    },
     {
       "symbol": "",
       "contract": "2L3osTrWX8tbHFHLTbFFQ2esWxp1MKv8QSk7pSKDpump",
@@ -7972,19 +7985,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_aoybyw: AoYByW1Xe2p1ybgnrCwDts44BBAWjR1Zk1eYQ8i6pump Memes that survive Q-Day. ⚛️ Launch on Solana"
-    },
-    {
-      "symbol": "",
-      "contract": "5mk3EgAUndC1K6MnKe97YqKTr5tuefYAnadipsadpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5mk3eg: 5mk3EgAUndC1K6MnKe97YqKTr5tuefYAnadipsadpump 60 to 240 turns a minute. every turn a buy, p"
     }
   ],
   "x_adapter_status": [
