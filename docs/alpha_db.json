@@ -260,13 +260,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1033,
-      "peak_price": 0.1037,
-      "peak_roi_pct": 4.17,
-      "live_roi_pct": 3.77,
+      "live_price": 0.1048,
+      "peak_price": 0.1048,
+      "peak_roi_pct": 5.27,
+      "live_roi_pct": 5.27,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        2.46,
         2.36,
         2.36,
         4.17,
@@ -277,16 +276,17 @@
         2.66,
         2.66,
         3.77,
-        3.77
+        3.77,
+        5.27
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "稳步走强",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 3.77,
+      "effective_roi_pct": 5.27,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -294,7 +294,7 @@
       "tvl_usd": 0.0,
       "tvl_change_7d": 0.0,
       "protocol_fees_24h": 0.0,
-      "failure_root_cause": "no_x_narrative"
+      "failure_root_cause": "healthy_runner"
     },
     {
       "name": "Avengers Doomsday",
@@ -7447,22 +7447,22 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 04:50",
+  "updated_at": "2026-12-16 05:00",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
     "last_evolved_at": "2026-12-14 16:20",
     "last_evolved_closed_count": 77,
-    "win_rate_pct": 21.2,
+    "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -6.99,
-    "payoff_ratio": 2.55,
-    "expectancy_pct": -7.06,
+    "avg_roi_pct": -6.98,
+    "payoff_ratio": 2.42,
+    "expectancy_pct": -7.0,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-19.0%, 盈亏比2.25 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
+    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.54 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
     "missed_alpha_summary": "捕获 5 个>24h币龄翻倍漏网热点（断点分布: mc_liq:3个, entry_timing:2个） | 错失标的主要因断点市值或流动性超出闸门，以及高位放量派发和买盘占比偏弱。改进方向为优化闸门设置和加强实时监控。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7673,6 +7673,32 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "9MFy2FT32zFqb44YuBke33vWCp6GyAbEJXyuaCUfpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9mfy2f: 9MFy2FT32zFqb44YuBke33vWCp6GyAbEJXyuaCUfpump Bread is a charity-driven Solana memecoin tur"
+    },
+    {
+      "symbol": "",
+      "contract": "5iHaQFPqTEVFPQx84hsqhPEt6XghhfpKSruyELQhpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_5ihaqf: 5iHaQFPqTEVFPQx84hsqhPEt6XghhfpKSruyELQhpump"
+    },
+    {
+      "symbol": "",
       "contract": "0xf4F46aa01848A87aF953F493D52f4C12498B02AC",
       "chain_hint": "ethereum",
       "mindshare_score": 23.4,
@@ -7800,19 +7826,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x621e: 0x621E395044A721896A5bd9da2947d2CcF39aC8E5 Nothing to see here, this is fine."
-    },
-    {
-      "symbol": "",
-      "contract": "5uRfsqpkFAvvxnrjMEYCNBJFsHhm37wNLXUDTZRRpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5urfsq: 5uRfsqpkFAvvxnrjMEYCNBJFsHhm37wNLXUDTZRRpump"
     },
     {
       "symbol": "",
@@ -7982,19 +7995,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_hzx1pg: HZx1pgVb81ubXpa95xXfE7UQuWzjhrvH2JmwKV4FETCH How much for some ANIME BITCOIN - ELON MUSK? "
-    },
-    {
-      "symbol": "",
-      "contract": "8MXutEfRLTZ6XW2EEFvGTtyjKGYLXmnAAiMENE2kpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8mxute: 8MXutEfRLTZ6XW2EEFvGTtyjKGYLXmnAAiMENE2kpump Christmas is coming to Solana"
     }
   ],
   "x_adapter_status": [
@@ -8018,7 +8018,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 29
+      "count": 28
     }
   ],
   "x_narratives": [],
