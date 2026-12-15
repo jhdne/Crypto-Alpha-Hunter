@@ -265,6 +265,7 @@
       "max_drawdown_pct": 0.0,
       "roi_history": [
         0.0,
+        0.0,
         0.0
       ],
       "trend_status": "窄幅震荡",
@@ -7427,7 +7428,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 12:20",
+  "updated_at": "2026-12-15 12:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7731,6 +7732,32 @@
     },
     {
       "symbol": "",
+      "contract": "ANEvqGDf75obqNuYtze9QE3mai14mqqJmZqTKJdTpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_anevqg: ANEvqGDf75obqNuYtze9QE3mai14mqqJmZqTKJdTpump"
+    },
+    {
+      "symbol": "",
+      "contract": "6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6hwpem: 6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump two strangers. one chat. two hearts typing… 💛"
+    },
+    {
+      "symbol": "",
       "contract": "cTTTani3yVVVUPTofCWWTDeippUjaDm6KGSY2d5pump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7949,32 +7976,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_gvk7kd: GvK7kdub963HEtZxJ8Xdm9p9QviBruiKQjd16UzTpump"
-    },
-    {
-      "symbol": "",
-      "contract": "KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_keskds: KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw Kestrel is a Solana-engine chain where every u"
-    },
-    {
-      "symbol": "KESTREL",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_keskds: KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw Kestrel is a Solana-engine chain where every u"
     }
   ],
   "x_adapter_status": [
@@ -7998,7 +7999,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 27
     }
   ],
   "x_narratives": [],
