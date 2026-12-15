@@ -264,7 +264,6 @@
       "live_roi_pct": 1.76,
       "max_drawdown_pct": -1.92,
       "roi_history": [
-        -1.75,
         -1.22,
         -0.73,
         -0.73,
@@ -274,6 +273,7 @@
         1.36,
         1.36,
         1.36,
+        1.76,
         1.76,
         1.76
       ],
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 18:20",
+  "updated_at": "2026-12-15 18:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7661,6 +7661,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "9cPvxRyo2LfhYARyvojVwfDKFs7hKXzQKcKHjLVjpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9cpvxr: 9cPvxRyo2LfhYARyvojVwfDKFs7hKXzQKcKHjLVjpump Bluvvy made on cloudfla, deep in the Pettapak"
+    },
+    {
+      "symbol": "",
+      "contract": "HsqCUdkx8daWofk5bMmbJnbJhm3BG2MAp27NwzoSpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hsqcud: HsqCUdkx8daWofk5bMmbJnbJhm3BG2MAp27NwzoSpump Turning trading volume into deeper, permanent"
+    },
     {
       "symbol": "",
       "contract": "Byaa1S6qqD4x1BW9arnZS7L6pxe5Gwp7MyWxKpGUrips",
@@ -7959,32 +7985,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_w7qgjr: W7qgjR86T3hbghev2dXsEJyr1bsk2U59VmnTPzFMkK3 The OG coin for Nikumaru."
-    },
-    {
-      "symbol": "",
-      "contract": "0xeb0d17d1f21D22a68Bfd3f0Ed7FEB84442a79999",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xeb0d: 0xeb0d17d1f21D22a68Bfd3f0Ed7FEB84442a79999 FISTKING brings together 100 leading offline co"
-    },
-    {
-      "symbol": "",
-      "contract": "0x4482C489aCA9579748DA981a4Dce252E1d177777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x4482: 0x4482C489aCA9579748DA981a4Dce252E1d177777"
     }
   ],
   "x_adapter_status": [
