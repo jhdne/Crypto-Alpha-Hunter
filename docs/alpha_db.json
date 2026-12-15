@@ -266,7 +266,6 @@
       "live_roi_pct": -0.7,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        -3.55,
         -0.75,
         -1.82,
         -1.82,
@@ -274,6 +273,7 @@
         -0.82,
         -0.96,
         -0.51,
+        -0.7,
         -0.7,
         -0.7,
         -0.7,
@@ -7447,7 +7447,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 00:37",
+  "updated_at": "2026-12-16 00:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7671,6 +7671,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "HbPRftNyYFknbQqaEZ7epNBYuKwVijgnp6NW3Qr7pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hbprft: HbPRftNyYFknbQqaEZ7epNBYuKwVijgnp6NW3Qr7pump"
+    },
+    {
+      "symbol": "",
+      "contract": "6LXxscMuPsqrnYpkFYYJgNW2zLAMDL4hGnHhkFKn9HS9",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6lxxsc: 6LXxscMuPsqrnYpkFYYJgNW2zLAMDL4hGnHhkFKn9HS9 Ai that Graduated from UNI without them knowi"
+    },
     {
       "symbol": "",
       "contract": "3Q6cD5BbY1Ysrk34McM6RBAcXWYPV8XDDUixqa39pump",
@@ -7969,32 +7995,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0xdcdd: 0xDcDd3A0425770Fea7f4D90FD8810e08FDe6b2CA9 GenLayer is a decentralized Layer 2 blockchain "
-    },
-    {
-      "symbol": "",
-      "contract": "4duLjE359JkRvVM5pFBkLfzMSUAtwTmCN6jLCkJ4Four",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4dulje: 4duLjE359JkRvVM5pFBkLfzMSUAtwTmCN6jLCkJ4Four $FOUR is the utility token of FourStrangers, "
-    },
-    {
-      "symbol": "FOUR",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4dulje: 4duLjE359JkRvVM5pFBkLfzMSUAtwTmCN6jLCkJ4Four $FOUR is the utility token of FourStrangers, "
     }
   ],
   "x_adapter_status": [
