@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获25个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
     }
   },
   "keywords": [
@@ -258,13 +258,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.101,
+      "live_price": 0.1004,
       "peak_price": 0.1016,
       "peak_roi_pct": 2.06,
-      "live_roi_pct": 1.46,
+      "live_roi_pct": 0.85,
       "max_drawdown_pct": -1.92,
       "roi_history": [
-        0.75,
         0.75,
         0.75,
         0.75,
@@ -275,7 +274,8 @@
         2.06,
         2.06,
         1.46,
-        1.46
+        1.46,
+        0.85
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 1.46,
+      "effective_roi_pct": 0.85,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 22:20",
+  "updated_at": "2026-12-15 22:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7445,7 +7445,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -7.02,
+    "avg_roi_pct": -7.03,
     "payoff_ratio": 2.55,
     "expectancy_pct": -7.06,
     "total_tested": 80,
@@ -7972,19 +7972,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_51vkes: 51vkEsAG6rx5UYwmLGabjXF3qTQp9HViJZisMen9pump"
-    },
-    {
-      "symbol": "",
-      "contract": "Ap6rbs1rtGeLnanY5412u42JCjcvGQEH1zeugUMsLpdG",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ap6rbs: Ap6rbs1rtGeLnanY5412u42JCjcvGQEH1zeugUMsLpdG"
     }
   ],
   "x_adapter_status": [
@@ -8008,7 +7995,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 24
     }
   ],
   "x_narratives": [],
