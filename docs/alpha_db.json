@@ -258,13 +258,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09779,
+      "live_price": 0.09813,
       "peak_price": 0.0999,
       "peak_roi_pct": 0.35,
-      "live_roi_pct": -1.77,
+      "live_roi_pct": -1.43,
       "max_drawdown_pct": -1.92,
       "roi_history": [
-        -1.73,
         -1.92,
         -1.92,
         -1.92,
@@ -275,7 +274,8 @@
         -1.92,
         -1.92,
         -1.92,
-        -1.77
+        -1.77,
+        -1.43
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -1.77,
+      "effective_roi_pct": -1.43,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 16:01",
+  "updated_at": "2026-12-15 16:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7661,84 +7661,6 @@
     }
   ],
   "x_hot_tokens": [
-    {
-      "symbol": "AXIS",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $AXIS Name: "
-    },
-    {
-      "symbol": "TMX",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: T"
-    },
-    {
-      "symbol": "WARD",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $WARD Name: "
-    },
-    {
-      "symbol": "SIB",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@dacryptolady_: Crypto Lady on X: \"🕵️‍♂️ Alpha or Hype? Analyzing $SIB A new ERC-20 token has started gain"
-    },
-    {
-      "symbol": "NOT",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
-    },
-    {
-      "symbol": "SKR",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
-    },
     {
       "symbol": "",
       "contract": "9z8kTdus6hszwKZ9ByLQUfDAaSnmSQydZssbNS24pump",
@@ -7985,6 +7907,84 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_5gaezw: 5GAEZWdABZbhPAPdYov12RHFNKhM5AWWcT69uekbETCH RuneBall is the Bitcoin Rune with a jackpot. "
+    },
+    {
+      "symbol": "RUNEBALL",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_5gaezw: 5GAEZWdABZbhPAPdYov12RHFNKhM5AWWcT69uekbETCH RuneBall is the Bitcoin Rune with a jackpot. "
+    },
+    {
+      "symbol": "",
+      "contract": "EvLbrd8sCLrdmUBwZFAGXYDQ8xzGvDQDgUHxbU6sEUPH",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_evlbrd: EvLbrd8sCLrdmUBwZFAGXYDQ8xzGvDQDgUHxbU6sEUPH"
+    },
+    {
+      "symbol": "",
+      "contract": "7VdRBsP9RpjMRVTkpDiDSwY23SbffCP6osjrtUZqpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7vdrbs: 7VdRBsP9RpjMRVTkpDiDSwY23SbffCP6osjrtUZqpump assface"
+    },
+    {
+      "symbol": "",
+      "contract": "0xBE395248818AcFd346b4B9Ec8af23EdC7df07Dc7",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xbe39: 0xBE395248818AcFd346b4B9Ec8af23EdC7df07Dc7 Vitalik AI"
+    },
+    {
+      "symbol": "",
+      "contract": "ANEvqGDf75obqNuYtze9QE3mai14mqqJmZqTKJdTpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_anevqg: ANEvqGDf75obqNuYtze9QE3mai14mqqJmZqTKJdTpump"
+    },
+    {
+      "symbol": "",
+      "contract": "6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6hwpem: 6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump two strangers. one chat. two hearts typing… 💛"
     }
   ],
   "x_adapter_status": [
