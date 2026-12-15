@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(tavily_x, public_x_bridge) | 捕获24个X热点"
+      "msg": "活跃(tavily_x, public_x_bridge) | 捕获23个X热点"
     }
   },
   "keywords": [
@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0006791,
+      "live_price": 0.0007126,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -12.62,
+      "live_roi_pct": -8.31,
       "max_drawdown_pct": -19.49,
       "roi_history": [
-        -12.62,
         -12.96,
         -14.77,
         -16.11,
@@ -275,7 +274,8 @@
         -12.4,
         -12.64,
         -13.32,
-        -12.62
+        -12.62,
+        -8.31
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -12.62,
+      "effective_roi_pct": -8.31,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 09:31",
+  "updated_at": "2026-12-15 09:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,9 +7447,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.88,
-    "payoff_ratio": 2.42,
-    "expectancy_pct": -6.9,
+    "avg_roi_pct": -6.83,
+    "payoff_ratio": 2.43,
+    "expectancy_pct": -6.85,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7675,6 +7675,32 @@
         "tavily_x"
       ],
       "summary": "@cexscan: cexscan on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: TermMax Marketcap: 2"
+    },
+    {
+      "symbol": "",
+      "contract": "BUAik8v51DU5ooAn3Ybx7Wmfx511CFdcFqwXPK6Fpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_buaik8: BUAik8v51DU5ooAn3Ybx7Wmfx511CFdcFqwXPK6Fpump With the push of a button, a domino effect on"
+    },
+    {
+      "symbol": "",
+      "contract": "AA16HzqLDBCECkU5Xs64EebrVYajoxoZ7vUPcBoTpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_aa16hz: AA16HzqLDBCECkU5Xs64EebrVYajoxoZ7vUPcBoTpump I am BabyPino"
     },
     {
       "symbol": "",
@@ -7908,7 +7934,7 @@
       "sources": [
         "dex_x_profile"
       ],
-      "summary": "@dex_x_profile_dgvjp8: DgvJP8fBjJnH6rqEK9peQmRyDzpDL7C7VNdoVF3bpump automatic lp provision"
+      "summary": "@dex_x_profile_dgvjp8: DgvJP8fBjJnH6rqEK9peQmRyDzpDL7C7VNdoVF3bpump automated lp provisioning"
     },
     {
       "symbol": "",
@@ -7935,45 +7961,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_7mvjjj: 7MvjjJRL5GyLMJorYhEvyjXxbXcRzEXtpn9QL7gspump go reserve your username to earn today!"
-    },
-    {
-      "symbol": "",
-      "contract": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dtpb42: DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump Butthole Intelligence is where every AI model"
-    },
-    {
-      "symbol": "",
-      "contract": "85nUHki2qHfWfj1NHcyDoxDEu8odrYnJXDBMacN9XxS6",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_85nuhk: 85nUHki2qHfWfj1NHcyDoxDEu8odrYnJXDBMacN9XxS6"
-    },
-    {
-      "symbol": "",
-      "contract": "HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hwaz8n: HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump The best Stupid trader in this world Cupsey! "
     }
   ],
   "x_adapter_status": [
@@ -7997,7 +7984,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 22
+      "count": 21
     }
   ],
   "x_narratives": [],
