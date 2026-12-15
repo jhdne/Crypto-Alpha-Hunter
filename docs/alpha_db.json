@@ -262,13 +262,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1009,
+      "live_price": 0.1011,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": 1.36,
+      "live_roi_pct": 1.56,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        5.07,
         1.56,
         1.56,
         1.56,
@@ -279,16 +278,17 @@
         1.36,
         1.36,
         1.36,
-        1.36
+        1.36,
+        1.56
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 1.36,
+      "effective_roi_pct": 1.56,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 07:00",
+  "updated_at": "2026-12-16 07:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7681,6 +7681,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gwmnrr: GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump"
+    },
+    {
+      "symbol": "",
+      "contract": "8bQ7KEn57YakeQbqU1R3BELCi2W7NcLoUQpgc6aopump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8bq7ke: 8bQ7KEn57YakeQbqU1R3BELCi2W7NcLoUQpgc6aopump Post-quantum consumer wallet on Starknet and "
+    },
     {
       "symbol": "",
       "contract": "0x41d4716F103E8eb348EC9243549D431d7ff8FA06",
@@ -7979,32 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_djr9ku: DJr9KUVxR5fmQYcjYjT58S7kuRJ3TUyV76G3qJL3bond Send BTC from your Solana wallet into a quant"
-    },
-    {
-      "symbol": "SHOR",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_djr9ku: DJr9KUVxR5fmQYcjYjT58S7kuRJ3TUyV76G3qJL3bond Send BTC from your Solana wallet into a quant"
-    },
-    {
-      "symbol": "",
-      "contract": "CBLqYDkWJdDtD1TiUrCovWNWQdNrr39WMVgey6BJpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cblqyd: CBLqYDkWJdDtD1TiUrCovWNWQdNrr39WMVgey6BJpump"
     }
   ],
   "x_adapter_status": [
@@ -8028,7 +8028,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 28
     }
   ],
   "x_narratives": [],
