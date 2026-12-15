@@ -260,13 +260,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09921,
-      "peak_price": 0.1016,
-      "peak_roi_pct": 2.06,
-      "live_roi_pct": -0.34,
+      "live_price": 0.102,
+      "peak_price": 0.102,
+      "peak_roi_pct": 2.46,
+      "live_roi_pct": 2.46,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        -0.7,
         -0.7,
         -0.7,
         -0.7,
@@ -277,7 +276,8 @@
         -1.75,
         -2.39,
         -1.37,
-        -0.34
+        -0.34,
+        2.46
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -0.34,
+      "effective_roi_pct": 2.46,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7447,7 +7447,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 02:00",
+  "updated_at": "2026-12-16 02:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7455,14 +7455,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -7.05,
-    "payoff_ratio": 2.59,
-    "expectancy_pct": -7.07,
+    "avg_roi_pct": -7.01,
+    "payoff_ratio": 2.55,
+    "expectancy_pct": -7.06,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-19.0%, 盈亏比2.4 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
+    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-19.0%, 盈亏比2.25 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
     "missed_alpha_summary": "捕获 5 个>24h币龄翻倍漏网热点（断点分布: mc_liq:3个, entry_timing:2个） | 错失标的主要因断点市值或流动性超出闸门，以及高位放量派发和买盘占比偏弱。改进方向为优化闸门设置和加强实时监控。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7671,6 +7671,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3qzjwt: 3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump The SpaceX Squirrel hoards rocket fuel, steal"
+    },
+    {
+      "symbol": "",
+      "contract": "CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ceirgo: CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump Independent tokens. Shared gravity."
+    },
     {
       "symbol": "",
       "contract": "HPtB7L65mfTwd4UQEKW3Fo5G1ASijF2iAXQEnDFnBTXh",
@@ -7969,32 +7995,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_o7npta: o7nPTaFR2TNGe11vjiygKiqZXDM93FtULyyWvMbpump"
-    },
-    {
-      "symbol": "",
-      "contract": "CYPfpRH9p5Siq2kTm5FpohyjEAsv8CZXZh6iaqjCpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cypfpr: CYPfpRH9p5Siq2kTm5FpohyjEAsv8CZXZh6iaqjCpump up only isn't a slogan. it's the only stairca"
-    },
-    {
-      "symbol": "",
-      "contract": "8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8atton: 8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump XCAT"
     }
   ],
   "x_adapter_status": [
@@ -8018,7 +8018,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 26
     }
   ],
   "x_narratives": [],
