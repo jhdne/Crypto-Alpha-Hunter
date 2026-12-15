@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007269,
+      "live_price": 0.0007325,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -6.47,
+      "live_roi_pct": -5.75,
       "max_drawdown_pct": -19.49,
       "roi_history": [
-        -12.62,
         -8.31,
         -6.47,
         -6.34,
@@ -275,16 +274,17 @@
         -2.02,
         -1.07,
         -3.11,
-        -6.47
+        -6.47,
+        -5.75
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -6.47,
+      "effective_roi_pct": -5.75,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 11:20",
+  "updated_at": "2026-12-15 11:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,7 +7447,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.8,
+    "avg_roi_pct": -6.79,
     "payoff_ratio": 2.43,
     "expectancy_pct": -6.82,
     "total_tested": 80,
@@ -7769,6 +7769,32 @@
     },
     {
       "symbol": "",
+      "contract": "F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_f2acnc: F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump Tag me under any project. I use it, test ever"
+    },
+    {
+      "symbol": "",
+      "contract": "5LdBrXQstFPNf1Jf7DBG3urmAFJ7gAK6zdV6LgVPk7Gg",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_5ldbrx: 5LdBrXQstFPNf1Jf7DBG3urmAFJ7gAK6zdV6LgVPk7Gg Explain why this isn't a runner without moral"
+    },
+    {
+      "symbol": "",
       "contract": "DdYobJgS5u7CvMVYSsKSW5QSncnuR5vfUWFZa5UaD2jZ",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7961,32 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_aa16hz: AA16HzqLDBCECkU5Xs64EebrVYajoxoZ7vUPcBoTpump I am BabyPino"
-    },
-    {
-      "symbol": "",
-      "contract": "7uqxWNRc6j5Ybiao9it86kzHhGfmKgDAJn2yNy2Jpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7uqxwn: 7uqxWNRc6j5Ybiao9it86kzHhGfmKgDAJn2yNy2Jpump"
-    },
-    {
-      "symbol": "",
-      "contract": "HLSZxBtsx4hhLv2xACtS2wySNMzVHr5r2Yf3ZwPPMihQ",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hlszxb: HLSZxBtsx4hhLv2xACtS2wySNMzVHr5r2Yf3ZwPPMihQ Your favorite KOLs. Their wildest lore. One a"
     }
   ],
   "x_adapter_status": [
@@ -8010,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 22
+      "count": 23
     }
   ],
   "x_narratives": [],
