@@ -264,7 +264,6 @@
       "live_roi_pct": 2.06,
       "max_drawdown_pct": -1.92,
       "roi_history": [
-        0.85,
         0.43,
         0.43,
         0.75,
@@ -273,6 +272,7 @@
         0.75,
         0.75,
         0.75,
+        2.06,
         2.06,
         2.06,
         2.06
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 21:31",
+  "updated_at": "2026-12-15 21:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7663,6 +7663,19 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "D3S1zZ5RoM2rBuWRRcZQowfPz7TaxHpGhaEU1B24pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_d3s1zz: D3S1zZ5RoM2rBuWRRcZQowfPz7TaxHpGhaEU1B24pump OTC for pumpfun coins, wherever you trade. On"
+    },
+    {
+      "symbol": "",
       "contract": "0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777",
       "chain_hint": "bsc",
       "mindshare_score": 23.4,
@@ -7686,19 +7699,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_2l3ost: 2L3osTrWX8tbHFHLTbFFQ2esWxp1MKv8QSk7pSKDpump"
-    },
-    {
-      "symbol": "",
-      "contract": "2JZgM2F1ZwouS1RgmcRRt1DxFT87oXSHNmtwg1pXpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2jzgm2: 2JZgM2F1ZwouS1RgmcRRt1DxFT87oXSHNmtwg1pXpump Everything you do online, in one friendly pla"
     },
     {
       "symbol": "",
