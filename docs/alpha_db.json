@@ -258,10 +258,10 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09789,
+      "live_price": 0.09781,
       "peak_price": 0.0999,
       "peak_roi_pct": 0.35,
-      "live_roi_pct": -1.67,
+      "live_roi_pct": -1.75,
       "max_drawdown_pct": -1.92,
       "roi_history": [
         -1.92,
@@ -272,10 +272,10 @@
         -1.92,
         -1.92,
         -1.92,
-        -1.92,
         -1.77,
         -1.43,
-        -1.67
+        -1.67,
+        -1.75
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -1.67,
+      "effective_roi_pct": -1.75,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 16:20",
+  "updated_at": "2026-12-15 16:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7715,6 +7715,32 @@
     },
     {
       "symbol": "",
+      "contract": "7z7yAp1ygX9HgW932mvA5g5nxvc8Am6NQ9WDcHZXpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7z7yap: 7z7yAp1ygX9HgW932mvA5g5nxvc8Am6NQ9WDcHZXpump A trading team that fits in your pocket"
+    },
+    {
+      "symbol": "",
+      "contract": "H8K9LCgX4ziy8nqs6iYMq3HAYpnDzD6ni1qqW6uASTRA",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_h8k9lc: H8K9LCgX4ziy8nqs6iYMq3HAYpnDzD6ni1qqW6uASTRA"
+    },
+    {
+      "symbol": "",
       "contract": "9z8kTdus6hszwKZ9ByLQUfDAaSnmSQydZssbNS24pump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7959,32 +7985,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_5gaezw: 5GAEZWdABZbhPAPdYov12RHFNKhM5AWWcT69uekbETCH RuneBall is the Bitcoin Rune with a jackpot. "
-    },
-    {
-      "symbol": "RUNEBALL",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5gaezw: 5GAEZWdABZbhPAPdYov12RHFNKhM5AWWcT69uekbETCH RuneBall is the Bitcoin Rune with a jackpot. "
-    },
-    {
-      "symbol": "",
-      "contract": "EvLbrd8sCLrdmUBwZFAGXYDQ8xzGvDQDgUHxbU6sEUPH",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_evlbrd: EvLbrd8sCLrdmUBwZFAGXYDQ8xzGvDQDgUHxbU6sEUPH"
     }
   ],
   "x_adapter_status": [
