@@ -260,13 +260,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09859,
+      "live_price": 0.09904,
       "peak_price": 0.1016,
       "peak_roi_pct": 2.06,
-      "live_roi_pct": -0.96,
+      "live_roi_pct": -0.51,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        2.06,
         1.46,
         1.46,
         0.85,
@@ -277,16 +276,17 @@
         -1.82,
         -0.82,
         -0.82,
-        -0.96
+        -0.96,
+        -0.51
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -0.96,
+      "effective_roi_pct": -0.51,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7447,7 +7447,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 00:02:21 (UTC+8)",
+  "updated_at": "2026-12-16 00:02",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7671,6 +7671,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_5pr6fc: 5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump two strangers. one anonymous chat. two beats "
+    },
     {
       "symbol": "",
       "contract": "HEKdfNeVDgiRkeT6PTxE8siY6NC8d2P6tL9BWe4Zporp",
@@ -7969,19 +7982,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_3osmwp: 3oSMWPG252Vv5PN942khzaFTLqDPA982bQsuFprdpump VCAP is an AI-powered Web3 platform bringing "
-    },
-    {
-      "symbol": "",
-      "contract": "0xc5AbFdB2A7d18775EB193625501a9A3356D57777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xc5ab: 0xc5AbFdB2A7d18775EB193625501a9A3356D57777 Inspired by CZ’s words: “For every seller, ther"
     }
   ],
   "x_adapter_status": [
