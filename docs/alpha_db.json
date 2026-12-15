@@ -258,13 +258,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1006,
-      "peak_price": 0.1006,
-      "peak_roi_pct": 1.05,
-      "live_roi_pct": 1.05,
+      "live_price": 0.1007,
+      "peak_price": 0.1007,
+      "peak_roi_pct": 1.16,
+      "live_roi_pct": 1.16,
       "max_drawdown_pct": -1.92,
       "roi_history": [
-        -1.92,
         -1.92,
         -1.92,
         -1.77,
@@ -275,7 +274,8 @@
         -0.73,
         -0.73,
         0.41,
-        1.05
+        1.05,
+        1.16
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 1.05,
+      "effective_roi_pct": 1.16,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 17:20",
+  "updated_at": "2026-12-15 17:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7661,6 +7661,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0x674dDe9805A5D4BfDF2613cBcc6026D77FFb7777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x674d: 0x674dDe9805A5D4BfDF2613cBcc6026D77FFb7777 DAOLaunch | A DAO Launchpad Built on Flap DAOLa"
+    },
     {
       "symbol": "",
       "contract": "56bma6qJursrKZ5ENyEqBLF8Jr7N7UQ5RZangdDBETCH",
@@ -7963,19 +7976,6 @@
     {
       "symbol": "",
       "contract": "5GAEZWdABZbhPAPdYov12RHFNKhM5AWWcT69uekbETCH",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5gaezw: 5GAEZWdABZbhPAPdYov12RHFNKhM5AWWcT69uekbETCH RuneBall is the Bitcoin Rune with a jackpot. "
-    },
-    {
-      "symbol": "RUNEBALL",
-      "contract": "",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
       "unique_authors": 1,
