@@ -266,7 +266,6 @@
       "live_roi_pct": -1.75,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        -0.82,
         -0.96,
         -0.51,
         -0.7,
@@ -276,6 +275,7 @@
         -0.7,
         -0.7,
         -1.48,
+        -1.75,
         -1.75,
         -1.75
       ],
@@ -7447,7 +7447,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 01:20",
+  "updated_at": "2026-12-16 01:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7671,6 +7671,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "WCv2LGZ7ySWhsEUuVzRzDQrN5qB1WaPZg4KLXRhHACK",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_wcv2lg: WCv2LGZ7ySWhsEUuVzRzDQrN5qB1WaPZg4KLXRhHACK Quantum-resistant cloud provider. Zero-trust s"
+    },
+    {
+      "symbol": "",
+      "contract": "95vCj6Yke2qWogABgFWvPbnAxEn52tTGLydf5Noyo53a",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_95vcj6: 95vCj6Yke2qWogABgFWvPbnAxEn52tTGLydf5Noyo53a"
+    },
+    {
+      "symbol": "",
+      "contract": "0x4fAD42A9c2a1ECcB59f70428f9cB5D4858Be7777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x4fad: 0x4fAD42A9c2a1ECcB59f70428f9cB5D4858Be7777 meet 蛙蛙 (WAWA). a little green frog with big ye"
+    },
     {
       "symbol": "",
       "contract": "AEsHsQEssWWjgCzdHXqGfbDcDtF56N8LzbvCKMdfpump",
@@ -7956,45 +7995,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x6857: 0x685777D21ca3ECc6215Afb4858dF2081d07d2252 King CatFish ($KCAT) is a purpose-driven Web3 i"
-    },
-    {
-      "symbol": "KCAT",
-      "contract": "",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x6857: 0x685777D21ca3ECc6215Afb4858dF2081d07d2252 King CatFish ($KCAT) is a purpose-driven Web3 i"
-    },
-    {
-      "symbol": "",
-      "contract": "0xd08ff437a674571d7661A0D8AE9E324A6725CCCc",
-      "chain_hint": "base",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xd08f: 0xd08ff437a674571d7661A0D8AE9E324A6725CCCc Bringing back power to the ruins, and rebooting"
-    },
-    {
-      "symbol": "",
-      "contract": "thiXocPcfepgAicS12gvrT6V9mJJEwPmuNAUAPrpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_thixoc: thiXocPcfepgAicS12gvrT6V9mJJEwPmuNAUAPrpump"
     }
   ],
   "x_adapter_status": [
@@ -8018,7 +8018,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 25
     }
   ],
   "x_narratives": [],
