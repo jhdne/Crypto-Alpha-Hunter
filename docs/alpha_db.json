@@ -267,7 +267,6 @@
       "max_drawdown_pct": -3.64,
       "roi_history": [
         -0.7,
-        -0.7,
         -1.48,
         -1.75,
         -1.75,
@@ -275,6 +274,7 @@
         -2.39,
         -1.37,
         -0.34,
+        2.46,
         2.46,
         2.46,
         2.46
@@ -7447,7 +7447,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 02:30",
+  "updated_at": "2026-12-16 02:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7671,6 +7671,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "4AFoU4qHs29T4PSjy1xpJHhcuLCGuPZK5Jcpd7J3pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4afou4: 4AFoU4qHs29T4PSjy1xpJHhcuLCGuPZK5Jcpd7J3pump The market had been dead for so long that nob"
+    },
     {
       "symbol": "",
       "contract": "7AfqPzRTW4AP9Ecw8L8YbxHA1UvGQiVKVUqDwkQ3pump",
@@ -7982,19 +7995,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_jkwefm: jKWEfMXTr4qiahvgk269nd9TiJajgYoPyBPpEFftime A computational time machine for Solana. Rewin"
-    },
-    {
-      "symbol": "",
-      "contract": "2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2d4fez: 2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump"
     }
   ],
   "x_adapter_status": [
@@ -8018,7 +8018,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 25
     }
   ],
   "x_narratives": [],
