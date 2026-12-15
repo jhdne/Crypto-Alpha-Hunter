@@ -258,13 +258,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09602,
+      "live_price": 0.0988,
       "peak_price": 0.1016,
       "peak_roi_pct": 2.06,
-      "live_roi_pct": -3.55,
+      "live_roi_pct": -0.75,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        0.75,
         2.06,
         2.06,
         2.06,
@@ -275,7 +274,8 @@
         1.46,
         0.85,
         -3.64,
-        -3.55
+        -3.55,
+        -0.75
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -3.55,
+      "effective_roi_pct": -0.75,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 22:50",
+  "updated_at": "2026-12-15 23:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7445,14 +7445,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -7.09,
+    "avg_roi_pct": -7.05,
     "payoff_ratio": 2.59,
-    "expectancy_pct": -7.11,
+    "expectancy_pct": -7.07,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-19.0%, 盈亏比2.39 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
+    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-19.0%, 盈亏比2.4 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
     "missed_alpha_summary": "捕获 5 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, entry_timing:4个） | 错失标的主要因断点包括市值或流动性超出闸门、高位放量派发、买盘占比偏弱、6h暴跌等，需改进对断点的识别和应对策略。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7661,6 +7661,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "8bxnS2TExJ2tVB1bzDBfSEFxEER8cvYHtbNePmqipump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8bxns2: 8bxnS2TExJ2tVB1bzDBfSEFxEER8cvYHtbNePmqipump charlie the viral last pup standing"
+    },
+    {
+      "symbol": "",
+      "contract": "0xE60DbD0a5f03391e22eBd6e49D017FAB27327777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xe60d: 0xE60DbD0a5f03391e22eBd6e49D017FAB27327777"
+    },
     {
       "symbol": "",
       "contract": "HvngjtgpvhtLvPUonErbYsMgfLPcr4ivMmx2AgQcpump",
@@ -7946,32 +7972,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0xc840: 0xC840d8129B24107cff6E3E9fEa1118875C47fFFF OPPA/OPAI 오빠~"
-    },
-    {
-      "symbol": "",
-      "contract": "5NMwqniwzF5bwPT2rMtGPEKSv8LQddtyi9eC8Dux8SjZ",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5nmwqn: 5NMwqniwzF5bwPT2rMtGPEKSv8LQddtyi9eC8Dux8SjZ viral af"
-    },
-    {
-      "symbol": "",
-      "contract": "0x9F9DBe5e425ca63b1abBBe37217FFF168069D81B",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x9f9d: 0x9F9DBe5e425ca63b1abBBe37217FFF168069D81B ︎︎⠀"
     }
   ],
   "x_adapter_status": [
