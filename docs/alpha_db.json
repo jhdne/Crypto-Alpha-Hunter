@@ -260,13 +260,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1046,
+      "live_price": 0.1011,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": 5.07,
+      "live_roi_pct": 1.56,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        2.36,
         4.17,
         3.06,
         3.06,
@@ -277,16 +276,17 @@
         3.77,
         3.77,
         5.27,
-        5.07
+        5.07,
+        1.56
       ],
-      "trend_status": "稳步走强",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 5.07,
+      "effective_roi_pct": 1.56,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -294,7 +294,7 @@
       "tvl_usd": 0.0,
       "tvl_change_7d": 0.0,
       "protocol_fees_24h": 0.0,
-      "failure_root_cause": "healthy_runner"
+      "failure_root_cause": "no_x_narrative"
     },
     {
       "name": "Avengers Doomsday",
@@ -7447,22 +7447,22 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 05:10",
+  "updated_at": "2026-12-16 05:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
     "last_evolved_at": "2026-12-14 16:20",
     "last_evolved_closed_count": 77,
-    "win_rate_pct": 22.5,
+    "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -6.98,
-    "payoff_ratio": 2.41,
-    "expectancy_pct": -7.0,
+    "avg_roi_pct": -7.02,
+    "payoff_ratio": 2.55,
+    "expectancy_pct": -7.06,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.54 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
+    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-19.0%, 盈亏比2.25 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
     "missed_alpha_summary": "捕获 5 个>24h币龄翻倍漏网热点（断点分布: mc_liq:3个, entry_timing:2个） | 错失标的主要因断点市值或流动性超出闸门，以及高位放量派发和买盘占比偏弱。改进方向为优化闸门设置和加强实时监控。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7671,6 +7671,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "DHdcWx1bfp65c9sER73aeJNwwQrdYCQ53iPhWPAxETCH",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dhdcwx: DHdcWx1bfp65c9sER73aeJNwwQrdYCQ53iPhWPAxETCH Eve is the keeper of a fully autonomous chamb"
+    },
+    {
+      "symbol": "",
+      "contract": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_beqpyh: BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR"
+    },
+    {
+      "symbol": "",
+      "contract": "2Yxoj9NSwUomY2upB8NN18smCiX79PbaWxjkg9Hbpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_2yxoj9: 2Yxoj9NSwUomY2upB8NN18smCiX79PbaWxjkg9Hbpump"
+    },
     {
       "symbol": "",
       "contract": "HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump",
@@ -7956,45 +7995,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_fylzx7: FYLzx7Evdy1Gyv3ABvKgeS3NfoEeF41rpyBtctFU4NSq $TRENCHES is a Bitcoin Rune treasury powered "
-    },
-    {
-      "symbol": "",
-      "contract": "4kbWaCvSviGiVwsZd9XhtZGyHDGkVFyBZYXrFAMFpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4kbwac: 4kbWaCvSviGiVwsZd9XhtZGyHDGkVFyBZYXrFAMFpump"
-    },
-    {
-      "symbol": "",
-      "contract": "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_f4gebe: F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7 Ultima is a PvE launchpad on Solana for devs "
-    },
-    {
-      "symbol": "",
-      "contract": "FNSo5QGmxQ8EnpYbgEijjUHzPz3a5Jx6X4GYfv2punch",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_fnso5q: FNSo5QGmxQ8EnpYbgEijjUHzPz3a5Jx6X4GYfv2punch Punch is a little monkey who lives on a mount"
     }
   ],
   "x_adapter_status": [
@@ -8018,7 +8018,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 25
     }
   ],
   "x_narratives": [],
