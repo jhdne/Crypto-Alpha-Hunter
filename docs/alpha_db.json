@@ -258,13 +258,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09593,
+      "live_price": 0.09602,
       "peak_price": 0.1016,
       "peak_roi_pct": 2.06,
-      "live_roi_pct": -3.64,
+      "live_roi_pct": -3.55,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        0.75,
         0.75,
         2.06,
         2.06,
@@ -275,16 +274,17 @@
         1.46,
         1.46,
         0.85,
-        -3.64
+        -3.64,
+        -3.55
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -3.64,
+      "effective_roi_pct": -3.55,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 22:40",
+  "updated_at": "2026-12-15 22:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7661,6 +7661,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "HvngjtgpvhtLvPUonErbYsMgfLPcr4ivMmx2AgQcpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hvngjt: HvngjtgpvhtLvPUonErbYsMgfLPcr4ivMmx2AgQcpump"
+    },
+    {
+      "symbol": "",
+      "contract": "3zR3LEHuWJiGvxHRmqKN838gDks9x7AdYNQeYAzqpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3zr3le: 3zR3LEHuWJiGvxHRmqKN838gDks9x7AdYNQeYAzqpump"
+    },
+    {
+      "symbol": "",
+      "contract": "EUypfCsHHLSLgAseAfBZuP3bV1aiR4CQFvnpivQEGvAu",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_euypfc: EUypfCsHHLSLgAseAfBZuP3bV1aiR4CQFvnpivQEGvAu"
+    },
     {
       "symbol": "",
       "contract": "HtbjrqziB8cobeTTwdZyycpy5Mi38iFaCxMGRXnCvrYW",
@@ -7933,45 +7972,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x9f9d: 0x9F9DBe5e425ca63b1abBBe37217FFF168069D81B ︎︎⠀"
-    },
-    {
-      "symbol": "",
-      "contract": "2iSQJnj1TTvorqn6QgixN8bY34garpscrV9ydZxapump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2isqjn: 2iSQJnj1TTvorqn6QgixN8bY34garpscrV9ydZxapump A Carrot (AC) paired to Ginger Bull (CARROT) "
-    },
-    {
-      "symbol": "",
-      "contract": "4wGrWALZQjZy9rLwHp3pJBuqub42hfE694ez5jpFETCH",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4wgrwa: 4wGrWALZQjZy9rLwHp3pJBuqub42hfE694ez5jpFETCH The Man Behind Bitcoin Logo"
-    },
-    {
-      "symbol": "",
-      "contract": "51vkEsAG6rx5UYwmLGabjXF3qTQp9HViJZisMen9pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_51vkes: 51vkEsAG6rx5UYwmLGabjXF3qTQp9HViJZisMen9pump"
     }
   ],
   "x_adapter_status": [
