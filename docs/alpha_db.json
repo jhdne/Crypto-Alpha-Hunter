@@ -268,13 +268,13 @@
         0.75,
         0.75,
         0.75,
-        0.75,
         2.06,
         2.06,
         2.06,
         2.06,
         2.06,
         2.06,
+        1.46,
         1.46
       ],
       "trend_status": "窄幅震荡",
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 22:10",
+  "updated_at": "2026-12-15 22:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7661,6 +7661,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "HtbjrqziB8cobeTTwdZyycpy5Mi38iFaCxMGRXnCvrYW",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_htbjrq: HtbjrqziB8cobeTTwdZyycpy5Mi38iFaCxMGRXnCvrYW The bitcoin cat"
+    },
     {
       "symbol": "",
       "contract": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump",
@@ -7972,19 +7985,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_ap6rbs: Ap6rbs1rtGeLnanY5412u42JCjcvGQEH1zeugUMsLpdG"
-    },
-    {
-      "symbol": "",
-      "contract": "8DUC3xZyRaTa7yw19HWrRouYqCc8hCPzQ152q7gVpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8duc3x: 8DUC3xZyRaTa7yw19HWrRouYqCc8hCPzQ152q7gVpump Agent Mode Is Back"
     }
   ],
   "x_adapter_status": [
@@ -8008,7 +8008,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 25
     }
   ],
   "x_narratives": [],
