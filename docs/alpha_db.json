@@ -267,12 +267,12 @@
         1.76,
         1.76,
         1.76,
-        1.76,
         0.85,
         0.85,
         0.85,
         0.43,
         0.43,
+        0.75,
         0.75,
         0.75,
         0.75
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 20:30",
+  "updated_at": "2026-12-15 20:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7663,6 +7663,32 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "0xC840d8129B24107cff6E3E9fEa1118875C47fFFF",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xc840: 0xC840d8129B24107cff6E3E9fEa1118875C47fFFF OPPA/OPAI 오빠~"
+    },
+    {
+      "symbol": "",
+      "contract": "5NMwqniwzF5bwPT2rMtGPEKSv8LQddtyi9eC8Dux8SjZ",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_5nmwqn: 5NMwqniwzF5bwPT2rMtGPEKSv8LQddtyi9eC8Dux8SjZ viral af"
+    },
+    {
+      "symbol": "",
       "contract": "Ex8HN74ZCk7VvJLBiAHcPkB9peuNGz3z5G6pEwe5pump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7673,6 +7699,19 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_ex8hn7: Ex8HN74ZCk7VvJLBiAHcPkB9peuNGz3z5G6pEwe5pump Real-time Pokémon battles in your browser. Wi"
+    },
+    {
+      "symbol": "",
+      "contract": "0x9F9DBe5e425ca63b1abBBe37217FFF168069D81B",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x9f9d: 0x9F9DBe5e425ca63b1abBBe37217FFF168069D81B ︎︎⠀"
     },
     {
       "symbol": "",
@@ -7946,45 +7985,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x4d25: 0x4D2550D4cD43DAf8dDD1f904577cf2575D917777 You speak. Skydive does. Introducing Skydive in"
-    },
-    {
-      "symbol": "",
-      "contract": "r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_r8rgdh: r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump I launched our own official @reallucimusic: fu"
-    },
-    {
-      "symbol": "",
-      "contract": "6kJ59aCzAjgFHjuZSxm15Ap7y4749pvjjVqRH3bnr5uE",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6kj59a: 6kJ59aCzAjgFHjuZSxm15Ap7y4749pvjjVqRH3bnr5uE just a girl that wants to kms on-chain togeth"
-    },
-    {
-      "symbol": "",
-      "contract": "0x900574C12E28B4dfedf07C9Ba40562de02ab7777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x9005: 0x900574C12E28B4dfedf07C9Ba40562de02ab7777 모두의 AI (AI for All) — South Korea’s nationwide "
     }
   ],
   "x_adapter_status": [
@@ -8008,7 +8008,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 28
     }
   ],
   "x_narratives": [],
