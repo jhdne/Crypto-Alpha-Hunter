@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0006765,
+      "live_price": 0.0006624,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -12.96,
+      "live_roi_pct": -14.77,
       "max_drawdown_pct": -19.49,
       "roi_history": [
-        -10.32,
         -7.87,
         -8.16,
         -11.73,
@@ -275,7 +274,8 @@
         -16.61,
         -16.13,
         -12.62,
-        -12.96
+        -12.96,
+        -14.77
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -12.96,
+      "effective_roi_pct": -14.77,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 07:50",
+  "updated_at": "2026-12-15 08:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,9 +7447,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.88,
+    "avg_roi_pct": -6.91,
     "payoff_ratio": 2.42,
-    "expectancy_pct": -6.91,
+    "expectancy_pct": -6.93,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7665,29 +7665,29 @@
   "x_hot_tokens": [
     {
       "symbol": "",
-      "contract": "EJ1RbQZs1r1eTAnMTVfgGekgWt6nbHjNGqcn8prxpump",
+      "contract": "2DYNHMtaH1P3E2gq7LiRne1NN9Q1P5LDL38z1Wc9uYQ7",
       "chain_hint": "solana",
-      "mindshare_score": 23.8,
+      "mindshare_score": 23.4,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 X社交信号",
       "sources": [
-        "tavily_x"
+        "dex_x_profile"
       ],
-      "summary": "@x_search: Alpha Radar X: AI Crypto Alpha Agents (@alpharadarbot) # Alpha Radar X: AI Crypto Alpha Ag"
+      "summary": "@dex_x_profile_2dynhm: 2DYNHMtaH1P3E2gq7LiRne1NN9Q1P5LDL38z1Wc9uYQ7"
     },
     {
-      "symbol": "IRENE",
-      "contract": "",
+      "symbol": "",
+      "contract": "DgvJP8fBjJnH6rqEK9peQmRyDzpDL7C7VNdoVF3bpump",
       "chain_hint": "solana",
-      "mindshare_score": 23.8,
+      "mindshare_score": 23.4,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 X社交信号",
       "sources": [
-        "tavily_x"
+        "dex_x_profile"
       ],
-      "summary": "@x_search: Alpha Radar X: AI Crypto Alpha Agents (@alpharadarbot) # Alpha Radar X: AI Crypto Alpha Ag"
+      "summary": "@dex_x_profile_dgvjp8: DgvJP8fBjJnH6rqEK9peQmRyDzpDL7C7VNdoVF3bpump automatic lp provision"
     },
     {
       "symbol": "",
