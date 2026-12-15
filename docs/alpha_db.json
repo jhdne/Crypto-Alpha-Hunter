@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获25个X热点"
     }
   },
   "keywords": [
@@ -266,7 +266,6 @@
       "live_roi_pct": -0.7,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        0.85,
         -3.64,
         -3.55,
         -0.75,
@@ -276,6 +275,7 @@
         -0.82,
         -0.96,
         -0.51,
+        -0.7,
         -0.7,
         -0.7
       ],
@@ -7447,7 +7447,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 00:20",
+  "updated_at": "2026-12-16 00:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7673,6 +7673,110 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "o7nPTaFR2TNGe11vjiygKiqZXDM93FtULyyWvMbpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_o7npta: o7nPTaFR2TNGe11vjiygKiqZXDM93FtULyyWvMbpump"
+    },
+    {
+      "symbol": "",
+      "contract": "CYPfpRH9p5Siq2kTm5FpohyjEAsv8CZXZh6iaqjCpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_cypfpr: CYPfpRH9p5Siq2kTm5FpohyjEAsv8CZXZh6iaqjCpump up only isn't a slogan. it's the only stairca"
+    },
+    {
+      "symbol": "",
+      "contract": "8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8atton: 8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump XCAT"
+    },
+    {
+      "symbol": "",
+      "contract": "Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gq6ytz: Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD Meet Dogimus our official AI robot dog, built"
+    },
+    {
+      "symbol": "",
+      "contract": "Au3DRbDc5jZ45DyRZbwsDTXppspDNSBN3we2KpmLW7gS",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_au3drb: Au3DRbDc5jZ45DyRZbwsDTXppspDNSBN3we2KpmLW7gS Quanticular ($QUANTICULAR) is a Cash Payback "
+    },
+    {
+      "symbol": "QUANTICULAR",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_au3drb: Au3DRbDc5jZ45DyRZbwsDTXppspDNSBN3we2KpmLW7gS Quanticular ($QUANTICULAR) is a Cash Payback "
+    },
+    {
+      "symbol": "",
+      "contract": "0x685777D21ca3ECc6215Afb4858dF2081d07d2252",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x6857: 0x685777D21ca3ECc6215Afb4858dF2081d07d2252 King CatFish ($KCAT) is a purpose-driven Web3 i"
+    },
+    {
+      "symbol": "KCAT",
+      "contract": "",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x6857: 0x685777D21ca3ECc6215Afb4858dF2081d07d2252 King CatFish ($KCAT) is a purpose-driven Web3 i"
+    },
+    {
+      "symbol": "",
       "contract": "0xd08ff437a674571d7661A0D8AE9E324A6725CCCc",
       "chain_hint": "base",
       "mindshare_score": 23.4,
@@ -7891,97 +7995,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_dxx6yi: DXx6yiVhJusjGeQ3UHKXYE5aqUUpbCmoasod3uMgStmW Born from internet culture, apocalyptic fanta"
-    },
-    {
-      "symbol": "",
-      "contract": "7YAVGqvVUBjtmZGwA3ce95FcWwMZCVyCdbtgsWDPpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7yavgq: 7YAVGqvVUBjtmZGwA3ce95FcWwMZCVyCdbtgsWDPpump According to the official Nasdaq Glossary, PI"
-    },
-    {
-      "symbol": "",
-      "contract": "GXBVVTTfYUh31s5qqimnor1hjDigRrtUh1n32wJxpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gxbvvt: GXBVVTTfYUh31s5qqimnor1hjDigRrtUh1n32wJxpump"
-    },
-    {
-      "symbol": "",
-      "contract": "0xE60DbD0a5f03391e22eBd6e49D017FAB27327777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xe60d: 0xE60DbD0a5f03391e22eBd6e49D017FAB27327777"
-    },
-    {
-      "symbol": "",
-      "contract": "HvngjtgpvhtLvPUonErbYsMgfLPcr4ivMmx2AgQcpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hvngjt: HvngjtgpvhtLvPUonErbYsMgfLPcr4ivMmx2AgQcpump"
-    },
-    {
-      "symbol": "",
-      "contract": "3zR3LEHuWJiGvxHRmqKN838gDks9x7AdYNQeYAzqpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3zr3le: 3zR3LEHuWJiGvxHRmqKN838gDks9x7AdYNQeYAzqpump"
-    },
-    {
-      "symbol": "",
-      "contract": "EUypfCsHHLSLgAseAfBZuP3bV1aiR4CQFvnpivQEGvAu",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_euypfc: EUypfCsHHLSLgAseAfBZuP3bV1aiR4CQFvnpivQEGvAu"
-    },
-    {
-      "symbol": "",
-      "contract": "HtbjrqziB8cobeTTwdZyycpy5Mi38iFaCxMGRXnCvrYW",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_htbjrq: HtbjrqziB8cobeTTwdZyycpy5Mi38iFaCxMGRXnCvrYW The bitcoin cat"
     }
   ],
   "x_adapter_status": [
@@ -8005,7 +8018,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 23
+      "count": 24
     }
   ],
   "x_narratives": [],
