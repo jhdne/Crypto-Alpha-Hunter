@@ -265,12 +265,12 @@
       "max_drawdown_pct": -1.92,
       "roi_history": [
         1.76,
-        1.76,
         0.85,
         0.85,
         0.85,
         0.43,
         0.43,
+        0.75,
         0.75,
         0.75,
         0.75,
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 20:50",
+  "updated_at": "2026-12-15 21:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7663,6 +7663,19 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "3gRdsU8Qr7xA7vbTmUybuLgS6Cc7k38GWR6DGyjapump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3grdsu: 3gRdsU8Qr7xA7vbTmUybuLgS6Cc7k38GWR6DGyjapump"
+    },
+    {
+      "symbol": "",
       "contract": "77vepTBLvix8rv7pA1dANJy59V4oLJqR1nYHRqSApump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7673,6 +7686,19 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_77vept: 77vepTBLvix8rv7pA1dANJy59V4oLJqR1nYHRqSApump Our own language model, living fully on chain"
+    },
+    {
+      "symbol": "",
+      "contract": "0x7178D739fdF864846f85E5D0753c309ecB2BAaB5",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x7178: 0x7178D739fdF864846f85E5D0753c309ecB2BAaB5 ︎︎⠀"
     },
     {
       "symbol": "",
@@ -7959,32 +7985,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_9z8ktd: 9z8kTdus6hszwKZ9ByLQUfDAaSnmSQydZssbNS24pump Trade on paper. Withdraw real SOL. No deposit"
-    },
-    {
-      "symbol": "",
-      "contract": "0x4D2550D4cD43DAf8dDD1f904577cf2575D917777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x4d25: 0x4D2550D4cD43DAf8dDD1f904577cf2575D917777 You speak. Skydive does. Introducing Skydive in"
-    },
-    {
-      "symbol": "",
-      "contract": "r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_r8rgdh: r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump I launched our own official @reallucimusic: fu"
     }
   ],
   "x_adapter_status": [
@@ -8008,7 +8008,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 27
     }
   ],
   "x_narratives": [],
