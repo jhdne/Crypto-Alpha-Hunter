@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0006624,
+      "live_price": 0.000652,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -14.77,
+      "live_roi_pct": -16.11,
       "max_drawdown_pct": -19.49,
       "roi_history": [
-        -7.87,
         -8.16,
         -11.73,
         -12.08,
@@ -275,7 +274,8 @@
         -16.13,
         -12.62,
         -12.96,
-        -14.77
+        -14.77,
+        -16.11
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -14.77,
+      "effective_roi_pct": -16.11,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 08:01",
+  "updated_at": "2026-12-15 08:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,9 +7447,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.91,
+    "avg_roi_pct": -6.92,
     "payoff_ratio": 2.42,
-    "expectancy_pct": -6.93,
+    "expectancy_pct": -6.95,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7663,6 +7663,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "5tsjsU6fbH6yEQmB2vjxpUTfXuxCamazgqwzq7Gxpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_5tsjsu: 5tsjsU6fbH6yEQmB2vjxpUTfXuxCamazgqwzq7Gxpump"
+    },
     {
       "symbol": "",
       "contract": "2DYNHMtaH1P3E2gq7LiRne1NN9Q1P5LDL38z1Wc9uYQ7",
@@ -7974,19 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_do6gzf: Do6GzF6d5uMmVuLaKGqkzyjxmtpLybi9dLfBhyK2pump"
-    },
-    {
-      "symbol": "",
-      "contract": "59UVan4VydCJZUcXnbeaSNeAu6boizENB9iKrKagpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_59uvan: 59UVan4VydCJZUcXnbeaSNeAu6boizENB9iKrKagpump Launch on two launchpads at once. One market "
     }
   ],
   "x_adapter_status": [
