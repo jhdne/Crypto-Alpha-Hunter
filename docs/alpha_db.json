@@ -260,13 +260,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09819,
+      "live_price": 0.09921,
       "peak_price": 0.1016,
       "peak_roi_pct": 2.06,
-      "live_roi_pct": -1.37,
+      "live_roi_pct": -0.34,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        -0.7,
         -0.7,
         -0.7,
         -0.7,
@@ -277,7 +276,8 @@
         -1.75,
         -1.75,
         -2.39,
-        -1.37
+        -1.37,
+        -0.34
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -1.37,
+      "effective_roi_pct": -0.34,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7447,7 +7447,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 01:50",
+  "updated_at": "2026-12-16 02:00",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7455,9 +7455,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -7.06,
+    "avg_roi_pct": -7.05,
     "payoff_ratio": 2.59,
-    "expectancy_pct": -7.08,
+    "expectancy_pct": -7.07,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7671,6 +7671,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "HPtB7L65mfTwd4UQEKW3Fo5G1ASijF2iAXQEnDFnBTXh",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hptb7l: HPtB7L65mfTwd4UQEKW3Fo5G1ASijF2iAXQEnDFnBTXh PupStrategy is a treasury coin launched on Et"
+    },
+    {
+      "symbol": "PUPS",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hptb7l: HPtB7L65mfTwd4UQEKW3Fo5G1ASijF2iAXQEnDFnBTXh PupStrategy is a treasury coin launched on Et"
+    },
+    {
+      "symbol": "",
+      "contract": "FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_fkpp5z: FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump I made my own coin. had to. my music, my comm"
+    },
     {
       "symbol": "",
       "contract": "isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc",
@@ -7956,45 +7995,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_8atton: 8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump XCAT"
-    },
-    {
-      "symbol": "",
-      "contract": "Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gq6ytz: Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD Meet Dogimus our official AI robot dog, built"
-    },
-    {
-      "symbol": "",
-      "contract": "Au3DRbDc5jZ45DyRZbwsDTXppspDNSBN3we2KpmLW7gS",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_au3drb: Au3DRbDc5jZ45DyRZbwsDTXppspDNSBN3we2KpmLW7gS Quanticular ($QUANTICULAR) is a Payday coin d"
-    },
-    {
-      "symbol": "QUANTICULAR",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_au3drb: Au3DRbDc5jZ45DyRZbwsDTXppspDNSBN3we2KpmLW7gS Quanticular ($QUANTICULAR) is a Payday coin d"
     }
   ],
   "x_adapter_status": [
@@ -8018,7 +8018,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 25
     }
   ],
   "x_narratives": [],
