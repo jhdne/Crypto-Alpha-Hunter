@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.000753,
+      "live_price": 0.0007269,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -3.11,
+      "live_roi_pct": -6.47,
       "max_drawdown_pct": -19.49,
       "roi_history": [
-        -13.32,
         -12.62,
         -8.31,
         -6.47,
@@ -275,7 +274,8 @@
         -4.21,
         -2.02,
         -1.07,
-        -3.11
+        -3.11,
+        -6.47
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -3.11,
+      "effective_roi_pct": -6.47,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 11:10",
+  "updated_at": "2026-12-15 11:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,9 +7447,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.76,
+    "avg_roi_pct": -6.8,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.78,
+    "expectancy_pct": -6.82,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7769,6 +7769,45 @@
     },
     {
       "symbol": "",
+      "contract": "DdYobJgS5u7CvMVYSsKSW5QSncnuR5vfUWFZa5UaD2jZ",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ddyobj: DdYobJgS5u7CvMVYSsKSW5QSncnuR5vfUWFZa5UaD2jZ"
+    },
+    {
+      "symbol": "",
+      "contract": "0x303e669b9722a54345860c6bddb6E2E64B986C01",
+      "chain_hint": "base",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x303e: 0x303e669b9722a54345860c6bddb6E2E64B986C01 The ultimate currency."
+    },
+    {
+      "symbol": "",
+      "contract": "3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3hmkku: 3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump"
+    },
+    {
+      "symbol": "",
       "contract": "41Ct549FgNJreLTcuBhekDE1umDXCKXJueffiftzpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7948,45 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_hlszxb: HLSZxBtsx4hhLv2xACtS2wySNMzVHr5r2Yf3ZwPPMihQ Your favorite KOLs. Their wildest lore. One a"
-    },
-    {
-      "symbol": "",
-      "contract": "BPna4hXHewEjt9X67FZZs3tx6cqSbjCBRoneWqMxpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bpna4h: BPna4hXHewEjt9X67FZZs3tx6cqSbjCBRoneWqMxpump Help Frank Make It ($FRANK) is an interactive"
-    },
-    {
-      "symbol": "FRANK",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bpna4h: BPna4hXHewEjt9X67FZZs3tx6cqSbjCBRoneWqMxpump Help Frank Make It ($FRANK) is an interactive"
-    },
-    {
-      "symbol": "",
-      "contract": "0x0Fb09262828a699BAf1441Bd1b37527Cb32D7777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x0fb0: 0x0Fb09262828a699BAf1441Bd1b37527Cb32D7777 Powered by the new SHRINCSnet, Tessera lets you"
     }
   ],
   "x_adapter_status": [
