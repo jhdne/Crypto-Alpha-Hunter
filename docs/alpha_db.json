@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获23个X热点"
     }
   },
   "keywords": [
@@ -260,13 +260,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09904,
+      "live_price": 0.09885,
       "peak_price": 0.1016,
       "peak_roi_pct": 2.06,
-      "live_roi_pct": -0.51,
+      "live_roi_pct": -0.7,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        1.46,
         1.46,
         0.85,
         -3.64,
@@ -277,16 +276,17 @@
         -0.82,
         -0.82,
         -0.96,
-        -0.51
+        -0.51,
+        -0.7
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -0.51,
+      "effective_roi_pct": -0.7,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7447,7 +7447,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 00:02",
+  "updated_at": "2026-12-16 00:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7671,6 +7671,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "thiXocPcfepgAicS12gvrT6V9mJJEwPmuNAUAPrpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_thixoc: thiXocPcfepgAicS12gvrT6V9mJJEwPmuNAUAPrpump"
+    },
+    {
+      "symbol": "",
+      "contract": "4r718dsJM4N2CzuEmWmi5feSBPDTAS9rT4Fo6tUzpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4r718d: 4r718dsJM4N2CzuEmWmi5feSBPDTAS9rT4Fo6tUzpump"
+    },
+    {
+      "symbol": "",
+      "contract": "Dyye1cC59bBtjvEr3z7DcHoSJieW8ToRzXUDPNPgpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dyye1c: Dyye1cC59bBtjvEr3z7DcHoSJieW8ToRzXUDPNPgpump Hold a wave, get the next one"
+    },
     {
       "symbol": "",
       "contract": "5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump",
@@ -7930,58 +7969,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_htbjrq: HtbjrqziB8cobeTTwdZyycpy5Mi38iFaCxMGRXnCvrYW The bitcoin cat"
-    },
-    {
-      "symbol": "",
-      "contract": "7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7xh2su: 7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump Files and AI models, written into Solana."
-    },
-    {
-      "symbol": "",
-      "contract": "HxxVp5ym79MY2H9mnHtD47seybXoUw6VfvBimp4LpDR6",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hxxvp5: HxxVp5ym79MY2H9mnHtD47seybXoUw6VfvBimp4LpDR6"
-    },
-    {
-      "symbol": "",
-      "contract": "0x2b535b60aF6e2DC6A9BFDbFC338017617Ec559B1",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x2b53: 0x2b535b60aF6e2DC6A9BFDbFC338017617Ec559B1 ⚠️ DO NOT BUY THIS CONTRACT: GOAT IS MOVING TO "
-    },
-    {
-      "symbol": "",
-      "contract": "3oSMWPG252Vv5PN942khzaFTLqDPA982bQsuFprdpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3osmwp: 3oSMWPG252Vv5PN942khzaFTLqDPA982bQsuFprdpump VCAP is an AI-powered Web3 platform bringing "
     }
   ],
   "x_adapter_status": [
@@ -7998,12 +7985,6 @@
       "msg": "未配置 X_BEARER_TOKEN"
     },
     {
-      "name": "grok_x",
-      "ok": false,
-      "skipped": true,
-      "msg": "未配置 XAI_API_KEY"
-    },
-    {
       "name": "tavily_x",
       "ok": false,
       "count": 0
@@ -8011,7 +7992,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 23
+      "count": 22
     }
   ],
   "x_narratives": [],
