@@ -264,7 +264,6 @@
       "live_roi_pct": -1.92,
       "max_drawdown_pct": -1.92,
       "roi_history": [
-        0.02,
         0.35,
         0.35,
         -0.38,
@@ -272,6 +271,7 @@
         -0.38,
         -0.38,
         -1.73,
+        -1.92,
         -1.92,
         -1.92,
         -1.92,
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 14:50",
+  "updated_at": "2026-12-15 15:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7661,32 +7661,6 @@
     }
   ],
   "x_hot_tokens": [
-    {
-      "symbol": "",
-      "contract": "EJ1RbQZs1r1eTAnMTVfgGekgWt6nbHjNGqcn8prxpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@x_search: Alpha Radar X: AI Crypto Alpha Agents (@alpharadarbot) # Alpha Radar X: AI Crypto Alpha Ag"
-    },
-    {
-      "symbol": "IRENE",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@x_search: Alpha Radar X: AI Crypto Alpha Agents (@alpharadarbot) # Alpha Radar X: AI Crypto Alpha Ag"
-    },
     {
       "symbol": "",
       "contract": "F83noFnMfPMwTPVS8wzgF9XU8PeLR19bAyqJjpFmTTVY",
@@ -7985,6 +7959,32 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_ctttan: cTTTani3yVVVUPTofCWWTDeippUjaDm6KGSY2d5pump"
+    },
+    {
+      "symbol": "",
+      "contract": "HPz94iQnUsFy5SNNzSoE7T56no8s3EH2t5qA98QdYwFv",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hpz94i: HPz94iQnUsFy5SNNzSoE7T56no8s3EH2t5qA98QdYwFv"
+    },
+    {
+      "symbol": "",
+      "contract": "FpmNqSwJUrY5TQiCQJ3MrfkzAoKh63TPyoZJ18BPpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_fpmnqs: FpmNqSwJUrY5TQiCQJ3MrfkzAoKh63TPyoZJ18BPpump Project Dollar"
     }
   ],
   "x_adapter_status": [
