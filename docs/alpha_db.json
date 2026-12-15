@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0006808,
+      "live_price": 0.000679,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -12.4,
+      "live_roi_pct": -12.64,
       "max_drawdown_pct": -19.49,
       "roi_history": [
-        -15.45,
         -16.61,
         -16.13,
         -12.62,
@@ -275,7 +274,8 @@
         -16.33,
         -16.07,
         -17.46,
-        -12.4
+        -12.4,
+        -12.64
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -12.4,
+      "effective_roi_pct": -12.64,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 09:01",
+  "updated_at": "2026-12-15 09:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7664,19 +7664,6 @@
   ],
   "x_hot_tokens": [
     {
-      "symbol": "AXIS",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $AXIS Name: "
-    },
-    {
       "symbol": "TMX",
       "contract": "",
       "chain_hint": "solana",
@@ -7687,59 +7674,46 @@
       "sources": [
         "tavily_x"
       ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: T"
+      "summary": "@cexscan: cexscan on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: TermMax Marketcap: 2"
     },
     {
-      "symbol": "WARD",
-      "contract": "",
+      "symbol": "",
+      "contract": "BPna4hXHewEjt9X67FZZs3tx6cqSbjCBRoneWqMxpump",
       "chain_hint": "solana",
-      "mindshare_score": 23.8,
+      "mindshare_score": 23.4,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 X社交信号",
       "sources": [
-        "tavily_x"
+        "dex_x_profile"
       ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $WARD Name: "
+      "summary": "@dex_x_profile_bpna4h: BPna4hXHewEjt9X67FZZs3tx6cqSbjCBRoneWqMxpump Help Frank Make It ($FRANK) is an interactive"
     },
     {
-      "symbol": "SIB",
+      "symbol": "FRANK",
       "contract": "",
       "chain_hint": "solana",
-      "mindshare_score": 23.8,
+      "mindshare_score": 23.4,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 X社交信号",
       "sources": [
-        "tavily_x"
+        "dex_x_profile"
       ],
-      "summary": "@dacryptolady_: Crypto Lady on X: \"🕵️‍♂️ Alpha or Hype? Analyzing $SIB A new ERC-20 token has started gain"
+      "summary": "@dex_x_profile_bpna4h: BPna4hXHewEjt9X67FZZs3tx6cqSbjCBRoneWqMxpump Help Frank Make It ($FRANK) is an interactive"
     },
     {
-      "symbol": "NOT",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
+      "symbol": "",
+      "contract": "0x0Fb09262828a699BAf1441Bd1b37527Cb32D7777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 X社交信号",
       "sources": [
-        "tavily_x"
+        "dex_x_profile"
       ],
-      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
-    },
-    {
-      "symbol": "SKR",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+      "summary": "@dex_x_profile_0x0fb0: 0x0Fb09262828a699BAf1441Bd1b37527Cb32D7777 Powered by the new SHRINCSnet, Tessera lets you"
     },
     {
       "symbol": "",
@@ -7987,6 +7961,32 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_8rx4pi: 8Rx4Pi7fj3rgpXWkzAUWWAWAU5L76o7eN2VJ3pMYpump Sell any pumpfun coin with one post, or one c"
+    },
+    {
+      "symbol": "",
+      "contract": "9oCkeMpqiHdaJDuqeoNGvcDy4H9P1YNJEARyL2ybaiVE",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9ockem: 9oCkeMpqiHdaJDuqeoNGvcDy4H9P1YNJEARyL2ybaiVE Digital persistence infrastructure on Solana."
+    },
+    {
+      "symbol": "",
+      "contract": "6wJBzDYoe7Pxw2DaupFou4XFMUmnHAaRAzVXiy93pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6wjbzd: 6wJBzDYoe7Pxw2DaupFou4XFMUmnHAaRAzVXiy93pump"
     }
   ],
   "x_adapter_status": [
