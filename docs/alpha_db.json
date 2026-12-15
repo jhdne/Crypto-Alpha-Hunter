@@ -266,7 +266,6 @@
       "live_roi_pct": 3.06,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        -0.34,
         2.46,
         2.46,
         2.46,
@@ -276,6 +275,7 @@
         2.36,
         2.36,
         4.17,
+        3.06,
         3.06,
         3.06
       ],
@@ -7447,7 +7447,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 03:50",
+  "updated_at": "2026-12-16 04:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7671,6 +7671,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "DWJjMTpuDbNe96WothLPzS9WLBzabY6jKwNCcpE37b5Z",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dwjjmt: DWJjMTpuDbNe96WothLPzS9WLBzabY6jKwNCcpE37b5Z"
+    },
+    {
+      "symbol": "",
+      "contract": "FYLzx7Evdy1Gyv3ABvKgeS3NfoEeF41rpyBtctFU4NSq",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_fylzx7: FYLzx7Evdy1Gyv3ABvKgeS3NfoEeF41rpyBtctFU4NSq $TRENCHES is a Bitcoin Rune treasury powered "
+    },
+    {
+      "symbol": "TRENCHES",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_fylzx7: FYLzx7Evdy1Gyv3ABvKgeS3NfoEeF41rpyBtctFU4NSq $TRENCHES is a Bitcoin Rune treasury powered "
+    },
     {
       "symbol": "",
       "contract": "4kbWaCvSviGiVwsZd9XhtZGyHDGkVFyBZYXrFAMFpump",
@@ -7956,45 +7995,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_4afou4: 4AFoU4qHs29T4PSjy1xpJHhcuLCGuPZK5Jcpd7J3pump The market had been dead for so long that nob"
-    },
-    {
-      "symbol": "",
-      "contract": "7AfqPzRTW4AP9Ecw8L8YbxHA1UvGQiVKVUqDwkQ3pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7afqpz: 7AfqPzRTW4AP9Ecw8L8YbxHA1UvGQiVKVUqDwkQ3pump My official launch"
-    },
-    {
-      "symbol": "",
-      "contract": "7Uu5i3PvD7U82p6G6oyJHk7jT4rVXoTCtHYdBemhpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7uu5i3: 7Uu5i3PvD7U82p6G6oyJHk7jT4rVXoTCtHYdBemhpump crash game"
-    },
-    {
-      "symbol": "",
-      "contract": "AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ahkqdu: AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump doge put on a frog hat and now nobody knows i"
     }
   ],
   "x_adapter_status": [
