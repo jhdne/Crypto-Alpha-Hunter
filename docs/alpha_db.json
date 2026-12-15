@@ -268,9 +268,10 @@
         0.0,
         0.0,
         0.0,
+        0.02,
         0.02
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
@@ -7430,7 +7431,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 12:50",
+  "updated_at": "2026-12-15 13:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7655,8 +7656,8 @@
   ],
   "x_hot_tokens": [
     {
-      "symbol": "AXIS",
-      "contract": "",
+      "symbol": "",
+      "contract": "EJ1RbQZs1r1eTAnMTVfgGekgWt6nbHjNGqcn8prxpump",
       "chain_hint": "solana",
       "mindshare_score": 23.8,
       "unique_authors": 1,
@@ -7665,10 +7666,10 @@
       "sources": [
         "tavily_x"
       ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $AXIS Name: "
+      "summary": "@x_search: Alpha Radar X: AI Crypto Alpha Agents (@alpharadarbot) # Alpha Radar X: AI Crypto Alpha Ag"
     },
     {
-      "symbol": "TMX",
+      "symbol": "IRENE",
       "contract": "",
       "chain_hint": "solana",
       "mindshare_score": 23.8,
@@ -7678,59 +7679,20 @@
       "sources": [
         "tavily_x"
       ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: T"
+      "summary": "@x_search: Alpha Radar X: AI Crypto Alpha Agents (@alpharadarbot) # Alpha Radar X: AI Crypto Alpha Ag"
     },
     {
-      "symbol": "WARD",
-      "contract": "",
+      "symbol": "",
+      "contract": "7VdRBsP9RpjMRVTkpDiDSwY23SbffCP6osjrtUZqpump",
       "chain_hint": "solana",
-      "mindshare_score": 23.8,
+      "mindshare_score": 23.4,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 X社交信号",
       "sources": [
-        "tavily_x"
+        "dex_x_profile"
       ],
-      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $WARD Name: "
-    },
-    {
-      "symbol": "SIB",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@dacryptolady_: Crypto Lady on X: \"🕵️‍♂️ Alpha or Hype? Analyzing $SIB A new ERC-20 token has started gain"
-    },
-    {
-      "symbol": "NOT",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
-    },
-    {
-      "symbol": "SKR",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.8,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+      "summary": "@dex_x_profile_7vdrbs: 7VdRBsP9RpjMRVTkpDiDSwY23SbffCP6osjrtUZqpump assface"
     },
     {
       "symbol": "",
@@ -7978,6 +7940,45 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_e1xpuj: E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump"
+    },
+    {
+      "symbol": "",
+      "contract": "GvK7kdub963HEtZxJ8Xdm9p9QviBruiKQjd16UzTpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gvk7kd: GvK7kdub963HEtZxJ8Xdm9p9QviBruiKQjd16UzTpump"
+    },
+    {
+      "symbol": "",
+      "contract": "KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_keskds: KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw Kestrel is a Solana-engine chain where every u"
+    },
+    {
+      "symbol": "KESTREL",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_keskds: KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw Kestrel is a Solana-engine chain where every u"
     }
   ],
   "x_adapter_status": [
