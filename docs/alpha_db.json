@@ -264,13 +264,13 @@
       "live_roi_pct": 2.06,
       "max_drawdown_pct": -1.92,
       "roi_history": [
-        0.43,
         0.75,
         0.75,
         0.75,
         0.75,
         0.75,
         0.75,
+        2.06,
         2.06,
         2.06,
         2.06,
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 21:50",
+  "updated_at": "2026-12-15 22:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7661,6 +7661,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_knjq51: KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump Elon Musk just upgraded the future of money. F"
+    },
     {
       "symbol": "",
       "contract": "E8weBgRTZoAzmreCUHdXhZ2t2zBtcHgsJ4zsLnm3pump",
@@ -7972,19 +7985,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_byaa1s: Byaa1S6qqD4x1BW9arnZS7L6pxe5Gwp7MyWxKpGUrips"
-    },
-    {
-      "symbol": "",
-      "contract": "0xe927A4375d0c9e04a36692BBC4B73FaFC5957777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xe927: 0xe927A4375d0c9e04a36692BBC4B73FaFC5957777 Mooncoin to the moon 🌙"
     }
   ],
   "x_adapter_status": [
@@ -8008,7 +8008,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 28
     }
   ],
   "x_narratives": [],
