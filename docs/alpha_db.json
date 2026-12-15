@@ -264,7 +264,6 @@
       "live_roi_pct": 0.85,
       "max_drawdown_pct": -1.92,
       "roi_history": [
-        1.05,
         1.16,
         1.36,
         1.36,
@@ -275,6 +274,7 @@
         1.76,
         1.76,
         1.76,
+        0.85,
         0.85
       ],
       "trend_status": "窄幅震荡",
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 19:10",
+  "updated_at": "2026-12-15 19:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7661,6 +7661,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "Ap6rbs1rtGeLnanY5412u42JCjcvGQEH1zeugUMsLpdG",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ap6rbs: Ap6rbs1rtGeLnanY5412u42JCjcvGQEH1zeugUMsLpdG"
+    },
     {
       "symbol": "",
       "contract": "8DUC3xZyRaTa7yw19HWrRouYqCc8hCPzQ152q7gVpump",
@@ -7972,19 +7985,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_hsqirr: HSQirrvXW3CDg5jrL9JdQp97KW6Uzk7Xfkp7Z9PQpump illusion Illusionification"
-    },
-    {
-      "symbol": "",
-      "contract": "6W277f4vrbzeHH8BaPvbX1GQHhef5KJedFzhcVt6L84i",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6w277f: 6W277f4vrbzeHH8BaPvbX1GQHhef5KJedFzhcVt6L84i launch coins into the singularity. an experim"
     }
   ],
   "x_adapter_status": [
