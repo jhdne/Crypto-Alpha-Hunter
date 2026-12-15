@@ -264,9 +264,10 @@
       "live_roi_pct": 0.0,
       "max_drawdown_pct": 0.0,
       "roi_history": [
+        0.0,
         0.0
       ],
-      "trend_status": "新入选",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
@@ -7426,22 +7427,22 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 12:10",
+  "updated_at": "2026-12-15 12:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
     "last_evolved_at": "2026-12-14 16:20",
     "last_evolved_closed_count": 77,
-    "win_rate_pct": 22.5,
-    "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.98,
-    "payoff_ratio": 2.41,
-    "expectancy_pct": -7.0,
-    "total_tested": 80,
-    "closed_count": 78,
+    "win_rate_pct": 21.5,
+    "mfe_win_rate_pct": 34.2,
+    "avg_roi_pct": -7.13,
+    "payoff_ratio": 2.55,
+    "expectancy_pct": -7.15,
+    "total_tested": 79,
+    "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 61笔, 胜率26.2%, 中位-20.0%, 盈亏比2.58 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
+    "attribution_summary": "🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:4个） | 错失的标的均在高点出现放量派发迹象或买盘占比偏弱，需加强实时监控和买盘分析。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7651,6 +7652,136 @@
   ],
   "x_hot_tokens": [
     {
+      "symbol": "AXIS",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $AXIS Name: "
+    },
+    {
+      "symbol": "TMX",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: T"
+    },
+    {
+      "symbol": "WARD",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $WARD Name: "
+    },
+    {
+      "symbol": "SIB",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@dacryptolady_: Crypto Lady on X: \"🕵️‍♂️ Alpha or Hype? Analyzing $SIB A new ERC-20 token has started gain"
+    },
+    {
+      "symbol": "NOT",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "SKR",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "",
+      "contract": "cTTTani3yVVVUPTofCWWTDeippUjaDm6KGSY2d5pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ctttan: cTTTani3yVVVUPTofCWWTDeippUjaDm6KGSY2d5pump"
+    },
+    {
+      "symbol": "",
+      "contract": "HPz94iQnUsFy5SNNzSoE7T56no8s3EH2t5qA98QdYwFv",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hpz94i: HPz94iQnUsFy5SNNzSoE7T56no8s3EH2t5qA98QdYwFv"
+    },
+    {
+      "symbol": "",
+      "contract": "FpmNqSwJUrY5TQiCQJ3MrfkzAoKh63TPyoZJ18BPpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_fpmnqs: FpmNqSwJUrY5TQiCQJ3MrfkzAoKh63TPyoZJ18BPpump Project Dollar"
+    },
+    {
+      "symbol": "",
+      "contract": "0x822362eC8362e2Db8eAFCbf82b965c0418BB7777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x8223: 0x822362eC8362e2Db8eAFCbf82b965c0418BB7777 Meet Bokshimi The adorable face of Korea's AI f"
+    },
+    {
       "symbol": "",
       "contract": "3nVaq7LajxbrwV2uxY64Qx8K5ZbU71qskfvtPzC2BD4M",
       "chain_hint": "solana",
@@ -7844,136 +7975,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_keskds: KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw Kestrel is a Solana-engine chain where every u"
-    },
-    {
-      "symbol": "",
-      "contract": "4Grbb8nHgJQytMp4HQGSHEFH3CUfYboenWC5jiX4STNK",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4grbb8: 4Grbb8nHgJQytMp4HQGSHEFH3CUfYboenWC5jiX4STNK CryptoScamCoin (CSC) was scarmbled by Anthrop"
-    },
-    {
-      "symbol": "",
-      "contract": "2qARZ7dAp31qG13EvaMXUdsNY5EWBbfPymAdp1Xkp3wM",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2qarz7: 2qARZ7dAp31qG13EvaMXUdsNY5EWBbfPymAdp1Xkp3wM"
-    },
-    {
-      "symbol": "",
-      "contract": "22jFpmMc5E5jHzry8ncTCSwd5UyMQ2mQguEy2pqHpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_22jfpm: 22jFpmMc5E5jHzry8ncTCSwd5UyMQ2mQguEy2pqHpump LUCI is an autonomous AI recording artist cre"
-    },
-    {
-      "symbol": "",
-      "contract": "8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8fadlc: 8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump moon was the warm-up lap. parked on saturn, p"
-    },
-    {
-      "symbol": "",
-      "contract": "2oa38LraV7FWTbF4vfiuAHvYMAgPoC6em4RuGPuvFYR3",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2oa38l: 2oa38LraV7FWTbF4vfiuAHvYMAgPoC6em4RuGPuvFYR3"
-    },
-    {
-      "symbol": "",
-      "contract": "BUAik8v51DU5ooAn3Ybx7Wmfx511CFdcFqwXPK6Fpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_buaik8: BUAik8v51DU5ooAn3Ybx7Wmfx511CFdcFqwXPK6Fpump With the push of a button, a domino effect on"
-    },
-    {
-      "symbol": "",
-      "contract": "AA16HzqLDBCECkU5Xs64EebrVYajoxoZ7vUPcBoTpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_aa16hz: AA16HzqLDBCECkU5Xs64EebrVYajoxoZ7vUPcBoTpump I am BabyPino"
-    },
-    {
-      "symbol": "",
-      "contract": "7uqxWNRc6j5Ybiao9it86kzHhGfmKgDAJn2yNy2Jpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7uqxwn: 7uqxWNRc6j5Ybiao9it86kzHhGfmKgDAJn2yNy2Jpump"
-    },
-    {
-      "symbol": "",
-      "contract": "HLSZxBtsx4hhLv2xACtS2wySNMzVHr5r2Yf3ZwPPMihQ",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hlszxb: HLSZxBtsx4hhLv2xACtS2wySNMzVHr5r2Yf3ZwPPMihQ Your favorite KOLs. Their wildest lore. One a"
-    },
-    {
-      "symbol": "",
-      "contract": "BPna4hXHewEjt9X67FZZs3tx6cqSbjCBRoneWqMxpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bpna4h: BPna4hXHewEjt9X67FZZs3tx6cqSbjCBRoneWqMxpump Help Frank Make It ($FRANK) is an interactive"
     }
   ],
   "x_adapter_status": [
@@ -7997,7 +7998,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 26
     }
   ],
   "x_narratives": [],
