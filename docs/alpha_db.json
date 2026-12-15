@@ -265,7 +265,6 @@
       "max_drawdown_pct": -1.92,
       "roi_history": [
         0.02,
-        0.02,
         0.35,
         0.35,
         -0.38,
@@ -273,6 +272,7 @@
         -0.38,
         -0.38,
         -1.73,
+        -1.92,
         -1.92,
         -1.92,
         -1.92
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 14:40",
+  "updated_at": "2026-12-15 14:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7741,6 +7741,19 @@
     },
     {
       "symbol": "",
+      "contract": "8ZRtLwvPtjhY8ih9BxSfv5foSWZsfRfukGqhGZyAETCH",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8zrtlw: 8ZRtLwvPtjhY8ih9BxSfv5foSWZsfRfukGqhGZyAETCH A letter to AI hidden on Bitcoin in 2016. 75 "
+    },
+    {
+      "symbol": "",
       "contract": "HSQirrvXW3CDg5jrL9JdQp97KW6Uzk7Xfkp7Z9PQpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7972,19 +7985,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_ctttan: cTTTani3yVVVUPTofCWWTDeippUjaDm6KGSY2d5pump"
-    },
-    {
-      "symbol": "",
-      "contract": "HPz94iQnUsFy5SNNzSoE7T56no8s3EH2t5qA98QdYwFv",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hpz94i: HPz94iQnUsFy5SNNzSoE7T56no8s3EH2t5qA98QdYwFv"
     }
   ],
   "x_adapter_status": [
