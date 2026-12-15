@@ -266,7 +266,6 @@
       "live_roi_pct": 3.06,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        -1.37,
         -0.34,
         2.46,
         2.46,
@@ -277,6 +276,7 @@
         2.36,
         2.36,
         4.17,
+        3.06,
         3.06
       ],
       "trend_status": "窄幅震荡",
@@ -7447,7 +7447,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 03:40",
+  "updated_at": "2026-12-16 03:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7671,6 +7671,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "4kbWaCvSviGiVwsZd9XhtZGyHDGkVFyBZYXrFAMFpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4kbwac: 4kbWaCvSviGiVwsZd9XhtZGyHDGkVFyBZYXrFAMFpump"
+    },
+    {
+      "symbol": "",
+      "contract": "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_f4gebe: F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7 Ultima is a PvE launchpad on Solana for devs "
+    },
     {
       "symbol": "",
       "contract": "FNSo5QGmxQ8EnpYbgEijjUHzPz3a5Jx6X4GYfv2punch",
@@ -7969,32 +7995,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_ahkqdu: AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump doge put on a frog hat and now nobody knows i"
-    },
-    {
-      "symbol": "",
-      "contract": "47CfRhKSnUNdL4GnRTy5tcXiNKqXdua3pDg49Fhipump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_47cfrh: 47CfRhKSnUNdL4GnRTy5tcXiNKqXdua3pDg49Fhipump TwoIdiots 🤪 One brain cell, zero common sense"
-    },
-    {
-      "symbol": "TWO",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_47cfrh: 47CfRhKSnUNdL4GnRTy5tcXiNKqXdua3pDg49Fhipump TwoIdiots 🤪 One brain cell, zero common sense"
     }
   ],
   "x_adapter_status": [
