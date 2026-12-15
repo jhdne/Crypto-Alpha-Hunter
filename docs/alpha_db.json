@@ -265,13 +265,13 @@
       "max_drawdown_pct": -1.92,
       "roi_history": [
         -0.73,
-        -0.73,
         0.41,
         1.05,
         1.16,
         1.36,
         1.36,
         1.36,
+        1.76,
         1.76,
         1.76,
         1.76,
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 18:40",
+  "updated_at": "2026-12-15 18:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7661,6 +7661,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "8DUC3xZyRaTa7yw19HWrRouYqCc8hCPzQ152q7gVpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8duc3x: 8DUC3xZyRaTa7yw19HWrRouYqCc8hCPzQ152q7gVpump Agent Mode Is Back"
+    },
+    {
+      "symbol": "",
+      "contract": "63Y1khPxWFSZFUsDsTAMhgB896hFZqmGuf1seR5zpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_63y1kh: 63Y1khPxWFSZFUsDsTAMhgB896hFZqmGuf1seR5zpump"
+    },
+    {
+      "symbol": "",
+      "contract": "9KFzHmexurC66AbB5Xupz9kgfpeRmgkTdM7LMoWpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9kfzhm: 9KFzHmexurC66AbB5Xupz9kgfpeRmgkTdM7LMoWpump Holder rewards that grow exponentially Launch "
+    },
     {
       "symbol": "",
       "contract": "9cPvxRyo2LfhYARyvojVwfDKFs7hKXzQKcKHjLVjpump",
@@ -7946,45 +7985,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_6w277f: 6W277f4vrbzeHH8BaPvbX1GQHhef5KJedFzhcVt6L84i launch coins into the singularity. an experim"
-    },
-    {
-      "symbol": "",
-      "contract": "E1XMja2Q1PtQREe7d7jZNWwHqhJcQPpGs1YxUYrtpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_e1xmja: E1XMja2Q1PtQREe7d7jZNWwHqhJcQPpGs1YxUYrtpump Emoji2Emoji is a viral Japanese chat platform"
-    },
-    {
-      "symbol": "",
-      "contract": "ir7oJ3fKfBSpiV9QQa7WTaa52NpcTBk3ffq444Xpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ir7oj3: ir7oJ3fKfBSpiV9QQa7WTaa52NpcTBk3ffq444Xpump Non Fungible Agent or NFA turns your NFT into "
-    },
-    {
-      "symbol": "",
-      "contract": "W7qgjR86T3hbghev2dXsEJyr1bsk2U59VmnTPzFMkK3",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_w7qgjr: W7qgjR86T3hbghev2dXsEJyr1bsk2U59VmnTPzFMkK3 The OG coin for Nikumaru."
     }
   ],
   "x_adapter_status": [
@@ -8008,7 +8008,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 29
     }
   ],
   "x_narratives": [],
