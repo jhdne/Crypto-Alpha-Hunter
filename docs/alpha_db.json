@@ -260,13 +260,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.102,
+      "live_price": 0.1019,
       "peak_price": 0.102,
       "peak_roi_pct": 2.46,
-      "live_roi_pct": 2.46,
+      "live_roi_pct": 2.36,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        -1.75,
         -1.75,
         -1.75,
         -2.39,
@@ -277,7 +276,8 @@
         2.46,
         2.46,
         2.46,
-        2.46
+        2.46,
+        2.36
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 2.46,
+      "effective_roi_pct": 2.36,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7447,7 +7447,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 03:01",
+  "updated_at": "2026-12-16 03:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7671,6 +7671,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "CFSi6dEDjTycxn4BSm6epyof2cuwkZzvXHPkV5xpumpc",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_cfsi6d: CFSi6dEDjTycxn4BSm6epyof2cuwkZzvXHPkV5xpumpc A portal into a simpler time Launched on Pump"
+    },
+    {
+      "symbol": "",
+      "contract": "EEeSEcauCAvDhuTd95UV9r8tCSg13cpna3JThBYxpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_eeesec: EEeSEcauCAvDhuTd95UV9r8tCSg13cpna3JThBYxpump TWODEGENS x TWOSTRANGERS"
+    },
     {
       "symbol": "",
       "contract": "CeWJDS4WV4HVHAE3nSZGvnN56NFm4rGSeEodzg7ppump",
@@ -7969,32 +7995,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_isouat: isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc Private midpoint execution on Solana. Orders a"
-    },
-    {
-      "symbol": "",
-      "contract": "WCv2LGZ7ySWhsEUuVzRzDQrN5qB1WaPZg4KLXRhHACK",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_wcv2lg: WCv2LGZ7ySWhsEUuVzRzDQrN5qB1WaPZg4KLXRhHACK Quantum-resistant cloud provider. Zero-trust s"
-    },
-    {
-      "symbol": "",
-      "contract": "95vCj6Yke2qWogABgFWvPbnAxEn52tTGLydf5Noyo53a",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_95vcj6: 95vCj6Yke2qWogABgFWvPbnAxEn52tTGLydf5Noyo53a"
     }
   ],
   "x_adapter_status": [
