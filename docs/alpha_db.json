@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获25个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
     }
   },
   "keywords": [
@@ -266,7 +266,6 @@
       "roi_history": [
         2.06,
         2.06,
-        2.06,
         1.46,
         1.46,
         0.85,
@@ -275,9 +274,10 @@
         -0.75,
         -1.82,
         -1.82,
+        -0.82,
         -0.82
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 23:30",
+  "updated_at": "2026-12-15 23:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7661,6 +7661,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_fnbyap: FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump The perfect tech for ONLY UP. Nonstop buys, a"
+    },
+    {
+      "symbol": "",
+      "contract": "HbAXfijC1radeosfLzJaQEjoNi7vfVtEoDbCqxmwLbnt",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hbaxfi: HbAXfijC1radeosfLzJaQEjoNi7vfVtEoDbCqxmwLbnt"
+    },
     {
       "symbol": "",
       "contract": "0xDcDd3A0425770Fea7f4D90FD8810e08FDe6b2CA9",
@@ -7946,45 +7972,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_2tlvlv: 2TLvLvAe82LgGx8qqUSe1szB1ARWbBLshB4txMrwETCH bitcat"
-    },
-    {
-      "symbol": "",
-      "contract": "0x447Aaf1Be8F4A8dE8bC44F0D8b24aBD1556D7777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x447a: 0x447Aaf1Be8F4A8dE8bC44F0D8b24aBD1556D7777 Encrypted Cash On BNB"
-    },
-    {
-      "symbol": "",
-      "contract": "0x3824B9e789968F52369f8984B0438Ee4D5A27777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x3824: 0x3824B9e789968F52369f8984B0438Ee4D5A27777"
-    },
-    {
-      "symbol": "",
-      "contract": "D3S1zZ5RoM2rBuWRRcZQowfPz7TaxHpGhaEU1B24pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_d3s1zz: D3S1zZ5RoM2rBuWRRcZQowfPz7TaxHpGhaEU1B24pump OTC for pumpfun coins, wherever you trade. On"
     }
   ],
   "x_adapter_status": [
@@ -8008,7 +7995,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 23
     }
   ],
   "x_narratives": [],
