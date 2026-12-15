@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0006503,
+      "live_price": 0.0006523,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -16.33,
+      "live_roi_pct": -16.07,
       "max_drawdown_pct": -19.49,
       "roi_history": [
-        -12.08,
         -19.49,
         -11.88,
         -15.45,
@@ -275,7 +274,8 @@
         -14.77,
         -16.11,
         -19.2,
-        -16.33
+        -16.33,
+        -16.07
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -16.33,
+      "effective_roi_pct": -16.07,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 08:30",
+  "updated_at": "2026-12-15 08:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,9 +7447,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.93,
+    "avg_roi_pct": -6.92,
     "payoff_ratio": 2.42,
-    "expectancy_pct": -6.95,
+    "expectancy_pct": -6.94,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7663,6 +7663,97 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "AXIS",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $AXIS Name: "
+    },
+    {
+      "symbol": "TMX",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $TMX Name: T"
+    },
+    {
+      "symbol": "WARD",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@cexscan: cexscan · live CEX scanner on X: \"New token listed on Binance Alpha!! Symbol: $WARD Name: "
+    },
+    {
+      "symbol": "SIB",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@dacryptolady_: Crypto Lady on X: \"🕵️‍♂️ Alpha or Hype? Analyzing $SIB A new ERC-20 token has started gain"
+    },
+    {
+      "symbol": "NOT",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "SKR",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.8,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@imcryptopus: Secret Apps on X: \"#Binance #Alpha has announced the listing of a new token, Seeker (SKR)."
+    },
+    {
+      "symbol": "",
+      "contract": "HtsDreRE48zwqDL8GYRxfjhxF9CKVL5VXX8QHtJ7Bdqk",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_htsdre: HtsDreRE48zwqDL8GYRxfjhxF9CKVL5VXX8QHtJ7Bdqk"
+    },
     {
       "symbol": "",
       "contract": "7hDkBt2HhcRJtMQrTVEVMY7XvJbekRrXxe1FbS39pump",
@@ -7896,97 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_3uqykz: 3uQYkZWe74R7EpB1xqALksmuZ8YMcv8xEXnibhdqpump"
-    },
-    {
-      "symbol": "",
-      "contract": "sniffWhHCwxD4ogcGk6E1mBcysByPWKHTLFXTxbyD2y",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_sniffw: sniffWhHCwxD4ogcGk6E1mBcysByPWKHTLFXTxbyD2y Sniffing out fake tech on Solana. Tag me under"
-    },
-    {
-      "symbol": "",
-      "contract": "GQ8TeKJR8cXpz2gXVxpG6JurB81rpf9tRtpMEB1kLcnZ",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gq8tek: GQ8TeKJR8cXpz2gXVxpG6JurB81rpf9tRtpMEB1kLcnZ"
-    },
-    {
-      "symbol": "",
-      "contract": "8A16CbETL6h3vV3ygzbUd4C7pwsbVxFDPrN7GE3wpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8a16cb: 8A16CbETL6h3vV3ygzbUd4C7pwsbVxFDPrN7GE3wpump Justice for HamX"
-    },
-    {
-      "symbol": "",
-      "contract": "Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ary73s: Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump enlisted at the top, still saluting the chart"
-    },
-    {
-      "symbol": "",
-      "contract": "3JQFbt8kqT93twtptwmVyjN34yg3jc3Hw4ASAJ5zpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3jqfbt: 3JQFbt8kqT93twtptwmVyjN34yg3jc3Hw4ASAJ5zpump Launch with 20% of your supply already secure"
-    },
-    {
-      "symbol": "",
-      "contract": "BHnjTE8J5G415Bcj1tFjjLPGazqLj6xPCAz1dV8EMTx4",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bhnjte: BHnjTE8J5G415Bcj1tFjjLPGazqLj6xPCAz1dV8EMTx4"
-    },
-    {
-      "symbol": "",
-      "contract": "BecvMtA2jh7W5NPqQQgM1PtpT6J9CXSknqgJ5T4cRCbX",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_becvmt: BecvMtA2jh7W5NPqQQgM1PtpT6J9CXSknqgJ5T4cRCbX hey skydive make me rich lol"
     }
   ],
   "x_adapter_status": [
