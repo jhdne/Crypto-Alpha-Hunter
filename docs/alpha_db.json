@@ -264,7 +264,6 @@
       "live_roi_pct": 1.36,
       "max_drawdown_pct": -1.92,
       "roi_history": [
-        -1.92,
         -1.77,
         -1.43,
         -1.67,
@@ -275,9 +274,10 @@
         0.41,
         1.05,
         1.16,
+        1.36,
         1.36
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 17:47:15 (UTC+8)",
+  "updated_at": "2026-12-15 17:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7999,12 +7999,6 @@
       "ok": false,
       "skipped": true,
       "msg": "未配置 X_BEARER_TOKEN"
-    },
-    {
-      "name": "grok_x",
-      "ok": false,
-      "skipped": true,
-      "msg": "未配置 XAI_API_KEY"
     },
     {
       "name": "tavily_x",
