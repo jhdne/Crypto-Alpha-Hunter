@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获25个X热点"
     }
   },
   "keywords": [
@@ -258,13 +258,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09774,
+      "live_price": 0.09873,
       "peak_price": 0.1016,
       "peak_roi_pct": 2.06,
-      "live_roi_pct": -1.82,
+      "live_roi_pct": -0.82,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        2.06,
         2.06,
         2.06,
         2.06,
@@ -275,16 +274,17 @@
         -3.55,
         -0.75,
         -1.82,
-        -1.82
+        -1.82,
+        -0.82
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -1.82,
+      "effective_roi_pct": -0.82,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 23:20",
+  "updated_at": "2026-12-15 23:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7445,9 +7445,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -7.06,
+    "avg_roi_pct": -7.05,
     "payoff_ratio": 2.59,
-    "expectancy_pct": -7.09,
+    "expectancy_pct": -7.07,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7661,6 +7661,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0xDcDd3A0425770Fea7f4D90FD8810e08FDe6b2CA9",
+      "chain_hint": "base",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xdcdd: 0xDcDd3A0425770Fea7f4D90FD8810e08FDe6b2CA9 GenLayer is a decentralized Layer 2 blockchain "
+    },
+    {
+      "symbol": "",
+      "contract": "4duLjE359JkRvVM5pFBkLfzMSUAtwTmCN6jLCkJ4Four",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4dulje: 4duLjE359JkRvVM5pFBkLfzMSUAtwTmCN6jLCkJ4Four $FOUR is the utility token of FourStrangers, "
+    },
+    {
+      "symbol": "FOUR",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4dulje: 4duLjE359JkRvVM5pFBkLfzMSUAtwTmCN6jLCkJ4Four $FOUR is the utility token of FourStrangers, "
+    },
     {
       "symbol": "",
       "contract": "3kQGB3hU1jBwJxBJ8cQZiQ7PGte9e4rZD4GcAVNwpump",
@@ -7946,32 +7985,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_d3s1zz: D3S1zZ5RoM2rBuWRRcZQowfPz7TaxHpGhaEU1B24pump OTC for pumpfun coins, wherever you trade. On"
-    },
-    {
-      "symbol": "",
-      "contract": "0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x6bbc: 0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777 The yellow goat"
-    },
-    {
-      "symbol": "",
-      "contract": "2L3osTrWX8tbHFHLTbFFQ2esWxp1MKv8QSk7pSKDpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2l3ost: 2L3osTrWX8tbHFHLTbFFQ2esWxp1MKv8QSk7pSKDpump"
     }
   ],
   "x_adapter_status": [
