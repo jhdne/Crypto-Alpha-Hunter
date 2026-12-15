@@ -267,7 +267,6 @@
       "max_drawdown_pct": -3.64,
       "roi_history": [
         -0.82,
-        -0.82,
         -0.96,
         -0.51,
         -0.7,
@@ -277,6 +276,7 @@
         -0.7,
         -0.7,
         -1.48,
+        -1.75,
         -1.75
       ],
       "trend_status": "窄幅震荡",
@@ -7447,7 +7447,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 01:10",
+  "updated_at": "2026-12-16 01:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7671,6 +7671,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "AEsHsQEssWWjgCzdHXqGfbDcDtF56N8LzbvCKMdfpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_aeshsq: AEsHsQEssWWjgCzdHXqGfbDcDtF56N8LzbvCKMdfpump A prediction market built on Solana. Take a P"
+    },
+    {
+      "symbol": "",
+      "contract": "Hkk41ZLFfP67FsSa2z1vkB4bXaj76DLWtnYi28Lopump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hkk41z: Hkk41ZLFfP67FsSa2z1vkB4bXaj76DLWtnYi28Lopump"
+    },
     {
       "symbol": "",
       "contract": "BN7CNzvgBSehst32Rzq79spPqznP66YceufGomEmpump",
@@ -7969,32 +7995,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_thixoc: thiXocPcfepgAicS12gvrT6V9mJJEwPmuNAUAPrpump"
-    },
-    {
-      "symbol": "",
-      "contract": "4r718dsJM4N2CzuEmWmi5feSBPDTAS9rT4Fo6tUzpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4r718d: 4r718dsJM4N2CzuEmWmi5feSBPDTAS9rT4Fo6tUzpump"
-    },
-    {
-      "symbol": "",
-      "contract": "5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5pr6fc: 5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump two strangers. one anonymous chat. two beats "
     }
   ],
   "x_adapter_status": [
