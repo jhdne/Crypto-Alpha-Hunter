@@ -258,13 +258,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.0988,
+      "live_price": 0.09774,
       "peak_price": 0.1016,
       "peak_roi_pct": 2.06,
-      "live_roi_pct": -0.75,
+      "live_roi_pct": -1.82,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        2.06,
         2.06,
         2.06,
         2.06,
@@ -275,16 +274,17 @@
         0.85,
         -3.64,
         -3.55,
-        -0.75
+        -0.75,
+        -1.82
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -0.75,
+      "effective_roi_pct": -1.82,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7437,7 +7437,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 23:01",
+  "updated_at": "2026-12-15 23:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7445,9 +7445,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -7.05,
+    "avg_roi_pct": -7.06,
     "payoff_ratio": 2.59,
-    "expectancy_pct": -7.07,
+    "expectancy_pct": -7.09,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7661,6 +7661,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "7YAVGqvVUBjtmZGwA3ce95FcWwMZCVyCdbtgsWDPpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7yavgq: 7YAVGqvVUBjtmZGwA3ce95FcWwMZCVyCdbtgsWDPpump According to the official Nasdaq Glossary, PI"
+    },
+    {
+      "symbol": "",
+      "contract": "GXBVVTTfYUh31s5qqimnor1hjDigRrtUh1n32wJxpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gxbvvt: GXBVVTTfYUh31s5qqimnor1hjDigRrtUh1n32wJxpump"
+    },
     {
       "symbol": "",
       "contract": "8bxnS2TExJ2tVB1bzDBfSEFxEER8cvYHtbNePmqipump",
@@ -7946,32 +7972,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_77vept: 77vepTBLvix8rv7pA1dANJy59V4oLJqR1nYHRqSApump Our own language model, living fully on chain"
-    },
-    {
-      "symbol": "",
-      "contract": "0x7178D739fdF864846f85E5D0753c309ecB2BAaB5",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x7178: 0x7178D739fdF864846f85E5D0753c309ecB2BAaB5 ︎︎⠀"
-    },
-    {
-      "symbol": "",
-      "contract": "0xC840d8129B24107cff6E3E9fEa1118875C47fFFF",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xc840: 0xC840d8129B24107cff6E3E9fEa1118875C47fFFF OPPA/OPAI 오빠~"
     }
   ],
   "x_adapter_status": [
