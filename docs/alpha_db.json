@@ -258,10 +258,10 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09957,
-      "peak_price": 0.09957,
-      "peak_roi_pct": 0.02,
-      "live_roi_pct": 0.02,
+      "live_price": 0.0999,
+      "peak_price": 0.0999,
+      "peak_roi_pct": 0.35,
+      "live_roi_pct": 0.35,
       "max_drawdown_pct": 0.0,
       "roi_history": [
         0.0,
@@ -269,16 +269,17 @@
         0.0,
         0.0,
         0.02,
-        0.02
+        0.02,
+        0.35
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.02,
+      "effective_roi_pct": 0.35,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7431,7 +7432,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 13:01",
+  "updated_at": "2026-12-15 13:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7683,6 +7684,58 @@
     },
     {
       "symbol": "",
+      "contract": "r86FxNyR9KY1Cry7XEw2ZUAQHZpRDpg3GGd7h5Npump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_r86fxn: r86FxNyR9KY1Cry7XEw2ZUAQHZpRDpg3GGd7h5Npump homeless"
+    },
+    {
+      "symbol": "",
+      "contract": "5GAEZWdABZbhPAPdYov12RHFNKhM5AWWcT69uekbETCH",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_5gaezw: 5GAEZWdABZbhPAPdYov12RHFNKhM5AWWcT69uekbETCH RuneBall is the Bitcoin Rune with a jackpot. "
+    },
+    {
+      "symbol": "RUNEBALL",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_5gaezw: 5GAEZWdABZbhPAPdYov12RHFNKhM5AWWcT69uekbETCH RuneBall is the Bitcoin Rune with a jackpot. "
+    },
+    {
+      "symbol": "",
+      "contract": "EvLbrd8sCLrdmUBwZFAGXYDQ8xzGvDQDgUHxbU6sEUPH",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_evlbrd: EvLbrd8sCLrdmUBwZFAGXYDQ8xzGvDQDgUHxbU6sEUPH"
+    },
+    {
+      "symbol": "",
       "contract": "7VdRBsP9RpjMRVTkpDiDSwY23SbffCP6osjrtUZqpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7927,58 +7980,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_41ct54: 41Ct549FgNJreLTcuBhekDE1umDXCKXJueffiftzpump"
-    },
-    {
-      "symbol": "",
-      "contract": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_e1xpuj: E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump"
-    },
-    {
-      "symbol": "",
-      "contract": "GvK7kdub963HEtZxJ8Xdm9p9QviBruiKQjd16UzTpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gvk7kd: GvK7kdub963HEtZxJ8Xdm9p9QviBruiKQjd16UzTpump"
-    },
-    {
-      "symbol": "",
-      "contract": "KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_keskds: KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw Kestrel is a Solana-engine chain where every u"
-    },
-    {
-      "symbol": "KESTREL",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_keskds: KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw Kestrel is a Solana-engine chain where every u"
     }
   ],
   "x_adapter_status": [
