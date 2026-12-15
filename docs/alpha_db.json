@@ -260,13 +260,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1037,
+      "live_price": 0.1026,
       "peak_price": 0.1037,
       "peak_roi_pct": 4.17,
-      "live_roi_pct": 4.17,
+      "live_roi_pct": 3.06,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        -2.39,
         -1.37,
         -0.34,
         2.46,
@@ -277,16 +276,17 @@
         2.46,
         2.36,
         2.36,
-        4.17
+        4.17,
+        3.06
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 4.17,
+      "effective_roi_pct": 3.06,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7447,7 +7447,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 03:30",
+  "updated_at": "2026-12-16 03:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7455,7 +7455,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -6.99,
+    "avg_roi_pct": -7.0,
     "payoff_ratio": 2.55,
     "expectancy_pct": -7.06,
     "total_tested": 80,
@@ -7671,6 +7671,71 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "FNSo5QGmxQ8EnpYbgEijjUHzPz3a5Jx6X4GYfv2punch",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_fnso5q: FNSo5QGmxQ8EnpYbgEijjUHzPz3a5Jx6X4GYfv2punch Punch is a little monkey who lives on a mount"
+    },
+    {
+      "symbol": "",
+      "contract": "8Qs6dBPCw7EVcxXHpWJrNvUqYnMLfR4RivdWi3zFpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8qs6db: 8Qs6dBPCw7EVcxXHpWJrNvUqYnMLfR4RivdWi3zFpump"
+    },
+    {
+      "symbol": "",
+      "contract": "HZx1pgVb81ubXpa95xXfE7UQuWzjhrvH2JmwKV4FETCH",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hzx1pg: HZx1pgVb81ubXpa95xXfE7UQuWzjhrvH2JmwKV4FETCH How much for some ANIME BITCOIN - ELON MUSK? "
+    },
+    {
+      "symbol": "",
+      "contract": "8MXutEfRLTZ6XW2EEFvGTtyjKGYLXmnAAiMENE2kpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8mxute: 8MXutEfRLTZ6XW2EEFvGTtyjKGYLXmnAAiMENE2kpump Christmas is coming to Solana"
+    },
+    {
+      "symbol": "",
+      "contract": "9qaj3NxuBaxCAvFg6PeJyhVwBdyn35fTx6z4bmSApump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9qaj3n: 9qaj3NxuBaxCAvFg6PeJyhVwBdyn35fTx6z4bmSApump A language model that runs entirely on Solana"
+    },
     {
       "symbol": "",
       "contract": "GLC282XmyaChfhgiZdwzX5EJMovvUbejG4RkkzZuiZQ8",
@@ -7930,71 +7995,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_47cfrh: 47CfRhKSnUNdL4GnRTy5tcXiNKqXdua3pDg49Fhipump TwoIdiots 🤪 One brain cell, zero common sense"
-    },
-    {
-      "symbol": "",
-      "contract": "69vvioMuhhPeL6EZjSHxgDecy7Xu4n37KtPt5MtgCwtX",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_69vvio: 69vvioMuhhPeL6EZjSHxgDecy7Xu4n37KtPt5MtgCwtX"
-    },
-    {
-      "symbol": "",
-      "contract": "y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_y85ylc: y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump Chat with a random X user. No sign in required"
-    },
-    {
-      "symbol": "",
-      "contract": "J9cCi9qpyvTPqYbwiDF3ctZ8PiQ2orA1vJqo394Hpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_j9cci9: J9cCi9qpyvTPqYbwiDF3ctZ8PiQ2orA1vJqo394Hpump Hold $ICEBERG, get paid SOL every round. The "
-    },
-    {
-      "symbol": "ICEBERG",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_j9cci9: J9cCi9qpyvTPqYbwiDF3ctZ8PiQ2orA1vJqo394Hpump Hold $ICEBERG, get paid SOL every round. The "
-    },
-    {
-      "symbol": "",
-      "contract": "3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3qzjwt: 3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump The SpaceX Squirrel hoards rocket fuel, steal"
     }
   ],
   "x_adapter_status": [
@@ -8018,7 +8018,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 27
     }
   ],
   "x_narratives": [],
