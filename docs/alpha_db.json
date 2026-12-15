@@ -267,7 +267,6 @@
       "max_drawdown_pct": -3.64,
       "roi_history": [
         3.06,
-        3.06,
         2.66,
         2.66,
         2.66,
@@ -275,6 +274,7 @@
         3.77,
         5.27,
         5.07,
+        1.56,
         1.56,
         1.56,
         1.56
@@ -7447,7 +7447,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 05:40",
+  "updated_at": "2026-12-16 05:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7671,6 +7671,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_beqpyh: BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR A marketplace for intelligence"
+    },
+    {
+      "symbol": "",
+      "contract": "HkahWqk5M8n5rHrZxcpBdDbRvu56UB3eduZXpWSVbMSb",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hkahwq: HkahWqk5M8n5rHrZxcpBdDbRvu56UB3eduZXpWSVbMSb"
+    },
+    {
+      "symbol": "",
+      "contract": "F9krCM7conm2AVAFVNhr2JCqvwW5UMD5SNmgLdbipump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_f9krcm: F9krCM7conm2AVAFVNhr2JCqvwW5UMD5SNmgLdbipump"
+    },
     {
       "symbol": "",
       "contract": "5VEM89VrzM4w9hsv6ZNszbp99tZCDx7JzxQ5StQMpump",
@@ -7956,45 +7995,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_gdto46: GDTo46nFeJg1vRPRLVBbsMThQeWygPihQrN7Avfapump Ding Dong! Avon Calling! Novas twin sister Av"
-    },
-    {
-      "symbol": "",
-      "contract": "0x621E395044A721896A5bd9da2947d2CcF39aC8E5",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x621e: 0x621E395044A721896A5bd9da2947d2CcF39aC8E5 Nothing to see here, this is fine."
-    },
-    {
-      "symbol": "",
-      "contract": "AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_aheqsf: AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump Two cats walked into a chat. Nobody left. $2C"
-    },
-    {
-      "symbol": "",
-      "contract": "0x1694957c722753132A5B05D38A4bde50F7c56eCA",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x1694: 0x1694957c722753132A5B05D38A4bde50F7c56eCA 90% DOWN? NOT SELLING. AI APOCALYPSE. BLOOD PFP"
     }
   ],
   "x_adapter_status": [
@@ -8018,7 +8018,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 26
     }
   ],
   "x_narratives": [],
