@@ -258,13 +258,12 @@
       "catalyst": "X热度0分，买盘63.7%，交叉验证78分",
       "found_at": "2026-12-14 17:01",
       "recommended_price": 0.0007772,
-      "live_price": 0.0007445,
+      "live_price": 0.0007615,
       "peak_price": 0.0008199,
       "peak_roi_pct": 5.49,
-      "live_roi_pct": -4.21,
+      "live_roi_pct": -2.02,
       "max_drawdown_pct": -19.49,
       "roi_history": [
-        -17.46,
         -12.4,
         -12.64,
         -13.32,
@@ -275,7 +274,8 @@
         -0.91,
         -4.54,
         -9.02,
-        -4.21
+        -4.21,
+        -2.02
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -4.21,
+      "effective_roi_pct": -2.02,
       "chg_7d": 0.0,
       "ath_drop": 0.0,
       "commits_4w": 0,
@@ -7439,7 +7439,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 10:40",
+  "updated_at": "2026-12-15 10:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7447,9 +7447,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 35.0,
-    "avg_roi_pct": -6.77,
-    "payoff_ratio": 2.43,
-    "expectancy_pct": -6.8,
+    "avg_roi_pct": -6.75,
+    "payoff_ratio": 2.44,
+    "expectancy_pct": -6.77,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7769,6 +7769,32 @@
     },
     {
       "symbol": "",
+      "contract": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_e1xpuj: E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump"
+    },
+    {
+      "symbol": "",
+      "contract": "GvK7kdub963HEtZxJ8Xdm9p9QviBruiKQjd16UzTpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gvk7kd: GvK7kdub963HEtZxJ8Xdm9p9QviBruiKQjd16UzTpump"
+    },
+    {
+      "symbol": "",
       "contract": "KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7961,32 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_3nbkpt: 3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S"
-    },
-    {
-      "symbol": "",
-      "contract": "FCcEsB6JuQKyb5QRQu7auZV7B96Du7APehLeBbjzpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_fccesb: FCcEsB6JuQKyb5QRQu7auZV7B96Du7APehLeBbjzpump"
-    },
-    {
-      "symbol": "",
-      "contract": "0xD9b1Fe151E363375Be29fCefaAB194916Ff6B64D",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xd9b1: 0xD9b1Fe151E363375Be29fCefaAB194916Ff6B64D peacetime is over. the chain is under siege and"
     }
   ],
   "x_adapter_status": [
