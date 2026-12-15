@@ -266,7 +266,6 @@
       "live_roi_pct": 2.46,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        -0.7,
         -1.48,
         -1.75,
         -1.75,
@@ -274,6 +273,7 @@
         -2.39,
         -1.37,
         -0.34,
+        2.46,
         2.46,
         2.46,
         2.46,
@@ -7447,7 +7447,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 02:40",
+  "updated_at": "2026-12-16 02:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7671,6 +7671,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "5j6LdQmnmvyUf4yWb8faiQDL3h9QjRhMWtnqX7LfsUkF",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_5j6ldq: 5j6LdQmnmvyUf4yWb8faiQDL3h9QjRhMWtnqX7LfsUkF The first protocol that rewards its holders i"
+    },
+    {
+      "symbol": "",
+      "contract": "8jLR5ruRhxR9oCJM5qib5nPBNyDBYoZJchpT8u68pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8jlr5r: 8jLR5ruRhxR9oCJM5qib5nPBNyDBYoZJchpT8u68pump"
+    },
     {
       "symbol": "",
       "contract": "4AFoU4qHs29T4PSjy1xpJHhcuLCGuPZK5Jcpd7J3pump",
@@ -7969,32 +7995,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_bn7cnz: BN7CNzvgBSehst32Rzq79spPqznP66YceufGomEmpump Hold $REFLECT and your bag grows by itself"
-    },
-    {
-      "symbol": "",
-      "contract": "HbES1BS1i5kdMsPEvczVs2d4QJFiWbPpC2tDAYRgpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hbes1b: HbES1BS1i5kdMsPEvczVs2d4QJFiWbPpC2tDAYRgpump two strangers. one chat. two moons orbiting… "
-    },
-    {
-      "symbol": "",
-      "contract": "jKWEfMXTr4qiahvgk269nd9TiJajgYoPyBPpEFftime",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_jkwefm: jKWEfMXTr4qiahvgk269nd9TiJajgYoPyBPpEFftime A computational time machine for Solana. Rewin"
     }
   ],
   "x_adapter_status": [
@@ -8018,7 +8018,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 26
     }
   ],
   "x_narratives": [],
