@@ -266,6 +266,7 @@
       "roi_history": [
         0.0,
         0.0,
+        0.0,
         0.0
       ],
       "trend_status": "窄幅震荡",
@@ -7428,7 +7429,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 12:30",
+  "updated_at": "2026-12-15 12:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7732,6 +7733,19 @@
     },
     {
       "symbol": "",
+      "contract": "0xBE395248818AcFd346b4B9Ec8af23EdC7df07Dc7",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xbe39: 0xBE395248818AcFd346b4B9Ec8af23EdC7df07Dc7 Vitalik AI"
+    },
+    {
+      "symbol": "",
       "contract": "ANEvqGDf75obqNuYtze9QE3mai14mqqJmZqTKJdTpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7963,19 +7977,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_e1xpuj: E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump"
-    },
-    {
-      "symbol": "",
-      "contract": "GvK7kdub963HEtZxJ8Xdm9p9QviBruiKQjd16UzTpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gvk7kd: GvK7kdub963HEtZxJ8Xdm9p9QviBruiKQjd16UzTpump"
     }
   ],
   "x_adapter_status": [
@@ -7999,7 +8000,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 28
     }
   ],
   "x_narratives": [],
