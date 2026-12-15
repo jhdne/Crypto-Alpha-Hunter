@@ -258,16 +258,15 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09917,
+      "live_price": 0.09783,
       "peak_price": 0.0999,
       "peak_roi_pct": 0.35,
-      "live_roi_pct": -0.38,
-      "max_drawdown_pct": -0.38,
+      "live_roi_pct": -1.73,
+      "max_drawdown_pct": -1.73,
       "roi_history": [
         0.0,
         0.0,
         0.0,
-        0.0,
         0.02,
         0.02,
         0.35,
@@ -275,7 +274,8 @@
         -0.38,
         -0.38,
         -0.38,
-        -0.38
+        -0.38,
+        -1.73
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -284,7 +284,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -0.38,
+      "effective_roi_pct": -1.73,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -292,7 +292,7 @@
       "tvl_usd": 0.0,
       "tvl_change_7d": 0.0,
       "protocol_fees_24h": 0.0,
-      "failure_root_cause": ""
+      "failure_root_cause": "no_x_narrative"
     },
     {
       "name": "Avengers Doomsday",
@@ -7437,22 +7437,22 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-15 14:00",
+  "updated_at": "2026-12-15 14:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
     "last_evolved_at": "2026-12-14 16:20",
     "last_evolved_closed_count": 77,
-    "win_rate_pct": 21.5,
-    "mfe_win_rate_pct": 34.2,
-    "avg_roi_pct": -7.13,
-    "payoff_ratio": 2.55,
-    "expectancy_pct": -7.15,
-    "total_tested": 79,
+    "win_rate_pct": 21.2,
+    "mfe_win_rate_pct": 33.8,
+    "avg_roi_pct": -7.06,
+    "payoff_ratio": 2.59,
+    "expectancy_pct": -7.08,
+    "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74 | 🏛️ 叙事价值: 19笔, 胜率10.5%, 中位-19.1%, 盈亏比2.25",
+    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-19.0%, 盈亏比2.4 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:4个） | 错失的标的均在高点出现放量派发迹象或买盘占比偏弱，需加强实时监控和买盘分析。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7741,6 +7741,32 @@
     },
     {
       "symbol": "",
+      "contract": "E1XMja2Q1PtQREe7d7jZNWwHqhJcQPpGs1YxUYrtpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_e1xmja: E1XMja2Q1PtQREe7d7jZNWwHqhJcQPpGs1YxUYrtpump Emoji2Emoji is a viral Japanese chat platform"
+    },
+    {
+      "symbol": "",
+      "contract": "ir7oJ3fKfBSpiV9QQa7WTaa52NpcTBk3ffq444Xpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ir7oj3: ir7oJ3fKfBSpiV9QQa7WTaa52NpcTBk3ffq444Xpump Non Fungible Agent or NFA turns your NFT into "
+    },
+    {
+      "symbol": "",
       "contract": "W7qgjR86T3hbghev2dXsEJyr1bsk2U59VmnTPzFMkK3",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7959,32 +7985,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_3nvaq7: 3nVaq7LajxbrwV2uxY64Qx8K5ZbU71qskfvtPzC2BD4M"
-    },
-    {
-      "symbol": "",
-      "contract": "6udufjQuumHVGKvwUVCTv9JizhqZH2zAANxHPhBpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6udufj: 6udufjQuumHVGKvwUVCTv9JizhqZH2zAANxHPhBpump Type a Roblox-style or play-to-earn game, play"
-    },
-    {
-      "symbol": "",
-      "contract": "9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9dx8ga: 9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump"
     }
   ],
   "x_adapter_status": [
@@ -8008,7 +8008,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 28
     }
   ],
   "x_narratives": [],
