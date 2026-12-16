@@ -265,13 +265,13 @@
       "live_roi_pct": -0.17,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        -0.11,
         -0.06,
         -0.06,
         -0.06,
         -0.06,
         0.13,
         0.13,
+        -0.17,
         -0.17,
         -0.17,
         -0.17,
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 20:50",
+  "updated_at": "2026-12-16 21:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7666,6 +7666,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "ONE",
+      "contract": "",
+      "chain_hint": "sui",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x86fe: 0x86fed5485164dcb0acfa9c7901c2c2648d3d6c33bb00fbcf5a2b87683447877f::suipump_ccc::SUIPUMP_C"
+    },
+    {
+      "symbol": "",
+      "contract": "8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8rkisy: 8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump Tetsuo"
+    },
     {
       "symbol": "",
       "contract": "FSo8RQoQqjBTioveFhggJk4FfXETfgVuzRxQiXSQpump",
@@ -7964,32 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_2mqgg1: 2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump"
-    },
-    {
-      "symbol": "",
-      "contract": "FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_feb24g: FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump Every legend starts at zero."
-    },
-    {
-      "symbol": "",
-      "contract": "8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8nvnra: 8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump The meme launchpad on Solana, now with Bitcoi"
     }
   ],
   "x_adapter_status": [
