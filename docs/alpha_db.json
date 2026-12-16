@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 14 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": false,
@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获25个X热点"
     }
   },
   "keywords": [
@@ -268,12 +268,12 @@
       "max_drawdown_pct": -3.64,
       "roi_history": [
         2.66,
-        2.66,
         2.86,
         3.47,
         3.26,
         3.26,
         3.26,
+        2.56,
         2.56,
         2.56,
         2.56,
@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 13:44:18 (UTC+8)",
+  "updated_at": "2026-12-16 13:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7730,6 +7730,19 @@
     },
     {
       "symbol": "",
+      "contract": "8c8XRT9TUyLZyhRPs7gC5vo7zaHPUQfPBhvxpAYypump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8c8xrt: 8c8XRT9TUyLZyhRPs7gC5vo7zaHPUQfPBhvxpAYypump Yapp is an onchain social platform built on S"
+    },
+    {
+      "symbol": "",
       "contract": "FDyjYFZbxHnLsxqfF18y8GAi1NXYVnCm64uSThHFpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -8003,12 +8016,6 @@
       "msg": "未配置 X_BEARER_TOKEN"
     },
     {
-      "name": "grok_x",
-      "ok": false,
-      "skipped": true,
-      "msg": "未配置 XAI_API_KEY"
-    },
-    {
       "name": "tavily_x",
       "ok": false,
       "count": 0
@@ -8016,7 +8023,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 23
+      "count": 24
     }
   ],
   "x_narratives": [],
