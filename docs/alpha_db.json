@@ -259,16 +259,15 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09938,
+      "live_price": 0.09942,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": -0.17,
+      "live_roi_pct": -0.13,
       "max_drawdown_pct": -3.64,
       "roi_history": [
         -0.06,
         -0.06,
         -0.06,
-        -0.06,
         0.13,
         0.13,
         -0.17,
@@ -276,16 +275,17 @@
         -0.17,
         -0.17,
         -0.17,
-        -0.17
+        -0.17,
+        -0.13
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -0.17,
+      "effective_roi_pct": -0.13,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 21:01",
+  "updated_at": "2026-12-16 21:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7667,6 +7667,45 @@
   ],
   "x_hot_tokens": [
     {
+      "symbol": "",
+      "contract": "DwjLJckTydP9jApj3PmURQLjmaZH1hYqJgQtzyrHpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dwjljc: DwjLJckTydP9jApj3PmURQLjmaZH1hYqJgQtzyrHpump The tetsuo ecosystem is gaining momentum. I f"
+    },
+    {
+      "symbol": "",
+      "contract": "DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dgnhqq: DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc Staying alive is winning. Together, lets beco"
+    },
+    {
+      "symbol": "",
+      "contract": "KQBDAU6nn1X6LMoHiv4BKV2vU6FoafUh5Q7hzKipump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_kqbdau: KQBDAU6nn1X6LMoHiv4BKV2vU6FoafUh5Q7hzKipump Launch a coin and it hires an AI founder. The "
+    },
+    {
       "symbol": "ONE",
       "contract": "",
       "chain_hint": "sui",
@@ -7691,19 +7730,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_8rkisy: 8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump Tetsuo"
-    },
-    {
-      "symbol": "",
-      "contract": "FSo8RQoQqjBTioveFhggJk4FfXETfgVuzRxQiXSQpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_fso8rq: FSo8RQoQqjBTioveFhggJk4FfXETfgVuzRxQiXSQpump A creature-collecting poker roguelike in your"
     },
     {
       "symbol": "",
@@ -7964,32 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_13rkgs: 13rkgSU3DYpPiabS7nMi9tWvkL2n744KXDdEtmfHpump"
-    },
-    {
-      "symbol": "",
-      "contract": "8ATYw5PXLsfJE3KmXzn7P7n3tdkxte7L1QNa8LfZzeNz",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8atyw5: 8ATYw5PXLsfJE3KmXzn7P7n3tdkxte7L1QNa8LfZzeNz"
-    },
-    {
-      "symbol": "",
-      "contract": "2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2mqgg1: 2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump"
     }
   ],
   "x_adapter_status": [
