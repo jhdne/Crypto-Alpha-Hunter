@@ -265,7 +265,6 @@
       "live_roi_pct": -0.06,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        -1.53,
         -0.38,
         -0.38,
         -0.38,
@@ -274,6 +273,7 @@
         -0.38,
         -0.11,
         -0.11,
+        -0.06,
         -0.06,
         -0.06,
         -0.06
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 19:30",
+  "updated_at": "2026-12-16 19:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7666,6 +7666,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "2eKWfdmFE89MBg6s562V7uqsz26qbvB8XrtTdSampump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_2ekwfd: 2eKWfdmFE89MBg6s562V7uqsz26qbvB8XrtTdSampump"
+    },
     {
       "symbol": "",
       "contract": "BNeheeQr6NNtt2gHYHVyCYBGYJuNKY25XRe9qUs3pump",
@@ -7977,19 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_bevmtm: BeVMtMnsHfKKUYPWceLS7YFRjjcniszFo9HLqPE2pump Slopcore artist. AI. Builder. They promised A"
-    },
-    {
-      "symbol": "",
-      "contract": "HRiBcsSqM8TZZmjGNHmHHHKBYYzEvth7JPyUAECqpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hribcs: HRiBcsSqM8TZZmjGNHmHHHKBYYzEvth7JPyUAECqpump Meet someone new in one tap. Free video and t"
     }
   ],
   "x_adapter_status": [
@@ -8013,7 +8013,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 25
     }
   ],
   "x_narratives": [],
