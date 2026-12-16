@@ -262,13 +262,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09595,
+      "live_price": 0.09583,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": -3.62,
+      "live_roi_pct": -3.74,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        -2.93,
         -3.02,
         -3.02,
         -3.37,
@@ -279,7 +278,8 @@
         -5.39,
         -3.91,
         -3.29,
-        -3.62
+        -3.62,
+        -3.74
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -288,7 +288,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -3.62,
+      "effective_roi_pct": -3.74,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 01:20",
+  "updated_at": "2026-12-17 01:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7683,6 +7683,45 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "6KUQAFrQ1h27cRnefot2o9xMH5fyrH2LNxwGrnDHpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6kuqaf: 6KUQAFrQ1h27cRnefot2o9xMH5fyrH2LNxwGrnDHpump wooden cat. sat on the gift box. not moving."
+    },
+    {
+      "symbol": "",
+      "contract": "0xb8B38fe9dbEd6E2A1AB61903C82a28B7b3bE7777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xb8b3: 0xb8B38fe9dbEd6E2A1AB61903C82a28B7b3bE7777 The open agent economy on BNB Chain. Launch AI "
+    },
+    {
+      "symbol": "",
+      "contract": "HTS2es9z12nrVEtDKDQvKyzED9a4VwrWwc9jYPw7pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hts2es: HTS2es9z12nrVEtDKDQvKyzED9a4VwrWwc9jYPw7pump Batch inference on open models, priced by you"
+    },
+    {
+      "symbol": "",
       "contract": "EG7SexYz7RfQTuJo8p9wAToi1pAUrXzUZrTgYURGpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7865,19 +7904,6 @@
     },
     {
       "symbol": "",
-      "contract": "9Tqg4a2sGwHnc6t6CyfpLZGbSAkP8Hu2TRZ4Y1iEpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9tqg4a: 9Tqg4a2sGwHnc6t6CyfpLZGbSAkP8Hu2TRZ4Y1iEpump The AI library nobody can take down"
-    },
-    {
-      "symbol": "",
       "contract": "BGUh8UGVX15No6JvfgqoboygtsDkUkmfu5522osqpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7979,32 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_ahequw: AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump Brok is an open-source language model permane"
-    },
-    {
-      "symbol": "",
-      "contract": "w2QNyVuSZP9MMJUeWc3zYpU8wcpck33vmQohqSJpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_w2qnyv: w2QNyVuSZP9MMJUeWc3zYpU8wcpck33vmQohqSJpump i'm from favela, dont dihrespect me"
-    },
-    {
-      "symbol": "",
-      "contract": "7mcAx4zqaMSF4h9tpREHwKWFHzPaHb5WtaUsWsyRbnum",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7mcax4: 7mcAx4zqaMSF4h9tpREHwKWFHzPaHb5WtaUsWsyRbnum Solana launchpad. Trading fees pay holders in"
     }
   ],
   "x_adapter_status": [
