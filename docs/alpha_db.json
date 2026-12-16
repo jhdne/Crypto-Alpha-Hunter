@@ -263,13 +263,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1005,
+      "live_price": 0.1004,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": 0.95,
+      "live_roi_pct": 0.85,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        -0.04,
         -0.04,
         -0.04,
         -0.3,
@@ -280,7 +279,8 @@
         -0.01,
         -0.01,
         0.95,
-        0.95
+        0.95,
+        0.85
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -289,7 +289,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.95,
+      "effective_roi_pct": 0.85,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 07:00",
+  "updated_at": "2026-12-17 07:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "8cMht2kPkhdoeFMuZfkSXFNjU6c5zfqtR2j34wnspump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8cmht2: 8cMht2kPkhdoeFMuZfkSXFNjU6c5zfqtR2j34wnspump"
+    },
+    {
+      "symbol": "",
+      "contract": "EMZtvq2ADurYbUZVtWzt2DAfUVFAieUM3jnCmat4Vagc",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_emztvq: EMZtvq2ADurYbUZVtWzt2DAfUVFAieUM3jnCmat4Vagc The AI engineer that can't fake it. Takes job"
+    },
+    {
+      "symbol": "",
+      "contract": "Eyzgw7E9hbQk2ZE9wJnw6SsRS5XqWD4rCF7tMvhgpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_eyzgw7: Eyzgw7E9hbQk2ZE9wJnw6SsRS5XqWD4rCF7tMvhgpump The official token of Xing Xing"
+    },
     {
       "symbol": "",
       "contract": "67SN5wS3L2LvHohtcFQq9RRh9RiBJdKfxf7UDEc6pump",
@@ -7971,45 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_3qkgqw: 3qkgqwfe8QiySfXXx358CKKSftbJknmcseKvRqyGpump OpenNeon is an open-source effort to reproduc"
-    },
-    {
-      "symbol": "",
-      "contract": "BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bayzxt: BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump Anna's Archive just shut down, we can save th"
-    },
-    {
-      "symbol": "",
-      "contract": "53Ls9xiSTZd1P4RwkqeTbHdWo5pGLeQwqFrQi5FdSTNK",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_53ls9x: 53Ls9xiSTZd1P4RwkqeTbHdWo5pGLeQwqFrQi5FdSTNK"
-    },
-    {
-      "symbol": "",
-      "contract": "4YcdxvaKHvbwYMmochL3LLfgH6qYV1G7oeHX67dXpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4ycdxv: 4YcdxvaKHvbwYMmochL3LLfgH6qYV1G7oeHX67dXpump A marketplace on Solana where AI agents do pa"
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 28
     }
   ],
   "x_narratives": [],
