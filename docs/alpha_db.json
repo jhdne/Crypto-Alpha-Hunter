@@ -272,16 +272,16 @@
         -0.86,
         -0.86,
         -0.86,
-        -0.86,
         -0.61,
         -0.61,
         -0.6,
         -0.6,
         -0.6,
         -0.6,
+        -0.04,
         -0.04
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 05:10",
+  "updated_at": "2026-12-17 05:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7683,7 +7683,7 @@
   "x_hot_tokens": [
     {
       "symbol": "",
-      "contract": "J1rhRkRYcx7ARuXeKpP83DB5WocUFnA1YfVRxy2Ypump",
+      "contract": "G36AZ9Kve9tFsVdyRAf3uCsSgMSc26Gw5xND6EWipump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
       "unique_authors": 1,
@@ -7692,7 +7692,46 @@
       "sources": [
         "dex_x_profile"
       ],
-      "summary": "@dex_x_profile_j1rhrk: J1rhRkRYcx7ARuXeKpP83DB5WocUFnA1YfVRxy2Ypump a new way to trade memecoins"
+      "summary": "@dex_x_profile_g36az9: G36AZ9Kve9tFsVdyRAf3uCsSgMSc26Gw5xND6EWipump The 2021 reflection classic, rebuilt on Solan"
+    },
+    {
+      "symbol": "",
+      "contract": "0xA26D7B99ceDd431db8725232B9Ef1b44D9641cA3",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xa26d: 0xA26D7B99ceDd431db8725232B9Ef1b44D9641cA3 Pepius Maximus the great meme emperor frog in g"
+    },
+    {
+      "symbol": "",
+      "contract": "EG1VoUdoTTnyz3B12waMZBiMiJ5YnVTzUcmZRwtAxuwJ",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_eg1vou: EG1VoUdoTTnyz3B12waMZBiMiJ5YnVTzUcmZRwtAxuwJ"
+    },
+    {
+      "symbol": "",
+      "contract": "3HGj6y7M7fciSwUDttZeM3EubrUF5r8Xmc6prmQU6ray",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3hgj6y: 3HGj6y7M7fciSwUDttZeM3EubrUF5r8Xmc6prmQU6ray The 2021 reflection classic, rebuilt on Solan"
     },
     {
       "symbol": "",
@@ -7966,45 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x66fb: 0x66FB093F2423e2583ca30Ed22e5A1e38932FFee1 nothing. the first project to deliver exactly w"
-    },
-    {
-      "symbol": "",
-      "contract": "5Xym2TPX4VoLJmcaY9mjumf8qpYhdh2HwF5V9AMjzNN8",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5xym2t: 5Xym2TPX4VoLJmcaY9mjumf8qpYhdh2HwF5V9AMjzNN8 Repobit is a code repository platform built a"
-    },
-    {
-      "symbol": "",
-      "contract": "C4Wa65ntw3KaSAHkbuJeyRR1iDatXQDfTNaQ7u8Wpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_c4wa65: C4Wa65ntw3KaSAHkbuJeyRR1iDatXQDfTNaQ7u8Wpump GTA RP streamer @ripoozi survived a serious c"
-    },
-    {
-      "symbol": "",
-      "contract": "Ea2fKcPFQMB2iQocARQEWqKTiaKTSzxnK4QSsyp8pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ea2fkc: Ea2fKcPFQMB2iQocARQEWqKTiaKTSzxnK4QSsyp8pump A coin designed to spread everywhere through "
     }
   ],
   "x_adapter_status": [
@@ -8028,7 +8028,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 26
     }
   ],
   "x_narratives": [],
