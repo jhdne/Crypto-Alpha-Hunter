@@ -262,15 +262,14 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09951,
+      "live_price": 0.09925,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": -0.04,
+      "live_roi_pct": -0.3,
       "max_drawdown_pct": -5.39,
       "roi_history": [
         -0.86,
         -0.86,
-        -0.86,
         -0.61,
         -0.61,
         -0.6,
@@ -279,7 +278,8 @@
         -0.6,
         -0.04,
         -0.04,
-        -0.04
+        -0.04,
+        -0.3
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -288,7 +288,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -0.04,
+      "effective_roi_pct": -0.3,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 05:31",
+  "updated_at": "2026-12-17 05:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7467,7 +7467,7 @@
     "mfe_win_rate_pct": 33.8,
     "avg_roi_pct": -7.04,
     "payoff_ratio": 2.59,
-    "expectancy_pct": -7.06,
+    "expectancy_pct": -7.07,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7681,6 +7681,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7nmmcq: 7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump bears brought red arrows. i didn't even turn "
+    },
+    {
+      "symbol": "",
+      "contract": "tobbUPT1c7o5QrSi63sieMZXHDRurKSzqgJwtfy4y3R",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_tobbup: tobbUPT1c7o5QrSi63sieMZXHDRurKSzqgJwtfy4y3R"
+    },
+    {
+      "symbol": "",
+      "contract": "3jypBxmD3NwS5Xhus8FTX4pJhunmFJYaNfank6tSpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3jypbx: 3jypBxmD3NwS5Xhus8FTX4pJhunmFJYaNfank6tSpump A decentralized repository for open-source co"
+    },
     {
       "symbol": "",
       "contract": "GVoDBQs6PgGC8CULYggz2whVWcJzhDq22bGUH2HLXKAx",
@@ -7966,45 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x4996: 0x49966c09341957669Dcd21532a3f891f3C6fFFFf"
-    },
-    {
-      "symbol": "",
-      "contract": "F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_f6dxca: F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh Bears and bulls are done. We're in crab world"
-    },
-    {
-      "symbol": "",
-      "contract": "EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_emebuk: EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump The first provider hosting AI models on Solan"
-    },
-    {
-      "symbol": "",
-      "contract": "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_jht5o1: jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump 2010, Before any meme ever was made on crypto."
     }
   ],
   "x_adapter_status": [
