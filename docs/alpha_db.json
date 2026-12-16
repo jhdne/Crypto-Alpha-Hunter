@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获25个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
     }
   },
   "keywords": [
@@ -261,13 +261,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1021,
+      "live_price": 0.1018,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": 2.56,
+      "live_roi_pct": 2.26,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        2.86,
         3.47,
         3.26,
         3.26,
@@ -278,7 +277,8 @@
         2.56,
         2.56,
         2.56,
-        2.56
+        2.56,
+        2.26
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -287,7 +287,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 2.56,
+      "effective_roi_pct": 2.26,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 14:00",
+  "updated_at": "2026-12-16 14:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7987,19 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_qwig6q: qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5"
-    },
-    {
-      "symbol": "",
-      "contract": "B5BKm1Cu3MiVmtDRnFuLgBMg1hiDB7EdmcGZ9N5kETCH",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_b5bkm1: B5BKm1Cu3MiVmtDRnFuLgBMg1hiDB7EdmcGZ9N5kETCH 509 days before Dogecoin launched, Cubox intr"
     }
   ],
   "x_adapter_status": [
@@ -8023,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 23
     }
   ],
   "x_narratives": [],
