@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获25个X热点"
     }
   },
   "keywords": [
@@ -270,7 +270,6 @@
         2.26,
         2.26,
         2.26,
-        2.26,
         0.65,
         0.65,
         0.65,
@@ -278,9 +277,10 @@
         0.43,
         0.43,
         0.43,
+        1.05,
         1.05
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 16:10",
+  "updated_at": "2026-12-16 16:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7678,6 +7678,32 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "2iqU4EBXofKydgVXsKnHcUhkEkdhpe63ckwkfbnwpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_2iqu4e: 2iqU4EBXofKydgVXsKnHcUhkEkdhpe63ckwkfbnwpump chuchu"
+    },
+    {
+      "symbol": "",
+      "contract": "FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_feb24g: FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump Every legend starts at zero."
+    },
+    {
+      "symbol": "",
       "contract": "8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7713,7 +7739,7 @@
       "sources": [
         "dex_x_profile"
       ],
-      "summary": "@dex_x_profile_yvbdsw: yVbdSW4RGcqMvVrfjuLTXozjGZq6rrRerWLUcKNpump our little tora"
+      "summary": "@dex_x_profile_yvbdsw: yVbdSW4RGcqMvVrfjuLTXozjGZq6rrRerWLUcKNpump for all the non believers"
     },
     {
       "symbol": "",
@@ -7974,19 +8000,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_4notr4: 4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs Creator fees from @Pumpfun buy real items and"
-    },
-    {
-      "symbol": "",
-      "contract": "AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_acyu4b: AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump wooden cat. sat on the gift box. not moving."
     }
   ],
   "x_adapter_status": [
@@ -8010,7 +8023,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 22
+      "count": 23
     }
   ],
   "x_narratives": [],
