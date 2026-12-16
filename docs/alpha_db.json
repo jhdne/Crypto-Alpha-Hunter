@@ -267,7 +267,6 @@
       "roi_history": [
         -0.06,
         -0.06,
-        -0.06,
         0.13,
         0.13,
         -0.17,
@@ -276,9 +275,10 @@
         -0.17,
         -0.17,
         -0.17,
+        -0.13,
         -0.13
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 21:10",
+  "updated_at": "2026-12-16 21:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7666,6 +7666,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ga1gjv: Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo Xara The launchpad that gives every token a v"
+    },
     {
       "symbol": "",
       "contract": "DwjLJckTydP9jApj3PmURQLjmaZH1hYqJgQtzyrHpump",
@@ -7977,19 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_4w1gkt: 4W1GkTQSZHNuJjGe7YCMM6Z8VuAShb86BaWsur6bpump"
-    },
-    {
-      "symbol": "",
-      "contract": "13rkgSU3DYpPiabS7nMi9tWvkL2n744KXDdEtmfHpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_13rkgs: 13rkgSU3DYpPiabS7nMi9tWvkL2n744KXDdEtmfHpump"
     }
   ],
   "x_adapter_status": [
