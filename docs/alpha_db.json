@@ -260,13 +260,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1028,
+      "live_price": 0.1021,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": 3.26,
+      "live_roi_pct": 2.56,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        0.75,
         1.96,
         1.96,
         1.96,
@@ -277,7 +276,8 @@
         3.47,
         3.26,
         3.26,
-        3.26
+        3.26,
+        2.56
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -286,7 +286,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 3.26,
+      "effective_roi_pct": 2.56,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7447,7 +7447,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 12:50",
+  "updated_at": "2026-12-16 13:00",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7455,7 +7455,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -7.0,
+    "avg_roi_pct": -7.01,
     "payoff_ratio": 2.55,
     "expectancy_pct": -7.06,
     "total_tested": 80,
@@ -7671,6 +7671,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_je95be: jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump $UNCLEMILO captures the universal phenomenon o"
+    },
+    {
+      "symbol": "UNCLEMILO",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_je95be: jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump $UNCLEMILO captures the universal phenomenon o"
+    },
     {
       "symbol": "",
       "contract": "FDyjYFZbxHnLsxqfF18y8GAi1NXYVnCm64uSThHFpump",
@@ -7969,32 +7995,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_4f7zwn: 4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya"
-    },
-    {
-      "symbol": "",
-      "contract": "C3XTSKEwSekHgvxR1wxhVx4kwDfTT1w8afibC875pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_c3xtsk: C3XTSKEwSekHgvxR1wxhVx4kwDfTT1w8afibC875pump"
-    },
-    {
-      "symbol": "",
-      "contract": "83cwYRpfFyDoodsdraN9ea2s61WYe9DERoJ1cjUbETCH",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_83cwyr: 83cwYRpfFyDoodsdraN9ea2s61WYe9DERoJ1cjUbETCH Private trades. Public proof. ECHO•SIGNAL is "
     }
   ],
   "x_adapter_status": [
@@ -8018,7 +8018,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 24
     }
   ],
   "x_narratives": [],
