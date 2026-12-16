@@ -271,13 +271,13 @@
         -0.86,
         -0.86,
         -0.86,
-        -0.86,
         -0.61,
         -0.61,
         -0.6,
         -0.6,
         -0.6,
         -0.6,
+        -0.04,
         -0.04,
         -0.04
       ],
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 05:20",
+  "updated_at": "2026-12-17 05:31",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7681,6 +7681,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "GVoDBQs6PgGC8CULYggz2whVWcJzhDq22bGUH2HLXKAx",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gvodbq: GVoDBQs6PgGC8CULYggz2whVWcJzhDq22bGUH2HLXKAx Rewarding believers."
+    },
     {
       "symbol": "",
       "contract": "G36AZ9Kve9tFsVdyRAf3uCsSgMSc26Gw5xND6EWipump",
@@ -7992,19 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_jht5o1: jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump 2010, Before any meme ever was made on crypto."
-    },
-    {
-      "symbol": "",
-      "contract": "0x66FB093F2423e2583ca30Ed22e5A1e38932FFee1",
-      "chain_hint": "base",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x66fb: 0x66FB093F2423e2583ca30Ed22e5A1e38932FFee1 nothing. the first project to deliver exactly w"
     }
   ],
   "x_adapter_status": [
@@ -8028,7 +8028,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 25
     }
   ],
   "x_narratives": [],
