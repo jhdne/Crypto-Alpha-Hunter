@@ -267,7 +267,6 @@
       "roi_history": [
         -0.19,
         -0.19,
-        -0.19,
         -0.59,
         -0.85,
         -0.85,
@@ -276,6 +275,7 @@
         -2.93,
         -3.02,
         -3.02,
+        -3.37,
         -3.37
       ],
       "trend_status": "窄幅震荡",
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 00:03",
+  "updated_at": "2026-12-17 00:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -8006,12 +8006,6 @@
       "msg": "未配置 X_BEARER_TOKEN"
     },
     {
-      "name": "grok_x",
-      "ok": false,
-      "skipped": true,
-      "msg": "未配置 XAI_API_KEY"
-    },
-    {
       "name": "tavily_x",
       "ok": false,
       "count": 0
@@ -8019,7 +8013,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 24
     }
   ],
   "x_narratives": [],
