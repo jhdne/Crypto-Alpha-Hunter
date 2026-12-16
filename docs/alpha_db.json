@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 17 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": false,
@@ -39,38 +39,38 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#RPG",
-      "word": "#RPG",
+      "keyword": "#SocialFi",
+      "word": "#SocialFi",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#SocialFi",
-      "word": "#SocialFi",
+      "keyword": "#Decentralized Iden",
+      "word": "#Decentralized Iden",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Bridge Governance ",
-      "word": "#Bridge Governance ",
+      "keyword": "#Venice Ecosystem",
+      "word": "#Venice Ecosystem",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Frog-Themed",
-      "word": "#Frog-Themed",
+      "keyword": "#RPG",
+      "word": "#RPG",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "𝕏 [X热点共振] X实时心智飙升: $AzN3gp(1KOL), $Fipaxj(1KOL), $BROKBTC(1KOL), $2D32YS(1KOL), $FNTG(1KOL), $7nMmCq(1KOL)",
-    "🔥 [全网热搜飙升] Bitcoin($BTC), Solana($SOL), Bittensor($TAO), Litecoin($LTC), Pons($PONS), Quant($QNT), Worldcoin($WLD), NEAR Protocol($NEAR)",
-    "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +382.7% 至 $8.0M",
-    "🌊 [链上TVL异动] Stellar DeFi Hub (Farm) TVL 7日激增 +117.8% 至 $149.0M",
-    "🌊 [链上TVL异动] Mezzanine (Yield) TVL 7日激增 +85.5% 至 $12.4M",
-    "🌊 [链上TVL异动] VALR (CEX) TVL 7日激增 +75.0% 至 $130.0M",
-    "💎 [协议营收飙升] iZiSwap 24h协议营收 $196,344 (7日增长 +297481.1%)",
+    "𝕏 [X热点共振] X实时心智飙升: $76e82A(1KOL), $kZjgqz(1KOL), $Hee4D6(1KOL), $9QvRgJ(1KOL), $DjdCAX(1KOL), $7HTwXE(1KOL)",
+    "🔥 [全网热搜飙升] Bitcoin($BTC), Zcash($ZEC), Solana($SOL), XRP($XRP), Starknet($STRK), NEAR Protocol($NEAR), Canton($CC), Ethereum($ETH)",
+    "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +381.8% 至 $8.0M",
+    "🌊 [链上TVL异动] Stellar DeFi Hub (Farm) TVL 7日激增 +118.8% 至 $149.8M",
+    "🌊 [链上TVL异动] Mezzanine (Yield) TVL 7日激增 +85.4% 至 $12.3M",
+    "🌊 [链上TVL异动] VALR (CEX) TVL 7日激增 +69.7% 至 $130.2M",
+    "💎 [协议营收飙升] iZiSwap 24h协议营收 $196,343 (7日增长 +297479.6%)",
     "💎 [协议营收飙升] Rujira Trade 24h协议营收 $11,798 (7日增长 +128558.7%)",
     "💎 [协议营收飙升] PayCash 24h协议营收 $29,588 (7日增长 +10209.4%)",
     "📰 [媒体快讯] SEC公司融资部称部分加密借贷池不涉证券",
@@ -86,13 +86,13 @@
       "id": "reality-ecosystem",
       "name": "Reality Ecosystem",
       "source": "🔥早期资金点火",
-      "change_24h": 16.74,
+      "change_24h": 18.22,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "reality-ecosystem",
       "赛道名称": "Reality Ecosystem",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 16.74,
+      "24h涨幅(%)": 18.22,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -100,13 +100,41 @@
       "id": "on-chain-gaming",
       "name": "On-chain Gaming",
       "source": "🔥早期资金点火",
-      "change_24h": 6.19,
+      "change_24h": 7.89,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "on-chain-gaming",
       "赛道名称": "On-chain Gaming",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 6.19,
+      "24h涨幅(%)": 7.89,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "socialfi",
+      "name": "SocialFi",
+      "source": "🔥早期资金点火",
+      "change_24h": 7.7,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "socialfi",
+      "赛道名称": "SocialFi",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 7.7,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "identity",
+      "name": "Decentralized Identifier (DID)",
+      "source": "🔥早期资金点火",
+      "change_24h": 6.86,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "identity",
+      "赛道名称": "Decentralized Identifier (DID)",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 6.86,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -121,20 +149,6 @@
       "赛道名称": "RPG",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 5.26,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "socialfi",
-      "name": "SocialFi",
-      "source": "🔥早期资金点火",
-      "change_24h": 5.22,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "socialfi",
-      "赛道名称": "SocialFi",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 5.22,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -177,20 +191,6 @@
       "赛道名称": "Gaming Marketplace",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 16.97,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "made-in-usa",
-      "name": "Made in USA",
-      "source": "🔥早期资金点火",
-      "change_24h": 12.97,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "made-in-usa",
-      "赛道名称": "Made in USA",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 12.97,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -7355,37 +7355,37 @@
   ],
   "alert": {
     "title": "📡 V9.0 X热点与价值资金面雷达已更新",
-    "content": "最新捕获赛道：Reality Ecosystem, On-chain Gaming, RPG | X热点标的：25个",
-    "time": "2026-12-17 06:03"
+    "content": "最新捕获赛道：Reality Ecosystem, On-chain Gaming, SocialFi | X热点标的：25个",
+    "time": "2026-12-17 07:53"
   },
   "vc_And_news": [
     {
       "type": "𝕏 X热点",
-      "title": "X实时心智飙升: $AzN3gp(1KOL), $Fipaxj(1KOL), $BROKBTC(1KOL), $2D32YS(1KOL), $FNTG(1KOL), $7nMmCq(1KOL)"
+      "title": "X实时心智飙升: $76e82A(1KOL), $kZjgqz(1KOL), $Hee4D6(1KOL), $9QvRgJ(1KOL), $DjdCAX(1KOL), $7HTwXE(1KOL)"
     },
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Bitcoin($BTC), Solana($SOL), Bittensor($TAO), Litecoin($LTC), Pons($PONS), Quant($QNT), Worldcoin($WLD), NEAR Protocol($NEAR)"
+      "title": "全网热搜飙升: Bitcoin($BTC), Zcash($ZEC), Solana($SOL), XRP($XRP), Starknet($STRK), NEAR Protocol($NEAR), Canton($CC), Ethereum($ETH)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Twyne (Lending) TVL 7日激增 +382.7% 至 $8.0M"
+      "title": "Twyne (Lending) TVL 7日激增 +381.8% 至 $8.0M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Stellar DeFi Hub (Farm) TVL 7日激增 +117.8% 至 $149.0M"
+      "title": "Stellar DeFi Hub (Farm) TVL 7日激增 +118.8% 至 $149.8M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Mezzanine (Yield) TVL 7日激增 +85.5% 至 $12.4M"
+      "title": "Mezzanine (Yield) TVL 7日激增 +85.4% 至 $12.3M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "VALR (CEX) TVL 7日激增 +75.0% 至 $130.0M"
+      "title": "VALR (CEX) TVL 7日激增 +69.7% 至 $130.2M"
     },
     {
       "type": "💎 协议营收",
-      "title": "iZiSwap 24h协议营收 $196,344 (7日增长 +297481.1%)"
+      "title": "iZiSwap 24h协议营收 $196,343 (7日增长 +297479.6%)"
     },
     {
       "type": "💎 协议营收",
@@ -7438,31 +7438,31 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#RPG",
-      "word": "#RPG",
+      "keyword": "#SocialFi",
+      "word": "#SocialFi",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#SocialFi",
-      "word": "#SocialFi",
+      "keyword": "#Decentralized Iden",
+      "word": "#Decentralized Iden",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Bridge Governance ",
-      "word": "#Bridge Governance ",
+      "keyword": "#Venice Ecosystem",
+      "word": "#Venice Ecosystem",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Frog-Themed",
-      "word": "#Frog-Themed",
+      "keyword": "#RPG",
+      "word": "#RPG",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 07:50",
+  "updated_at": "2026-12-17 07:53:48 (UTC+8)",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7478,7 +7478,7 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-19.0%, 盈亏比2.25 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
-    "missed_alpha_summary": "捕获 6 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个, entry_timing:4个） | 错失标的主要因断点包括市值或流动性超出闸门、买盘占比偏弱、高位放量派发、极端暴涨且市值偏大、涨幅过热且买盘衰减。改进方向为优化断点识别和调整买盘占比阈值。",
+    "missed_alpha_summary": "捕获 5 个>24h币龄翻倍漏网热点（断点分布: entry_timing:3个, mc_liq:2个） | 错失的标的主要因断点如买盘占比偏弱、市值或流动性超出闸门、涨幅过热等，改进方向包括优化断点识别和调整闸门设置。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
     "consecutive_degradations": 0,
@@ -7646,13 +7646,13 @@
   },
   "trending_symbols": [
     "BTC",
+    "ZEC",
     "SOL",
-    "TAO",
-    "LTC",
-    "PONS",
-    "QNT",
-    "WLD",
-    "NEAR"
+    "XRP",
+    "STRK",
+    "NEAR",
+    "CC",
+    "ETH"
   ],
   "vc_entities": [],
   "allocation_matrix": [
@@ -7671,21 +7671,34 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "RPG",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "RPG 头部高流动性核心协议",
-      "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
       "track": "SocialFi",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
       "leader": "SocialFi 头部高流动性核心协议",
       "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
       "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
+      "track": "Decentralized Identifier (DID)",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Decentralized Identifier (DID) 头部高流动性核心协议",
+      "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
+      "ratio_hint": "龙头 55% / 黑马 45%"
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_76e82a: 76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump whalecoin"
+    },
     {
       "symbol": "",
       "contract": "kZjgqzWBACBpNgPgVSKe5cBSDEG4ix9yvugXRgtpump",
@@ -7997,19 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_fipaxj: FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump A small orange signal named Brok, glowing on "
-    },
-    {
-      "symbol": "BROKBTC",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_fipaxj: FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump A small orange signal named Brok, glowing on "
     }
   ],
   "x_adapter_status": [
@@ -8026,6 +8026,12 @@
       "msg": "未配置 X_BEARER_TOKEN"
     },
     {
+      "name": "grok_x",
+      "ok": false,
+      "skipped": true,
+      "msg": "未配置 XAI_API_KEY"
+    },
+    {
       "name": "tavily_x",
       "ok": false,
       "count": 0
@@ -8033,7 +8039,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 28
+      "count": 29
     }
   ],
   "x_narratives": [],
@@ -8042,8 +8048,8 @@
       "name": "Unitas USDu",
       "symbol": "UP",
       "category": "Basis Trading",
-      "tvl_usd": 55624216.81,
-      "tvl_change_7d": 58.32,
+      "tvl_usd": 56482253.84,
+      "tvl_change_7d": 60.75,
       "protocol_fees_24h": 0.0,
       "address": "solana:7Zhxshgt7Ft6pHFYMrHE1epWdWre7sJ1Af1GhEUnitas",
       "chains": [
@@ -8055,8 +8061,8 @@
       "name": "Hydration Lending",
       "symbol": "HDX",
       "category": "Lending",
-      "tvl_usd": 12310041.75,
-      "tvl_change_7d": 37.04,
+      "tvl_usd": 12316966.64,
+      "tvl_change_7d": 37.12,
       "protocol_fees_24h": 0.0,
       "address": "",
       "chains": [
@@ -8080,8 +8086,8 @@
       "symbol": "IZISWAP",
       "category": "Dexs",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 297481.09,
-      "protocol_fees_24h": 196344.0,
+      "tvl_change_7d": 297479.57,
+      "protocol_fees_24h": 196343.0,
       "address": "",
       "chains": [
         "iotex",
@@ -8152,6 +8158,18 @@
       "address": "",
       "chains": [
         "ethereum"
+      ]
+    },
+    {
+      "name": "Ignite DEX",
+      "symbol": "IGNITE DEX",
+      "category": "Dexs",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 710.04,
+      "protocol_fees_24h": 13228.0,
+      "address": "",
+      "chains": [
+        "off chain"
       ]
     }
   ]
