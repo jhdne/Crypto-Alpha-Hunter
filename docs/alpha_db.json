@@ -269,7 +269,6 @@
       "live_roi_pct": 0.85,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        -0.04,
         -0.3,
         -0.05,
         -0.05,
@@ -279,6 +278,7 @@
         -0.01,
         0.95,
         0.95,
+        0.85,
         0.85,
         0.85
       ],
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 07:20",
+  "updated_at": "2026-12-17 07:31",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_h3suh4: H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump stonks fees go to stonks guy official stonks "
+    },
+    {
+      "symbol": "",
+      "contract": "pyreSUEUVX7nnkGz36w8ZXtUarJqQvhhdcL8ovfUPN7",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_pyresu: pyreSUEUVX7nnkGz36w8ZXtUarJqQvhhdcL8ovfUPN7"
+    },
+    {
+      "symbol": "",
+      "contract": "6GynGChct1QSuqYxyXmRrbg17HaVAQv4twDNzHkMiA1h",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6gyngc: 6GynGChct1QSuqYxyXmRrbg17HaVAQv4twDNzHkMiA1h Launch on Solana. Etched on BNB Chain."
+    },
     {
       "symbol": "",
       "contract": "4yeRc3DJuEwtYnuQpzSfXJLM2gwvaET4Jv8gSioypump",
@@ -7971,45 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0xa26d: 0xA26D7B99ceDd431db8725232B9Ef1b44D9641cA3 Pepius Maximus the great meme emperor frog in g"
-    },
-    {
-      "symbol": "",
-      "contract": "EG1VoUdoTTnyz3B12waMZBiMiJ5YnVTzUcmZRwtAxuwJ",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_eg1vou: EG1VoUdoTTnyz3B12waMZBiMiJ5YnVTzUcmZRwtAxuwJ"
-    },
-    {
-      "symbol": "",
-      "contract": "3HGj6y7M7fciSwUDttZeM3EubrUF5r8Xmc6prmQU6ray",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3hgj6y: 3HGj6y7M7fciSwUDttZeM3EubrUF5r8Xmc6prmQU6ray The 2021 reflection classic, rebuilt on Solan"
-    },
-    {
-      "symbol": "",
-      "contract": "Jeov6rEAFXH2bAtoh4uNBqUcs4ALJn9ZQt1qZ3zpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_jeov6r: Jeov6rEAFXH2bAtoh4uNBqUcs4ALJn9ZQt1qZ3zpump A market of autonomous Al agents. They build p"
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 28
     }
   ],
   "x_narratives": [],
