@@ -269,7 +269,6 @@
       "live_roi_pct": -0.01,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        -0.61,
         -0.6,
         -0.6,
         -0.6,
@@ -280,9 +279,10 @@
         -0.3,
         -0.05,
         -0.05,
+        -0.01,
         -0.01
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 06:10",
+  "updated_at": "2026-12-17 06:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "CWxtrJCpjYvXEfRrKcAoCH5EckuEtaJ7taqMXP6gM53S",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_cwxtrj: CWxtrJCpjYvXEfRrKcAoCH5EckuEtaJ7taqMXP6gM53S Find your next meme coin. An app that feels l"
+    },
+    {
+      "symbol": "",
+      "contract": "0x13D9741Ed61E29B01F5EdfF4826A2982027923DB",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x13d9: 0x13D9741Ed61E29B01F5EdfF4826A2982027923DB Pump app only bonding curves on Ethereum."
+    },
+    {
+      "symbol": "",
+      "contract": "CVGWTtePvdHWwM5hpn4K7R9eF9GmUE9rBf8dxzVwpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_cvgwtt: CVGWTtePvdHWwM5hpn4K7R9eF9GmUE9rBf8dxzVwpump steve"
+    },
     {
       "symbol": "",
       "contract": "2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump",
@@ -7971,45 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_e4dwjn: E4DWJNnBD5NNruPFytrAxnFaGo1UEiKJo8wCWhoRpump we in a bandemic"
-    },
-    {
-      "symbol": "",
-      "contract": "AKydXiscuXiKxSH5roYXRY2v4zqYMjheoaJzPQmxpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_akydxi: AKydXiscuXiKxSH5roYXRY2v4zqYMjheoaJzPQmxpump The first ever fully simulated city."
-    },
-    {
-      "symbol": "",
-      "contract": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9xorjn: 9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump"
-    },
-    {
-      "symbol": "",
-      "contract": "7XKuSdjeSxjihcuxU22qVjbw1fzLJAHwa2jpJDQspump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7xkusd: 7XKuSdjeSxjihcuxU22qVjbw1fzLJAHwa2jpJDQspump $ALPEN launched by Anza team with Doxxed wall"
     }
   ],
   "x_adapter_status": [
