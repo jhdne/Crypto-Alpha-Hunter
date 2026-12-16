@@ -266,7 +266,6 @@
       "live_roi_pct": 2.66,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        0.19,
         0.75,
         0.75,
         0.75,
@@ -277,9 +276,10 @@
         1.96,
         1.96,
         2.46,
+        2.66,
         2.66
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
@@ -7447,7 +7447,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 12:02:50 (UTC+8)",
+  "updated_at": "2026-12-16 12:03",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7671,6 +7671,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gjlktw: GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump From neural memes to chart-changing impact"
+    },
     {
       "symbol": "",
       "contract": "4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs",
@@ -7982,19 +7995,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_ebrzwi: EBrZwiuXtEGtp4upbVf1fMjku3sk7WPAg6TASs1Cpump"
-    },
-    {
-      "symbol": "",
-      "contract": "9HvgCPxXawes335xDyrHeR6BMPggcciXBEazAM81pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9hvgcp: 9HvgCPxXawes335xDyrHeR6BMPggcciXBEazAM81pump The AI anime launchpad on Solana. Describe yo"
     }
   ],
   "x_adapter_status": [
