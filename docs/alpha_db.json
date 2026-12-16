@@ -268,13 +268,13 @@
       "live_roi_pct": 0.75,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        0.23,
         0.19,
         0.19,
         0.19,
         0.19,
         0.19,
         0.19,
+        0.75,
         0.75,
         0.75,
         0.75,
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 10:50",
+  "updated_at": "2026-12-16 11:00",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7683,6 +7683,19 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "J15AAMwZY1vaKtxUsjug8Tgxw9ksWeAYQV5J84tepump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_j15aam: J15AAMwZY1vaKtxUsjug8Tgxw9ksWeAYQV5J84tepump Santa and his little helpers, living on pumpf"
+    },
+    {
+      "symbol": "",
       "contract": "A5Re8TeCpomScGrzqe2LNe18HtLuhimS6DPccFpjay3K",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7732,19 +7745,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_qwig6q: qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5 it’s just doge speak many such much etc"
-    },
-    {
-      "symbol": "",
-      "contract": "5TjXWUC27SXY38F9qhARq2pXM2TEow964opTZd6gJray",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5tjxwu: 5TjXWUC27SXY38F9qhARq2pXM2TEow964opTZd6gJray Launch on a chain where bundling doesn't work"
     },
     {
       "symbol": "",
