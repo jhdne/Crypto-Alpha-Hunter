@@ -265,7 +265,6 @@
       "live_roi_pct": -0.17,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        -0.38,
         -0.11,
         -0.11,
         -0.06,
@@ -274,6 +273,7 @@
         -0.06,
         0.13,
         0.13,
+        -0.17,
         -0.17,
         -0.17,
         -0.17
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 20:30",
+  "updated_at": "2026-12-16 20:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7666,6 +7666,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0xa2F6F675E5915fD02FB1F44e00d46548883c0234",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xa2f6: 0xa2F6F675E5915fD02FB1F44e00d46548883c0234 Liqon turns every site buy into a full-range Un"
+    },
     {
       "symbol": "",
       "contract": "2GRPWGfdqETWXPV5ARBhKXkwu53f98wRxct7uxcZpump",
@@ -7977,19 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_8nvnra: 8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump The meme launchpad on Solana, now with Bitcoi"
-    },
-    {
-      "symbol": "",
-      "contract": "yVbdSW4RGcqMvVrfjuLTXozjGZq6rrRerWLUcKNpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_yvbdsw: yVbdSW4RGcqMvVrfjuLTXozjGZq6rrRerWLUcKNpump for all the non believers"
     }
   ],
   "x_adapter_status": [
