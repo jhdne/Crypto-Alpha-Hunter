@@ -265,13 +265,13 @@
       "live_roi_pct": -0.13,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        0.13,
         -0.17,
         -0.17,
         -0.17,
         -0.17,
         -0.17,
         -0.17,
+        -0.13,
         -0.13,
         -0.13,
         -0.13,
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 21:50",
+  "updated_at": "2026-12-16 22:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7666,6 +7666,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "BKMyFzciBErUTmjiJvBWfDSHmH3CeND4dPnKx14ypump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bkmyfz: BKMyFzciBErUTmjiJvBWfDSHmH3CeND4dPnKx14ypump quantum-safe rails for AI agents"
+    },
+    {
+      "symbol": "",
+      "contract": "BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_br8r9s: BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump TITS — Temporally Informed Tissue Simulation. "
+    },
     {
       "symbol": "",
       "contract": "4UinVNccfuVBmFu4WUL3BTqGu5Mk1jyoz7M1vQiApump",
@@ -7964,32 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_6wa6ic: 6wa6iCANb5qni9siD6m1mcBnvqavYM2nbRP8nTJsQyay"
-    },
-    {
-      "symbol": "",
-      "contract": "4NSMiRhE314iDC3oZ621AP5Rf1UoqzRtLKJg1ANXpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4nsmir: 4NSMiRhE314iDC3oZ621AP5Rf1UoqzRtLKJg1ANXpump doomsday is a box office flop as its just ai "
-    },
-    {
-      "symbol": "",
-      "contract": "LvQNPC7aNG9rdri6ZQeszBzfg4ZK8r7nmaEtcfKpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_lvqnpc: LvQNPC7aNG9rdri6ZQeszBzfg4ZK8r7nmaEtcfKpump we've seen AI agents benchmarked across all so"
     }
   ],
   "x_adapter_status": [
