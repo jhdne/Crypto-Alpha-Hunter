@@ -262,13 +262,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09627,
+      "live_price": 0.09595,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": -3.29,
+      "live_roi_pct": -3.62,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        -2.93,
         -2.93,
         -3.02,
         -3.02,
@@ -279,16 +278,17 @@
         -5.39,
         -5.39,
         -3.91,
-        -3.29
+        -3.29,
+        -3.62
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -3.29,
+      "effective_roi_pct": -3.62,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 01:10",
+  "updated_at": "2026-12-17 01:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7465,9 +7465,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -7.08,
+    "avg_roi_pct": -7.09,
     "payoff_ratio": 2.59,
-    "expectancy_pct": -7.1,
+    "expectancy_pct": -7.11,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7681,6 +7681,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "EG7SexYz7RfQTuJo8p9wAToi1pAUrXzUZrTgYURGpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_eg7sex: EG7SexYz7RfQTuJo8p9wAToi1pAUrXzUZrTgYURGpump The launchpad for the $AGENC ecosystem. Every"
+    },
+    {
+      "symbol": "AGENC",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_eg7sex: EG7SexYz7RfQTuJo8p9wAToi1pAUrXzUZrTgYURGpump The launchpad for the $AGENC ecosystem. Every"
+    },
+    {
+      "symbol": "",
+      "contract": "0xdE6f2F0518DE48d137376CB12f11310117256666",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xde6f: 0xdE6f2F0518DE48d137376CB12f11310117256666 Say hi to someone new on Anony. Launched on Bre"
+    },
     {
       "symbol": "",
       "contract": "0x23E65EE4E92ad534C70DAbeD789e8c55aA43BbE0",
@@ -7966,45 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_7mcax4: 7mcAx4zqaMSF4h9tpREHwKWFHzPaHb5WtaUsWsyRbnum Solana launchpad. Trading fees pay holders in"
-    },
-    {
-      "symbol": "",
-      "contract": "2Lj5dYGURzG8pLZPNTvvG97bXNMKBbap1hy1Lthp76LK",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2lj5dy: 2Lj5dYGURzG8pLZPNTvvG97bXNMKBbap1hy1Lthp76LK The launchpad for AgenC agents. Verified agen"
-    },
-    {
-      "symbol": "",
-      "contract": "GrxctPWdbgBb3ErwN1UqMXNHAjTJH3JHJaWYT33sETCH",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_grxctp: GrxctPWdbgBb3ErwN1UqMXNHAjTJH3JHJaWYT33sETCH Punch Heaven is a cozy little world in the cl"
-    },
-    {
-      "symbol": "",
-      "contract": "2Y4gMcaK7M5s1DA6pMVSgao6LnGXimrVehdpSv2Spump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2y4gmc: 2Y4gMcaK7M5s1DA6pMVSgao6LnGXimrVehdpSv2Spump RIP Edgar (EDGAR) is a memorial token honorin"
     }
   ],
   "x_adapter_status": [
@@ -8028,7 +8028,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 23
     }
   ],
   "x_narratives": [],
