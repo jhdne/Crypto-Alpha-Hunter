@@ -267,7 +267,6 @@
       "max_drawdown_pct": -3.64,
       "roi_history": [
         1.96,
-        1.96,
         2.46,
         2.66,
         2.66,
@@ -276,6 +275,7 @@
         3.26,
         3.26,
         3.26,
+        2.56,
         2.56,
         2.56
       ],
@@ -7447,7 +7447,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 13:10",
+  "updated_at": "2026-12-16 13:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7671,6 +7671,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "6DKNtmWiX4K75zjAM2ApkKeNXiDcPE4QGVpNdJExhRSk",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6dkntm: 6DKNtmWiX4K75zjAM2ApkKeNXiDcPE4QGVpNdJExhRSk Programmable liquidity for token launches. En"
+    },
     {
       "symbol": "",
       "contract": "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump",
@@ -7982,19 +7995,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_ht3asg: HT3AsG95kZWbAF9hycXJVN7qF8MBhQ8xhFWPZne6pump As Solana continues to fall, so does the mark"
-    },
-    {
-      "symbol": "",
-      "contract": "4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4f7zwn: 4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya"
     }
   ],
   "x_adapter_status": [
