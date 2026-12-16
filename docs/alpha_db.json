@@ -268,7 +268,6 @@
       "live_roi_pct": -0.6,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        -3.09,
         -1.32,
         -0.86,
         -0.86,
@@ -278,6 +277,7 @@
         -0.86,
         -0.61,
         -0.61,
+        -0.6,
         -0.6,
         -0.6
       ],
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 04:40",
+  "updated_at": "2026-12-17 04:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7683,6 +7683,32 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "3qkgqwfe8QiySfXXx358CKKSftbJknmcseKvRqyGpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3qkgqw: 3qkgqwfe8QiySfXXx358CKKSftbJknmcseKvRqyGpump OpenNeon is an open-source effort to reproduc"
+    },
+    {
+      "symbol": "",
+      "contract": "BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bayzxt: BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump Anna's Archive just shut down, we can save th"
+    },
+    {
+      "symbol": "",
       "contract": "53Ls9xiSTZd1P4RwkqeTbHdWo5pGLeQwqFrQi5FdSTNK",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7719,6 +7745,19 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_gsccgu: GSCcgumuunx1zS6MyGANdspuq2mMKjouZvo3oP6PQV8R Audits are opinions. Proofs are physics. Ratu"
+    },
+    {
+      "symbol": "",
+      "contract": "HEz6PS8v81JtPKihqvLoh1Ex9zEEbFtCUDVHs23zpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hez6ps: HEz6PS8v81JtPKihqvLoh1Ex9zEEbFtCUDVHs23zpump CTO, pfp cult, this time it’s different, Alon"
     },
     {
       "symbol": "",
@@ -7966,45 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_nti5rq: nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump 1000x"
-    },
-    {
-      "symbol": "",
-      "contract": "F8nC3hP7MCfw7yRdDJMv9BuGGpnmD7mxBRmpBTZzMray",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_f8nc3h: F8nC3hP7MCfw7yRdDJMv9BuGGpnmD7mxBRmpBTZzMray The fair way to launch a coin"
-    },
-    {
-      "symbol": "",
-      "contract": "A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_a5umwz: A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump"
-    },
-    {
-      "symbol": "",
-      "contract": "EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ejog4m: EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump The Shiba that never sleeps, sniffing the tre"
     }
   ],
   "x_adapter_status": [
@@ -8028,7 +8028,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 25
     }
   ],
   "x_narratives": [],
