@@ -266,7 +266,6 @@
       "max_drawdown_pct": -3.64,
       "roi_history": [
         -0.38,
-        -0.38,
         -0.11,
         -0.11,
         -0.06,
@@ -275,6 +274,7 @@
         -0.06,
         0.13,
         0.13,
+        -0.17,
         -0.17,
         -0.17
       ],
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 20:20",
+  "updated_at": "2026-12-16 20:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7666,6 +7666,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "2GRPWGfdqETWXPV5ARBhKXkwu53f98wRxct7uxcZpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_2grpwg: 2GRPWGfdqETWXPV5ARBhKXkwu53f98wRxct7uxcZpump PumpGPT 1.0.2: our own model for reading a co"
+    },
     {
       "symbol": "",
       "contract": "DCzzuggk7cQz5u7N6Cacba9Gg8ebPTL6UM5y5xiLpump",
@@ -7977,19 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_yvbdsw: yVbdSW4RGcqMvVrfjuLTXozjGZq6rrRerWLUcKNpump for all the non believers"
-    },
-    {
-      "symbol": "",
-      "contract": "DRDXMPP5aufbPqXPwzj2ksRSB3FbQFYRj4RQ3ZUopump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_drdxmp: DRDXMPP5aufbPqXPwzj2ksRSB3FbQFYRj4RQ3ZUopump The launchpad for Roblox games. Launch your g"
     }
   ],
   "x_adapter_status": [
