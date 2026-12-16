@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获23个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
     }
   },
   "keywords": [
@@ -272,10 +272,10 @@
         2.26,
         2.26,
         2.26,
-        2.26,
         0.65,
         0.65,
         0.65,
+        0.43,
         0.43,
         0.43,
         0.43
@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 15:57",
+  "updated_at": "2026-12-16 16:00",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7676,6 +7676,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8nvnra: 8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump The meme launchpad on Solana, now with Bitcoi"
+    },
+    {
+      "symbol": "UP",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8nvnra: 8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump The meme launchpad on Solana, now with Bitcoi"
+    },
     {
       "symbol": "",
       "contract": "yVbdSW4RGcqMvVrfjuLTXozjGZq6rrRerWLUcKNpump",
@@ -7961,19 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_acyu4b: AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump wooden cat. sat on the gift box. not moving."
-    },
-    {
-      "symbol": "",
-      "contract": "CdUiCizQ1SZpWRdyexaYhDd3TvDCEKMHTADZ5osKRAis",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cduici: CdUiCizQ1SZpWRdyexaYhDd3TvDCEKMHTADZ5osKRAis Launch on both launchpads at once. One market"
     }
   ],
   "x_adapter_status": [
