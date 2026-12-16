@@ -259,13 +259,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09944,
+      "live_price": 0.09949,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": -0.11,
+      "live_roi_pct": -0.06,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        0.55,
         0.14,
         0.14,
         -1.53,
@@ -276,16 +275,17 @@
         -0.38,
         -0.38,
         -0.11,
-        -0.11
+        -0.11,
+        -0.06
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -0.11,
+      "effective_roi_pct": -0.06,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 19:01",
+  "updated_at": "2026-12-16 19:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7666,6 +7666,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7ipc3r: 7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH On the Internet, nobody knows you're a dog."
+    },
     {
       "symbol": "",
       "contract": "0xc4E354F3d57c3f5efad58698deF21b58b9337777",
@@ -7977,19 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_6dkntm: 6DKNtmWiX4K75zjAM2ApkKeNXiDcPE4QGVpNdJExhRSk Programmable liquidity for token launches. En"
-    },
-    {
-      "symbol": "",
-      "contract": "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_je95be: jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump $UNCLEMILO captures the universal phenomenon o"
     }
   ],
   "x_adapter_status": [
