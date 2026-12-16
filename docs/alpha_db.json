@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 15 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": false,
@@ -262,13 +262,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09418,
+      "live_price": 0.09566,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": -5.39,
+      "live_roi_pct": -3.91,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        -0.85,
         -1.52,
         -2.93,
         -2.93,
@@ -279,16 +278,17 @@
         -3.37,
         -3.37,
         -5.39,
-        -5.39
+        -5.39,
+        -3.91
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -5.39,
+      "effective_roi_pct": -3.91,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 00:53:54 (UTC+8)",
+  "updated_at": "2026-12-17 01:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7465,14 +7465,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -7.11,
+    "avg_roi_pct": -7.09,
     "payoff_ratio": 2.59,
-    "expectancy_pct": -7.13,
+    "expectancy_pct": -7.11,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-19.0%, 盈亏比2.38 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
+    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-19.0%, 盈亏比2.39 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
     "missed_alpha_summary": "捕获 6 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个, entry_timing:4个） | 错失标的主要因断点包括市值或流动性超出闸门、买盘占比偏弱、高位放量派发、极端暴涨及市值偏大、暴跌崩盘走势等，改进方向为优化断点识别和调整进攻策略。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7681,6 +7681,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "4MoNjUbTtTHkJgKygWCPD48JsnbdShy5WqppxX8Kpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4monju: 4MoNjUbTtTHkJgKygWCPD48JsnbdShy5WqppxX8Kpump Automation layer for creator rewards. feeOS."
+    },
     {
       "symbol": "",
       "contract": "qzZu6Vxtjsk7nZnuyqX56tTkz2J9LJT2e6o4CM2pump",
@@ -7992,19 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_adybmh: AdYBMHvESWWma5ELra9St5YjQo9iWzuS56m7Pswapump ALGA is the community token of ALGA VITAL, a "
-    },
-    {
-      "symbol": "",
-      "contract": "TroVUEQvsPY7wpSaawUZiKC1VBUxu95wC795sP9oCka",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_trovue: TroVUEQvsPY7wpSaawUZiKC1VBUxu95wC795sP9oCka Troika is a chain with no leader. Three propos"
     }
   ],
   "x_adapter_status": [
@@ -8019,12 +8019,6 @@
       "ok": false,
       "skipped": true,
       "msg": "未配置 X_BEARER_TOKEN"
-    },
-    {
-      "name": "grok_x",
-      "ok": false,
-      "skipped": true,
-      "msg": "未配置 XAI_API_KEY"
     },
     {
       "name": "tavily_x",
