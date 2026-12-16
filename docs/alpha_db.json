@@ -268,7 +268,6 @@
       "live_roi_pct": -0.86,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        -4.17,
         -3.38,
         -3.38,
         -3.09,
@@ -278,6 +277,7 @@
         -3.09,
         -3.09,
         -1.32,
+        -0.86,
         -0.86,
         -0.86
       ],
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 03:20",
+  "updated_at": "2026-12-17 03:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7681,6 +7681,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "3bPGJoV7deu27yS7wJ78szze3PYcoKs9E7qg2rHspump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3bpgjo: 3bPGJoV7deu27yS7wJ78szze3PYcoKs9E7qg2rHspump Start as a cadet. Pass two phases. Get funded"
+    },
+    {
+      "symbol": "",
+      "contract": "nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_nti5rq: nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump 1000x"
+    },
     {
       "symbol": "",
       "contract": "F8nC3hP7MCfw7yRdDJMv9BuGGpnmD7mxBRmpBTZzMray",
@@ -7979,32 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_dhswtr: DHSwtr6rKTt9uiEaZ9hwHJMjkjJ4rAEDTBTg5xtCpump"
-    },
-    {
-      "symbol": "",
-      "contract": "GjGbCCki4vwcQcteFDB7tVcEQQ2nCwmVxGCVwhj9pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gjgbcc: GjGbCCki4vwcQcteFDB7tVcEQQ2nCwmVxGCVwhj9pump"
-    },
-    {
-      "symbol": "",
-      "contract": "0xb64228EBE88E610E7Ae284C04eE0803E53Dcffff",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xb642: 0xb64228EBE88E610E7Ae284C04eE0803E53Dcffff LIGHT BULL ($BLIQ) powers an AI-powered DEX int"
     }
   ],
   "x_adapter_status": [
@@ -8028,7 +8028,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 26
     }
   ],
   "x_narratives": [],
