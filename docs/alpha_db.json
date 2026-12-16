@@ -262,13 +262,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09583,
+      "live_price": 0.0954,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": -3.74,
+      "live_roi_pct": -4.17,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        -3.02,
         -3.02,
         -3.37,
         -3.37,
@@ -279,7 +278,8 @@
         -3.91,
         -3.29,
         -3.62,
-        -3.74
+        -3.74,
+        -4.17
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -288,7 +288,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -3.74,
+      "effective_roi_pct": -4.17,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 01:30",
+  "updated_at": "2026-12-17 01:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7681,6 +7681,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0xb64228EBE88E610E7Ae284C04eE0803E53Dcffff",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xb642: 0xb64228EBE88E610E7Ae284C04eE0803E53Dcffff LIGHT BULL ($BLIQ) powers an AI-powered DEX int"
+    },
+    {
+      "symbol": "BLIQ",
+      "contract": "",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xb642: 0xb64228EBE88E610E7Ae284C04eE0803E53Dcffff LIGHT BULL ($BLIQ) powers an AI-powered DEX int"
+    },
+    {
+      "symbol": "",
+      "contract": "9MYpp915f7cRpsnKsGA46bTuy73Vu6JGbcTLoqDcpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9mypp9: 9MYpp915f7cRpsnKsGA46bTuy73Vu6JGbcTLoqDcpump"
+    },
     {
       "symbol": "",
       "contract": "6KUQAFrQ1h27cRnefot2o9xMH5fyrH2LNxwGrnDHpump",
@@ -7966,45 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_cd6df1: Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump The pixel wall that lives on Solana. Every da"
-    },
-    {
-      "symbol": "",
-      "contract": "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bcp7kb: BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump Idle inference network. Connect ChatGPT, get "
-    },
-    {
-      "symbol": "QUOTA",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bcp7kb: BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump Idle inference network. Connect ChatGPT, get "
-    },
-    {
-      "symbol": "",
-      "contract": "AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ahequw: AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump Brok is an open-source language model permane"
     }
   ],
   "x_adapter_status": [
