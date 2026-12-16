@@ -262,13 +262,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09978,
+      "live_price": 0.09974,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": 0.23,
+      "live_roi_pct": 0.19,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        1.56,
         1.56,
         1.56,
         1.56,
@@ -279,7 +278,8 @@
         -1.06,
         0.23,
         0.23,
-        0.23
+        0.23,
+        0.19
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -288,7 +288,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.23,
+      "effective_roi_pct": 0.19,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 09:01",
+  "updated_at": "2026-12-16 09:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7681,6 +7681,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "HrK7sN23EQRRp7DKhHBuW6iXGS4kf9UYWRNaqWzbpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hrk7sn: HrK7sN23EQRRp7DKhHBuW6iXGS4kf9UYWRNaqWzbpump"
+    },
+    {
+      "symbol": "",
+      "contract": "EBrZwiuXtEGtp4upbVf1fMjku3sk7WPAg6TASs1Cpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ebrzwi: EBrZwiuXtEGtp4upbVf1fMjku3sk7WPAg6TASs1Cpump"
+    },
     {
       "symbol": "",
       "contract": "9HvgCPxXawes335xDyrHeR6BMPggcciXBEazAM81pump",
@@ -7979,32 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_hkkuec: HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump Sixteen cover identities. One unforgettable a"
-    },
-    {
-      "symbol": "CIA",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hkkuec: HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump Sixteen cover identities. One unforgettable a"
-    },
-    {
-      "symbol": "",
-      "contract": "GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gwmnrr: GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump"
     }
   ],
   "x_adapter_status": [
