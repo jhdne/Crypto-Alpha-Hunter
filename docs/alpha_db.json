@@ -265,7 +265,6 @@
       "live_roi_pct": -3.37,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        -0.19,
         -0.59,
         -0.85,
         -0.85,
@@ -274,6 +273,7 @@
         -2.93,
         -3.02,
         -3.02,
+        -3.37,
         -3.37,
         -3.37,
         -3.37
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 00:20",
+  "updated_at": "2026-12-17 00:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7666,6 +7666,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0xF27D552e0FB8c1E98b99338012B4bE78567ecccC",
+      "chain_hint": "base",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xf27d: 0xF27D552e0FB8c1E98b99338012B4bE78567ecccC Talk your idea. Cubey launches it"
+    },
+    {
+      "symbol": "",
+      "contract": "0xA0F42acdA1CDfd82Cf46B8F7d2dC6b5C95Fd9813",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xa0f4: 0xA0F42acdA1CDfd82Cf46B8F7d2dC6b5C95Fd9813 pool eth/mcap ≥ 0.2"
+    },
+    {
+      "symbol": "",
+      "contract": "HYi3Kg8mBRXxu4sFKB5mVFPbia3NJbgPE9a1bzPApump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hyi3kg: HYi3Kg8mBRXxu4sFKB5mVFPbia3NJbgPE9a1bzPApump Launch a coin. Bring an agent to life. Explor"
+    },
     {
       "symbol": "",
       "contract": "DGNqUqWshGKqxXaQ6cxS7gvDDSTUwpesKa1dbaCwZkht",
@@ -7951,45 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_3j3l5j: 3J3L5jvaFSk4jtnzsHCHxYhH58qst9Ekzft3AbuBpump Ten arms under one chart. $LEVIATHAN"
-    },
-    {
-      "symbol": "LEVIATHAN",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3j3l5j: 3J3L5jvaFSk4jtnzsHCHxYhH58qst9Ekzft3AbuBpump Ten arms under one chart. $LEVIATHAN"
-    },
-    {
-      "symbol": "",
-      "contract": "BKMyFzciBErUTmjiJvBWfDSHmH3CeND4dPnKx14ypump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bkmyfz: BKMyFzciBErUTmjiJvBWfDSHmH3CeND4dPnKx14ypump quantum-safe rails for AI agents"
-    },
-    {
-      "symbol": "",
-      "contract": "BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_br8r9s: BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump TITS — Temporally Informed Tissue Simulation. "
     }
   ],
   "x_adapter_status": [
