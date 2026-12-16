@@ -266,13 +266,13 @@
       "max_drawdown_pct": -3.64,
       "roi_history": [
         1.05,
-        1.05,
         0.75,
         0.75,
         0.55,
         0.14,
         0.14,
         -1.53,
+        -0.38,
         -0.38,
         -0.38,
         -0.38,
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 18:20",
+  "updated_at": "2026-12-16 18:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7666,6 +7666,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "FU8uQGWnfvoBny11ttED3WBFiKuNTi3udDV1JAXtpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_fu8uqg: FU8uQGWnfvoBny11ttED3WBFiKuNTi3udDV1JAXtpump"
+    },
     {
       "symbol": "",
       "contract": "6wa6iCANb5qni9siD6m1mcBnvqavYM2nbRP8nTJsQyay",
@@ -7977,19 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_je95be: jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump $UNCLEMILO captures the universal phenomenon o"
-    },
-    {
-      "symbol": "",
-      "contract": "8c8XRT9TUyLZyhRPs7gC5vo7zaHPUQfPBhvxpAYypump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8c8xrt: 8c8XRT9TUyLZyhRPs7gC5vo7zaHPUQfPBhvxpAYypump Yapp is an onchain social platform built on S"
     }
   ],
   "x_adapter_status": [
