@@ -259,13 +259,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09968,
+      "live_price": 0.09938,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": 0.13,
+      "live_roi_pct": -0.17,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        -0.38,
         -0.38,
         -0.38,
         -0.38,
@@ -276,7 +275,8 @@
         -0.06,
         -0.06,
         0.13,
-        0.13
+        0.13,
+        -0.17
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -285,7 +285,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.13,
+      "effective_roi_pct": -0.17,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 20:00",
+  "updated_at": "2026-12-16 20:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7451,13 +7451,13 @@
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 33.8,
     "avg_roi_pct": -7.04,
-    "payoff_ratio": 2.55,
+    "payoff_ratio": 2.59,
     "expectancy_pct": -7.06,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-19.0%, 盈亏比2.25 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
+    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-19.0%, 盈亏比2.4 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, entry_timing:3个） | 错失标的主要因断点统计和漏网翻倍标的明细中的断点，需改进对极端涨幅和流动性退出的监控。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7666,6 +7666,58 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0x8544D20d4a4Eda43Aa1302e2cFC5d6870F487777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x8544: 0x8544D20d4a4Eda43Aa1302e2cFC5d6870F487777 when he tried Skydive in ChatGPT for the first "
+    },
+    {
+      "symbol": "",
+      "contract": "J5jDF14Na5AFAY5QAaiAPNKETV9Wc2PjNenu4oMqpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_j5jdf1: J5jDF14Na5AFAY5QAaiAPNKETV9Wc2PjNenu4oMqpump"
+    },
+    {
+      "symbol": "",
+      "contract": "DHS3hm6NXfxLKfa9uTEcnFcPBURrmD3uwm4b2Lhbpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dhs3hm: DHS3hm6NXfxLKfa9uTEcnFcPBURrmD3uwm4b2Lhbpump"
+    },
+    {
+      "symbol": "",
+      "contract": "79ubShUkQFqNmGycif7CfVekAHXjDv2KHx3HFD6Hpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_79ubsh: 79ubShUkQFqNmGycif7CfVekAHXjDv2KHx3HFD6Hpump"
+    },
     {
       "symbol": "",
       "contract": "9iwBzNxnJ242dvFH9s9DjxLN27ar7kTEUCn6ow2s5DUv",
@@ -7938,58 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_8nx5wm: 8nX5WMTxoaS5AxAtEELSVMGzmntJno4mys9bzfKKpump Avengers Doomsday is almost here. Welcome doo"
-    },
-    {
-      "symbol": "",
-      "contract": "8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8yj3i4: 8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump the first launchpad where every coin builds a"
-    },
-    {
-      "symbol": "",
-      "contract": "0xb396207310De7d7F60E56EF6fd1bB80668dF9999",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xb396: 0xb396207310De7d7F60E56EF6fd1bB80668dF9999 CZ 🔶 BNB (@cz_binance) “We were suppose to cure"
-    },
-    {
-      "symbol": "",
-      "contract": "3QQ9sshntpLryRbSurdFcykUKfwBiMGBHTLmRMeppump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3qq9ss: 3QQ9sshntpLryRbSurdFcykUKfwBiMGBHTLmRMeppump Vibecode a Roblox game and launch its coin, a"
-    },
-    {
-      "symbol": "",
-      "contract": "AQHkCgCjh9A92WNLTC94GGP4K7pEQtFPbTY1hoeQpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_aqhkcg: AQHkCgCjh9A92WNLTC94GGP4K7pEQtFPbTY1hoeQpump An AI model trained on pumpfun that runs on y"
     }
   ],
   "x_adapter_status": [
@@ -8013,7 +8013,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 27
     }
   ],
   "x_narratives": [],
