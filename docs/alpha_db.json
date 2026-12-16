@@ -262,15 +262,14 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1015,
+      "live_price": 0.102,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": 1.96,
+      "live_roi_pct": 2.46,
       "max_drawdown_pct": -3.64,
       "roi_history": [
         0.19,
         0.19,
-        0.19,
         0.75,
         0.75,
         0.75,
@@ -279,16 +278,17 @@
         0.75,
         1.96,
         1.96,
-        1.96
+        1.96,
+        2.46
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 1.96,
+      "effective_roi_pct": 2.46,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 11:30",
+  "updated_at": "2026-12-16 11:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7465,7 +7465,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -7.02,
+    "avg_roi_pct": -7.01,
     "payoff_ratio": 2.55,
     "expectancy_pct": -7.06,
     "total_tested": 80,
@@ -7681,6 +7681,71 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_acyu4b: AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump wooden cat. sat on the gift box. not moving."
+    },
+    {
+      "symbol": "",
+      "contract": "CdUiCizQ1SZpWRdyexaYhDd3TvDCEKMHTADZ5osKRAis",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_cduici: CdUiCizQ1SZpWRdyexaYhDd3TvDCEKMHTADZ5osKRAis Launch on both launchpads at once. One market"
+    },
+    {
+      "symbol": "",
+      "contract": "Etvtu5FZXYJx5K2nWMdNh4WErttjn9uUuA7vQYr3pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_etvtu5: Etvtu5FZXYJx5K2nWMdNh4WErttjn9uUuA7vQYr3pump"
+    },
+    {
+      "symbol": "",
+      "contract": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7vyeg5: 7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump"
+    },
+    {
+      "symbol": "",
+      "contract": "AdeQidEMtDYYtZVjvSD5PRHjHM3X3Wtw4q6dUkRqpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_adeqid: AdeQidEMtDYYtZVjvSD5PRHjHM3X3Wtw4q6dUkRqpump is projects get over 1 BILLION downloads a mo"
+    },
     {
       "symbol": "",
       "contract": "EgkHprB9WiJYFm94M7bvHWnTucZ7xFp5QooAoXyApump",
@@ -7940,71 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_9hvgcp: 9HvgCPxXawes335xDyrHeR6BMPggcciXBEazAM81pump The AI anime launchpad on Solana. Describe yo"
-    },
-    {
-      "symbol": "",
-      "contract": "3VHH1zAvjLKDpZ9andwPx8Dq7xXbe8TfrfEu7ZeBpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3vhh1z: 3VHH1zAvjLKDpZ9andwPx8Dq7xXbe8TfrfEu7ZeBpump Private USDC accounts on Solana. Fixed-term b"
-    },
-    {
-      "symbol": "",
-      "contract": "8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8rsfvr: 8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump The grumpiest frog with the biggest heart. Sa"
-    },
-    {
-      "symbol": "",
-      "contract": "38LMtFxQ7vkUEeqs5e35pH3gtStfaWtDebqcv4w3pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_38lmtf: 38LMtFxQ7vkUEeqs5e35pH3gtStfaWtDebqcv4w3pump $DSMC is Dog Shit Moon Coin: a meme of a dog,"
-    },
-    {
-      "symbol": "DSMC",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_38lmtf: 38LMtFxQ7vkUEeqs5e35pH3gtStfaWtDebqcv4w3pump $DSMC is Dog Shit Moon Coin: a meme of a dog,"
-    },
-    {
-      "symbol": "",
-      "contract": "FFgf7FD9XZGrMrx26yx3QCsXoKocHSAnSuTDrYV3RB13",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ffgf7f: FFgf7FD9XZGrMrx26yx3QCsXoKocHSAnSuTDrYV3RB13 every coin gets its own infinite backroom"
     }
   ],
   "x_adapter_status": [
