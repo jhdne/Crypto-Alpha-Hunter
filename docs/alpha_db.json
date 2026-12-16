@@ -271,7 +271,6 @@
         1.36,
         1.36,
         1.36,
-        1.36,
         1.56,
         1.56,
         1.56,
@@ -279,6 +278,7 @@
         1.56,
         1.56,
         0.04,
+        -1.06,
         -1.06
       ],
       "trend_status": "窄幅震荡",
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 08:20",
+  "updated_at": "2026-12-16 08:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7681,6 +7681,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3qx2tb: 3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump The first person to launch a memecoin with hi"
+    },
     {
       "symbol": "",
       "contract": "Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair",
@@ -7992,19 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_3vkdar: 3vKdARcTT1TFfzfHsFMom3sxUZbs7RQR1Vg7MJPmpump Every open-source AI model carved into Solana"
-    },
-    {
-      "symbol": "",
-      "contract": "9A1ocGbmLRVpMj7ZyciNCopdqSA2TMzefy1uHdUUpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9a1ocg: 9A1ocGbmLRVpMj7ZyciNCopdqSA2TMzefy1uHdUUpump"
     }
   ],
   "x_adapter_status": [
