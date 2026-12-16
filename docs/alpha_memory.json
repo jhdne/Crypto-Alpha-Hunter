@@ -1,6 +1,6 @@
 {
   "schema_version": 9,
-  "updated_at": "2026-12-16 17:50",
+  "updated_at": "2026-12-16 18:02",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -3717,7 +3717,7 @@
       "score_delta": -6.0,
       "hits": 1,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": true,
       "updated_at": "2026-12-06 02:10"
     },
@@ -30823,46 +30823,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "PORTAL",
-      "chain": "coingecko",
-      "chg_24h": -7.03,
-      "chg_7d": 123.24,
-      "pool_age_hours": 48.0,
-      "stage": "mc_above_guardrail",
-      "detail": "市值 $1690.3万 已超出当前上限 $1000万",
-      "recorded_at": "2026-12-12 12:02"
-    },
-    {
-      "symbol": "PENGUIN",
-      "chain": "solana",
-      "chg_24h": 111.982,
-      "chg_7d": 0.0,
-      "pool_age_hours": 7904.547160415848,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(54.7% < 58.0%)",
-      "recorded_at": "2026-12-12 12:02"
-    },
-    {
-      "symbol": "FINE",
-      "chain": "eth",
-      "chg_24h": 448.399,
-      "chg_7d": 0.0,
-      "pool_age_hours": 104.94511479245291,
-      "stage": "mc_liq",
-      "detail": "市值($714.0万)或流动性($20.25万)超出当前闸门",
-      "recorded_at": "2026-12-12 13:29"
-    },
-    {
-      "symbol": "PUNCH",
-      "chain": "solana",
-      "chg_24h": 399.601,
-      "chg_7d": 0.0,
-      "pool_age_hours": 7436.470114802586,
-      "stage": "mc_liq",
-      "detail": "市值($235.54万)或流动性($33.37万)超出当前闸门",
-      "recorded_at": "2026-12-12 13:29"
-    },
-    {
       "symbol": "AT",
       "chain": "coingecko",
       "chg_24h": 243.05,
@@ -32070,6 +32030,50 @@
       "detail": "6h暴跌崩盘走势(-24.7%)，拒绝接飞刀/死猫跳",
       "had_x_signal": false,
       "recorded_at": "2026-12-16 13:44"
+    },
+    {
+      "symbol": "FINE",
+      "chain": "eth",
+      "chg_24h": 445877.365,
+      "chg_7d": 0.0,
+      "pool_age_hours": 45.75552621013588,
+      "stage": "mc_liq",
+      "detail": "市值($904.24万)或流动性($22.2万)超出当前闸门",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-16 18:02"
+    },
+    {
+      "symbol": "LIZ",
+      "chain": "eth",
+      "chg_24h": 771.228,
+      "chg_7d": 0.0,
+      "pool_age_hours": 27.665526220533582,
+      "stage": "entry_timing",
+      "detail": "24h极端暴涨(+807.9%)且市值偏大，防流动性退出",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-16 18:02"
+    },
+    {
+      "symbol": "SKYNET",
+      "chain": "eth",
+      "chg_24h": 648.871,
+      "chg_7d": 0.0,
+      "pool_age_hours": 31.795526217619578,
+      "stage": "entry_timing",
+      "detail": "高位放量派发迹象(24h+713.2%, 1h-14.5%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-16 18:02"
+    },
+    {
+      "symbol": "BROK",
+      "chain": "solana",
+      "chg_24h": 181.987,
+      "chg_7d": 0.0,
+      "pool_age_hours": 97.8588595656554,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(53.2% < 53.4%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-16 18:02"
     }
   ]
 }
