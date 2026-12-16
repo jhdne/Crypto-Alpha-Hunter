@@ -266,7 +266,6 @@
       "max_drawdown_pct": -5.39,
       "roi_history": [
         -0.85,
-        -0.85,
         -1.52,
         -2.93,
         -2.93,
@@ -276,6 +275,7 @@
         -3.37,
         -3.37,
         -3.37,
+        -5.39,
         -5.39
       ],
       "trend_status": "窄幅震荡",
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 00:40",
+  "updated_at": "2026-12-17 00:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7666,6 +7666,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "qzZu6Vxtjsk7nZnuyqX56tTkz2J9LJT2e6o4CM2pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_qzzu6v: qzZu6Vxtjsk7nZnuyqX56tTkz2J9LJT2e6o4CM2pump woods podcast partnered with pumpfun @Pumpfun "
+    },
+    {
+      "symbol": "",
+      "contract": "FnZe71E34eAn1fbdBZHz3cYQuHvhejsaz7jV2CUtpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_fnze71: FnZe71E34eAn1fbdBZHz3cYQuHvhejsaz7jV2CUtpump"
+    },
     {
       "symbol": "",
       "contract": "ACGSV7aC9whDCcjvRij7T1vGAtrRAqzEr7x7TqrUpump",
@@ -7964,32 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_trovue: TroVUEQvsPY7wpSaawUZiKC1VBUxu95wC795sP9oCka Troika is a chain with no leader. Three propos"
-    },
-    {
-      "symbol": "",
-      "contract": "7smqRxkFoLKjUbPqDe4Qvf5cYVJQkG9d5nJRhc6vomo",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7smqrx: 7smqRxkFoLKjUbPqDe4Qvf5cYVJQkG9d5nJRhc6vomo Every coin starts equal. One curve for everyon"
-    },
-    {
-      "symbol": "",
-      "contract": "CFZbTs6RZdd3Kueba11Y2Fm1xrXDyYpGpgs4Ku15pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cfzbts: CFZbTs6RZdd3Kueba11Y2Fm1xrXDyYpGpgs4Ku15pump"
     }
   ],
   "x_adapter_status": [
@@ -8013,7 +8013,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 23
+      "count": 24
     }
   ],
   "x_narratives": [],
