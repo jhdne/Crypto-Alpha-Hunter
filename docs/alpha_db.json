@@ -267,7 +267,6 @@
       "roi_history": [
         -0.38,
         -0.38,
-        -0.38,
         -0.11,
         -0.11,
         -0.06,
@@ -276,6 +275,7 @@
         -0.06,
         0.13,
         0.13,
+        -0.17,
         -0.17
       ],
       "trend_status": "窄幅震荡",
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 20:10",
+  "updated_at": "2026-12-16 20:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7666,6 +7666,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "DCzzuggk7cQz5u7N6Cacba9Gg8ebPTL6UM5y5xiLpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dczzug: DCzzuggk7cQz5u7N6Cacba9Gg8ebPTL6UM5y5xiLpump"
+    },
     {
       "symbol": "",
       "contract": "0x8544D20d4a4Eda43Aa1302e2cFC5d6870F487777",
@@ -7977,19 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_drdxmp: DRDXMPP5aufbPqXPwzj2ksRSB3FbQFYRj4RQ3ZUopump The launchpad for Roblox games. Launch your g"
-    },
-    {
-      "symbol": "",
-      "contract": "8nX5WMTxoaS5AxAtEELSVMGzmntJno4mys9bzfKKpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8nx5wm: 8nX5WMTxoaS5AxAtEELSVMGzmntJno4mys9bzfKKpump Avengers Doomsday is almost here. Welcome doo"
     }
   ],
   "x_adapter_status": [
@@ -8013,7 +8013,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 28
     }
   ],
   "x_narratives": [],
