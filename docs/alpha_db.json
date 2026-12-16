@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 12 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": false,
@@ -266,7 +266,6 @@
       "max_drawdown_pct": -3.64,
       "roi_history": [
         -0.19,
-        -0.19,
         -0.59,
         -0.85,
         -0.85,
@@ -275,6 +274,7 @@
         -2.93,
         -3.02,
         -3.02,
+        -3.37,
         -3.37,
         -3.37
       ],
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 00:10",
+  "updated_at": "2026-12-17 00:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7666,6 +7666,71 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "DGNqUqWshGKqxXaQ6cxS7gvDDSTUwpesKa1dbaCwZkht",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dgnquq: DGNqUqWshGKqxXaQ6cxS7gvDDSTUwpesKa1dbaCwZkht Spelled it backwards so nobody would notice. "
+    },
+    {
+      "symbol": "MUSK",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dgnquq: DGNqUqWshGKqxXaQ6cxS7gvDDSTUwpesKa1dbaCwZkht Spelled it backwards so nobody would notice. "
+    },
+    {
+      "symbol": "",
+      "contract": "9Tqg4a2sGwHnc6t6CyfpLZGbSAkP8Hu2TRZ4Y1iEpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9tqg4a: 9Tqg4a2sGwHnc6t6CyfpLZGbSAkP8Hu2TRZ4Y1iEpump The AI library nobody can take down"
+    },
+    {
+      "symbol": "",
+      "contract": "BGUh8UGVX15No6JvfgqoboygtsDkUkmfu5522osqpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bguh8u: BGUh8UGVX15No6JvfgqoboygtsDkUkmfu5522osqpump Talk to strangers in an open world. Match wit"
+    },
+    {
+      "symbol": "",
+      "contract": "oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_obt1zw: oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump I'm fine, On Paper"
+    },
     {
       "symbol": "",
       "contract": "2WpJvRsK3RBjTSqXF48EX4cEfv7ZdzV2yEECpzKJpump",
@@ -7925,71 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_br8r9s: BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump TITS — Temporally Informed Tissue Simulation. "
-    },
-    {
-      "symbol": "",
-      "contract": "4UinVNccfuVBmFu4WUL3BTqGu5Mk1jyoz7M1vQiApump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4uinvn: 4UinVNccfuVBmFu4WUL3BTqGu5Mk1jyoz7M1vQiApump The future of DeFi is Feline."
-    },
-    {
-      "symbol": "",
-      "contract": "0xf211ecb3f14c968d98fd079e48ab6582340f9999",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xf211: 0xf211ecb3f14c968d98fd079e48ab6582340f9999"
-    },
-    {
-      "symbol": "",
-      "contract": "Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ga1gjv: Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo Xara The launchpad that gives every token a v"
-    },
-    {
-      "symbol": "",
-      "contract": "DwjLJckTydP9jApj3PmURQLjmaZH1hYqJgQtzyrHpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dwjljc: DwjLJckTydP9jApj3PmURQLjmaZH1hYqJgQtzyrHpump The tetsuo ecosystem is gaining momentum. I f"
-    },
-    {
-      "symbol": "",
-      "contract": "DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dgnhqq: DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc Staying alive is winning. Together, lets beco"
     }
   ],
   "x_adapter_status": [
@@ -8013,7 +8013,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 25
     }
   ],
   "x_narratives": [],
