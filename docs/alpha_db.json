@@ -272,16 +272,16 @@
         0.19,
         0.19,
         0.19,
-        0.19,
         0.75,
         0.75,
         0.75,
         0.75,
         0.75,
         0.75,
+        1.96,
         1.96
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 11:10",
+  "updated_at": "2026-12-16 11:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7683,6 +7683,32 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "EgkHprB9WiJYFm94M7bvHWnTucZ7xFp5QooAoXyApump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_egkhpr: EgkHprB9WiJYFm94M7bvHWnTucZ7xFp5QooAoXyApump"
+    },
+    {
+      "symbol": "",
+      "contract": "7FQwKAKopnP7J5jSwMc44un4yrmKnsSmeGdh4t9GH1nj",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7fqwka: 7FQwKAKopnP7J5jSwMc44un4yrmKnsSmeGdh4t9GH1nj the world's first autonomous self-improving t"
+    },
+    {
+      "symbol": "",
       "contract": "6v2wCqSrgJi4PjqWAcanq9g1CfJLxreMTP3JbUthpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7706,19 +7732,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_j15aam: J15AAMwZY1vaKtxUsjug8Tgxw9ksWeAYQV5J84tepump Santa and his little helpers, living on pumpf"
-    },
-    {
-      "symbol": "",
-      "contract": "A5Re8TeCpomScGrzqe2LNe18HtLuhimS6DPccFpjay3K",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_a5re8t: A5Re8TeCpomScGrzqe2LNe18HtLuhimS6DPccFpjay3K"
     },
     {
       "symbol": "",
@@ -7992,19 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_ffgf7f: FFgf7FD9XZGrMrx26yx3QCsXoKocHSAnSuTDrYV3RB13 every coin gets its own infinite backroom"
-    },
-    {
-      "symbol": "",
-      "contract": "3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3qx2tb: 3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump The first person to launch a memecoin with hi"
     }
   ],
   "x_adapter_status": [
