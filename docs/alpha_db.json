@@ -267,7 +267,6 @@
       "live_roi_pct": 2.26,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        3.47,
         3.26,
         3.26,
         3.26,
@@ -278,6 +277,7 @@
         2.56,
         2.56,
         2.56,
+        2.26,
         2.26
       ],
       "trend_status": "窄幅震荡",
@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 14:10",
+  "updated_at": "2026-12-16 14:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7676,6 +7676,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "4kavVHfrStK9LfpBUkrfJoyRuqWFU6H99jU9igkVpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4kavvh: 4kavVHfrStK9LfpBUkrfJoyRuqWFU6H99jU9igkVpump Hold it and your bag grows by itself"
+    },
     {
       "symbol": "",
       "contract": "HRiBcsSqM8TZZmjGNHmHHHKBYYzEvth7JPyUAECqpump",
@@ -7974,19 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_7u9gis: 7u9giStkHKbaw33vc9rKttAECVcLiQGvGvVqLWcLpump Paws is an animal-themed memecoin launchpad a"
-    },
-    {
-      "symbol": "",
-      "contract": "qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_qwig6q: qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5"
     }
   ],
   "x_adapter_status": [
