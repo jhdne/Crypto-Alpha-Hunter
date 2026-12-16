@@ -259,10 +259,10 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09942,
+      "live_price": 0.09936,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": -0.13,
+      "live_roi_pct": -0.19,
       "max_drawdown_pct": -3.64,
       "roi_history": [
         -0.17,
@@ -270,13 +270,13 @@
         -0.17,
         -0.17,
         -0.17,
-        -0.17,
         -0.13,
         -0.13,
         -0.13,
         -0.13,
         -0.13,
-        -0.13
+        -0.13,
+        -0.19
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -285,7 +285,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -0.13,
+      "effective_roi_pct": -0.19,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 22:01",
+  "updated_at": "2026-12-16 22:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7452,7 +7452,7 @@
     "mfe_win_rate_pct": 33.8,
     "avg_roi_pct": -7.04,
     "payoff_ratio": 2.59,
-    "expectancy_pct": -7.06,
+    "expectancy_pct": -7.07,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7666,6 +7666,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "3J3L5jvaFSk4jtnzsHCHxYhH58qst9Ekzft3AbuBpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3j3l5j: 3J3L5jvaFSk4jtnzsHCHxYhH58qst9Ekzft3AbuBpump Ten arms under one chart. $LEVIATHAN"
+    },
+    {
+      "symbol": "LEVIATHAN",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3j3l5j: 3J3L5jvaFSk4jtnzsHCHxYhH58qst9Ekzft3AbuBpump Ten arms under one chart. $LEVIATHAN"
+    },
     {
       "symbol": "",
       "contract": "BKMyFzciBErUTmjiJvBWfDSHmH3CeND4dPnKx14ypump",
@@ -7964,32 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0xc4e3: 0xc4E354F3d57c3f5efad58698deF21b58b9337777 Noncy is the Bitcoin Runes hub on BNB Chain. Ev"
-    },
-    {
-      "symbol": "",
-      "contract": "FU8uQGWnfvoBny11ttED3WBFiKuNTi3udDV1JAXtpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_fu8uqg: FU8uQGWnfvoBny11ttED3WBFiKuNTi3udDV1JAXtpump"
-    },
-    {
-      "symbol": "",
-      "contract": "6wa6iCANb5qni9siD6m1mcBnvqavYM2nbRP8nTJsQyay",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6wa6ic: 6wa6iCANb5qni9siD6m1mcBnvqavYM2nbRP8nTJsQyay"
     }
   ],
   "x_adapter_status": [
