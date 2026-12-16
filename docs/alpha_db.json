@@ -269,7 +269,6 @@
       "live_roi_pct": 0.95,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        -0.6,
         -0.04,
         -0.04,
         -0.04,
@@ -280,9 +279,10 @@
         -0.01,
         -0.01,
         -0.01,
+        0.95,
         0.95
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 06:50",
+  "updated_at": "2026-12-17 07:00",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7688,6 +7688,32 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "67SN5wS3L2LvHohtcFQq9RRh9RiBJdKfxf7UDEc6pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_67sn5w: 67SN5wS3L2LvHohtcFQq9RRh9RiBJdKfxf7UDEc6pump"
+    },
+    {
+      "symbol": "",
+      "contract": "Ap7yap32btqyoyqsyo8PyexTTfZ2otGRquRozmerpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ap7yap: Ap7yap32btqyoyqsyo8PyexTTfZ2otGRquRozmerpump"
+    },
+    {
+      "symbol": "",
       "contract": "3KcbRRuX2fHKcaxtcNgP68pmCaPT7826jektpFmHpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7750,19 +7776,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x13d9: 0x13D9741Ed61E29B01F5EdfF4826A2982027923DB Pump app only bonding curves on Ethereum."
-    },
-    {
-      "symbol": "",
-      "contract": "CVGWTtePvdHWwM5hpn4K7R9eF9GmUE9rBf8dxzVwpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cvgwtt: CVGWTtePvdHWwM5hpn4K7R9eF9GmUE9rBf8dxzVwpump steve"
     },
     {
       "symbol": "",
@@ -7997,19 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_4ycdxv: 4YcdxvaKHvbwYMmochL3LLfgH6qYV1G7oeHX67dXpump A marketplace on Solana where AI agents do pa"
-    },
-    {
-      "symbol": "",
-      "contract": "GSCcgumuunx1zS6MyGANdspuq2mMKjouZvo3oP6PQV8R",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gsccgu: GSCcgumuunx1zS6MyGANdspuq2mMKjouZvo3oP6PQV8R Audits are opinions. Proofs are physics. Ratu"
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 27
     }
   ],
   "x_narratives": [],
