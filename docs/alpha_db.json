@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 12 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": false,
@@ -268,13 +268,13 @@
         1.05,
         1.05,
         1.05,
-        1.05,
         0.75,
         0.75,
         0.55,
         0.14,
         0.14,
         -1.53,
+        -0.38,
         -0.38,
         -0.38
       ],
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 18:03",
+  "updated_at": "2026-12-16 18:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -8004,12 +8004,6 @@
       "ok": false,
       "skipped": true,
       "msg": "未配置 X_BEARER_TOKEN"
-    },
-    {
-      "name": "grok_x",
-      "ok": false,
-      "skipped": true,
-      "msg": "未配置 XAI_API_KEY"
     },
     {
       "name": "tavily_x",
