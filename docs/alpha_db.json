@@ -262,13 +262,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09619,
+      "live_price": 0.09647,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": -3.38,
+      "live_roi_pct": -3.09,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        -3.37,
         -3.37,
         -3.37,
         -5.39,
@@ -279,16 +278,17 @@
         -3.74,
         -4.17,
         -3.38,
-        -3.38
+        -3.38,
+        -3.09
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -3.38,
+      "effective_roi_pct": -3.09,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 02:01",
+  "updated_at": "2026-12-17 02:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7467,7 +7467,7 @@
     "mfe_win_rate_pct": 33.8,
     "avg_roi_pct": -7.08,
     "payoff_ratio": 2.59,
-    "expectancy_pct": -7.11,
+    "expectancy_pct": -7.1,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7681,6 +7681,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "92MY6p4MqQD28B2Ty1gEjg8zYRDgcLqCvFFAdhU6pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_92my6p: 92MY6p4MqQD28B2Ty1gEjg8zYRDgcLqCvFFAdhU6pump ON CHAIN MODEL"
+    },
+    {
+      "symbol": "",
+      "contract": "7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7z1rlv: 7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump GPT Astra 6.3 turned into Asstra. The meme th"
+    },
     {
       "symbol": "",
       "contract": "0x3effD49c50348153822aef8EFe1F2a571A9EFFD7",
@@ -7979,32 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_hyi3kg: HYi3Kg8mBRXxu4sFKB5mVFPbia3NJbgPE9a1bzPApump Launch a coin. Bring an agent to life. Explor"
-    },
-    {
-      "symbol": "",
-      "contract": "DGNqUqWshGKqxXaQ6cxS7gvDDSTUwpesKa1dbaCwZkht",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dgnquq: DGNqUqWshGKqxXaQ6cxS7gvDDSTUwpesKa1dbaCwZkht Spelled it backwards so nobody would notice. "
-    },
-    {
-      "symbol": "MUSK",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dgnquq: DGNqUqWshGKqxXaQ6cxS7gvDDSTUwpesKa1dbaCwZkht Spelled it backwards so nobody would notice. "
     }
   ],
   "x_adapter_status": [
