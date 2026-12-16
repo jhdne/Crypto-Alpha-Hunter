@@ -266,7 +266,6 @@
       "max_drawdown_pct": -3.64,
       "roi_history": [
         -0.13,
-        -0.13,
         -0.19,
         -0.19,
         -0.19,
@@ -276,6 +275,7 @@
         -1.52,
         -2.93,
         -2.93,
+        -3.02,
         -3.02
       ],
       "trend_status": "窄幅震荡",
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 23:40",
+  "updated_at": "2026-12-16 23:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7666,6 +7666,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "2WpJvRsK3RBjTSqXF48EX4cEfv7ZdzV2yEECpzKJpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_2wpjvr: 2WpJvRsK3RBjTSqXF48EX4cEfv7ZdzV2yEECpzKJpump"
+    },
+    {
+      "symbol": "",
+      "contract": "BBEA3iNH5r8xA6RYdkFtCDPGs5wzJzJXd6j6N1P3y8Nx",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bbea3i: BBEA3iNH5r8xA6RYdkFtCDPGs5wzJzJXd6j6N1P3y8Nx"
+    },
     {
       "symbol": "",
       "contract": "Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump",
@@ -7964,32 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_dgnhqq: DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc Staying alive is winning. Together, lets beco"
-    },
-    {
-      "symbol": "",
-      "contract": "KQBDAU6nn1X6LMoHiv4BKV2vU6FoafUh5Q7hzKipump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_kqbdau: KQBDAU6nn1X6LMoHiv4BKV2vU6FoafUh5Q7hzKipump Launch a coin and it hires an AI founder. The "
-    },
-    {
-      "symbol": "ONE",
-      "contract": "",
-      "chain_hint": "sui",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x86fe: 0x86fed5485164dcb0acfa9c7901c2c2648d3d6c33bb00fbcf5a2b87683447877f::suipump_ccc::SUIPUMP_C"
     }
   ],
   "x_adapter_status": [
