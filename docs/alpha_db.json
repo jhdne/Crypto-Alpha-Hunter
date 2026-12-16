@@ -262,10 +262,10 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1011,
+      "live_price": 0.09959,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": 1.56,
+      "live_roi_pct": 0.04,
       "max_drawdown_pct": -3.64,
       "roi_history": [
         1.36,
@@ -273,13 +273,13 @@
         1.36,
         1.36,
         1.36,
-        1.36,
         1.56,
         1.56,
         1.56,
         1.56,
         1.56,
-        1.56
+        1.56,
+        0.04
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -288,7 +288,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 1.56,
+      "effective_roi_pct": 0.04,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 08:00",
+  "updated_at": "2026-12-16 08:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7465,7 +7465,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -7.02,
+    "avg_roi_pct": -7.04,
     "payoff_ratio": 2.55,
     "expectancy_pct": -7.06,
     "total_tested": 80,
@@ -7681,6 +7681,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "GUBEregBj5VpqCqHNrKXVzRTm1yXnzudwwBbioiZpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gubere: GUBEregBj5VpqCqHNrKXVzRTm1yXnzudwwBbioiZpump Don't forget why we are all here"
+    },
+    {
+      "symbol": "",
+      "contract": "5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_5t9ynd: 5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump A game everyone prompts. say words. watch the"
+    },
+    {
+      "symbol": "",
+      "contract": "0x2e8dF06c5800cd708301Ad654A90179BF999D7ac",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x2e8d: 0x2e8dF06c5800cd708301Ad654A90179BF999D7ac guy who last tweeted about moonpigwagwan69qwen "
+    },
     {
       "symbol": "",
       "contract": "0x36a1d857F8E10DC99fe9a4BAC5c3c343e8185977",
@@ -7966,45 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_byll7c: BYLL7ct9HDz9u8vQwdS11KHfCDdwh2znSNZgdsTpump"
-    },
-    {
-      "symbol": "",
-      "contract": "Ge4Xod1e1ppLcQz8A1u6RsLCwGi4KnLEC2SMFx1tpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ge4xod: Ge4Xod1e1ppLcQz8A1u6RsLCwGi4KnLEC2SMFx1tpump"
-    },
-    {
-      "symbol": "",
-      "contract": "8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8fl7ym: 8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump 2 years ago, $5M MC. Last year, $1.1M MC. 40 "
-    },
-    {
-      "symbol": "",
-      "contract": "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9yabyq: 9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump i only roll one way. the more i roll, the big"
     }
   ],
   "x_adapter_status": [
