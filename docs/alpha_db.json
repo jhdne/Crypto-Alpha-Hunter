@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 17 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": false,
@@ -263,13 +263,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.0995,
+      "live_price": 0.09954,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": -0.05,
+      "live_roi_pct": -0.01,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        -0.61,
         -0.61,
         -0.6,
         -0.6,
@@ -280,16 +279,17 @@
         -0.04,
         -0.3,
         -0.05,
-        -0.05
+        -0.05,
+        -0.01
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -0.05,
+      "effective_roi_pct": -0.01,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 06:03:38 (UTC+8)",
+  "updated_at": "2026-12-17 06:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_2aw8x6: 2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump SpaceChip"
+    },
     {
       "symbol": "",
       "contract": "AzN3gpxAeyqTWzDQNR1iCzn9X6gSviFQ279njDCjpump",
@@ -7997,19 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_7xkusd: 7XKuSdjeSxjihcuxU22qVjbw1fzLJAHwa2jpJDQspump $ALPEN launched by Anza team with Doxxed wall"
-    },
-    {
-      "symbol": "ALPEN",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7xkusd: 7XKuSdjeSxjihcuxU22qVjbw1fzLJAHwa2jpJDQspump $ALPEN launched by Anza team with Doxxed wall"
     }
   ],
   "x_adapter_status": [
@@ -8024,12 +8024,6 @@
       "ok": false,
       "skipped": true,
       "msg": "未配置 X_BEARER_TOKEN"
-    },
-    {
-      "name": "grok_x",
-      "ok": false,
-      "skipped": true,
-      "msg": "未配置 XAI_API_KEY"
     },
     {
       "name": "tavily_x",
