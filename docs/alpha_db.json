@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 12 条X/TVL/营收与融资情报)"
+      "msg": "正常 (实时捕获 15 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": false,
@@ -33,20 +33,20 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Venice Ecosystem",
-      "word": "#Venice Ecosystem",
+      "keyword": "#PolitiFi",
+      "word": "#PolitiFi",
       "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#PolitiFi",
-      "word": "#PolitiFi",
+      "keyword": "#Venice Ecosystem",
+      "word": "#Venice Ecosystem",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#SocialFi",
-      "word": "#SocialFi",
+      "keyword": "#RPG",
+      "word": "#RPG",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -64,17 +64,20 @@
     }
   ],
   "vc_news": [
-    "𝕏 [X热点共振] X实时心智飙升: $2WpJvR(1KOL), $BBEA3i(1KOL), $Cd6Df1(1KOL), $BCP7KB(1KOL), $QUOTA(1KOL), $AhEQuw(1KOL)",
-    "🔥 [全网热搜飙升] Bitcoin($BTC), Ethereum($ETH), Hyperliquid($HYPE), Sui($SUI), Zcash($ZEC), Venice Token($VVV), Bittensor($TAO), NEAR Protocol($NEAR)",
+    "𝕏 [X热点共振] X实时心智飙升: $qzZu6V(1KOL), $FnZe71(1KOL), $ACGSV7(1KOL), $0xF27D(1KOL), $0xA0F4(1KOL), $HYi3Kg(1KOL)",
+    "🔥 [全网热搜飙升] Bitcoin($BTC), Zcash($ZEC), Venice Token($VVV), Sui($SUI), Pearl($PEARL), Solana($SOL), Bittensor($TAO), Lighter($LIT)",
     "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +378.6% 至 $7.8M",
     "🌊 [链上TVL异动] Stellar DeFi Hub (Farm) TVL 7日激增 +103.9% 至 $147.1M",
     "🌊 [链上TVL异动] VALR (CEX) TVL 7日激增 +103.3% 至 $128.9M",
     "🌊 [链上TVL异动] Mezzanine (Yield) TVL 7日激增 +84.1% 至 $12.2M",
-    "💎 [协议营收飙升] iZiSwap 24h协议营收 $196,347 (7日增长 +297485.6%)",
+    "💎 [协议营收飙升] iZiSwap 24h协议营收 $196,348 (7日增长 +297487.2%)",
     "💎 [协议营收飙升] Rujira Trade 24h协议营收 $11,798 (7日增长 +128558.7%)",
     "💎 [协议营收飙升] PayCash 24h协议营收 $29,588 (7日增长 +10209.4%)",
+    "📰 [媒体快讯] Arm与Anthropic联手扩展MHS标准，推动AI智能体接入物理设备",
+    "📰 [媒体快讯] Ramp 完成 30 亿美元融资，估值达 780 亿美元",
     "📰 [媒体快讯] 谷歌同意支付10亿美元与美FTC和解，将允许学校退出AI模式",
     "📰 [媒体快讯] TeraWulf交付168兆瓦AI数据中心，年租增至5亿美元",
+    "📰 [媒体快讯] Bitcoin sinks below $43K as investors pull $780M from ETFs",
     "📰 [媒体快讯] AI paper claims cryptographic advance, poses no immediate Bitcoin threat"
   ],
   "tracks": [
@@ -82,27 +85,13 @@
       "id": "reality-ecosystem",
       "name": "Reality Ecosystem",
       "source": "🔥早期资金点火",
-      "change_24h": 12.34,
+      "change_24h": 11.61,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "reality-ecosystem",
       "赛道名称": "Reality Ecosystem",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 12.34,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "venice-ecosystem",
-      "name": "Venice Ecosystem",
-      "source": "🔥早期资金点火",
-      "change_24h": 8.48,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "venice-ecosystem",
-      "赛道名称": "Venice Ecosystem",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 8.48,
+      "24h涨幅(%)": 11.61,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -110,13 +99,41 @@
       "id": "politifi",
       "name": "PolitiFi",
       "source": "🔥早期资金点火",
-      "change_24h": 8.16,
+      "change_24h": 7.88,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "politifi",
       "赛道名称": "PolitiFi",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 8.16,
+      "24h涨幅(%)": 7.88,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "venice-ecosystem",
+      "name": "Venice Ecosystem",
+      "source": "🔥早期资金点火",
+      "change_24h": 7.1,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "venice-ecosystem",
+      "赛道名称": "Venice Ecosystem",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 7.1,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "rpg",
+      "name": "RPG",
+      "source": "🔥早期资金点火",
+      "change_24h": 5.54,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "rpg",
+      "赛道名称": "RPG",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 5.54,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -173,20 +190,6 @@
       "赛道名称": "Robinhood Chain Meme",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 20.2,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "infofi",
-      "name": "InfoFi",
-      "source": "🔥早期资金点火",
-      "change_24h": 8.64,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "infofi",
-      "赛道名称": "InfoFi",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 8.64,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -7351,17 +7354,17 @@
   ],
   "alert": {
     "title": "📡 V9.0 X热点与价值资金面雷达已更新",
-    "content": "最新捕获赛道：Reality Ecosystem, Venice Ecosystem, PolitiFi | X热点标的：25个",
-    "time": "2026-12-17 00:02"
+    "content": "最新捕获赛道：Reality Ecosystem, PolitiFi, Venice Ecosystem | X热点标的：25个",
+    "time": "2026-12-17 00:53"
   },
   "vc_And_news": [
     {
       "type": "𝕏 X热点",
-      "title": "X实时心智飙升: $2WpJvR(1KOL), $BBEA3i(1KOL), $Cd6Df1(1KOL), $BCP7KB(1KOL), $QUOTA(1KOL), $AhEQuw(1KOL)"
+      "title": "X实时心智飙升: $qzZu6V(1KOL), $FnZe71(1KOL), $ACGSV7(1KOL), $0xF27D(1KOL), $0xA0F4(1KOL), $HYi3Kg(1KOL)"
     },
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Bitcoin($BTC), Ethereum($ETH), Hyperliquid($HYPE), Sui($SUI), Zcash($ZEC), Venice Token($VVV), Bittensor($TAO), NEAR Protocol($NEAR)"
+      "title": "全网热搜飙升: Bitcoin($BTC), Zcash($ZEC), Venice Token($VVV), Sui($SUI), Pearl($PEARL), Solana($SOL), Bittensor($TAO), Lighter($LIT)"
     },
     {
       "type": "🌊 TVL异动",
@@ -7381,7 +7384,7 @@
     },
     {
       "type": "💎 协议营收",
-      "title": "iZiSwap 24h协议营收 $196,347 (7日增长 +297485.6%)"
+      "title": "iZiSwap 24h协议营收 $196,348 (7日增长 +297487.2%)"
     },
     {
       "type": "💎 协议营收",
@@ -7393,11 +7396,23 @@
     },
     {
       "type": "📰 媒体快讯",
+      "title": "Arm与Anthropic联手扩展MHS标准，推动AI智能体接入物理设备"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "Ramp 完成 30 亿美元融资，估值达 780 亿美元"
+    },
+    {
+      "type": "📰 媒体快讯",
       "title": "谷歌同意支付10亿美元与美FTC和解，将允许学校退出AI模式"
     },
     {
       "type": "📰 媒体快讯",
       "title": "TeraWulf交付168兆瓦AI数据中心，年租增至5亿美元"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs"
     },
     {
       "type": "📰 媒体快讯",
@@ -7412,20 +7427,20 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Venice Ecosystem",
-      "word": "#Venice Ecosystem",
+      "keyword": "#PolitiFi",
+      "word": "#PolitiFi",
       "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#PolitiFi",
-      "word": "#PolitiFi",
+      "keyword": "#Venice Ecosystem",
+      "word": "#Venice Ecosystem",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#SocialFi",
-      "word": "#SocialFi",
+      "keyword": "#RPG",
+      "word": "#RPG",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -7442,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 00:50",
+  "updated_at": "2026-12-17 00:53:54 (UTC+8)",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7458,7 +7473,7 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-19.0%, 盈亏比2.38 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
-    "missed_alpha_summary": "捕获 6 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个, entry_timing:4个） | 错失标的主要因断点包括市值或流动性超出闸门、买盘占比偏弱、24小时极端暴涨且市值偏大、高位放量派发迹象等，改进方向为优化断点识别和调整买入策略。",
+    "missed_alpha_summary": "捕获 6 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个, entry_timing:4个） | 错失标的主要因断点包括市值或流动性超出闸门、买盘占比偏弱、高位放量派发、极端暴涨及市值偏大、暴跌崩盘走势等，改进方向为优化断点识别和调整进攻策略。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
     "consecutive_degradations": 0,
@@ -7626,13 +7641,13 @@
   },
   "trending_symbols": [
     "BTC",
-    "ETH",
-    "HYPE",
-    "SUI",
     "ZEC",
     "VVV",
+    "SUI",
+    "PEARL",
+    "SOL",
     "TAO",
-    "NEAR"
+    "LIT"
   ],
   "vc_entities": [],
   "allocation_matrix": [
@@ -7644,13 +7659,6 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Venice Ecosystem",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Venice Ecosystem 头部高流动性核心协议",
-      "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
       "track": "PolitiFi",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
       "leader": "PolitiFi 头部高流动性核心协议",
@@ -7658,9 +7666,16 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "SocialFi",
+      "track": "Venice Ecosystem",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "SocialFi 头部高流动性核心协议",
+      "leader": "Venice Ecosystem 头部高流动性核心协议",
+      "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
+      "track": "RPG",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "RPG 头部高流动性核心协议",
       "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
@@ -8006,6 +8021,12 @@
       "msg": "未配置 X_BEARER_TOKEN"
     },
     {
+      "name": "grok_x",
+      "ok": false,
+      "skipped": true,
+      "msg": "未配置 XAI_API_KEY"
+    },
+    {
       "name": "tavily_x",
       "ok": false,
       "count": 0
@@ -8019,18 +8040,6 @@
   "x_narratives": [],
   "value_protocol_leads": [
     {
-      "name": "Hydration Lending",
-      "symbol": "HDX",
-      "category": "Lending",
-      "tvl_usd": 12158150.41,
-      "tvl_change_7d": 35.47,
-      "protocol_fees_24h": 0.0,
-      "address": "",
-      "chains": [
-        "hydradx"
-      ]
-    },
-    {
       "name": "Unitas USDu",
       "symbol": "UP",
       "category": "Basis Trading",
@@ -8041,6 +8050,18 @@
       "chains": [
         "binance",
         "solana"
+      ]
+    },
+    {
+      "name": "Hydration Lending",
+      "symbol": "HDX",
+      "category": "Lending",
+      "tvl_usd": 12158150.41,
+      "tvl_change_7d": 35.47,
+      "protocol_fees_24h": 0.0,
+      "address": "",
+      "chains": [
+        "hydradx"
       ]
     },
     {
@@ -8060,8 +8081,8 @@
       "symbol": "IZISWAP",
       "category": "Dexs",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 297485.63,
-      "protocol_fees_24h": 196347.0,
+      "tvl_change_7d": 297487.15,
+      "protocol_fees_24h": 196348.0,
       "address": "",
       "chains": [
         "iotex",
@@ -8127,8 +8148,8 @@
       "symbol": "USUAL USD0",
       "category": "RWA",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 1014.43,
-      "protocol_fees_24h": 52367.0,
+      "tvl_change_7d": 993.62,
+      "protocol_fees_24h": 51389.0,
       "address": "",
       "chains": [
         "ethereum"
