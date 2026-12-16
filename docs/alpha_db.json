@@ -266,7 +266,6 @@
       "max_drawdown_pct": -3.64,
       "roi_history": [
         0.14,
-        0.14,
         -1.53,
         -0.38,
         -0.38,
@@ -276,9 +275,10 @@
         -0.38,
         -0.11,
         -0.11,
+        -0.06,
         -0.06
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 19:10",
+  "updated_at": "2026-12-16 19:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7666,6 +7666,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "BNeheeQr6NNtt2gHYHVyCYBGYJuNKY25XRe9qUs3pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bnehee: BNeheeQr6NNtt2gHYHVyCYBGYJuNKY25XRe9qUs3pump ThreeStrangers is live: one tap seats you wit"
+    },
     {
       "symbol": "",
       "contract": "7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH",
@@ -7977,19 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_hribcs: HRiBcsSqM8TZZmjGNHmHHHKBYYzEvth7JPyUAECqpump Meet someone new in one tap. Free video and t"
-    },
-    {
-      "symbol": "",
-      "contract": "6DKNtmWiX4K75zjAM2ApkKeNXiDcPE4QGVpNdJExhRSk",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6dkntm: 6DKNtmWiX4K75zjAM2ApkKeNXiDcPE4QGVpNdJExhRSk Programmable liquidity for token launches. En"
     }
   ],
   "x_adapter_status": [
