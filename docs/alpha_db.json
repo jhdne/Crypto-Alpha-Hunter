@@ -259,13 +259,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09663,
+      "live_price": 0.09654,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": -2.93,
+      "live_roi_pct": -3.02,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        -0.13,
         -0.13,
         -0.13,
         -0.19,
@@ -276,7 +275,8 @@
         -0.85,
         -1.52,
         -2.93,
-        -2.93
+        -2.93,
+        -3.02
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -285,7 +285,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -2.93,
+      "effective_roi_pct": -3.02,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 23:30",
+  "updated_at": "2026-12-16 23:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7668,7 +7668,7 @@
   "x_hot_tokens": [
     {
       "symbol": "",
-      "contract": "2bqMXfHL7c5CQoJuZMZ8J3m64mqiHF7C8wb2SuDnpump",
+      "contract": "Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
       "unique_authors": 1,
@@ -7677,7 +7677,33 @@
       "sources": [
         "dex_x_profile"
       ],
-      "summary": "@dex_x_profile_2bqmxf: 2bqMXfHL7c5CQoJuZMZ8J3m64mqiHF7C8wb2SuDnpump Set in stone. On Solana"
+      "summary": "@dex_x_profile_cd6df1: Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump The pixel wall that lives on Solana. Every da"
+    },
+    {
+      "symbol": "",
+      "contract": "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bcp7kb: BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump Idle inference network. Connect ChatGPT, get "
+    },
+    {
+      "symbol": "QUOTA",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bcp7kb: BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump Idle inference network. Connect ChatGPT, get "
     },
     {
       "symbol": "",
@@ -7964,32 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x86fe: 0x86fed5485164dcb0acfa9c7901c2c2648d3d6c33bb00fbcf5a2b87683447877f::suipump_ccc::SUIPUMP_C"
-    },
-    {
-      "symbol": "",
-      "contract": "8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8rkisy: 8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump Tetsuo"
-    },
-    {
-      "symbol": "",
-      "contract": "0xa2F6F675E5915fD02FB1F44e00d46548883c0234",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xa2f6: 0xa2F6F675E5915fD02FB1F44e00d46548883c0234 Liqon turns every site buy into a full-range Un"
     }
   ],
   "x_adapter_status": [
@@ -8013,7 +8013,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 26
     }
   ],
   "x_narratives": [],
