@@ -269,7 +269,6 @@
       "max_drawdown_pct": -5.39,
       "roi_history": [
         -5.39,
-        -5.39,
         -3.91,
         -3.29,
         -3.62,
@@ -277,6 +276,7 @@
         -4.17,
         -3.38,
         -3.38,
+        -3.09,
         -3.09,
         -3.09,
         -3.09
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 02:30",
+  "updated_at": "2026-12-17 02:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7681,6 +7681,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "Ese9ctb8jDaArBttkJHPQUYSMxLNohuzB1UNukpPpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ese9ct: Ese9ctb8jDaArBttkJHPQUYSMxLNohuzB1UNukpPpump"
+    },
+    {
+      "symbol": "",
+      "contract": "CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_cggdjj: CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump Bringing back the animal meta"
+    },
     {
       "symbol": "",
       "contract": "3E3GsKNSA7a3Q9USa8PRHwqoh9DmDfxEZFqFuwy9pump",
@@ -7979,32 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x23e6: 0x23E65EE4E92ad534C70DAbeD789e8c55aA43BbE0 Official launchpad token"
-    },
-    {
-      "symbol": "",
-      "contract": "PNqkuM4Jfapci6AE2x3uwezbotgfG9HJU4rAcryGsvm",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_pnqkum: PNqkuM4Jfapci6AE2x3uwezbotgfG9HJU4rAcryGsvm Superposition SVM by Hilbert Labs. Trace live "
-    },
-    {
-      "symbol": "",
-      "contract": "4MoNjUbTtTHkJgKygWCPD48JsnbdShy5WqppxX8Kpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4monju: 4MoNjUbTtTHkJgKygWCPD48JsnbdShy5WqppxX8Kpump Automation layer for creator rewards. feeOS."
     }
   ],
   "x_adapter_status": [
