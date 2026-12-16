@@ -270,7 +270,6 @@
         0.43,
         0.43,
         0.43,
-        0.43,
         1.05,
         1.05,
         1.05,
@@ -278,6 +277,7 @@
         0.75,
         0.75,
         0.55,
+        0.14,
         0.14
       ],
       "trend_status": "窄幅震荡",
@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 17:20",
+  "updated_at": "2026-12-16 17:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7676,6 +7676,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "HkTkGWuLXE8wk8FEaiizR9RH8iZWS9794azTQF87pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hktkgw: HkTkGWuLXE8wk8FEaiizR9RH8iZWS9794azTQF87pump"
+    },
     {
       "symbol": "",
       "contract": "4W1GkTQSZHNuJjGe7YCMM6Z8VuAShb86BaWsur6bpump",
@@ -7987,19 +8000,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0xb200: 0xB200000000000000000000bdb78b7B145fB15d7F Trade, launch & earn stocks on @base, for human"
-    },
-    {
-      "symbol": "",
-      "contract": "4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4mk5fn: 4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump the AI trading desk for memecoins"
     }
   ],
   "x_adapter_status": [
