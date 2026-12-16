@@ -265,13 +265,13 @@
       "live_roi_pct": -0.38,
       "max_drawdown_pct": -3.64,
       "roi_history": [
-        1.05,
         0.75,
         0.75,
         0.55,
         0.14,
         0.14,
         -1.53,
+        -0.38,
         -0.38,
         -0.38,
         -0.38,
@@ -7442,7 +7442,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-16 18:30",
+  "updated_at": "2026-12-16 18:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7666,6 +7666,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0xc4E354F3d57c3f5efad58698deF21b58b9337777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xc4e3: 0xc4E354F3d57c3f5efad58698deF21b58b9337777 Noncy is the Bitcoin Runes hub on BNB Chain. Ev"
+    },
     {
       "symbol": "",
       "contract": "FU8uQGWnfvoBny11ttED3WBFiKuNTi3udDV1JAXtpump",
@@ -7977,19 +7990,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_je95be: jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump $UNCLEMILO captures the universal phenomenon o"
-    },
-    {
-      "symbol": "UNCLEMILO",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_je95be: jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump $UNCLEMILO captures the universal phenomenon o"
     }
   ],
   "x_adapter_status": [
@@ -8013,7 +8013,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 25
     }
   ],
   "x_narratives": [],
