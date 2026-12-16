@@ -262,13 +262,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.09824,
+      "live_price": 0.09869,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": -1.32,
+      "live_roi_pct": -0.86,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        -3.62,
         -3.74,
         -4.17,
         -3.38,
@@ -279,7 +278,8 @@
         -3.09,
         -3.09,
         -3.09,
-        -1.32
+        -1.32,
+        -0.86
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -288,7 +288,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": -1.32,
+      "effective_roi_pct": -0.86,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 03:01",
+  "updated_at": "2026-12-17 03:11",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7465,9 +7465,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -7.06,
+    "avg_roi_pct": -7.05,
     "payoff_ratio": 2.59,
-    "expectancy_pct": -7.08,
+    "expectancy_pct": -7.07,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7681,6 +7681,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ejog4m: EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump The Shiba that never sleeps, sniffing the tre"
+    },
+    {
+      "symbol": "",
+      "contract": "0x59B7a63d54F8677e913F204ccCCa9270E299DF33",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x59b7: 0x59B7a63d54F8677e913F204ccCCa9270E299DF33"
+    },
     {
       "symbol": "",
       "contract": "DsS9kavAZrHmsNNEJWSZ65kBBJSbrRXWZMjBVBAzpump",
@@ -7979,32 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_9mypp9: 9MYpp915f7cRpsnKsGA46bTuy73Vu6JGbcTLoqDcpump"
-    },
-    {
-      "symbol": "",
-      "contract": "6KUQAFrQ1h27cRnefot2o9xMH5fyrH2LNxwGrnDHpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6kuqaf: 6KUQAFrQ1h27cRnefot2o9xMH5fyrH2LNxwGrnDHpump wooden cat. sat on the gift box. not moving."
-    },
-    {
-      "symbol": "",
-      "contract": "0xb8B38fe9dbEd6E2A1AB61903C82a28B7b3bE7777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xb8b3: 0xb8B38fe9dbEd6E2A1AB61903C82a28B7b3bE7777 The open agent economy on BNB Chain. Launch AI "
     }
   ],
   "x_adapter_status": [
