@@ -268,7 +268,6 @@
       "live_roi_pct": -0.05,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        -0.86,
         -0.61,
         -0.61,
         -0.6,
@@ -279,9 +278,10 @@
         -0.04,
         -0.04,
         -0.3,
+        -0.05,
         -0.05
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 05:50",
+  "updated_at": "2026-12-17 06:00",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7683,6 +7683,45 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "AzN3gpxAeyqTWzDQNR1iCzn9X6gSviFQ279njDCjpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_azn3gp: AzN3gpxAeyqTWzDQNR1iCzn9X6gSviFQ279njDCjpump The true benchmark. GPT-6.3 Astra vs Claude F"
+    },
+    {
+      "symbol": "",
+      "contract": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_fipaxj: FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump A small orange signal named Brok, glowing on "
+    },
+    {
+      "symbol": "BROKBTC",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_fipaxj: FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump A small orange signal named Brok, glowing on "
+    },
+    {
+      "symbol": "",
       "contract": "2D32YSkEQnHvtvQudoinDbaievZfHKzPDhyBFr7tpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7758,19 +7797,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_gvodbq: GVoDBQs6PgGC8CULYggz2whVWcJzhDq22bGUH2HLXKAx Rewarding believers."
-    },
-    {
-      "symbol": "",
-      "contract": "G36AZ9Kve9tFsVdyRAf3uCsSgMSc26Gw5xND6EWipump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_g36az9: G36AZ9Kve9tFsVdyRAf3uCsSgMSc26Gw5xND6EWipump The 2021 reflection classic, rebuilt on Solan"
     },
     {
       "symbol": "",
@@ -7979,32 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_7xkusd: 7XKuSdjeSxjihcuxU22qVjbw1fzLJAHwa2jpJDQspump $ALPEN launched by Anza team with Doxxed wall"
-    },
-    {
-      "symbol": "",
-      "contract": "EQ4DWJ7mqYh1f1k5bGHeG7prsGmE8KUV9VjyC9jgpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_eq4dwj: EQ4DWJ7mqYh1f1k5bGHeG7prsGmE8KUV9VjyC9jgpump brok fits in my pocket. no wifi, no cloud, ju"
-    },
-    {
-      "symbol": "",
-      "contract": "0xa745DB7Bb834E22f9B8CF8A44737ce8C43f37777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xa745: 0xa745DB7Bb834E22f9B8CF8A44737ce8C43f37777"
     }
   ],
   "x_adapter_status": [
