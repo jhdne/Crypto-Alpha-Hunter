@@ -263,13 +263,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1037,
+      "live_price": 0.1039,
       "peak_price": 0.1054,
       "peak_roi_pct": 5.88,
-      "live_roi_pct": 4.17,
+      "live_roi_pct": 4.37,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        4.07,
         4.07,
         5.68,
         5.88,
@@ -280,16 +279,17 @@
         5.58,
         4.57,
         4.17,
-        4.17
+        4.17,
+        4.37
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 4.17,
+      "effective_roi_pct": 4.37,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 14:00",
+  "updated_at": "2026-12-17 14:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gw4np7: Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M Souvenir Toy Drive Partnered with Children's "
+    },
     {
       "symbol": "",
       "contract": "hashxE5wHGZmB716aBPp3mZPiohviBMWuY4w3A9EV41",
@@ -7997,19 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_hbfv7v: Hbfv7Va38eAw2r3PxMNJNaaLRUK8voeVynniMwD3pump Turn a wallet's real trades into a PNL edit. "
-    },
-    {
-      "symbol": "FLEX",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hbfv7v: Hbfv7Va38eAw2r3PxMNJNaaLRUK8voeVynniMwD3pump Turn a wallet's real trades into a PNL edit. "
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 25
     }
   ],
   "x_narratives": [],
