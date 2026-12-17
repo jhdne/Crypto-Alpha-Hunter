@@ -269,7 +269,6 @@
       "live_roi_pct": 4.17,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        3.67,
         4.07,
         4.07,
         5.68,
@@ -280,6 +279,7 @@
         5.58,
         5.58,
         4.57,
+        4.17,
         4.17
       ],
       "trend_status": "窄幅震荡",
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 13:50",
+  "updated_at": "2026-12-17 14:00",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "hashxE5wHGZmB716aBPp3mZPiohviBMWuY4w3A9EV41",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hashxe: hashxE5wHGZmB716aBPp3mZPiohviBMWuY4w3A9EV41 $HASHBROWN is the token of HASHBROWN, a privac"
+    },
+    {
+      "symbol": "HASHBROWN",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hashxe: hashxE5wHGZmB716aBPp3mZPiohviBMWuY4w3A9EV41 $HASHBROWN is the token of HASHBROWN, a privac"
+    },
     {
       "symbol": "",
       "contract": "7kNH6HaTzmSbnNMEoCRwhc2RYHxyt7nNrp8ia7vhpump",
@@ -7984,32 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_hbfv7v: Hbfv7Va38eAw2r3PxMNJNaaLRUK8voeVynniMwD3pump Turn a wallet's real trades into a PNL edit. "
-    },
-    {
-      "symbol": "",
-      "contract": "37ed9XJCWoL7mqtkq5mKdvrABxiMdttnP8FakJrqpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_37ed9x: 37ed9XJCWoL7mqtkq5mKdvrABxiMdttnP8FakJrqpump"
-    },
-    {
-      "symbol": "",
-      "contract": "67T7kbN9PBC2ujwfw7YJZoEvEekiFg14UMSceL4BNasF",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_67t7kb: 67T7kbN9PBC2ujwfw7YJZoEvEekiFg14UMSceL4BNasF"
     }
   ],
   "x_adapter_status": [
