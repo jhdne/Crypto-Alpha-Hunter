@@ -270,13 +270,13 @@
         6.98,
         6.98,
         6.98,
+        7.08,
+        7.28,
+        7.28,
+        7.28,
+        7.08,
+        7.08,
         6.98,
-        7.08,
-        7.28,
-        7.28,
-        7.28,
-        7.08,
-        7.08,
         6.98,
         6.98
       ],
@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 21:20",
+  "updated_at": "2026-12-17 21:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7676,6 +7676,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "C6vMRHz6J7oPG36chnEHi3rLyToQoco1tz2kXdyRpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_c6vmrh: C6vMRHz6J7oPG36chnEHi3rLyToQoco1tz2kXdyRpump"
+    },
     {
       "symbol": "",
       "contract": "28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump",
@@ -7987,19 +8000,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_hitler: HitLERYp7Z5m1RLNnqCJGQv8JGJrxonvmcWEr5ccMLaM The One TRUE Hitler Coin! With HITLER in the "
-    },
-    {
-      "symbol": "",
-      "contract": "38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_38g8dc: 38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH"
     }
   ],
   "x_adapter_status": [
@@ -8023,7 +8023,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 23
+      "count": 24
     }
   ],
   "x_narratives": [],
