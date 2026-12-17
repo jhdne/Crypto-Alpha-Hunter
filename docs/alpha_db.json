@@ -269,7 +269,6 @@
       "live_roi_pct": 6.98,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        5.37,
         5.88,
         5.88,
         5.88,
@@ -279,6 +278,7 @@
         6.38,
         6.38,
         6.38,
+        6.98,
         6.98,
         6.98
       ],
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 19:40",
+  "updated_at": "2026-12-17 19:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "Brbj9146R4BueMX7ix4QTTiPJdHXBj5MKf33EvSHpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_brbj91: Brbj9146R4BueMX7ix4QTTiPJdHXBj5MKf33EvSHpump"
+    },
     {
       "symbol": "",
       "contract": "ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump",
@@ -7997,19 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_2pnr99: 2PNr993vUgAS81kK8SNbfUu4T4QXobsfhyq5kje6pump One giant company run entirely by AI. Every c"
-    },
-    {
-      "symbol": "",
-      "contract": "YJuyZ3wboXq5kyi6r2usDBqUBGgEQtTaNeoL3PDAxY3",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_yjuyz3: YJuyZ3wboXq5kyi6r2usDBqUBGgEQtTaNeoL3PDAxY3"
     }
   ],
   "x_adapter_status": [
