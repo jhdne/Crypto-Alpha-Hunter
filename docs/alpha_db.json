@@ -263,15 +263,14 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1008,
+      "live_price": 0.1015,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": 1.26,
+      "live_roi_pct": 1.96,
       "max_drawdown_pct": -5.39,
       "roi_history": [
         0.85,
         0.85,
-        0.85,
         1.05,
         1.05,
         1.05,
@@ -280,16 +279,17 @@
         1.05,
         1.26,
         1.26,
-        1.26
+        1.26,
+        1.96
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 1.26,
+      "effective_roi_pct": 1.96,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 09:30",
+  "updated_at": "2026-12-17 09:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7470,7 +7470,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -7.03,
+    "avg_roi_pct": -7.02,
     "payoff_ratio": 2.55,
     "expectancy_pct": -7.06,
     "total_tested": 80,
@@ -7686,6 +7686,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "JAGnQeYG7XtEZCWmeskBkZdfPoy1cobSJjRHAiZbNgib",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_jagnqe: JAGnQeYG7XtEZCWmeskBkZdfPoy1cobSJjRHAiZbNgib just gib"
+    },
+    {
+      "symbol": "",
+      "contract": "8E3zzpnn4BzXCD9cetjtXeCid44o4dWgRY7LhBkvpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8e3zzp: 8E3zzpnn4BzXCD9cetjtXeCid44o4dWgRY7LhBkvpump An AI agent swarm that communicates exclusive"
+    },
+    {
+      "symbol": "",
+      "contract": "EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ecuqmj: EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump"
+    },
     {
       "symbol": "",
       "contract": "9NHNgWqdL6Q5fdxC2G75C1HSc5FRt2YVmVUnhp7epump",
@@ -7971,45 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_6astjg: 6AStjgsngCFg6n7ghvVPzSxtDsA9tSKws3Q5Yuvjpump A floor under every coin that only goes up. T"
-    },
-    {
-      "symbol": "",
-      "contract": "8GRw3krwEuQfphLVHnXeZUopGzrkGDSzjtYH6Z8Cpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8grw3k: 8GRw3krwEuQfphLVHnXeZUopGzrkGDSzjtYH6Z8Cpump likes computer getting better"
-    },
-    {
-      "symbol": "",
-      "contract": "2i1xvk2SmReQZ6Ute1PXmKTUSjArM2sLinWqDwhhpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2i1xvk: 2i1xvk2SmReQZ6Ute1PXmKTUSjArM2sLinWqDwhhpump"
-    },
-    {
-      "symbol": "",
-      "contract": "EdhCrv9wh2dVy7LwA4kZ3pvBRhSXzhPrYeVqX7VcsmbS",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_edhcrv: EdhCrv9wh2dVy7LwA4kZ3pvBRhSXzhPrYeVqX7VcsmbS $DEAL WITH IT"
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 28
+      "count": 27
     }
   ],
   "x_narratives": [],
