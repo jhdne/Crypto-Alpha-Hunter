@@ -263,13 +263,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1039,
+      "live_price": 0.1041,
       "peak_price": 0.1054,
       "peak_roi_pct": 5.88,
-      "live_roi_pct": 4.37,
+      "live_roi_pct": 4.57,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        5.58,
         5.58,
         4.57,
         4.17,
@@ -280,16 +279,17 @@
         4.37,
         4.37,
         4.37,
-        4.37
+        4.37,
+        4.57
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 4.37,
+      "effective_roi_pct": 4.57,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 15:01",
+  "updated_at": "2026-12-17 15:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7470,7 +7470,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -6.99,
+    "avg_roi_pct": -6.98,
     "payoff_ratio": 2.55,
     "expectancy_pct": -7.06,
     "total_tested": 80,
@@ -7686,6 +7686,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "6X6EvZT2J4EP4CLaS4vr8EK9nEDk98gw5eoTWqtMpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6x6evz: 6X6EvZT2J4EP4CLaS4vr8EK9nEDk98gw5eoTWqtMpump Five cats copy your trades. Your results deci"
+    },
+    {
+      "symbol": "",
+      "contract": "8u7hGwY78oTCdgpHWy9HaVf7FcbiwjW8aC6nUbnPpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8u7hgw: 8u7hGwY78oTCdgpHWy9HaVf7FcbiwjW8aC6nUbnPpump"
+    },
     {
       "symbol": "",
       "contract": "4o1k2gkTqJZ4ZWcNYz7bfsqSjAWx2dEhqi8tcWYNPfmp",
@@ -7984,32 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_dzzi5s: DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump FUMI is an open-source physical AI companion "
-    },
-    {
-      "symbol": "",
-      "contract": "8fokARvWdburBTtUjLXiMUGDBa6noLdVseqMi7iNpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8fokar: 8fokARvWdburBTtUjLXiMUGDBa6noLdVseqMi7iNpump Launch on Solana. Route fees to any chain. La"
-    },
-    {
-      "symbol": "",
-      "contract": "HxtHgFx4afy8YFSQdLH6bvWJdGbQZ692Rra5rJRLpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hxthgf: HxtHgFx4afy8YFSQdLH6bvWJdGbQZ692Rra5rJRLpump"
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 26
     }
   ],
   "x_narratives": [],
