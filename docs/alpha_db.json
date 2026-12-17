@@ -263,16 +263,15 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1066,
-      "peak_price": 0.1066,
-      "peak_roi_pct": 7.08,
-      "live_roi_pct": 7.08,
+      "live_price": 0.1068,
+      "peak_price": 0.1068,
+      "peak_roi_pct": 7.28,
+      "live_roi_pct": 7.28,
       "max_drawdown_pct": -5.39,
       "roi_history": [
         5.88,
         5.88,
         5.88,
-        5.88,
         6.38,
         6.38,
         6.38,
@@ -280,7 +279,8 @@
         6.98,
         6.98,
         6.98,
-        7.08
+        7.08,
+        7.28
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -289,7 +289,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 7.08,
+      "effective_roi_pct": 7.28,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 20:10",
+  "updated_at": "2026-12-17 20:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7477,7 +7477,7 @@
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.55 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
+    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.56 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
     "missed_alpha_summary": "捕获 7 个>24h币龄翻倍漏网热点（断点分布: entry_timing:5个, mc_liq:2个） | 错失标的主要因断点包括涨幅过热、买盘衰减、买盘占比偏弱、市值或流动性超出闸门、未出现早期启动信号等，改进方向为优化断点识别和调整闸门设置。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7686,6 +7686,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_23fgsw: 23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump PNUT"
+    },
+    {
+      "symbol": "",
+      "contract": "D1RUWwoMBvZow7cyJ7yBTMv2fe4qC3LCfMY5vxfYpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_d1ruww: D1RUWwoMBvZow7cyJ7yBTMv2fe4qC3LCfMY5vxfYpump Qrok an ai backroom that watches post-quantum"
+    },
     {
       "symbol": "",
       "contract": "CwoRHpD1gFmZ9p21z7iiKZP2gjvf8JCqvdRgkP6vpump",
@@ -7984,32 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_5oybbw: 5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump Meet Santa Inu ($SI), the holiday pup bringin"
-    },
-    {
-      "symbol": "SI",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5oybbw: 5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump Meet Santa Inu ($SI), the holiday pup bringin"
-    },
-    {
-      "symbol": "",
-      "contract": "Y1D2ku3VqJKQgNmRp5GURyUmWDNTrNJqcVr8LTVHwkJ",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_y1d2ku: Y1D2ku3VqJKQgNmRp5GURyUmWDNTrNJqcVr8LTVHwkJ"
     }
   ],
   "x_adapter_status": [
