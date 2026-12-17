@@ -269,7 +269,6 @@
       "live_roi_pct": 15.02,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        13.21,
         14.01,
         14.01,
         15.02,
@@ -278,6 +277,7 @@
         16.02,
         16.02,
         16.02,
+        15.02,
         15.02,
         15.02,
         15.02
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 02:30",
+  "updated_at": "2026-12-18 02:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "8byNzD8cQNBssqALYE5pMrtr4rUXnhRBdd4Mn7m79vDp",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8bynzd: 8byNzD8cQNBssqALYE5pMrtr4rUXnhRBdd4Mn7m79vDp"
+    },
+    {
+      "symbol": "",
+      "contract": "7AvgZ3MdjeWw2uZAarMJhnLavvA6YCd4px1vcAftpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7avgz3: 7AvgZ3MdjeWw2uZAarMJhnLavvA6YCd4px1vcAftpump pino's girlfriend"
+    },
+    {
+      "symbol": "",
+      "contract": "0xA05e5Ad5A2Db4AAcEAa3B7D50B3651ad51fb2750",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xa05e: 0xA05e5Ad5A2Db4AAcEAa3B7D50B3651ad51fb2750 ETHOS is an AI model inscribed directly on Ethe"
+    },
     {
       "symbol": "",
       "contract": "CXDJGBkqVfvEvMJ4fZLJMmjmLKwNEG8ruXpURH9Qbonk",
@@ -7971,45 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_foolza: FooLzaReZo1kevCgCH9Y53f1C2j8MFQ5Dj4KFXmQ9vSF FOOLPROOF is a perp exchange on Solana runnin"
-    },
-    {
-      "symbol": "",
-      "contract": "5h61bz1Yj4qGGkmESpZQF9Bkob6mJjrpHFYpy6tHETCH",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5h61bz: 5h61bz1Yj4qGGkmESpZQF9Bkob6mJjrpHFYpy6tHETCH The Artist Behind the Sculpture - 100% fees d"
-    },
-    {
-      "symbol": "",
-      "contract": "EDrbsPFbkrwCizdh4KpdTA9LQzGmbw9GEdkGqzBsqj2Q",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_edrbsp: EDrbsPFbkrwCizdh4KpdTA9LQzGmbw9GEdkGqzBsqj2Q Consensus Machine is a research lab for Solan"
-    },
-    {
-      "symbol": "",
-      "contract": "5cSS85E5udN4RpmN8vV8u4JFwDFpLotqCzcVJDX5rJuJ",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5css85: 5cSS85E5udN4RpmN8vV8u4JFwDFpLotqCzcVJDX5rJuJ"
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 25
     }
   ],
   "x_narratives": [],
