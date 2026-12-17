@@ -263,10 +263,10 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1041,
+      "live_price": 0.1049,
       "peak_price": 0.1054,
       "peak_roi_pct": 5.88,
-      "live_roi_pct": 4.57,
+      "live_roi_pct": 5.37,
       "max_drawdown_pct": -5.39,
       "roi_history": [
         4.57,
@@ -280,16 +280,16 @@
         4.57,
         4.57,
         4.57,
-        4.57
+        5.37
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "稳步走强",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 4.57,
+      "effective_roi_pct": 5.37,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -297,7 +297,7 @@
       "tvl_usd": 0.0,
       "tvl_change_7d": 0.0,
       "protocol_fees_24h": 0.0,
-      "failure_root_cause": "no_x_narrative"
+      "failure_root_cause": "healthy_runner"
     },
     {
       "name": "Avengers Doomsday",
@@ -7462,22 +7462,22 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 17:00",
+  "updated_at": "2026-12-17 17:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
     "last_evolved_at": "2026-12-14 16:20",
     "last_evolved_closed_count": 77,
-    "win_rate_pct": 21.2,
+    "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -6.98,
-    "payoff_ratio": 2.55,
-    "expectancy_pct": -7.06,
+    "avg_roi_pct": -6.97,
+    "payoff_ratio": 2.42,
+    "expectancy_pct": -7.0,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率10.0%, 中位-19.0%, 盈亏比2.25 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
+    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.54 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
     "missed_alpha_summary": "捕获 6 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个, entry_timing:4个） | 错失标的主要因断点如市值、流动性超出闸门或涨幅过热，改进方向为优化闸门设置和加强实时监控。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7686,6 +7686,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "m4kTtLdsUL3PNzFMChkggtAUWMpEcQvekUfns53sund",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_m4kttl: m4kTtLdsUL3PNzFMChkggtAUWMpEcQvekUfns53sund Sundial is an open-source AI wallet for Solana"
+    },
     {
       "symbol": "",
       "contract": "8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM",
@@ -7997,19 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_gw4np7: Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M Souvenir Toy Drive Partnered with Children's "
-    },
-    {
-      "symbol": "",
-      "contract": "hashxE5wHGZmB716aBPp3mZPiohviBMWuY4w3A9EV41",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hashxe: hashxE5wHGZmB716aBPp3mZPiohviBMWuY4w3A9EV41 $HASHBROWN is the token of HASHBROWN, a privac"
     }
   ],
   "x_adapter_status": [
