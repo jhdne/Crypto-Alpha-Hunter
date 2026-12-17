@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 14 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": false,
@@ -261,13 +261,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1068,
+      "live_price": 0.1066,
       "peak_price": 0.1068,
       "peak_roi_pct": 7.28,
-      "live_roi_pct": 7.28,
+      "live_roi_pct": 7.08,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        5.88,
         6.38,
         6.38,
         6.38,
@@ -278,7 +277,8 @@
         7.08,
         7.28,
         7.28,
-        7.28
+        7.28,
+        7.08
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -287,7 +287,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 7.28,
+      "effective_roi_pct": 7.08,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 20:40",
+  "updated_at": "2026-12-17 20:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7467,7 +7467,7 @@
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.56 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
+    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.55 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:4个） | 错失标的主要因断点买盘占比偏弱、涨幅过热且买盘衰减、未出现明确早期启动或企稳信号，需改进对买盘占比、涨幅过热和早期信号的判断。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7676,6 +7676,58 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "3GpMLv5hQv71QB4MvKq3tG67tvLKAGY49mNZDvtspump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3gpmlv: 3GpMLv5hQv71QB4MvKq3tG67tvLKAGY49mNZDvtspump"
+    },
+    {
+      "symbol": "",
+      "contract": "0xcEC6bED26Ef55211f6182AF8016ce9C3b1937777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xcec6: 0xcEC6bED26Ef55211f6182AF8016ce9C3b1937777 🚀 FLOORPAD V2 正式登陆 BNB Chain 让交易税成为亏损补偿的资金来源。 🔹"
+    },
+    {
+      "symbol": "",
+      "contract": "0x4fd661c094Cee5FdBF461F814c2344cE17357777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x4fd6: 0x4fd661c094Cee5FdBF461F814c2344cE17357777 一个地址，15 位。谁先找到钥匙，谁拿走全部。 Find the key. Take the "
+    },
+    {
+      "symbol": "",
+      "contract": "5iG4mhAprNnG4UgjaMXpDBd8oit4ewJEaPCpV7k7xsfm",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_5ig4mh: 5iG4mhAprNnG4UgjaMXpDBd8oit4ewJEaPCpV7k7xsfm SuperBowl Pair Token $49ers"
+    },
     {
       "symbol": "",
       "contract": "43Bv9LrTd3DHbuTHicbhaid72K8R5CdLb2btC2XAETCH",
@@ -7948,58 +8000,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0xaf6c: 0xaf6c607cc11588837F56a43a39FFC7BDEc9b7777"
-    },
-    {
-      "symbol": "",
-      "contract": "Compute7xd77TZvHXi5x5LWG2HUU88B4F7qZu2YVcX1U",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_comput: Compute7xd77TZvHXi5x5LWG2HUU88B4F7qZu2YVcX1U Share your compute. Help build a network of A"
-    },
-    {
-      "symbol": "",
-      "contract": "m4kTtLdsUL3PNzFMChkggtAUWMpEcQvekUfns53sund",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_m4kttl: m4kTtLdsUL3PNzFMChkggtAUWMpEcQvekUfns53sund Sundial is an open-source AI wallet for Solana"
-    },
-    {
-      "symbol": "",
-      "contract": "8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8yrf4g: 8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM Stream and launch AI artists."
-    },
-    {
-      "symbol": "",
-      "contract": "0x5F262deb44C4d8AE133281C6578296CC00FE7777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x5f26: 0x5F262deb44C4d8AE133281C6578296CC00FE7777 Build first. Launch second. 🐝 BountyLaunch is a"
     }
   ],
   "x_adapter_status": [
@@ -8014,12 +8014,6 @@
       "ok": false,
       "skipped": true,
       "msg": "未配置 X_BEARER_TOKEN"
-    },
-    {
-      "name": "grok_x",
-      "ok": false,
-      "skipped": true,
-      "msg": "未配置 XAI_API_KEY"
     },
     {
       "name": "tavily_x",
