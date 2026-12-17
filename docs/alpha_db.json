@@ -270,13 +270,13 @@
       "roi_history": [
         14.21,
         14.21,
-        14.21,
         16.12,
         16.12,
         16.12,
         16.12,
         16.12,
         15.92,
+        15.82,
         15.82,
         15.82,
         15.82
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 06:30",
+  "updated_at": "2026-12-18 06:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7681,6 +7681,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "28Q17C9Wihha8s2HBs8A8ggyR8kGXMZGzaKR8KEfpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_28q17c: 28Q17C9Wihha8s2HBs8A8ggyR8kGXMZGzaKR8KEfpump the autonomous frog"
+    },
+    {
+      "symbol": "",
+      "contract": "7ULLTTu3hWpihT2WcREy8hasy5M7AC74nj8fNTDb76j7",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7ulltt: 7ULLTTu3hWpihT2WcREy8hasy5M7AC74nj8fNTDb76j7 Trade every NBA team. Long or short with leve"
+    },
     {
       "symbol": "",
       "contract": "AqMvCLysVTy1LSJ2izG4gDDyDG1LwfZPycQngs5ipump",
@@ -7979,32 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_3enfrf: 3eNFrFUBxmK54TsX1f13j4PE5wpRvfAqr79g3ZvNpump Turn GPU compute into cancer research. Fold p"
-    },
-    {
-      "symbol": "",
-      "contract": "CfzXXxkd38mM9G2wYp7TuJBfmnc6d3y4D6GyEGtJpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cfzxxx: CfzXXxkd38mM9G2wYp7TuJBfmnc6d3y4D6GyEGtJpump A coin that collects graded Pokémon cards. Th"
-    },
-    {
-      "symbol": "",
-      "contract": "6yQ8NDLdX7rgeVWakBngvwnmSNM7oFqkebSUfqsaBp3",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6yq8nd: 6yQ8NDLdX7rgeVWakBngvwnmSNM7oFqkebSUfqsaBp3 All money is fake, so $FAKE is fake too."
     }
   ],
   "x_adapter_status": [
@@ -8028,7 +8028,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 23
     }
   ],
   "x_narratives": [],
