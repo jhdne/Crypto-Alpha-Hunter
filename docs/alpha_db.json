@@ -269,7 +269,6 @@
       "max_drawdown_pct": -5.39,
       "roi_history": [
         15.52,
-        15.52,
         14.21,
         14.21,
         14.21,
@@ -279,6 +278,7 @@
         16.12,
         16.12,
         15.92,
+        15.82,
         15.82
       ],
       "trend_status": "稳步走强",
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 06:10",
+  "updated_at": "2026-12-18 06:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7681,6 +7681,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_j4qucf: J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump Introducing ROBMAS Around two years ago, I ra"
+    },
+    {
+      "symbol": "",
+      "contract": "DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dhxqw3: DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump"
+    },
+    {
+      "symbol": "",
+      "contract": "7kG9KWWQm4ZJ9LGEyTcmWh5sQRAPqMfDoDCqbNnKpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7kg9kw: 7kG9KWWQm4ZJ9LGEyTcmWh5sQRAPqMfDoDCqbNnKpump AI runs on people’s computers. Yours could be"
+    },
     {
       "symbol": "",
       "contract": "AwYnTCm3JDBscYjJUfRo8CXAAMwmqLmEYmJaT4aQpump",
@@ -7966,45 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_j7zw7b: J7Zw7Bqx97wKtxqx9Npy7K4rmn72WNgeT4HkruHf5yqs $TINFOIL is the cat of Nvidia and a viral mem"
-    },
-    {
-      "symbol": "TINFOIL",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_j7zw7b: J7Zw7Bqx97wKtxqx9Npy7K4rmn72WNgeT4HkruHf5yqs $TINFOIL is the cat of Nvidia and a viral mem"
-    },
-    {
-      "symbol": "",
-      "contract": "2XqwB3aRq5TRjresmz44fLHw3J17x2Tnf2XKMLcc8rpk",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2xqwb3: 2XqwB3aRq5TRjresmz44fLHw3J17x2Tnf2XKMLcc8rpk Some girls want flowers, I just want a red co"
-    },
-    {
-      "symbol": "",
-      "contract": "E49uyRUfYvtFpm6HJsbmky8fEMVppYP7P2zyLSiXpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_e49uyr: E49uyRUfYvtFpm6HJsbmky8fEMVppYP7P2zyLSiXpump"
     }
   ],
   "x_adapter_status": [
@@ -8028,7 +8028,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 24
     }
   ],
   "x_narratives": [],
