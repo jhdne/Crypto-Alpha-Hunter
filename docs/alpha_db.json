@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获25个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获22个X热点"
     }
   },
   "keywords": [
@@ -268,7 +268,6 @@
       "max_drawdown_pct": -5.39,
       "roi_history": [
         6.98,
-        6.98,
         7.08,
         7.28,
         7.28,
@@ -278,6 +277,7 @@
         6.98,
         6.98,
         6.98,
+        7.38,
         7.38
       ],
       "trend_status": "稳步走强",
@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 21:40",
+  "updated_at": "2026-12-17 21:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7676,6 +7676,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "8wT1uCXdqtScu5ULARkkKqzXy7SZ95wkAJRQwn1apump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8wt1uc: 8wT1uCXdqtScu5ULARkkKqzXy7SZ95wkAJRQwn1apump"
+    },
     {
       "symbol": "",
       "contract": "7khW9ZFk4VTV7pJuYKM6bUbcXNr2k6TGDmVxMuAipump",
@@ -7948,58 +7961,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x7f28: 0x7f28F571f688154FC6F0A13CDA58b66fc04a1b3D join the C Cult"
-    },
-    {
-      "symbol": "",
-      "contract": "2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2n88o8: 2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump Hey everyone after a long 2 years working wit"
-    },
-    {
-      "symbol": "FWOG",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2n88o8: 2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump Hey everyone after a long 2 years working wit"
-    },
-    {
-      "symbol": "",
-      "contract": "5g43KNC1Yu8oQYherhBrBhsyR7DRjVxzaUGFpenNpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5g43kn: 5g43KNC1Yu8oQYherhBrBhsyR7DRjVxzaUGFpenNpump Duplex is a gateway for AI agents. Your API k"
-    },
-    {
-      "symbol": "",
-      "contract": "HitLERYp7Z5m1RLNnqCJGQv8JGJrxonvmcWEr5ccMLaM",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hitler: HitLERYp7Z5m1RLNnqCJGQv8JGJrxonvmcWEr5ccMLaM The One TRUE Hitler Coin! With HITLER in the "
     }
   ],
   "x_adapter_status": [
@@ -8023,7 +7984,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 22
     }
   ],
   "x_narratives": [],
