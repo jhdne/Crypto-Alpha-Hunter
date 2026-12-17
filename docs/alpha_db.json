@@ -270,13 +270,13 @@
       "max_drawdown_pct": -5.39,
       "roi_history": [
         5.68,
-        5.68,
         5.58,
         5.58,
         5.58,
         4.57,
         4.17,
         4.17,
+        4.37,
         4.37,
         4.37,
         4.37,
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 14:40",
+  "updated_at": "2026-12-17 14:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_5wbbdb: 5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump"
+    },
     {
       "symbol": "",
       "contract": "9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump",
@@ -7997,19 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_aun8rn: Aun8RNDsyPxMXmNo6BzLfsh33SPPco1jR66zPyP6pump every coin launched here gets its own compute"
-    },
-    {
-      "symbol": "",
-      "contract": "vAafstgC9114wFkaJ5E8VmqtZVtFbc6wXwdoWYvpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_vaafst: vAafstgC9114wFkaJ5E8VmqtZVtFbc6wXwdoWYvpump"
     }
   ],
   "x_adapter_status": [
