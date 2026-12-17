@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 16 条X/TVL/营收与融资情报)"
+      "msg": "正常 (实时捕获 15 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": false,
@@ -33,14 +33,14 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Decentralized Iden",
-      "word": "#Decentralized Iden",
+      "keyword": "#Robinhood Chain Me",
+      "word": "#Robinhood Chain Me",
       "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#bStocks Ecosystem",
-      "word": "#bStocks Ecosystem",
+      "keyword": "#Decentralized Iden",
+      "word": "#Decentralized Iden",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -51,48 +51,61 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#x402 Ecosystem",
-      "word": "#x402 Ecosystem",
+      "keyword": "#Yield Tokenization",
+      "word": "#Yield Tokenization",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Yield Tokenization",
-      "word": "#Yield Tokenization",
+      "keyword": "#LRTfi",
+      "word": "#LRTfi",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "𝕏 [X热点共振] X实时心智飙升: $5xbvXG(1KOL), $9L7GLp(1KOL), $tPUr44(1KOL), $3bLtUF(1KOL), $8nptEN(1KOL), $AzcCv3(1KOL)",
-    "🔥 [全网热搜飙升] Bitcoin($BTC), Pons($PONS), Ethereum($ETH), Ethena($ENA), Lighter($LIT), Initia($INIT), Notcoin($NOT), Solana($SOL)",
-    "🌊 [链上TVL异动] CEX.IO (CEX) TVL 7日激增 +895.9% 至 $9.4M",
-    "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +437.2% 至 $8.8M",
-    "🌊 [链上TVL异动] Stellar DeFi Hub (Farm) TVL 7日激增 +124.0% 至 $153.2M",
-    "🌊 [链上TVL异动] LBank (CEX) TVL 7日激增 +106.4% 至 $9.4M",
+    "𝕏 [X热点共振] X实时心智飙升: $Cek7J1(1KOL), $AqiLGo(1KOL), $0xdFaa(1KOL), $Bufhqo(1KOL), $FtfLkd(1KOL), $8DAVB2(1KOL)",
+    "🔥 [全网热搜飙升] NATIX Network($NATIX), Bitcoin($BTC), Ethena($ENA), Ethereum($ETH), Solana($SOL), Ethena USDe($USDE), Aave($AAVE), Bittensor($TAO)",
+    "🌊 [链上TVL异动] CEX.IO (CEX) TVL 7日激增 +883.3% 至 $9.8M",
+    "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +440.9% 至 $8.8M",
+    "🌊 [链上TVL异动] Mezzanine (Yield) TVL 7日激增 +136.4% 至 $12.8M",
+    "🌊 [链上TVL异动] LBank (CEX) TVL 7日激增 +115.1% 至 $9.6M",
     "💎 [协议营收飙升] Rujira Trade 24h协议营收 $108,577 (7日增长 +155010.0%)",
-    "💎 [协议营收飙升] 40 Acres 24h协议营收 $28,723 (7日增长 +26011.8%)",
+    "💎 [协议营收飙升] 40 Acres 24h协议营收 $28,722 (7日增长 +26010.9%)",
     "💎 [协议营收飙升] Volo Vault 24h协议营收 $65,180 (7日增长 +22770.2%)",
-    "📰 [媒体快讯] Chainalysis：今年加密货币被盗金额约100亿美元，创历史新高",
+    "📰 [媒体快讯] Ondo Perps采用Chainlink Data Streams支持16种美股永续合约",
+    "📰 [媒体快讯] S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+    "📰 [媒体快讯] Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
     "📰 [媒体快讯] Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalys",
     "📰 [媒体快讯] Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-    "📰 [媒体快讯] Tokenized stocks find an unlikely growth engine in memecoins",
-    "📰 [媒体快讯] Fireblocks claims its security tool prevented $500M in potential crypto theft",
-    "📰 [媒体快讯] Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-    "📰 [媒体快讯] Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism"
+    "📰 [媒体快讯] Tokenized stocks find an unlikely growth engine in memecoins"
   ],
   "tracks": [
     {
       "id": "superchain-ecosystem",
       "name": "Optimism Superchain Ecosystem",
       "source": "🔥早期资金点火",
-      "change_24h": 18.8,
+      "change_24h": 16.35,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "superchain-ecosystem",
       "赛道名称": "Optimism Superchain Ecosystem",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 18.8,
+      "24h涨幅(%)": 16.35,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "robinhood-chain-meme",
+      "name": "Robinhood Chain Meme",
+      "source": "🔥早期资金点火",
+      "change_24h": 16.32,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "robinhood-chain-meme",
+      "赛道名称": "Robinhood Chain Meme",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 16.32,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -100,13 +113,27 @@
       "id": "identity",
       "name": "Decentralized Identifier (DID)",
       "source": "🔥早期资金点火",
-      "change_24h": 15.82,
+      "change_24h": 13.89,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "identity",
       "赛道名称": "Decentralized Identifier (DID)",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 15.82,
+      "24h涨幅(%)": 13.89,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "binance-launchpool",
+      "name": "Binance Launchpool",
+      "source": "🔥早期资金点火",
+      "change_24h": 12.58,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "binance-launchpool",
+      "赛道名称": "Binance Launchpool",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 12.58,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -121,20 +148,6 @@
       "赛道名称": "bStocks Ecosystem",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 12.5,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "binance-launchpool",
-      "name": "Binance Launchpool",
-      "source": "🔥早期资金点火",
-      "change_24h": 11.6,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "binance-launchpool",
-      "赛道名称": "Binance Launchpool",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 11.6,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -177,20 +190,6 @@
       "赛道名称": "Venice Ecosystem",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 9.27,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "the-boy-s-club",
-      "name": "The Boy’s Club",
-      "source": "🔥早期资金点火",
-      "change_24h": 7.42,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "the-boy-s-club",
-      "赛道名称": "The Boy’s Club",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 7.42,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -7355,33 +7354,33 @@
   ],
   "alert": {
     "title": "📡 V9.0 X热点与价值资金面雷达已更新",
-    "content": "最新捕获赛道：Optimism Superchain Ecosystem, Decentralized Identifier (DID), bStocks Ecosystem | X热点标的：21个",
-    "time": "2026-12-18 00:02"
+    "content": "最新捕获赛道：Optimism Superchain Ecosystem, Robinhood Chain Meme, Decentralized Identifier (DID) | X热点标的：25个",
+    "time": "2026-12-18 05:55"
   },
   "vc_And_news": [
     {
       "type": "𝕏 X热点",
-      "title": "X实时心智飙升: $5xbvXG(1KOL), $9L7GLp(1KOL), $tPUr44(1KOL), $3bLtUF(1KOL), $8nptEN(1KOL), $AzcCv3(1KOL)"
+      "title": "X实时心智飙升: $Cek7J1(1KOL), $AqiLGo(1KOL), $0xdFaa(1KOL), $Bufhqo(1KOL), $FtfLkd(1KOL), $8DAVB2(1KOL)"
     },
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Bitcoin($BTC), Pons($PONS), Ethereum($ETH), Ethena($ENA), Lighter($LIT), Initia($INIT), Notcoin($NOT), Solana($SOL)"
+      "title": "全网热搜飙升: NATIX Network($NATIX), Bitcoin($BTC), Ethena($ENA), Ethereum($ETH), Solana($SOL), Ethena USDe($USDE), Aave($AAVE), Bittensor($TAO)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "CEX.IO (CEX) TVL 7日激增 +895.9% 至 $9.4M"
+      "title": "CEX.IO (CEX) TVL 7日激增 +883.3% 至 $9.8M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Twyne (Lending) TVL 7日激增 +437.2% 至 $8.8M"
+      "title": "Twyne (Lending) TVL 7日激增 +440.9% 至 $8.8M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Stellar DeFi Hub (Farm) TVL 7日激增 +124.0% 至 $153.2M"
+      "title": "Mezzanine (Yield) TVL 7日激增 +136.4% 至 $12.8M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "LBank (CEX) TVL 7日激增 +106.4% 至 $9.4M"
+      "title": "LBank (CEX) TVL 7日激增 +115.1% 至 $9.6M"
     },
     {
       "type": "💎 协议营收",
@@ -7389,7 +7388,7 @@
     },
     {
       "type": "💎 协议营收",
-      "title": "40 Acres 24h协议营收 $28,723 (7日增长 +26011.8%)"
+      "title": "40 Acres 24h协议营收 $28,722 (7日增长 +26010.9%)"
     },
     {
       "type": "💎 协议营收",
@@ -7397,7 +7396,15 @@
     },
     {
       "type": "📰 媒体快讯",
-      "title": "Chainalysis：今年加密货币被盗金额约100亿美元，创历史新高"
+      "title": "Ondo Perps采用Chainlink Data Streams支持16种美股永续合约"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates"
     },
     {
       "type": "📰 媒体快讯",
@@ -7410,18 +7417,6 @@
     {
       "type": "📰 媒体快讯",
       "title": "Tokenized stocks find an unlikely growth engine in memecoins"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism"
     }
   ],
   "hot_keywords": [
@@ -7432,14 +7427,14 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Decentralized Iden",
-      "word": "#Decentralized Iden",
+      "keyword": "#Robinhood Chain Me",
+      "word": "#Robinhood Chain Me",
       "heat": 90,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#bStocks Ecosystem",
-      "word": "#bStocks Ecosystem",
+      "keyword": "#Decentralized Iden",
+      "word": "#Decentralized Iden",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -7450,19 +7445,19 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#x402 Ecosystem",
-      "word": "#x402 Ecosystem",
+      "keyword": "#Yield Tokenization",
+      "word": "#Yield Tokenization",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Yield Tokenization",
-      "word": "#Yield Tokenization",
+      "keyword": "#LRTfi",
+      "word": "#LRTfi",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 05:50",
+  "updated_at": "2026-12-18 05:55:30 (UTC+8)",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7478,7 +7473,7 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.62 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
-    "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:4个） | 错失标的主要因断点买盘占比偏弱、涨幅过热且买盘衰减、未出现明确早期启动或企稳信号，需改进对买盘占比、涨幅过热和早期信号的判断。",
+    "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, entry_timing:1个） | 错失$ETHER和$SETZ主要因断点在市值/流动性闸门和买盘占比，需优化闸门设置和买盘占比分析。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
     "consecutive_degradations": 0,
@@ -7645,14 +7640,14 @@
     ]
   },
   "trending_symbols": [
+    "NATIX",
     "BTC",
-    "PONS",
-    "ETH",
     "ENA",
-    "LIT",
-    "INIT",
-    "NOT",
-    "SOL"
+    "ETH",
+    "SOL",
+    "USDE",
+    "AAVE",
+    "TAO"
   ],
   "vc_entities": [],
   "allocation_matrix": [
@@ -7664,16 +7659,16 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Decentralized Identifier (DID)",
+      "track": "Robinhood Chain Meme",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Decentralized Identifier (DID) 头部高流动性核心协议",
+      "leader": "Robinhood Chain Meme 头部高流动性核心协议",
       "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "bStocks Ecosystem",
+      "track": "Decentralized Identifier (DID)",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "bStocks Ecosystem 头部高流动性核心协议",
+      "leader": "Decentralized Identifier (DID) 头部高流动性核心协议",
       "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
@@ -7686,6 +7681,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "Cek7J1DcQHE5DYy1Q8VH8yVinoqS8BG3Tz2eL2mCNoCT",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_cek7j1: Cek7J1DcQHE5DYy1Q8VH8yVinoqS8BG3Tz2eL2mCNoCT Advancing privacy on Solana from the chain up"
+    },
     {
       "symbol": "",
       "contract": "AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch",
@@ -7997,19 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_atzmpj: AtzmPjrmpCW8fedgMJsQ9F7ft6nkp1zDGDGEzVqzpump the internet's cat"
-    },
-    {
-      "symbol": "",
-      "contract": "0xF64cA2D3860514E3fea787d0Aa94DCD9D3Beb759",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xf64c: 0xF64cA2D3860514E3fea787d0Aa94DCD9D3Beb759"
     }
   ],
   "x_adapter_status": [
@@ -8026,6 +8021,12 @@
       "msg": "未配置 X_BEARER_TOKEN"
     },
     {
+      "name": "grok_x",
+      "ok": false,
+      "skipped": true,
+      "msg": "未配置 XAI_API_KEY"
+    },
+    {
       "name": "tavily_x",
       "ok": false,
       "count": 0
@@ -8039,25 +8040,24 @@
   "x_narratives": [],
   "value_protocol_leads": [
     {
-      "name": "XGLD",
+      "name": "Unitas USDu",
       "symbol": "UP",
-      "category": "Stablecoin Wrapper",
-      "tvl_usd": 12259075.31,
-      "tvl_change_7d": 57.19,
+      "category": "Basis Trading",
+      "tvl_usd": 57159196.04,
+      "tvl_change_7d": 66.35,
       "protocol_fees_24h": 0.0,
       "address": "solana:7Zhxshgt7Ft6pHFYMrHE1epWdWre7sJ1Af1GhEUnitas",
       "chains": [
         "binance",
-        "base",
-        "ethereum"
+        "solana"
       ]
     },
     {
-      "name": "Hydration DEX",
+      "name": "Hydration Lending",
       "symbol": "HDX",
-      "category": "Dexs",
-      "tvl_usd": 16445995.15,
-      "tvl_change_7d": 56.41,
+      "category": "Lending",
+      "tvl_usd": 12974550.86,
+      "tvl_change_7d": 46.45,
       "protocol_fees_24h": 0.0,
       "address": "",
       "chains": [
@@ -8068,8 +8068,8 @@
       "name": "DODO AMM",
       "symbol": "DODO",
       "category": "Dexs",
-      "tvl_usd": 22690829.62,
-      "tvl_change_7d": 56.12,
+      "tvl_usd": 22708548.18,
+      "tvl_change_7d": 56.42,
       "protocol_fees_24h": 0.0,
       "address": "0x43Dfc4159D86F3A37A5A4B3D4580b888ad7d4DDd",
       "chains": [
@@ -8077,6 +8077,18 @@
         "binance",
         "avalanche",
         "arbitrum"
+      ]
+    },
+    {
+      "name": "MerlinSwap",
+      "symbol": "MP",
+      "category": "Dexs",
+      "tvl_usd": 6497516.91,
+      "tvl_change_7d": 53.7,
+      "protocol_fees_24h": 0.0,
+      "address": "merlin:0xbd40c74cb5cf9f9252b3298230cb916d80430bba",
+      "chains": [
+        "merlin"
       ]
     },
     {
@@ -8096,8 +8108,8 @@
       "symbol": "40 ACRES",
       "category": "Lending",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 26011.82,
-      "protocol_fees_24h": 28723.0,
+      "tvl_change_7d": 26010.91,
+      "protocol_fees_24h": 28722.0,
       "address": "",
       "chains": [
         "base",
@@ -8122,8 +8134,20 @@
       "symbol": "ETHENA USDE",
       "category": "Basis Trading",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 15484.54,
-      "protocol_fees_24h": 3579768.0,
+      "tvl_change_7d": 15484.48,
+      "protocol_fees_24h": 3579755.0,
+      "address": "",
+      "chains": [
+        "ethereum"
+      ]
+    },
+    {
+      "name": "Mezzanine",
+      "symbol": "MEZZANINE",
+      "category": "Yield",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 2857.7,
+      "protocol_fees_24h": 33984.0,
       "address": "",
       "chains": [
         "ethereum"
@@ -8149,8 +8173,8 @@
       "symbol": "IGNITE DEX",
       "category": "Dexs",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 1628.15,
-      "protocol_fees_24h": 23451.0,
+      "tvl_change_7d": 1037.51,
+      "protocol_fees_24h": 15436.0,
       "address": "",
       "chains": [
         "off chain"
@@ -8169,15 +8193,33 @@
       ]
     },
     {
-      "name": "Papertrade",
-      "symbol": "PAPERTRADE",
-      "category": "Derivatives",
+      "name": "Uniswap V2",
+      "symbol": "UNISWAP V2",
+      "category": "Dexs",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 690.64,
-      "protocol_fees_24h": 519088.0,
+      "tvl_change_7d": 395.81,
+      "protocol_fees_24h": 252615.0,
       "address": "",
       "chains": [
-        "off chain"
+        "ethereum",
+        "arbitrum",
+        "polygon",
+        "op mainnet"
+      ]
+    },
+    {
+      "name": "clanker",
+      "symbol": "CLANKER",
+      "category": "Launchpad",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 395.37,
+      "protocol_fees_24h": 39575.0,
+      "address": "",
+      "chains": [
+        "base",
+        "arbitrum",
+        "unichain",
+        "ethereum"
       ]
     }
   ]

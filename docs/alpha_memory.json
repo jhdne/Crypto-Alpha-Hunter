@@ -1,6 +1,6 @@
 {
   "schema_version": 9,
-  "updated_at": "2026-12-18 05:50",
+  "updated_at": "2026-12-18 05:55",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -3717,7 +3717,7 @@
       "score_delta": -6.0,
       "hits": 1,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": true,
       "updated_at": "2026-12-06 02:10"
     },
@@ -30824,26 +30824,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "CLAWDE",
-      "chain": "robinhood",
-      "chg_24h": 101.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 111.81324287765555,
-      "stage": "mc_liq",
-      "detail": "市值($367.36万)或流动性($57.64万)超出当前闸门",
-      "recorded_at": "2026-12-14 00:02"
-    },
-    {
-      "symbol": "CES",
-      "chain": "polygon",
-      "chg_24h": 1.3520962936175677e+22,
-      "chg_7d": 0.0,
-      "pool_age_hours": 6303.740733532045,
-      "stage": "discovery_gap",
-      "detail": "未出现在当前扫描源浅层分页或热词列表中",
-      "recorded_at": "2026-12-14 06:02"
-    },
-    {
       "symbol": "PUNCH",
       "chain": "solana",
       "chg_24h": 545.05,
@@ -32126,6 +32106,28 @@
       "detail": "市值($2944.65万)或流动性($56.98万)超出当前闸门",
       "had_x_signal": false,
       "recorded_at": "2026-12-18 00:02"
+    },
+    {
+      "symbol": "ETHER",
+      "chain": "eth",
+      "chg_24h": 5880.521,
+      "chg_7d": 0.0,
+      "pool_age_hours": 28.972199866374332,
+      "stage": "mc_liq",
+      "detail": "市值($889.9万)或流动性($22.84万)超出当前闸门",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-18 05:55"
+    },
+    {
+      "symbol": "SETZ",
+      "chain": "base",
+      "chg_24h": 119.753,
+      "chg_7d": 0.0,
+      "pool_age_hours": 2572.9799898145598,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(39.2% < 53.4%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-18 05:55"
     }
   ]
 }
