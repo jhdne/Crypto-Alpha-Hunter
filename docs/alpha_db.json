@@ -271,7 +271,6 @@
       "roi_history": [
         15.02,
         15.02,
-        15.02,
         15.12,
         15.22,
         14.41,
@@ -280,6 +279,7 @@
         15.92,
         15.92,
         15.92,
+        15.52,
         15.52
       ],
       "trend_status": "稳步走强",
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 04:20",
+  "updated_at": "2026-12-18 04:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_jaup4c: JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump Toycoin is live on Solana. A little bear runs"
+    },
+    {
+      "symbol": "",
+      "contract": "brYf6eevEv15cSkXwYG4ktLC2jBjZeKHXm9b2Wepump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bryf6e: brYf6eevEv15cSkXwYG4ktLC2jBjZeKHXm9b2Wepump"
+    },
+    {
+      "symbol": "",
+      "contract": "7GEBLsetPAbkAfCVxCjpWgCw7KXj5GvwzyksixrLpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7gebls: 7GEBLsetPAbkAfCVxCjpWgCw7KXj5GvwzyksixrLpump A game were you match a fellow stranger and e"
+    },
     {
       "symbol": "",
       "contract": "0xB807FfA9Cee53b52Dcc5834A0A1D0cc3004ccccC",
@@ -7971,45 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_28xtzt: 28xtZtCvJDnk2jM5FtUen4j1sX9XxLppubpSet4Cpump project juno_"
-    },
-    {
-      "symbol": "",
-      "contract": "78XtwxfPoyJv3wEHbqJ2YXiVhCLSTVct98kwc7ELpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_78xtwx: 78XtwxfPoyJv3wEHbqJ2YXiVhCLSTVct98kwc7ELpump Launch bitcoin runes, backed by Perps. Powere"
-    },
-    {
-      "symbol": "",
-      "contract": "33JBtLagJc1TuKuQo6kn9PsGuDrxEJwjNmC2X16apump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_33jbtl: 33JBtLagJc1TuKuQo6kn9PsGuDrxEJwjNmC2X16apump"
-    },
-    {
-      "symbol": "",
-      "contract": "nNNofAtiZNdkw15VHjstw31dyC5WSkPwjr3rj2EZ3ia",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_nnnofa: nNNofAtiZNdkw15VHjstw31dyC5WSkPwjr3rj2EZ3ia"
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 26
     }
   ],
   "x_narratives": [],
