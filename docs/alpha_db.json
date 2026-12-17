@@ -269,7 +269,6 @@
       "live_roi_pct": 4.57,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        5.58,
         4.57,
         4.17,
         4.17,
@@ -280,9 +279,10 @@
         4.37,
         4.37,
         4.37,
+        4.57,
         4.57
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 15:10",
+  "updated_at": "2026-12-17 15:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_geabhb: GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM"
+    },
     {
       "symbol": "",
       "contract": "6X6EvZT2J4EP4CLaS4vr8EK9nEDk98gw5eoTWqtMpump",
@@ -7997,19 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_455ryy: 455rYYPw2aMcNkuiqqJpk1pSfXfFbgcWJaCMjVvmpump ORRIS is an original creation by AI. Not a co"
-    },
-    {
-      "symbol": "",
-      "contract": "DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dzzi5s: DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump FUMI is an open-source physical AI companion "
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 27
     }
   ],
   "x_narratives": [],
