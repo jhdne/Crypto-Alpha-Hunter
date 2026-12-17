@@ -269,7 +269,6 @@
       "live_roi_pct": 3.67,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        1.96,
         3.06,
         3.06,
         3.06,
@@ -278,6 +277,7 @@
         3.06,
         3.06,
         3.06,
+        3.67,
         3.67,
         3.67,
         3.67
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 11:30",
+  "updated_at": "2026-12-17 11:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "AfzpYmK2piDEs5jedA99UBryyzUxT32SRqUQ6uyupump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_afzpym: AfzpYmK2piDEs5jedA99UBryyzUxT32SRqUQ6uyupump All fees to Billy"
+    },
+    {
+      "symbol": "",
+      "contract": "DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dzzi5s: DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump FUMI is an open-source physical AI companion "
+    },
     {
       "symbol": "",
       "contract": "8fokARvWdburBTtUjLXiMUGDBa6noLdVseqMi7iNpump",
@@ -7984,32 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_bqlefh: BqLeFhWuXEdnrwNzo7sKUoFvyiU5Uaq3QqyFAPzPpump Riko is a fully autonomous AI that lives in t"
-    },
-    {
-      "symbol": "",
-      "contract": "Cftjbxjk1xXBFG94NomRNzX7YipNVShLt599oDvcpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cftjbx: Cftjbxjk1xXBFG94NomRNzX7YipNVShLt599oDvcpump $JEPA is the community’s bet that the next le"
-    },
-    {
-      "symbol": "JEPA",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cftjbx: Cftjbxjk1xXBFG94NomRNzX7YipNVShLt599oDvcpump $JEPA is the community’s bet that the next le"
     }
   ],
   "x_adapter_status": [
