@@ -268,13 +268,13 @@
       "live_roi_pct": 15.82,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        14.21,
         16.12,
         16.12,
         16.12,
         16.12,
         16.12,
         15.92,
+        15.82,
         15.82,
         15.82,
         15.82,
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 06:50",
+  "updated_at": "2026-12-18 07:00",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7681,6 +7681,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6qqbqe: 6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump katakana"
+    },
     {
       "symbol": "",
       "contract": "E9cq6HtRtXZyeDMJUjauE8LzF7HkUUrwmytgFLvXpump",
@@ -7992,19 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_ewp57t: EwP57T2zSLxDbrEStcw4EieKGvzvHyv7LZT8crgVbonk"
-    },
-    {
-      "symbol": "",
-      "contract": "3eNFrFUBxmK54TsX1f13j4PE5wpRvfAqr79g3ZvNpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3enfrf: 3eNFrFUBxmK54TsX1f13j4PE5wpRvfAqr79g3ZvNpump Turn GPU compute into cancer research. Fold p"
     }
   ],
   "x_adapter_status": [
