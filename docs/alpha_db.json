@@ -272,12 +272,12 @@
         4.57,
         4.57,
         4.57,
-        4.57,
         5.37,
         5.37,
         5.37,
         5.37,
         5.37,
+        5.88,
         5.88,
         5.88,
         5.88
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 18:20",
+  "updated_at": "2026-12-17 18:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0x7f28F571f688154FC6F0A13CDA58b66fc04a1b3D",
+      "chain_hint": "base",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x7f28: 0x7f28F571f688154FC6F0A13CDA58b66fc04a1b3D join the C Cult"
+    },
+    {
+      "symbol": "",
+      "contract": "2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_2n88o8: 2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump Hey everyone after a long 2 years working wit"
+    },
+    {
+      "symbol": "FWOG",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_2n88o8: 2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump Hey everyone after a long 2 years working wit"
+    },
     {
       "symbol": "",
       "contract": "5g43KNC1Yu8oQYherhBrBhsyR7DRjVxzaUGFpenNpump",
@@ -7971,45 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_gsqthd: GsQThduEoKsWaia5Xu6BtcBXHAn94m5vfDKHWdixpump Glide into Santa’s Workshop and earn SOL for "
-    },
-    {
-      "symbol": "",
-      "contract": "GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_geabhb: GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM"
-    },
-    {
-      "symbol": "",
-      "contract": "8u7hGwY78oTCdgpHWy9HaVf7FcbiwjW8aC6nUbnPpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8u7hgw: 8u7hGwY78oTCdgpHWy9HaVf7FcbiwjW8aC6nUbnPpump"
-    },
-    {
-      "symbol": "",
-      "contract": "4o1k2gkTqJZ4ZWcNYz7bfsqSjAWx2dEhqi8tcWYNPfmp",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4o1k2g: 4o1k2gkTqJZ4ZWcNYz7bfsqSjAWx2dEhqi8tcWYNPfmp 401K Crypto Coin is contracted for the hard w"
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 24
     }
   ],
   "x_narratives": [],
