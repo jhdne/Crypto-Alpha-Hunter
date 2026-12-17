@@ -272,13 +272,13 @@
         0.85,
         0.85,
         0.85,
-        0.85,
         1.05,
         1.05,
         1.05,
         1.05,
         1.05,
         1.05,
+        1.26,
         1.26,
         1.26
       ],
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 09:20",
+  "updated_at": "2026-12-17 09:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "9NHNgWqdL6Q5fdxC2G75C1HSc5FRt2YVmVUnhp7epump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9nhngw: 9NHNgWqdL6Q5fdxC2G75C1HSc5FRt2YVmVUnhp7epump"
+    },
+    {
+      "symbol": "",
+      "contract": "0xd7Ab9513476EC7F2a27B1D5965ddcFe771637777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xd7ab: 0xd7Ab9513476EC7F2a27B1D5965ddcFe771637777 In 2021, a 10% tax sent SafeMoon to the moon. $"
+    },
+    {
+      "symbol": "SFM",
+      "contract": "",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xd7ab: 0xd7Ab9513476EC7F2a27B1D5965ddcFe771637777 In 2021, a 10% tax sent SafeMoon to the moon. $"
+    },
     {
       "symbol": "",
       "contract": "7igqKtoNTxJhVqnvUVNyWokkQewFMp7SW5RtYTgMpump",
@@ -7971,45 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_edhcrv: EdhCrv9wh2dVy7LwA4kZ3pvBRhSXzhPrYeVqX7VcsmbS $DEAL WITH IT"
-    },
-    {
-      "symbol": "DEAL",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_edhcrv: EdhCrv9wh2dVy7LwA4kZ3pvBRhSXzhPrYeVqX7VcsmbS $DEAL WITH IT"
-    },
-    {
-      "symbol": "",
-      "contract": "76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_76e82a: 76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump whalecoin"
-    },
-    {
-      "symbol": "",
-      "contract": "kZjgqzWBACBpNgPgVSKe5cBSDEG4ix9yvugXRgtpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_kzjgqz: kZjgqzWBACBpNgPgVSKe5cBSDEG4ix9yvugXRgtpump a wild and crazy idea that may or may not work"
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 30
+      "count": 28
     }
   ],
   "x_narratives": [],
