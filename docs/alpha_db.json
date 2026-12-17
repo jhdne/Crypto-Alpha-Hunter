@@ -279,7 +279,7 @@
         4.57,
         4.57,
         4.57,
-        4.57,
+        5.37,
         5.37
       ],
       "trend_status": "稳步走强",
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 17:10",
+  "updated_at": "2026-12-17 17:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0xaf6c607cc11588837F56a43a39FFC7BDEc9b7777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xaf6c: 0xaf6c607cc11588837F56a43a39FFC7BDEc9b7777"
+    },
+    {
+      "symbol": "",
+      "contract": "Compute7xd77TZvHXi5x5LWG2HUU88B4F7qZu2YVcX1U",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_comput: Compute7xd77TZvHXi5x5LWG2HUU88B4F7qZu2YVcX1U Share your compute. Help build a network of A"
+    },
     {
       "symbol": "",
       "contract": "m4kTtLdsUL3PNzFMChkggtAUWMpEcQvekUfns53sund",
@@ -7984,32 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_evhtdj: EvHtdJYSjw1xa8RnSzFckDtqmZZ6W2EC5buiDQqwpump"
-    },
-    {
-      "symbol": "",
-      "contract": "5MPnKr1erSYNZGxo7WS16uVhHQg83kJLurvq28tUZNf3",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5mpnkr: 5MPnKr1erSYNZGxo7WS16uVhHQg83kJLurvq28tUZNf3 leanr is a lending market on solana. deposit "
-    },
-    {
-      "symbol": "",
-      "contract": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gw4np7: Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M Souvenir Toy Drive Partnered with Children's "
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 28
     }
   ],
   "x_narratives": [],
