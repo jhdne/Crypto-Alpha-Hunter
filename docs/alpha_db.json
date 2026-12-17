@@ -269,13 +269,13 @@
       "live_roi_pct": 4.37,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        5.68,
         5.58,
         5.58,
         5.58,
         4.57,
         4.17,
         4.17,
+        4.37,
         4.37,
         4.37,
         4.37,
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 14:50",
+  "updated_at": "2026-12-17 15:00",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "4o1k2gkTqJZ4ZWcNYz7bfsqSjAWx2dEhqi8tcWYNPfmp",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4o1k2g: 4o1k2gkTqJZ4ZWcNYz7bfsqSjAWx2dEhqi8tcWYNPfmp 401K Crypto Coin is contracted for the hard w"
+    },
     {
       "symbol": "",
       "contract": "5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump",
@@ -7997,19 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_hxthgf: HxtHgFx4afy8YFSQdLH6bvWJdGbQZ692Rra5rJRLpump"
-    },
-    {
-      "symbol": "",
-      "contract": "Aun8RNDsyPxMXmNo6BzLfsh33SPPco1jR66zPyP6pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_aun8rn: Aun8RNDsyPxMXmNo6BzLfsh33SPPco1jR66zPyP6pump every coin launched here gets its own compute"
     }
   ],
   "x_adapter_status": [
