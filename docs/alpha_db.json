@@ -263,13 +263,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1154,
+      "live_price": 0.115,
       "peak_price": 0.1156,
       "peak_roi_pct": 16.12,
-      "live_roi_pct": 15.92,
+      "live_roi_pct": 15.52,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        15.02,
         15.02,
         15.02,
         15.02,
@@ -280,7 +279,8 @@
         16.12,
         15.92,
         15.92,
-        15.92
+        15.92,
+        15.52
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -289,7 +289,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 15.92,
+      "effective_roi_pct": 15.52,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 04:10",
+  "updated_at": "2026-12-18 04:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7470,9 +7470,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -6.84,
+    "avg_roi_pct": -6.85,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.86,
+    "expectancy_pct": -6.87,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7686,6 +7686,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0xB807FfA9Cee53b52Dcc5834A0A1D0cc3004ccccC",
+      "chain_hint": "base",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xb807: 0xB807FfA9Cee53b52Dcc5834A0A1D0cc3004ccccC C for Coinbase C for Chinese C for Culture C fo"
+    },
+    {
+      "symbol": "",
+      "contract": "0xf32520025bCF0111331ca1c3706b12c3aDaEDc6f",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xf325: 0xf32520025bCF0111331ca1c3706b12c3aDaEDc6f Pepe Wojak just realized being both a rare frog"
+    },
     {
       "symbol": "",
       "contract": "56zDkaS1BfTovSfnqAEepFoQJHAo94A3tLAkS7vbpump",
@@ -7984,32 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_nnnofa: nNNofAtiZNdkw15VHjstw31dyC5WSkPwjr3rj2EZ3ia"
-    },
-    {
-      "symbol": "",
-      "contract": "6LWxAQkCzLka3YfKp3QrChpKaB73E8h1d3ovz8D7pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6lwxaq: 6LWxAQkCzLka3YfKp3QrChpKaB73E8h1d3ovz8D7pump unit 02 online. wings out, orders given. SI-0"
-    },
-    {
-      "symbol": "",
-      "contract": "3JWnWzYgBUWpRUTnysACYE89dyqoD4rMNsAm7QESETCH",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3jwnwz: 3JWnWzYgBUWpRUTnysACYE89dyqoD4rMNsAm7QESETCH Etch a Rune on Bitcoin. Claim the relic on So"
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 28
+      "count": 27
     }
   ],
   "x_narratives": [],
