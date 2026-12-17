@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获25个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
     }
   },
   "keywords": [
@@ -262,13 +262,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1153,
+      "live_price": 0.1138,
       "peak_price": 0.1156,
       "peak_roi_pct": 16.12,
-      "live_roi_pct": 15.82,
+      "live_roi_pct": 14.31,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        16.12,
         16.12,
         16.12,
         16.12,
@@ -279,7 +278,8 @@
         15.82,
         15.82,
         15.82,
-        15.82
+        15.82,
+        14.31
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -288,7 +288,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 15.82,
+      "effective_roi_pct": 14.31,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 07:00",
+  "updated_at": "2026-12-18 07:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7465,14 +7465,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -6.84,
+    "avg_roi_pct": -6.86,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.87,
+    "expectancy_pct": -6.88,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.62 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
+    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.61 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
     "missed_alpha_summary": "捕获 1 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个） | 错失$ETHER主要因市值和流动性超出当前闸门，建议优化闸门设置或调整进攻策略。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7992,19 +7992,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_uteneh: UTeNEHXhncRaZJ1kkrD92UZYAekEiTx1twSRKWiecpu Give computation a memory. The open source com"
-    },
-    {
-      "symbol": "",
-      "contract": "EwP57T2zSLxDbrEStcw4EieKGvzvHyv7LZT8crgVbonk",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ewp57t: EwP57T2zSLxDbrEStcw4EieKGvzvHyv7LZT8crgVbonk"
     }
   ],
   "x_adapter_status": [
@@ -8028,7 +8015,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 24
     }
   ],
   "x_narratives": [],
