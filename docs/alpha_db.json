@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 19 条X/TVL/营收与融资情报)"
+      "msg": "正常 (实时捕获 18 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": false,
@@ -33,20 +33,20 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
+      "keyword": "#Decentralized Iden",
+      "word": "#Decentralized Iden",
+      "heat": 90,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
       "keyword": "#The Boy’s Club",
       "word": "#The Boy’s Club",
-      "heat": 90,
+      "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Frog-Themed",
       "word": "#Frog-Themed",
-      "heat": 88,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Decentralized Iden",
-      "word": "#Decentralized Iden",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -57,29 +57,29 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#On-chain Gaming",
-      "word": "#On-chain Gaming",
+      "keyword": "#Pump.fun Ecosystem",
+      "word": "#Pump.fun Ecosystem",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "𝕏 [X热点共振] X实时心智飙升: $AfzpYm(1KOL), $DzZi5S(1KOL), $8fokAR(1KOL), $HxtHgF(1KOL), $Aun8RN(1KOL), $vAafst(1KOL)",
-    "🔥 [全网热搜飙升] Notcoin($NOT), Solana($SOL), Bitcoin($BTC), GenLayer($GEN), Lighter($LIT), Bittensor($TAO), Hyperliquid($HYPE), Dogs($DOGS)",
+    "𝕏 [X热点共振] X实时心智飙升: $0xC480(1KOL), $CG2NCK(1KOL), $3hULMZ(1KOL), $451R29(1KOL), $88t67P(1KOL), $0x1e20(1KOL)",
+    "🔥 [全网热搜飙升] Notcoin($NOT), GenLayer($GEN), Bitcoin($BTC), Solana($SOL), Hyperliquid($HYPE), Pons($PONS), Initia($INIT), Lighter($LIT)",
     "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +403.4% 至 $8.2M",
-    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +159.8% 至 $14.8M",
-    "🌊 [链上TVL异动] Stellar DeFi Hub (Farm) TVL 7日激增 +121.5% 至 $151.6M",
-    "🌊 [链上TVL异动] Mezzanine (Yield) TVL 7日激增 +87.1% 至 $12.5M",
+    "🌊 [链上TVL异动] Stellar DeFi Hub (Farm) TVL 7日激增 +121.8% 至 $151.8M",
+    "🌊 [链上TVL异动] XGLD (Stablecoin Wrapper) TVL 7日激增 +117.0% 至 $12.3M",
+    "🌊 [链上TVL异动] Mezzanine (Yield) TVL 7日激增 +87.0% 至 $12.5M",
     "💎 [协议营收飙升] iZiSwap 24h协议营收 $196,345 (7日增长 +675786.4%)",
-    "💎 [协议营收飙升] 40 Acres 24h协议营收 $28,422 (7日增长 +25738.2%)",
+    "💎 [协议营收飙升] 40 Acres 24h协议营收 $28,423 (7日增长 +25739.1%)",
     "💎 [协议营收飙升] Volo Vault 24h协议营收 $65,180 (7日增长 +22770.2%)",
+    "📰 [媒体快讯] Zcash主网激活NU8升级，新增Bonsai抗量子透明地址",
     "📰 [媒体快讯] 腾讯混元发布Hy Image3.5，定位支持Agentic创作的专业图像生成模型",
     "📰 [媒体快讯] 美国 HYPE 现货 ETF 单日总净流入 284.76 万美元",
-    "📰 [媒体快讯] 马斯克否认SpaceX正与博通合作开发自研AI芯片",
-    "📰 [媒体快讯] 五家Solana财库公司SOL持仓总价值较峰值下跌72.8%，而持仓量增加21.8%",
     "📰 [媒体快讯] SEC staff says certain DeFi lending activities don’t require registration",
     "📰 [媒体快讯] Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-    "📰 [媒体快讯] Commodity markets split on 24/7 trading as crypto platforms gain ground"
+    "📰 [媒体快讯] Commodity markets split on 24/7 trading as crypto platforms gain ground",
+    "📰 [媒体快讯] Gemini seeks $50M debt raise, flags potential Bitcoin sales"
   ],
   "tracks": [
     {
@@ -97,16 +97,30 @@
       "人工状态": "允许深挖"
     },
     {
+      "id": "identity",
+      "name": "Decentralized Identifier (DID)",
+      "source": "🔥早期资金点火",
+      "change_24h": 7.43,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "identity",
+      "赛道名称": "Decentralized Identifier (DID)",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 7.43,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
       "id": "the-boy-s-club",
       "name": "The Boy’s Club",
       "source": "🔥早期资金点火",
-      "change_24h": 6.7,
+      "change_24h": 7.42,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "the-boy-s-club",
       "赛道名称": "The Boy’s Club",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 6.7,
+      "24h涨幅(%)": 7.42,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -114,27 +128,13 @@
       "id": "frog-themed-coins",
       "name": "Frog-Themed",
       "source": "🔥早期资金点火",
-      "change_24h": 6.63,
+      "change_24h": 7.37,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "frog-themed-coins",
       "赛道名称": "Frog-Themed",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 6.63,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "identity",
-      "name": "Decentralized Identifier (DID)",
-      "source": "🔥早期资金点火",
-      "change_24h": 6.62,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "identity",
-      "赛道名称": "Decentralized Identifier (DID)",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 6.62,
+      "24h涨幅(%)": 7.37,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -7355,17 +7355,17 @@
   ],
   "alert": {
     "title": "📡 V9.0 X热点与价值资金面雷达已更新",
-    "content": "最新捕获赛道：SocialFi, The Boy’s Club, Frog-Themed | X热点标的：25个",
-    "time": "2026-12-17 12:02"
+    "content": "最新捕获赛道：SocialFi, Decentralized Identifier (DID), The Boy’s Club | X热点标的：25个",
+    "time": "2026-12-17 13:08"
   },
   "vc_And_news": [
     {
       "type": "𝕏 X热点",
-      "title": "X实时心智飙升: $AfzpYm(1KOL), $DzZi5S(1KOL), $8fokAR(1KOL), $HxtHgF(1KOL), $Aun8RN(1KOL), $vAafst(1KOL)"
+      "title": "X实时心智飙升: $0xC480(1KOL), $CG2NCK(1KOL), $3hULMZ(1KOL), $451R29(1KOL), $88t67P(1KOL), $0x1e20(1KOL)"
     },
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Notcoin($NOT), Solana($SOL), Bitcoin($BTC), GenLayer($GEN), Lighter($LIT), Bittensor($TAO), Hyperliquid($HYPE), Dogs($DOGS)"
+      "title": "全网热搜飙升: Notcoin($NOT), GenLayer($GEN), Bitcoin($BTC), Solana($SOL), Hyperliquid($HYPE), Pons($PONS), Initia($INIT), Lighter($LIT)"
     },
     {
       "type": "🌊 TVL异动",
@@ -7373,15 +7373,15 @@
     },
     {
       "type": "🌊 TVL异动",
-      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +159.8% 至 $14.8M"
+      "title": "Stellar DeFi Hub (Farm) TVL 7日激增 +121.8% 至 $151.8M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Stellar DeFi Hub (Farm) TVL 7日激增 +121.5% 至 $151.6M"
+      "title": "XGLD (Stablecoin Wrapper) TVL 7日激增 +117.0% 至 $12.3M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Mezzanine (Yield) TVL 7日激增 +87.1% 至 $12.5M"
+      "title": "Mezzanine (Yield) TVL 7日激增 +87.0% 至 $12.5M"
     },
     {
       "type": "💎 协议营收",
@@ -7389,11 +7389,15 @@
     },
     {
       "type": "💎 协议营收",
-      "title": "40 Acres 24h协议营收 $28,422 (7日增长 +25738.2%)"
+      "title": "40 Acres 24h协议营收 $28,423 (7日增长 +25739.1%)"
     },
     {
       "type": "💎 协议营收",
       "title": "Volo Vault 24h协议营收 $65,180 (7日增长 +22770.2%)"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "Zcash主网激活NU8升级，新增Bonsai抗量子透明地址"
     },
     {
       "type": "📰 媒体快讯",
@@ -7402,14 +7406,6 @@
     {
       "type": "📰 媒体快讯",
       "title": "美国 HYPE 现货 ETF 单日总净流入 284.76 万美元"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "马斯克否认SpaceX正与博通合作开发自研AI芯片"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "五家Solana财库公司SOL持仓总价值较峰值下跌72.8%，而持仓量增加21.8%"
     },
     {
       "type": "📰 媒体快讯",
@@ -7422,6 +7418,10 @@
     {
       "type": "📰 媒体快讯",
       "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales"
     }
   ],
   "hot_keywords": [
@@ -7432,20 +7432,20 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
+      "keyword": "#Decentralized Iden",
+      "word": "#Decentralized Iden",
+      "heat": 90,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
       "keyword": "#The Boy’s Club",
       "word": "#The Boy’s Club",
-      "heat": 90,
+      "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Frog-Themed",
       "word": "#Frog-Themed",
-      "heat": 88,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#Decentralized Iden",
-      "word": "#Decentralized Iden",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -7456,13 +7456,13 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#On-chain Gaming",
-      "word": "#On-chain Gaming",
+      "keyword": "#Pump.fun Ecosystem",
+      "word": "#Pump.fun Ecosystem",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 13:00",
+  "updated_at": "2026-12-17 13:09:15 (UTC+8)",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7478,7 +7478,7 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.54 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
-    "missed_alpha_summary": "捕获 6 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个, entry_timing:3个, cio_veto:1个） | 错失的标的主要因断点如市值或流动性超出闸门、买盘占比偏弱、涨幅过热、AI分低于门槛等。改进方向包括优化断点设置、加强买盘占比监控、调整涨幅阈值和AI评分门槛。",
+    "missed_alpha_summary": "捕获 6 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个, entry_timing:4个） | 错失标的主要因断点如市值、流动性超出闸门或涨幅过热，改进方向为优化闸门设置和加强实时监控。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
     "consecutive_degradations": 0,
@@ -7646,13 +7646,13 @@
   },
   "trending_symbols": [
     "NOT",
-    "SOL",
-    "BTC",
     "GEN",
-    "LIT",
-    "TAO",
+    "BTC",
+    "SOL",
     "HYPE",
-    "DOGS"
+    "PONS",
+    "INIT",
+    "LIT"
   ],
   "vc_entities": [],
   "allocation_matrix": [
@@ -7660,6 +7660,13 @@
       "track": "SocialFi",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
       "leader": "SocialFi 头部高流动性核心协议",
+      "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
+      "track": "Decentralized Identifier (DID)",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Decentralized Identifier (DID) 头部高流动性核心协议",
       "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
@@ -7674,13 +7681,6 @@
       "track": "Frog-Themed",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
       "leader": "Frog-Themed 头部高流动性核心协议",
-      "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
-      "track": "Decentralized Identifier (DID)",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Decentralized Identifier (DID) 头部高流动性核心协议",
       "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
@@ -8026,6 +8026,12 @@
       "msg": "未配置 X_BEARER_TOKEN"
     },
     {
+      "name": "grok_x",
+      "ok": false,
+      "skipped": true,
+      "msg": "未配置 XAI_API_KEY"
+    },
+    {
       "name": "tavily_x",
       "ok": false,
       "count": 0
@@ -8042,8 +8048,8 @@
       "name": "Unitas USDu",
       "symbol": "UP",
       "category": "Basis Trading",
-      "tvl_usd": 56723990.64,
-      "tvl_change_7d": 61.42,
+      "tvl_usd": 56767661.88,
+      "tvl_change_7d": 61.49,
       "protocol_fees_24h": 0.0,
       "address": "solana:7Zhxshgt7Ft6pHFYMrHE1epWdWre7sJ1Af1GhEUnitas",
       "chains": [
@@ -8083,8 +8089,8 @@
       "symbol": "40 ACRES",
       "category": "Lending",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 25738.18,
-      "protocol_fees_24h": 28422.0,
+      "tvl_change_7d": 25739.09,
+      "protocol_fees_24h": 28423.0,
       "address": "",
       "chains": [
         "base",
@@ -8148,8 +8154,8 @@
       "symbol": "PAPERTRADE",
       "category": "Derivatives",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 1122.3,
-      "protocol_fees_24h": 802492.0,
+      "tvl_change_7d": 1087.73,
+      "protocol_fees_24h": 779790.0,
       "address": "",
       "chains": [
         "off chain"
