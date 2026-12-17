@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 17 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": false,
@@ -269,13 +269,13 @@
       "live_roi_pct": 0.85,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        -0.05,
         -0.01,
         -0.01,
         -0.01,
         -0.01,
         0.95,
         0.95,
+        0.85,
         0.85,
         0.85,
         0.85,
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 07:53:48 (UTC+8)",
+  "updated_at": "2026-12-17 08:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "EdhCrv9wh2dVy7LwA4kZ3pvBRhSXzhPrYeVqX7VcsmbS",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_edhcrv: EdhCrv9wh2dVy7LwA4kZ3pvBRhSXzhPrYeVqX7VcsmbS $DEAL WITH IT"
+    },
+    {
+      "symbol": "DEAL",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_edhcrv: EdhCrv9wh2dVy7LwA4kZ3pvBRhSXzhPrYeVqX7VcsmbS $DEAL WITH IT"
+    },
     {
       "symbol": "",
       "contract": "76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump",
@@ -7984,32 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_2aw8x6: 2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump SpaceChip"
-    },
-    {
-      "symbol": "",
-      "contract": "AzN3gpxAeyqTWzDQNR1iCzn9X6gSviFQ279njDCjpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_azn3gp: AzN3gpxAeyqTWzDQNR1iCzn9X6gSviFQ279njDCjpump The true benchmark. GPT-6.3 Astra vs Claude F"
-    },
-    {
-      "symbol": "",
-      "contract": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_fipaxj: FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump A small orange signal named Brok, glowing on "
     }
   ],
   "x_adapter_status": [
@@ -8024,12 +8024,6 @@
       "ok": false,
       "skipped": true,
       "msg": "未配置 X_BEARER_TOKEN"
-    },
-    {
-      "name": "grok_x",
-      "ok": false,
-      "skipped": true,
-      "msg": "未配置 XAI_API_KEY"
     },
     {
       "name": "tavily_x",
