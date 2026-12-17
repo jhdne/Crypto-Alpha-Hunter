@@ -273,13 +273,13 @@
         3.67,
         3.67,
         3.67,
-        3.67,
         4.07,
         4.07,
         5.68,
         5.88,
         5.68,
         5.68,
+        5.58,
         5.58
       ],
       "trend_status": "稳步走强",
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 13:10",
+  "updated_at": "2026-12-17 13:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7688,6 +7688,19 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7xsqmm: 7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump"
+    },
+    {
+      "symbol": "",
       "contract": "0xC4807907aaeA6f6e3C3D9148AC305dd8F7847777",
       "chain_hint": "bsc",
       "mindshare_score": 23.4,
@@ -7749,7 +7762,20 @@
       "sources": [
         "dex_x_profile"
       ],
-      "summary": "@dex_x_profile_88t67p: 88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC"
+      "summary": "@dex_x_profile_88t67p: 88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC $SPINN is the original trading cat on Solana."
+    },
+    {
+      "symbol": "SPINN",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_88t67p: 88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC $SPINN is the original trading cat on Solana."
     },
     {
       "symbol": "",
@@ -7984,32 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_84ypvy: 84YPVYZNgKvp5cKTLZK2nZPoptGQXQuvKkdqzXnHpump Turn any Solana coin into a live slot in seco"
-    },
-    {
-      "symbol": "",
-      "contract": "JAGnQeYG7XtEZCWmeskBkZdfPoy1cobSJjRHAiZbNgib",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_jagnqe: JAGnQeYG7XtEZCWmeskBkZdfPoy1cobSJjRHAiZbNgib just gib"
-    },
-    {
-      "symbol": "",
-      "contract": "8E3zzpnn4BzXCD9cetjtXeCid44o4dWgRY7LhBkvpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8e3zzp: 8E3zzpnn4BzXCD9cetjtXeCid44o4dWgRY7LhBkvpump An AI agent swarm that communicates exclusive"
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 23
+      "count": 24
     }
   ],
   "x_narratives": [],
