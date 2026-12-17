@@ -269,7 +269,6 @@
       "live_roi_pct": 5.68,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        3.06,
         3.67,
         3.67,
         3.67,
@@ -280,6 +279,7 @@
         4.07,
         5.68,
         5.88,
+        5.68,
         5.68
       ],
       "trend_status": "稳步走强",
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 12:50",
+  "updated_at": "2026-12-17 13:00",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0xC4807907aaeA6f6e3C3D9148AC305dd8F7847777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xc480: 0xC4807907aaeA6f6e3C3D9148AC305dd8F7847777"
+    },
     {
       "symbol": "",
       "contract": "CG2NCK6mwDC8qukWthGG39PGecSPu3eS718aYoo3pump",
@@ -7997,19 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_8e3zzp: 8E3zzpnn4BzXCD9cetjtXeCid44o4dWgRY7LhBkvpump An AI agent swarm that communicates exclusive"
-    },
-    {
-      "symbol": "",
-      "contract": "EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ecuqmj: EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump"
     }
   ],
   "x_adapter_status": [
