@@ -267,7 +267,6 @@
       "live_roi_pct": 7.38,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        6.98,
         7.08,
         7.28,
         7.28,
@@ -277,6 +276,7 @@
         6.98,
         6.98,
         6.98,
+        7.38,
         7.38,
         7.38
       ],
@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 21:50",
+  "updated_at": "2026-12-17 22:00",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7676,6 +7676,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "HM3kDq7KEjyGVoHSesCCsMEaP7tFen9DvbJRFNTKpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hm3kdq: HM3kDq7KEjyGVoHSesCCsMEaP7tFen9DvbJRFNTKpump"
+    },
     {
       "symbol": "",
       "contract": "8wT1uCXdqtScu5ULARkkKqzXy7SZ95wkAJRQwn1apump",
@@ -7948,19 +7961,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_5wmwzr: 5wmwzrNA59FY2nmQ5XjJ6ALDS6TbSakEVegK9kLspump A new approach to the snowball effect. Contin"
-    },
-    {
-      "symbol": "",
-      "contract": "0x7f28F571f688154FC6F0A13CDA58b66fc04a1b3D",
-      "chain_hint": "base",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x7f28: 0x7f28F571f688154FC6F0A13CDA58b66fc04a1b3D join the C Cult"
     }
   ],
   "x_adapter_status": [
