@@ -263,13 +263,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1147,
+      "live_price": 0.1139,
       "peak_price": 0.1155,
       "peak_roi_pct": 16.02,
-      "live_roi_pct": 15.22,
+      "live_roi_pct": 14.41,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        16.02,
         16.02,
         16.02,
         16.02,
@@ -280,7 +279,8 @@
         15.02,
         15.02,
         15.12,
-        15.22
+        15.22,
+        14.41
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -289,7 +289,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 15.22,
+      "effective_roi_pct": 14.41,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 03:21",
+  "updated_at": "2026-12-18 03:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7470,9 +7470,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -6.85,
+    "avg_roi_pct": -6.86,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.87,
+    "expectancy_pct": -6.88,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7688,6 +7688,45 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "BiL5Y5wK3UWag893a4CThkezPrXhDPaY3XbPoqc8hHCF",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bil5y5: BiL5Y5wK3UWag893a4CThkezPrXhDPaY3XbPoqc8hHCF The Solana launchpad with office hours. Token"
+    },
+    {
+      "symbol": "",
+      "contract": "J2mfirATGrFM6hjN6beL7kv262NhvZkyDJqLMhHxpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_j2mfir: J2mfirATGrFM6hjN6beL7kv262NhvZkyDJqLMhHxpump Every coin gets a market maker. Launch with o"
+    },
+    {
+      "symbol": "",
+      "contract": "H2yLM5jMsficKgxQLARen64WiHcuwGuaLQ5Zr43hpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_h2ylm5: H2yLM5jMsficKgxQLARen64WiHcuwGuaLQ5Zr43hpump just a little blob living in a town on the in"
+    },
+    {
+      "symbol": "",
       "contract": "qVQCPViyG5gZaGw7j7XYQiEL29rQH9Ye4Z6hQ1Coded",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7896,19 +7935,6 @@
     },
     {
       "symbol": "",
-      "contract": "CXDJGBkqVfvEvMJ4fZLJMmjmLKwNEG8ruXpURH9Qbonk",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cxdjgb: CXDJGBkqVfvEvMJ4fZLJMmjmLKwNEG8ruXpURH9Qbonk balltze"
-    },
-    {
-      "symbol": "",
       "contract": "0x5384D176485abf7bFA98C97092771c6DB24E7777",
       "chain_hint": "bsc",
       "mindshare_score": 23.4,
@@ -7984,32 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_8e5vra: 8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump"
-    },
-    {
-      "symbol": "",
-      "contract": "0x6A9b3f2c2B88b0417aedAa8C6A7F0363879CcCcC",
-      "chain_hint": "base",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x6a9b: 0x6A9b3f2c2B88b0417aedAa8C6A7F0363879CcCcC Remember. Gift. Celebrate. Your home for specia"
-    },
-    {
-      "symbol": "",
-      "contract": "0x56de715ea2c89975cEE4fC7105df008Fe38d6E01",
-      "chain_hint": "base",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x56de: 0x56de715ea2c89975cEE4fC7105df008Fe38d6E01 @base slogan C = Coinbase C = Culture C = Commu"
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 28
+      "count": 27
     }
   ],
   "x_narratives": [],
