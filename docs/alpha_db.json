@@ -269,7 +269,6 @@
       "live_roi_pct": 4.37,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        4.07,
         5.68,
         5.88,
         5.68,
@@ -280,9 +279,10 @@
         4.57,
         4.17,
         4.17,
+        4.37,
         4.37
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 14:10",
+  "updated_at": "2026-12-17 14:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "5MPnKr1erSYNZGxo7WS16uVhHQg83kJLurvq28tUZNf3",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_5mpnkr: 5MPnKr1erSYNZGxo7WS16uVhHQg83kJLurvq28tUZNf3 leanr is a lending market on solana. deposit "
+    },
     {
       "symbol": "",
       "contract": "Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
@@ -7997,19 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_dgnhqf: DGNhqFtYs6Co1g6hX9AsWbUK69HtGdxAKvLS9FBLY3kf"
-    },
-    {
-      "symbol": "",
-      "contract": "Hbfv7Va38eAw2r3PxMNJNaaLRUK8voeVynniMwD3pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hbfv7v: Hbfv7Va38eAw2r3PxMNJNaaLRUK8voeVynniMwD3pump Turn a wallet's real trades into a PNL edit. "
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 26
     }
   ],
   "x_narratives": [],
