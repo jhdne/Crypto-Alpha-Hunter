@@ -263,16 +263,15 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1004,
+      "live_price": 0.1006,
       "peak_price": 0.1048,
       "peak_roi_pct": 5.27,
-      "live_roi_pct": 0.85,
+      "live_roi_pct": 1.05,
       "max_drawdown_pct": -5.39,
       "roi_history": [
         -0.01,
         -0.01,
         -0.01,
-        -0.01,
         0.95,
         0.95,
         0.85,
@@ -280,16 +279,17 @@
         0.85,
         0.85,
         0.85,
-        0.85
+        0.85,
+        1.05
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.85,
+      "effective_roi_pct": 1.05,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 08:01",
+  "updated_at": "2026-12-17 08:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "6AStjgsngCFg6n7ghvVPzSxtDsA9tSKws3Q5Yuvjpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6astjg: 6AStjgsngCFg6n7ghvVPzSxtDsA9tSKws3Q5Yuvjpump A floor under every coin that only goes up. T"
+    },
+    {
+      "symbol": "",
+      "contract": "8GRw3krwEuQfphLVHnXeZUopGzrkGDSzjtYH6Z8Cpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8grw3k: 8GRw3krwEuQfphLVHnXeZUopGzrkGDSzjtYH6Z8Cpump likes computer getting better"
+    },
+    {
+      "symbol": "",
+      "contract": "2i1xvk2SmReQZ6Ute1PXmKTUSjArM2sLinWqDwhhpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_2i1xvk: 2i1xvk2SmReQZ6Ute1PXmKTUSjArM2sLinWqDwhhpump"
+    },
     {
       "symbol": "",
       "contract": "EdhCrv9wh2dVy7LwA4kZ3pvBRhSXzhPrYeVqX7VcsmbS",
@@ -7971,45 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_h5kv1l: H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY AI that tests the tech before you ape. Paste "
-    },
-    {
-      "symbol": "",
-      "contract": "CWxtrJCpjYvXEfRrKcAoCH5EckuEtaJ7taqMXP6gM53S",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cwxtrj: CWxtrJCpjYvXEfRrKcAoCH5EckuEtaJ7taqMXP6gM53S Find your next meme coin. An app that feels l"
-    },
-    {
-      "symbol": "",
-      "contract": "0x13D9741Ed61E29B01F5EdfF4826A2982027923DB",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x13d9: 0x13D9741Ed61E29B01F5EdfF4826A2982027923DB Pump app only bonding curves on Ethereum."
-    },
-    {
-      "symbol": "",
-      "contract": "2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2aw8x6: 2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump SpaceChip"
     }
   ],
   "x_adapter_status": [
