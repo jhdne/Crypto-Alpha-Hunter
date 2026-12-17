@@ -261,14 +261,13 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1066,
+      "live_price": 0.1065,
       "peak_price": 0.1068,
       "peak_roi_pct": 7.28,
-      "live_roi_pct": 7.08,
+      "live_roi_pct": 6.98,
       "max_drawdown_pct": -5.39,
       "roi_history": [
         6.38,
-        6.38,
         6.98,
         6.98,
         6.98,
@@ -278,7 +277,8 @@
         7.28,
         7.28,
         7.08,
-        7.08
+        7.08,
+        6.98
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -287,7 +287,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 7.08,
+      "effective_roi_pct": 6.98,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 21:01",
+  "updated_at": "2026-12-17 21:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7462,7 +7462,7 @@
     "mfe_win_rate_pct": 33.8,
     "avg_roi_pct": -6.95,
     "payoff_ratio": 2.42,
-    "expectancy_pct": -6.97,
+    "expectancy_pct": -6.98,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7676,6 +7676,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "AbEcJaHie4VvKZwMnsKYmcxt1AT2epmGYaBtTAHSpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_abecja: AbEcJaHie4VvKZwMnsKYmcxt1AT2epmGYaBtTAHSpump A pawn shop that hands your coins back once t"
+    },
     {
       "symbol": "",
       "contract": "3GpMLv5hQv71QB4MvKq3tG67tvLKAGY49mNZDvtspump",
@@ -7987,19 +8000,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_38g8dc: 38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH"
-    },
-    {
-      "symbol": "",
-      "contract": "0xaf6c607cc11588837F56a43a39FFC7BDEc9b7777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xaf6c: 0xaf6c607cc11588837F56a43a39FFC7BDEc9b7777"
     }
   ],
   "x_adapter_status": [
