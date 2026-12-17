@@ -269,7 +269,6 @@
       "live_roi_pct": 4.37,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        5.68,
         5.88,
         5.68,
         5.68,
@@ -279,6 +278,7 @@
         4.57,
         4.17,
         4.17,
+        4.37,
         4.37,
         4.37
       ],
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 14:20",
+  "updated_at": "2026-12-17 14:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "EvHtdJYSjw1xa8RnSzFckDtqmZZ6W2EC5buiDQqwpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_evhtdj: EvHtdJYSjw1xa8RnSzFckDtqmZZ6W2EC5buiDQqwpump"
+    },
     {
       "symbol": "",
       "contract": "5MPnKr1erSYNZGxo7WS16uVhHQg83kJLurvq28tUZNf3",
@@ -7997,19 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_3csqv6: 3cSQv6ptisQTg2Y6fRGyxKxHpCppuWbeh9hPRQsgpump"
-    },
-    {
-      "symbol": "",
-      "contract": "DGNhqFtYs6Co1g6hX9AsWbUK69HtGdxAKvLS9FBLY3kf",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dgnhqf: DGNhqFtYs6Co1g6hX9AsWbUK69HtGdxAKvLS9FBLY3kf"
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 27
     }
   ],
   "x_narratives": [],
