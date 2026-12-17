@@ -269,7 +269,6 @@
       "live_roi_pct": 3.06,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        0.85,
         1.05,
         1.05,
         1.05,
@@ -280,9 +279,10 @@
         1.26,
         1.26,
         1.96,
+        3.06,
         3.06
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 09:50",
+  "updated_at": "2026-12-17 10:00",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "84YPVYZNgKvp5cKTLZK2nZPoptGQXQuvKkdqzXnHpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_84ypvy: 84YPVYZNgKvp5cKTLZK2nZPoptGQXQuvKkdqzXnHpump Turn any Solana coin into a live slot in seco"
+    },
     {
       "symbol": "",
       "contract": "JAGnQeYG7XtEZCWmeskBkZdfPoy1cobSJjRHAiZbNgib",
@@ -7997,19 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_3hqpam: 3hQPAm8iLkzLWHYCjaB6DGuTPysvnciDMU3WHKhXpump"
-    },
-    {
-      "symbol": "",
-      "contract": "6AStjgsngCFg6n7ghvVPzSxtDsA9tSKws3Q5Yuvjpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6astjg: 6AStjgsngCFg6n7ghvVPzSxtDsA9tSKws3Q5Yuvjpump A floor under every coin that only goes up. T"
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 24
     }
   ],
   "x_narratives": [],
