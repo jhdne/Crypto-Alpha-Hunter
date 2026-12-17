@@ -271,7 +271,6 @@
       "roi_history": [
         -0.01,
         -0.01,
-        -0.01,
         0.95,
         0.95,
         0.85,
@@ -280,9 +279,10 @@
         0.85,
         0.85,
         0.85,
+        1.05,
         1.05
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 08:10",
+  "updated_at": "2026-12-17 08:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "97CmEePZLCt2zYoFRCTFrg2p24GBNFuipqqBo1uVn9qQ",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_97cmee: 97CmEePZLCt2zYoFRCTFrg2p24GBNFuipqqBo1uVn9qQ Bobo the Bear, the master of bear markets! Th"
+    },
+    {
+      "symbol": "",
+      "contract": "HVDqvBBmRBdKoF4n7uWRPNEi5UGjmhJBLEcpEnKgpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hvdqvb: HVDqvBBmRBdKoF4n7uWRPNEi5UGjmhJBLEcpEnKgpump Built for top blasters. The biggest buyer tak"
+    },
+    {
+      "symbol": "",
+      "contract": "3hQPAm8iLkzLWHYCjaB6DGuTPysvnciDMU3WHKhXpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3hqpam: 3hQPAm8iLkzLWHYCjaB6DGuTPysvnciDMU3WHKhXpump"
+    },
     {
       "symbol": "",
       "contract": "6AStjgsngCFg6n7ghvVPzSxtDsA9tSKws3Q5Yuvjpump",
@@ -7971,45 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_ap7yap: Ap7yap32btqyoyqsyo8PyexTTfZ2otGRquRozmerpump"
-    },
-    {
-      "symbol": "",
-      "contract": "3KcbRRuX2fHKcaxtcNgP68pmCaPT7826jektpFmHpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3kcbrr: 3KcbRRuX2fHKcaxtcNgP68pmCaPT7826jektpFmHpump"
-    },
-    {
-      "symbol": "",
-      "contract": "21vTacMRGBPBQN8zrRjmgWcC4wkM2DVUSbxagEQ9pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_21vtac: 21vTacMRGBPBQN8zrRjmgWcC4wkM2DVUSbxagEQ9pump Turning tokenized stocks into credit."
-    },
-    {
-      "symbol": "",
-      "contract": "H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_h5kv1l: H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY AI that tests the tech before you ape. Paste "
     }
   ],
   "x_adapter_status": [
