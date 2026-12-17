@@ -263,13 +263,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1156,
+      "live_price": 0.1154,
       "peak_price": 0.1156,
       "peak_roi_pct": 16.12,
-      "live_roi_pct": 16.12,
+      "live_roi_pct": 15.92,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        16.02,
         15.02,
         15.02,
         15.02,
@@ -280,7 +279,8 @@
         15.22,
         14.41,
         16.12,
-        16.12
+        16.12,
+        15.92
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -289,7 +289,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 16.12,
+      "effective_roi_pct": 15.92,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 03:40",
+  "updated_at": "2026-12-18 03:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0xFb89B1D4D1fc22B9796654053AA33BE01fCB5434",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xfb89: 0xFb89B1D4D1fc22B9796654053AA33BE01fCB5434 Open models nobody can take back. Putting open-"
+    },
+    {
+      "symbol": "",
+      "contract": "CVRFw8hTnP2e4sKgv1dd7Y1C1hxP4DsqJz8b6CdTpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_cvrfw8: CVRFw8hTnP2e4sKgv1dd7Y1C1hxP4DsqJz8b6CdTpump Official Pump Bear"
+    },
+    {
+      "symbol": "",
+      "contract": "H2q4wVqhg66uMXA9JnVWnds2mRcQTfffrWeLoVeAniME",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_h2q4wv: H2q4wVqhg66uMXA9JnVWnds2mRcQTfffrWeLoVeAniME Why would you wait for the next episode of yo"
+    },
     {
       "symbol": "",
       "contract": "5tfzX8sjwQPW7beebUGWtsQk5pF3MuA4rvpbmpELpump",
@@ -7971,45 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_egynbg: EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump Welcome to Pumpers World"
-    },
-    {
-      "symbol": "",
-      "contract": "HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_htqi8m: HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump Merry $XMAS to everyone holding."
-    },
-    {
-      "symbol": "XMAS",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_htqi8m: HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump Merry $XMAS to everyone holding."
-    },
-    {
-      "symbol": "",
-      "contract": "uf4AeNgqY83kvVtEREMEBzcZqVd8DC5PDSAQ5dYpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_uf4aen: uf4AeNgqY83kvVtEREMEBzcZqVd8DC5PDSAQ5dYpump This plush Devil cat stars in short videos whe"
     }
   ],
   "x_adapter_status": [
