@@ -269,7 +269,6 @@
       "live_roi_pct": 14.21,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        15.12,
         15.22,
         14.41,
         16.12,
@@ -279,6 +278,7 @@
         15.92,
         15.52,
         15.52,
+        14.21,
         14.21,
         14.21
       ],
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 04:51",
+  "updated_at": "2026-12-18 05:00",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "E49uyRUfYvtFpm6HJsbmky8fEMVppYP7P2zyLSiXpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_e49uyr: E49uyRUfYvtFpm6HJsbmky8fEMVppYP7P2zyLSiXpump"
+    },
+    {
+      "symbol": "",
+      "contract": "4ysG9Jfqg5Zm1h3Q9bFPrgp7csYsSTjDak9CNs1Rpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4ysg9j: 4ysG9Jfqg5Zm1h3Q9bFPrgp7csYsSTjDak9CNs1Rpump"
+    },
+    {
+      "symbol": "",
+      "contract": "35yYMzNEDdaLpYxrwbE2iWVa2gUCn6oPP6xFe52Apump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_35yymz: 35yYMzNEDdaLpYxrwbE2iWVa2gUCn6oPP6xFe52Apump The tree is glowing, the Santa hat is on, and"
+    },
     {
       "symbol": "",
       "contract": "J85bCN8vAWk3Q72oqi9KCGuBaLxN5gWgPFc15WHUkghF",
@@ -7971,45 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0xfb89: 0xFb89B1D4D1fc22B9796654053AA33BE01fCB5434 Open models nobody can take back. Putting open-"
-    },
-    {
-      "symbol": "",
-      "contract": "CVRFw8hTnP2e4sKgv1dd7Y1C1hxP4DsqJz8b6CdTpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cvrfw8: CVRFw8hTnP2e4sKgv1dd7Y1C1hxP4DsqJz8b6CdTpump Official Pump Bear"
-    },
-    {
-      "symbol": "",
-      "contract": "H2q4wVqhg66uMXA9JnVWnds2mRcQTfffrWeLoVeAniME",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_h2q4wv: H2q4wVqhg66uMXA9JnVWnds2mRcQTfffrWeLoVeAniME Why would you wait for the next episode of yo"
-    },
-    {
-      "symbol": "",
-      "contract": "5tfzX8sjwQPW7beebUGWtsQk5pF3MuA4rvpbmpELpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5tfzx8: 5tfzX8sjwQPW7beebUGWtsQk5pF3MuA4rvpbmpELpump"
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 27
     }
   ],
   "x_narratives": [],
