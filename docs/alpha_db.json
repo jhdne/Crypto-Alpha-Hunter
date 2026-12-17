@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获21个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获22个X热点"
     }
   },
   "keywords": [
@@ -263,13 +263,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1121,
-      "peak_price": 0.1121,
-      "peak_roi_pct": 12.61,
-      "live_roi_pct": 12.61,
+      "live_price": 0.1123,
+      "peak_price": 0.1123,
+      "peak_roi_pct": 12.81,
+      "live_roi_pct": 12.81,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        7.38,
         7.18,
         9.49,
         9.49,
@@ -280,7 +279,8 @@
         11.0,
         11.0,
         12.41,
-        12.61
+        12.61,
+        12.81
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -289,7 +289,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 12.61,
+      "effective_roi_pct": 12.81,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 00:10",
+  "updated_at": "2026-12-18 00:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7472,12 +7472,12 @@
     "mfe_win_rate_pct": 33.8,
     "avg_roi_pct": -6.88,
     "payoff_ratio": 2.43,
-    "expectancy_pct": -6.91,
+    "expectancy_pct": -6.9,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.59 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
+    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.6 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:4个） | 错失标的主要因断点买盘占比偏弱、涨幅过热且买盘衰减、未出现明确早期启动或企稳信号，需改进对买盘占比、涨幅过热和早期信号的判断。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7688,6 +7688,45 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "CKQhVo6guuxFig5yBhCrhKFGravYPPGbj7CHkg4Npump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ckqhvo: CKQhVo6guuxFig5yBhCrhKFGravYPPGbj7CHkg4Npump Claude, GPT and Grok through one endpoint. Pa"
+    },
+    {
+      "symbol": "VANTA",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ckqhvo: CKQhVo6guuxFig5yBhCrhKFGravYPPGbj7CHkg4Npump Claude, GPT and Grok through one endpoint. Pa"
+    },
+    {
+      "symbol": "",
+      "contract": "H8yLngPFEQA8sUs6C7KvZXpjfVd5LvgBv24z9xfWpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_h8ylng: H8yLngPFEQA8sUs6C7KvZXpjfVd5LvgBv24z9xfWpump Official TAMA on Solana endorsed by @fantoumi"
+    },
+    {
+      "symbol": "",
       "contract": "8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7737,19 +7776,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_glvpkt: GLvPKtdpomqJZWVuzEXWTnDMa1V894QY5zrBS8TVpump"
-    },
-    {
-      "symbol": "",
-      "contract": "5xbvXGTYCLx4MZGeSKnBQbrN9sjtpnnQoKjB58Szpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5xbvxg: 5xbvXGTYCLx4MZGeSKnBQbrN9sjtpnnQoKjB58Szpump Every coin gets an operator. A model, a brows"
     },
     {
       "symbol": "",
@@ -7945,19 +7971,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_enq583: EnQ583mVgpUBiRa1XFMZrqF7xnDsRMDTqnAPbipkpump Lab"
-    },
-    {
-      "symbol": "",
-      "contract": "HM3kDq7KEjyGVoHSesCCsMEaP7tFen9DvbJRFNTKpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hm3kdq: HM3kDq7KEjyGVoHSesCCsMEaP7tFen9DvbJRFNTKpump"
     }
   ],
   "x_adapter_status": [
