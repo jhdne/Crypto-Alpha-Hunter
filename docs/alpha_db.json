@@ -271,7 +271,6 @@
       "roi_history": [
         5.88,
         5.88,
-        5.88,
         6.38,
         6.38,
         6.38,
@@ -280,6 +279,7 @@
         6.98,
         6.98,
         7.08,
+        7.28,
         7.28
       ],
       "trend_status": "稳步走强",
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-17 20:20",
+  "updated_at": "2026-12-17 20:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7688,6 +7688,32 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "9uWLjYJusNsJTKiGquiYq115LKYvin9UuruqJ9E4f24f",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9uwljy: 9uWLjYJusNsJTKiGquiYq115LKYvin9UuruqJ9E4f24f"
+    },
+    {
+      "symbol": "",
+      "contract": "8gMZFeKAWecZamfkTuL3TMWRJH9Ljfx4jHSHH4Tipump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8gmzfe: 8gMZFeKAWecZamfkTuL3TMWRJH9Ljfx4jHSHH4Tipump"
+    },
+    {
+      "symbol": "",
       "contract": "23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7750,19 +7776,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_3hm1cu: 3hM1cuJ2wQS9fY6hmMMZEotjC9ZDc1n5kQ1xgRCypump"
-    },
-    {
-      "symbol": "",
-      "contract": "3aq4E5ear5MYjc2Z1sD7Bt8t3A7fKtSBiMLaR7XgTKoL",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3aq4e5: 3aq4E5ear5MYjc2Z1sD7Bt8t3A7fKtSBiMLaR7XgTKoL"
     },
     {
       "symbol": "",
@@ -7997,19 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_jcwu6t: JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump The strongest good boy in AI. Cape on, prompt"
-    },
-    {
-      "symbol": "",
-      "contract": "5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5oybbw: 5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump Meet Santa Inu ($SI), the holiday pup bringin"
     }
   ],
   "x_adapter_status": [
@@ -8033,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 25
     }
   ],
   "x_narratives": [],
