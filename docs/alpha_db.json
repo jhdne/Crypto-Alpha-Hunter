@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获22个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获21个X热点"
     }
   },
   "keywords": [
@@ -271,7 +271,6 @@
       "roi_history": [
         9.49,
         9.49,
-        9.49,
         11.0,
         11.0,
         11.0,
@@ -280,6 +279,7 @@
         12.81,
         13.01,
         13.21,
+        14.01,
         14.01
       ],
       "trend_status": "稳步走强",
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 00:50",
+  "updated_at": "2026-12-18 01:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7958,19 +7958,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_tt9ddv: tt9ddvanaP81FYJC5oZHS1zgfdyA1MCPzs72ZqWpump Turning buying into a competitive game. Climb "
-    },
-    {
-      "symbol": "",
-      "contract": "W9p5SYREcxJPbjpvFKUC2RbzcaJcwK52aDR82uDtech",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_w9p5sy: W9p5SYREcxJPbjpvFKUC2RbzcaJcwK52aDR82uDtech"
     }
   ],
   "x_adapter_status": [
@@ -7994,7 +7981,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 21
+      "count": 20
     }
   ],
   "x_narratives": [],
