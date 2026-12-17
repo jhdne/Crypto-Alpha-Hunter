@@ -1,6 +1,6 @@
 {
   "schema_version": 9,
-  "updated_at": "2026-12-17 17:50",
+  "updated_at": "2026-12-17 18:02",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -3717,7 +3717,7 @@
       "score_delta": -6.0,
       "hits": 1,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": true,
       "updated_at": "2026-12-06 02:10"
     },
@@ -30824,76 +30824,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "丁未",
-      "chain": "bsc",
-      "chg_24h": 250.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 31.68533017165131,
-      "stage": "mc_liq",
-      "detail": "市值($17.45万)或流动性($3.68万)超出当前闸门",
-      "recorded_at": "2026-12-13 12:03"
-    },
-    {
-      "symbol": "WIZARDCAT",
-      "chain": "solana",
-      "chg_24h": 241.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 440.18168084568447,
-      "stage": "mc_liq",
-      "detail": "市值($6.59万)或流动性($1.72万)超出当前闸门",
-      "recorded_at": "2026-12-13 12:03"
-    },
-    {
-      "symbol": "EDEN",
-      "chain": "coingecko",
-      "chg_24h": -0.76,
-      "chg_7d": 143.43,
-      "pool_age_hours": 48.0,
-      "stage": "mc_above_guardrail",
-      "detail": "市值 $3228.6万 已超出当前上限 $1000万",
-      "recorded_at": "2026-12-13 12:03"
-    },
-    {
-      "symbol": "FINE",
-      "chain": "eth",
-      "chg_24h": 110.191,
-      "chg_7d": 0.0,
-      "pool_age_hours": 127.50679943270154,
-      "stage": "mc_liq",
-      "detail": "市值($1162.7万)或流动性($26.23万)超出当前闸门",
-      "recorded_at": "2026-12-13 12:03"
-    },
-    {
-      "symbol": "LAURA",
-      "chain": "solana",
-      "chg_24h": 108.085,
-      "chg_7d": 0.0,
-      "pool_age_hours": 177.5402358885606,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(52.9% < 58.0%)",
-      "recorded_at": "2026-12-13 12:03"
-    },
-    {
-      "symbol": "POWER",
-      "chain": "coingecko",
-      "chg_24h": 62.54,
-      "chg_7d": 106.0,
-      "pool_age_hours": 48.0,
-      "stage": "mc_above_guardrail",
-      "detail": "市值 $3140.1万 已超出当前上限 $1000万",
-      "recorded_at": "2026-12-13 12:03"
-    },
-    {
-      "symbol": "CALYPSO",
-      "chain": "robinhood",
-      "chg_24h": 103.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 93.99699684513939,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(47.5% < 58.0%)",
-      "recorded_at": "2026-12-13 12:03"
-    },
-    {
       "symbol": "我羊你啊",
       "chain": "bsc",
       "chg_24h": 387.0,
@@ -32110,6 +32040,83 @@
       "detail": "疑似微额刷单(均笔$11.6 < $15)",
       "had_x_signal": false,
       "recorded_at": "2026-12-17 13:08"
+    },
+    {
+      "symbol": "MATRIOSHKA",
+      "chain": "solana",
+      "chg_24h": 11726.783,
+      "chg_7d": 0.0,
+      "pool_age_hours": 31.00376649439335,
+      "stage": "entry_timing",
+      "detail": "涨幅过热且买盘衰减(24h+12824.3%, 1h+45.8%, 买盘54.6%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-17 18:02"
+    },
+    {
+      "symbol": "BROK",
+      "chain": "solana",
+      "chg_24h": 7001.493,
+      "chg_7d": 0.0,
+      "pool_age_hours": 85.53802342514197,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(23.2% < 53.4%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-17 18:02"
+    },
+    {
+      "symbol": "SETZ",
+      "chain": "base",
+      "chg_24h": 251.477,
+      "chg_7d": 0.0,
+      "pool_age_hours": 2561.100710943871,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(38.6% < 53.4%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-17 18:02"
+    },
+    {
+      "symbol": "BROK",
+      "chain": "eth",
+      "chg_24h": 151.259,
+      "chg_7d": 0.0,
+      "pool_age_hours": 31.58274562458197,
+      "stage": "mc_liq",
+      "detail": "市值($1556.09万)或流动性($29.76万)超出当前闸门",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-17 18:02"
+    },
+    {
+      "symbol": "DMR",
+      "chain": "eth",
+      "chg_24h": 138.844,
+      "chg_7d": 0.0,
+      "pool_age_hours": 30.186078972286648,
+      "stage": "mc_liq",
+      "detail": "市值($724.44万)或流动性($20.34万)超出当前闸门",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-17 18:02"
+    },
+    {
+      "symbol": "PINO",
+      "chain": "solana",
+      "chg_24h": 125.934,
+      "chg_7d": 0.0,
+      "pool_age_hours": 1885.9846901142598,
+      "stage": "entry_timing",
+      "detail": "未出现明确早期启动或企稳信号",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-17 18:02"
+    },
+    {
+      "symbol": "SKYNET",
+      "chain": "solana",
+      "chg_24h": 108.239,
+      "chg_7d": 0.0,
+      "pool_age_hours": 2370.565155380236,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(52.9% < 53.4%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-17 18:02"
     }
   ]
 }
