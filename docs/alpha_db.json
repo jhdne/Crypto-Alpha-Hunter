@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获25个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
     }
   },
   "keywords": [
@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 00:20",
+  "updated_at": "2026-12-19 00:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7676,6 +7676,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "38mmcwTekBvqTQFydoYprfsVeq7aAaNd2LXHjQDNETCH",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_38mmcw: 38mmcwTekBvqTQFydoYprfsVeq7aAaNd2LXHjQDNETCH An AI image model living on bitcoin blocks in"
+    },
+    {
+      "symbol": "",
+      "contract": "3Mqu7Dkxcw8ThVKwkPXER4JP9B291ct71FRicCvjpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3mqu7d: 3Mqu7Dkxcw8ThVKwkPXER4JP9B291ct71FRicCvjpump bob"
+    },
+    {
+      "symbol": "",
+      "contract": "AFFYuVZmaCe4WoAvNqm7EaDSv4JNs8yYxHZiydH3pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_affyuv: AFFYuVZmaCe4WoAvNqm7EaDSv4JNs8yYxHZiydH3pump private GPU compute for AI agents on Solana. "
+    },
     {
       "symbol": "",
       "contract": "zK1P2phPeYMzFhbAmeBtGgHXKqLoCWoavgfMKaJ9eEL",
@@ -7948,58 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_hxtgbe: HxTGBE2kV2K59GCCFuma9n7geFRYG2YyL4jvu941pump"
-    },
-    {
-      "symbol": "",
-      "contract": "0x556431C915cEEe473D3fDe96DafCcAE2C974FffF",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x5564: 0x556431C915cEEe473D3fDe96DafCcAE2C974FffF Hong Kong Commercial Press Bestseller No. 1"
-    },
-    {
-      "symbol": "",
-      "contract": "0xD30ac9346014926903d144862d551Aa9179aFfFf",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xd30a: 0xD30ac9346014926903d144862d551Aa9179aFfFf post-quantum pockets for your BNB withdrawals n"
-    },
-    {
-      "symbol": "",
-      "contract": "Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dx29cy: Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump The most viral GPT Astra thing on social medi"
-    },
-    {
-      "symbol": "",
-      "contract": "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bwjohn: BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump"
     }
   ],
   "x_adapter_status": [
@@ -8023,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 24
     }
   ],
   "x_narratives": [],
