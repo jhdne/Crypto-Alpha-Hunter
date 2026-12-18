@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 16 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": false,
@@ -7462,7 +7462,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 20:15:54 (UTC+8)",
+  "updated_at": "2026-12-18 20:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7686,6 +7686,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "D5DoRyEp3kBWJFwyKHnycCQxDg4TGwTCcs1XjBcMcd37",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_d5dory: D5DoRyEp3kBWJFwyKHnycCQxDg4TGwTCcs1XjBcMcd37"
+    },
+    {
+      "symbol": "",
+      "contract": "0x0E4234f6D2b94A9ae5c1548A8c61bc0508709999",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x0e42: 0x0E4234f6D2b94A9ae5c1548A8c61bc0508709999 GOAT (Greatest of All Time), the first launchpa"
+    },
     {
       "symbol": "",
       "contract": "7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump",
@@ -7984,32 +8010,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_dv1h5e: DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump WALLET IN BIO ONBOARDED!"
-    },
-    {
-      "symbol": "",
-      "contract": "AhAbfQfcagTntjf5Wvurfma4Y66ikEQb3Jk5gbVSpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ahabfq: AhAbfQfcagTntjf5Wvurfma4Y66ikEQb3Jk5gbVSpump"
-    },
-    {
-      "symbol": "",
-      "contract": "2tHDKt41JBqLnHXPdjZcELE8qKLMBHgqPrVed2TRpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2thdkt: 2tHDKt41JBqLnHXPdjZcELE8qKLMBHgqPrVed2TRpump"
     }
   ],
   "x_adapter_status": [
@@ -8026,12 +8026,6 @@
       "msg": "未配置 X_BEARER_TOKEN"
     },
     {
-      "name": "grok_x",
-      "ok": false,
-      "skipped": true,
-      "msg": "未配置 XAI_API_KEY"
-    },
-    {
       "name": "tavily_x",
       "ok": false,
       "count": 0
@@ -8039,7 +8033,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 27
     }
   ],
   "x_narratives": [],
