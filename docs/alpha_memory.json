@@ -1,6 +1,6 @@
 {
   "schema_version": 9,
-  "updated_at": "2026-12-18 12:30",
+  "updated_at": "2026-12-18 12:36",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -3717,7 +3717,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": true,
       "updated_at": "2026-12-06 02:10"
     },
@@ -30824,26 +30824,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "SNOWBALL",
-      "chain": "solana",
-      "chg_24h": 858.01,
-      "chg_7d": 0.0,
-      "pool_age_hours": 8650.058910713129,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(50.2% < 58.0%)",
-      "recorded_at": "2026-12-14 12:02"
-    },
-    {
-      "symbol": "PUNCH",
-      "chain": "solana",
-      "chg_24h": 814.795,
-      "chg_7d": 0.0,
-      "pool_age_hours": 65.64921764923467,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(55.7% < 58.0%)",
-      "recorded_at": "2026-12-14 12:02"
-    },
-    {
       "symbol": "PUNCH",
       "chain": "solana",
       "chg_24h": 174.0,
@@ -32131,6 +32111,28 @@
       "detail": "买盘占比偏弱(53.0% < 53.4%)",
       "had_x_signal": false,
       "recorded_at": "2026-12-18 12:03"
+    },
+    {
+      "symbol": "SAKURA",
+      "chain": "solana",
+      "chg_24h": 409.204,
+      "chg_7d": 0.0,
+      "pool_age_hours": 7229.908896470401,
+      "stage": "entry_timing",
+      "detail": "高位放量派发迹象(24h+392.9%, 1h-9.8%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-18 12:36"
+    },
+    {
+      "symbol": "LAURA",
+      "chain": "solana",
+      "chg_24h": 206.445,
+      "chg_7d": 0.0,
+      "pool_age_hours": 298.09861869441136,
+      "stage": "entry_timing",
+      "detail": "涨幅过热且买盘衰减(24h+198.8%, 1h+21.3%, 买盘54.1%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-18 12:36"
     }
   ]
 }
