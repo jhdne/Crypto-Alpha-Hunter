@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 14 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": false,
@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 00:03:44 (UTC+8)",
+  "updated_at": "2026-12-19 00:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7676,6 +7676,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7nuo73: 7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump"
+    },
+    {
+      "symbol": "",
+      "contract": "HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_hmc634: HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3 Launch a token on five chains at once with on"
+    },
     {
       "symbol": "",
       "contract": "0xE84564232000EF0e0e089F06A789790570854444",
@@ -7974,32 +8000,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_amfymx: AMfyMXLcJCrTRJCCMUFmHF8xgVD8T6AnvG25cof3pump"
-    },
-    {
-      "symbol": "",
-      "contract": "DFu6wRUBsZAvWgaAo3C76zJUuLbz1L7mpkW3ix2Ppump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dfu6wr: DFu6wRUBsZAvWgaAo3C76zJUuLbz1L7mpkW3ix2Ppump ECLIPSE AI helps you turn an idea into a proj"
-    },
-    {
-      "symbol": "",
-      "contract": "69zXAQ7YWRkU4mqDDpAMx3mmJ979q5TsoajrosUbAf2f",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_69zxaq: 69zXAQ7YWRkU4mqDDpAMx3mmJ979q5TsoajrosUbAf2f"
     }
   ],
   "x_adapter_status": [
@@ -8016,12 +8016,6 @@
       "msg": "未配置 X_BEARER_TOKEN"
     },
     {
-      "name": "grok_x",
-      "ok": false,
-      "skipped": true,
-      "msg": "未配置 XAI_API_KEY"
-    },
-    {
       "name": "tavily_x",
       "ok": false,
       "count": 0
@@ -8029,7 +8023,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 24
     }
   ],
   "x_narratives": [],
