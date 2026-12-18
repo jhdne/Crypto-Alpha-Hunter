@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获23个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
     }
   },
   "keywords": [
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 17:40",
+  "updated_at": "2026-12-18 17:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7681,6 +7681,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "AbLfCSnpRsDk2aBfg8uftLr5PtuwrW8zr2anhKADpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ablfcs: AbLfCSnpRsDk2aBfg8uftLr5PtuwrW8zr2anhKADpump"
+    },
+    {
+      "symbol": "",
+      "contract": "87JRkjMGWFsNTKhdtGz6mVQrq6GnHXoWTWaPBrgZaWb3",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_87jrkj: 87JRkjMGWFsNTKhdtGz6mVQrq6GnHXoWTWaPBrgZaWb3 Ho ho ho. I am Santa Claude ($CLAWDS). 🎅 I mo"
+    },
+    {
+      "symbol": "CLAWDS",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_87jrkj: 87JRkjMGWFsNTKhdtGz6mVQrq6GnHXoWTWaPBrgZaWb3 Ho ho ho. I am Santa Claude ($CLAWDS). 🎅 I mo"
+    },
     {
       "symbol": "",
       "contract": "42UdAeBXTgmw1yLUrBs142T1aru922myUmkMu1jSpump",
@@ -7953,32 +7992,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_dtq69s: Dtq69sS8jH66NotpbwaGvFQpSG1qtCMG6QpBrC4Jpump"
-    },
-    {
-      "symbol": "",
-      "contract": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5rlfux: 5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge Launch a token and permanently inscribe your "
-    },
-    {
-      "symbol": "",
-      "contract": "Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ap6azk: Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump"
     }
   ],
   "x_adapter_status": [
