@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 12 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": false,
@@ -33,40 +33,40 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
+      "keyword": "#Virtuals Protocol ",
+      "word": "#Virtuals Protocol ",
+      "heat": 90,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
       "keyword": "#Venice Ecosystem",
       "word": "#Venice Ecosystem",
-      "heat": 90,
+      "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Bitcoin Sidechains",
       "word": "#Bitcoin Sidechains",
-      "heat": 88,
+      "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#AI Agents",
       "word": "#AI Agents",
-      "heat": 86,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#DeFAI",
-      "word": "#DeFAI",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#SideChain",
-      "word": "#SideChain",
+      "keyword": "#Automated Market M",
+      "word": "#Automated Market M",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "𝕏 [X热点共振] X实时心智飙升: $Dzsv2R(1KOL), $3Ndk2K(1KOL), $EhsySG(1KOL), $6m9sha(1KOL), $7DYrxS(1KOL), $J8Z4fq(1KOL)",
-    "🔥 [全网热搜飙升] GALA($GALA), Venice Token($VVV), NATIX Network($NATIX), Bitcoin($BTC), Zcash($ZEC), Pump.fun($PUMP), Solana($SOL), Lighter($LIT)",
-    "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +453.2% 至 $8.9M",
+    "𝕏 [X热点共振] X实时心智飙升: $8YG19M(1KOL), $EN4hG5(1KOL), $J4BPys(1KOL), $CjwG7y(1KOL), $Dzsv2R(1KOL), $3Ndk2K(1KOL)",
+    "🔥 [全网热搜飙升] GALA($GALA), Venice Token($VVV), Bitcoin($BTC), Ethereum($ETH), NATIX Network($NATIX), Solana($SOL), Lighter($LIT), Pump.fun($PUMP)",
+    "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +454.8% 至 $8.8M",
     "🌊 [链上TVL异动] Mezzanine (Yield) TVL 7日激增 +131.6% 至 $13.0M",
     "🌊 [链上TVL异动] LBank (CEX) TVL 7日激增 +121.8% 至 $9.3M",
     "🌊 [链上TVL异动] TAU Labs (Risk Curators) TVL 7日激增 +86.0% 至 $15.0M",
@@ -82,13 +82,27 @@
       "id": "robinhood-chain-meme",
       "name": "Robinhood Chain Meme",
       "source": "🔥早期资金点火",
-      "change_24h": 18.26,
+      "change_24h": 19.28,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "robinhood-chain-meme",
       "赛道名称": "Robinhood Chain Meme",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 18.26,
+      "24h涨幅(%)": 19.28,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "virtuals-protocol-ecosystem",
+      "name": "Virtuals Protocol Ecosystem",
+      "source": "🔥早期资金点火",
+      "change_24h": 12.95,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "virtuals-protocol-ecosystem",
+      "赛道名称": "Virtuals Protocol Ecosystem",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 12.95,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -96,13 +110,13 @@
       "id": "venice-ecosystem",
       "name": "Venice Ecosystem",
       "source": "🔥早期资金点火",
-      "change_24h": 7.01,
+      "change_24h": 10.07,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "venice-ecosystem",
       "赛道名称": "Venice Ecosystem",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 7.01,
+      "24h涨幅(%)": 10.07,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -110,13 +124,13 @@
       "id": "bitcoin-layer-2",
       "name": "Bitcoin Sidechains",
       "source": "🔥早期资金点火",
-      "change_24h": 6.45,
+      "change_24h": 7.38,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "bitcoin-layer-2",
       "赛道名称": "Bitcoin Sidechains",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 6.45,
+      "24h涨幅(%)": 7.38,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -173,20 +187,6 @@
       "赛道名称": "Optimism Superchain Ecosystem",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 6.52,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "on-chain-gaming",
-      "name": "On-chain Gaming",
-      "source": "🔥早期资金点火",
-      "change_24h": 5.37,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "on-chain-gaming",
-      "赛道名称": "On-chain Gaming",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 5.37,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -7358,21 +7358,21 @@
   ],
   "alert": {
     "title": "📡 V9.0 X热点与价值资金面雷达已更新",
-    "content": "最新捕获赛道：Robinhood Chain Meme, Venice Ecosystem, Bitcoin Sidechains | X热点标的：25个",
-    "time": "2026-12-19 05:44"
+    "content": "最新捕获赛道：Robinhood Chain Meme, Virtuals Protocol Ecosystem, Venice Ecosystem | X热点标的：25个",
+    "time": "2026-12-19 06:03"
   },
   "vc_And_news": [
     {
       "type": "𝕏 X热点",
-      "title": "X实时心智飙升: $Dzsv2R(1KOL), $3Ndk2K(1KOL), $EhsySG(1KOL), $6m9sha(1KOL), $7DYrxS(1KOL), $J8Z4fq(1KOL)"
+      "title": "X实时心智飙升: $8YG19M(1KOL), $EN4hG5(1KOL), $J4BPys(1KOL), $CjwG7y(1KOL), $Dzsv2R(1KOL), $3Ndk2K(1KOL)"
     },
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: GALA($GALA), Venice Token($VVV), NATIX Network($NATIX), Bitcoin($BTC), Zcash($ZEC), Pump.fun($PUMP), Solana($SOL), Lighter($LIT)"
+      "title": "全网热搜飙升: GALA($GALA), Venice Token($VVV), Bitcoin($BTC), Ethereum($ETH), NATIX Network($NATIX), Solana($SOL), Lighter($LIT), Pump.fun($PUMP)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Twyne (Lending) TVL 7日激增 +453.2% 至 $8.9M"
+      "title": "Twyne (Lending) TVL 7日激增 +454.8% 至 $8.8M"
     },
     {
       "type": "🌊 TVL异动",
@@ -7419,37 +7419,37 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
+      "keyword": "#Virtuals Protocol ",
+      "word": "#Virtuals Protocol ",
+      "heat": 90,
+      "reason": "板块量能温和放大，早期资金净流入居前"
+    },
+    {
       "keyword": "#Venice Ecosystem",
       "word": "#Venice Ecosystem",
-      "heat": 90,
+      "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#Bitcoin Sidechains",
       "word": "#Bitcoin Sidechains",
-      "heat": 88,
+      "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
       "keyword": "#AI Agents",
       "word": "#AI Agents",
-      "heat": 86,
-      "reason": "板块量能温和放大，早期资金净流入居前"
-    },
-    {
-      "keyword": "#DeFAI",
-      "word": "#DeFAI",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#SideChain",
-      "word": "#SideChain",
+      "keyword": "#Automated Market M",
+      "word": "#Automated Market M",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 06:01",
+  "updated_at": "2026-12-19 06:03:51 (UTC+8)",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7464,8 +7464,8 @@
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.59 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
-    "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:2个, mc_liq:1个, discovery_gap:1个） | 错失标的主要因断点统计中的entry_timing、mc_liq和discovery_gap，需改进对极端暴涨、市值和流动性阈值、以及扫描源覆盖范围的监控。",
+    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.59 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
+    "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:3个, mc_liq:1个） | 错失标的主要因断点拦截，需优化买盘衰减、市值流动性阈值及豁免深洗盘策略。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
     "consecutive_degradations": 0,
@@ -7634,12 +7634,12 @@
   "trending_symbols": [
     "GALA",
     "VVV",
-    "NATIX",
     "BTC",
-    "ZEC",
-    "PUMP",
+    "ETH",
+    "NATIX",
     "SOL",
-    "LIT"
+    "LIT",
+    "PUMP"
   ],
   "vc_entities": [],
   "allocation_matrix": [
@@ -7647,6 +7647,13 @@
       "track": "Robinhood Chain Meme",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
       "leader": "Robinhood Chain Meme 头部高流动性核心协议",
+      "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
+      "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
+      "track": "Virtuals Protocol Ecosystem",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Virtuals Protocol Ecosystem 头部高流动性核心协议",
       "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
@@ -7661,13 +7668,6 @@
       "track": "Bitcoin Sidechains",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
       "leader": "Bitcoin Sidechains 头部高流动性核心协议",
-      "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
-      "track": "AI Agents",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "AI Agents 头部高流动性核心协议",
       "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
@@ -8013,6 +8013,12 @@
       "msg": "未配置 X_BEARER_TOKEN"
     },
     {
+      "name": "grok_x",
+      "ok": false,
+      "skipped": true,
+      "msg": "未配置 XAI_API_KEY"
+    },
+    {
       "name": "tavily_x",
       "ok": false,
       "count": 0
@@ -8029,8 +8035,8 @@
       "name": "Blend Pools V2",
       "symbol": "BLND",
       "category": "Lending",
-      "tvl_usd": 96658085.11,
-      "tvl_change_7d": 70.92,
+      "tvl_usd": 95941450.46,
+      "tvl_change_7d": 70.8,
       "protocol_fees_24h": 0.0,
       "address": "stellar:BLND-GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY",
       "chains": [
@@ -8041,8 +8047,8 @@
       "name": "Hydration Lending",
       "symbol": "HDX",
       "category": "Lending",
-      "tvl_usd": 13087974.42,
-      "tvl_change_7d": 48.43,
+      "tvl_usd": 13078871.42,
+      "tvl_change_7d": 48.51,
       "protocol_fees_24h": 0.0,
       "address": "",
       "chains": [
@@ -8094,8 +8100,8 @@
       "symbol": "PHYGITALS",
       "category": "Physical TCG",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 747.59,
-      "protocol_fees_24h": 12307.0,
+      "tvl_change_7d": 919.56,
+      "protocol_fees_24h": 14804.0,
       "address": "",
       "chains": [
         "solana"
@@ -8123,6 +8129,18 @@
       "address": "",
       "chains": [
         "zklighter"
+      ]
+    },
+    {
+      "name": "NEMO Trading",
+      "symbol": "NEMO TRADING",
+      "category": "Risk Curators",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 490.93,
+      "protocol_fees_24h": 24423.0,
+      "address": "",
+      "chains": [
+        "ethereum"
       ]
     }
   ]
