@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获22个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获21个X热点"
     }
   },
   "keywords": [
@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 03:20",
+  "updated_at": "2026-12-19 03:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7676,6 +7676,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "A3HidKag8V5DsFPHEfFHzr1jmx3RBzyLHV9N8G7ypump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_a3hidk: A3HidKag8V5DsFPHEfFHzr1jmx3RBzyLHV9N8G7ypump Clankers are back"
+    },
+    {
+      "symbol": "",
+      "contract": "0xcb76239C9226793B16b5Bb436fB141fC7504a201",
+      "chain_hint": "base",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xcb76: 0xcb76239C9226793B16b5Bb436fB141fC7504a201"
+    },
     {
       "symbol": "",
       "contract": "8Tur3G1J6Quv1vaLEM2uWkwJEGNTxGDrvouVphB8pump",
@@ -7922,45 +7948,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_g3zya8: G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump WALTER"
-    },
-    {
-      "symbol": "",
-      "contract": "Eg2zgcCQzJDLP45oq3af55WyCcGcrFubAHSvQv8LSaGg",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_eg2zgc: Eg2zgcCQzJDLP45oq3af55WyCcGcrFubAHSvQv8LSaGg"
-    },
-    {
-      "symbol": "",
-      "contract": "addphXrNrgKwSBhHQvkRsJefPjVdfkXc9zTVvxapump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_addphx: addphXrNrgKwSBhHQvkRsJefPjVdfkXc9zTVvxapump"
-    },
-    {
-      "symbol": "",
-      "contract": "HrrPMWPWkKDAu36fAo29K34SRRAoecXYm63oXGH5U4cG",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hrrpmw: HrrPMWPWkKDAu36fAo29K34SRRAoecXYm63oXGH5U4cG offcurve is an OTC desk for Solana memecoins:"
     }
   ],
   "x_adapter_status": [
@@ -7984,7 +7971,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 21
+      "count": 20
     }
   ],
   "x_narratives": [],
