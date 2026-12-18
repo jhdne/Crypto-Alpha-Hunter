@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 12 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": false,
@@ -264,14 +264,15 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01714,
-      "peak_price": 0.01714,
-      "peak_roi_pct": 0.18,
-      "live_roi_pct": 0.18,
+      "live_price": 0.01747,
+      "peak_price": 0.01747,
+      "peak_roi_pct": 2.1,
+      "live_roi_pct": 2.1,
       "max_drawdown_pct": 0.0,
       "roi_history": [
         0.0,
-        0.18
+        0.18,
+        2.1
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -280,7 +281,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.18,
+      "effective_roi_pct": 2.1,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7449,7 +7450,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 06:03:51 (UTC+8)",
+  "updated_at": "2026-12-19 06:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7464,7 +7465,7 @@
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.59 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
+    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.59 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:3个, mc_liq:1个） | 错失标的主要因断点拦截，需优化买盘衰减、市值流动性阈值及豁免深洗盘策略。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7673,6 +7674,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_autqca: AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump Trade the trends."
+    },
+    {
+      "symbol": "",
+      "contract": "9LNaZvFEpuP1VkqQvoTWNMCrr9dXRvjQyXbXXsyUMbra",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9lnazv: 9LNaZvFEpuP1VkqQvoTWNMCrr9dXRvjQyXbXXsyUMbra Post-quantum launchpad on Zcash NU8. Every tr"
+    },
     {
       "symbol": "",
       "contract": "8YG19MfVSuiUVSV2QCieG6X5qrixEC2FHL5gNosbpump",
@@ -7971,32 +7998,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_3fgslf: 3fgsLfzg2MnkNmoC5FmhkhgCo1wmg8iETDAU9V1Lpump I've never seen a competition this fierce. Fo"
-    },
-    {
-      "symbol": "",
-      "contract": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_g67iqh: G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump"
-    },
-    {
-      "symbol": "",
-      "contract": "5gymrRtVN4CahjNfbboaNmf2yy22p45eEbivWa3zyNU8",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5gymrr: 5gymrRtVN4CahjNfbboaNmf2yy22p45eEbivWa3zyNU8 The first NU8 transaction protocol for Zcash"
     }
   ],
   "x_adapter_status": [
@@ -8013,12 +8014,6 @@
       "msg": "未配置 X_BEARER_TOKEN"
     },
     {
-      "name": "grok_x",
-      "ok": false,
-      "skipped": true,
-      "msg": "未配置 XAI_API_KEY"
-    },
-    {
       "name": "tavily_x",
       "ok": false,
       "count": 0
@@ -8026,7 +8021,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 28
+      "count": 27
     }
   ],
   "x_narratives": [],
