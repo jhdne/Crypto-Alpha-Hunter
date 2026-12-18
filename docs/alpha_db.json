@@ -264,10 +264,10 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01787,
+      "live_price": 0.01756,
       "peak_price": 0.01787,
       "peak_roi_pct": 4.44,
-      "live_roi_pct": 4.44,
+      "live_roi_pct": 2.63,
       "max_drawdown_pct": 0.0,
       "roi_history": [
         0.0,
@@ -276,16 +276,17 @@
         1.75,
         2.98,
         1.64,
-        4.44
+        4.44,
+        2.63
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 4.44,
+      "effective_roi_pct": 2.63,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7454,7 +7455,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 06:50",
+  "updated_at": "2026-12-19 07:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7678,6 +7679,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9hpvbb: 9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump"
+    },
     {
       "symbol": "",
       "contract": "292DwoPq5nSFcMHmSQQ1gnUTtXaCvkxaeUjpepu4pump",
@@ -7989,19 +8003,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_painuj: painUjbUqxcEh28h5bXZPY2qrmK7jgjiYgSYrwAr8Z1"
-    },
-    {
-      "symbol": "",
-      "contract": "5hSy1LvyZc71KKrWw7rQYC7xjaVEX84oi1Nb8q7Fpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5hsy1l: 5hSy1LvyZc71KKrWw7rQYC7xjaVEX84oi1Nb8q7Fpump"
     }
   ],
   "x_adapter_status": [
@@ -8025,7 +8026,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 25
     }
   ],
   "x_narratives": [],
