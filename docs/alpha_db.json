@@ -268,7 +268,6 @@
       "live_roi_pct": 11.3,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        12.71,
         14.01,
         14.01,
         14.01,
@@ -279,6 +278,7 @@
         14.11,
         14.11,
         14.11,
+        11.3,
         11.3
       ],
       "trend_status": "稳步走强",
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 10:51",
+  "updated_at": "2026-12-18 11:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7681,6 +7681,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "BLCHGGVJGrnn8PG3C2tkyT2mhv9ycZVYRcY5aKESXfsr",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_blchgg: BLCHGGVJGrnn8PG3C2tkyT2mhv9ycZVYRcY5aKESXfsr So @vascomds1 just joined the pumpfun team as"
+    },
     {
       "symbol": "",
       "contract": "62144y6K6ua6vEWA62zjp1jogC1qkgJ1u7rmJwpypump",
@@ -7992,19 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_49pemr: 49pemrXqNejW2M26UvCHaCyidukMfWaen4M9WAaqpump"
-    },
-    {
-      "symbol": "",
-      "contract": "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_az8u8y: Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump"
     }
   ],
   "x_adapter_status": [
