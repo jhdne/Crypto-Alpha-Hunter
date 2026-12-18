@@ -1,6 +1,6 @@
 {
   "schema_version": 9,
-  "updated_at": "2026-12-19 00:01",
+  "updated_at": "2026-12-19 00:03",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -3717,7 +3717,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": true,
       "updated_at": "2026-12-06 02:10"
     },
@@ -30824,26 +30824,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "PUNCH",
-      "chain": "solana",
-      "chg_24h": 570.676,
-      "chg_7d": 0.0,
-      "pool_age_hours": 66.428126827942,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(55.7% < 58.0%)",
-      "recorded_at": "2026-12-14 12:48"
-    },
-    {
-      "symbol": "PUNCH",
-      "chain": "solana",
-      "chg_24h": 176.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 67.70038092957603,
-      "stage": "mc_liq",
-      "detail": "市值($23.09万)或流动性($3.67万)超出当前闸门",
-      "recorded_at": "2026-12-14 12:48"
-    },
-    {
       "symbol": "BROK",
       "chain": "solana",
       "chg_24h": 10886.885,
@@ -32136,6 +32116,28 @@
       "detail": "6h暴跌崩盘走势(-15.9%)，拒绝接飞刀/死猫跳",
       "had_x_signal": false,
       "recorded_at": "2026-12-18 20:15"
+    },
+    {
+      "symbol": "CATFI",
+      "chain": "solana",
+      "chg_24h": 9238.318,
+      "chg_7d": 0.0,
+      "pool_age_hours": 16450.699948430924,
+      "stage": "mc_liq",
+      "detail": "市值($1.19万)或流动性($2.3万)超出当前闸门",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-19 00:03"
+    },
+    {
+      "symbol": "SAKURA",
+      "chain": "solana",
+      "chg_24h": 434.903,
+      "chg_7d": 0.0,
+      "pool_age_hours": 7241.358831877311,
+      "stage": "cio_veto",
+      "detail": "AI分 45.0 / 综合分 55.0 低于门槛(68.6)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-19 00:03"
     }
   ]
 }
