@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获25个X热点"
     }
   },
   "keywords": [
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 12:40",
+  "updated_at": "2026-12-18 12:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7683,6 +7683,19 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ck9gn2: Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump"
+    },
+    {
+      "symbol": "",
       "contract": "0x3636b425cf1ae63b3460dEd96566E5C65d2D7777",
       "chain_hint": "bsc",
       "mindshare_score": 23.4,
@@ -7692,7 +7705,7 @@
       "sources": [
         "dex_x_profile"
       ],
-      "summary": "@dex_x_profile_0x3636: 0x3636b425cf1ae63b3460dEd96566E5C65d2D7777"
+      "summary": "@dex_x_profile_0x3636: 0x3636b425cf1ae63b3460dEd96566E5C65d2D7777 PSYOP"
     },
     {
       "symbol": "",
@@ -8015,7 +8028,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 23
+      "count": 24
     }
   ],
   "x_narratives": [],
