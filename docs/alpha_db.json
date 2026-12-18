@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获25个X热点"
     }
   },
   "keywords": [
@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 00:30",
+  "updated_at": "2026-12-19 00:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7676,6 +7676,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "7p5MK13EaMV9y9n6GXEgykZzUzU38pCK6GpobtEnpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7p5mk1: 7p5MK13EaMV9y9n6GXEgykZzUzU38pCK6GpobtEnpump"
+    },
     {
       "symbol": "",
       "contract": "38mmcwTekBvqTQFydoYprfsVeq7aAaNd2LXHjQDNETCH",
@@ -8010,7 +8023,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 25
     }
   ],
   "x_narratives": [],
