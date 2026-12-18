@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获23个X热点"
     }
   },
   "keywords": [
@@ -272,13 +272,13 @@
         14.01,
         14.01,
         14.01,
-        14.01,
         14.11,
         14.11,
         14.11,
         14.11,
         11.3,
         11.3,
+        11.6,
         11.6
       ],
       "trend_status": "稳步走强",
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 11:10",
+  "updated_at": "2026-12-18 11:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7681,6 +7681,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "AY3mwfbd1YtAhPDEPePErH1acm9QXiMbx6J3SS2Vpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ay3mwf: AY3mwfbd1YtAhPDEPePErH1acm9QXiMbx6J3SS2Vpump Vibecode inside of GTA 6."
+    },
+    {
+      "symbol": "",
+      "contract": "Ee86P7icWx2QLfjceN6CzA54U1tdgmmmhhtxXEMrpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ee86p7: Ee86P7icWx2QLfjceN6CzA54U1tdgmmmhhtxXEMrpump"
+    },
     {
       "symbol": "",
       "contract": "441puudpJjRmdBNPDFEtMSYcQsa7XgDCmfEHwVcZpump",
@@ -7953,45 +7979,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_v1zlml: v1zLmLe8qvjhHpBButDSJ1qUj7W54MMYEfPrRNrpump"
-    },
-    {
-      "symbol": "",
-      "contract": "4mLmYNxfCcTzXc6dyhdDgB57kSTW5X7aCZT2Av9hpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4mlmyn: 4mLmYNxfCcTzXc6dyhdDgB57kSTW5X7aCZT2Av9hpump"
-    },
-    {
-      "symbol": "",
-      "contract": "GbS7XqzuTk92E7kTVaoJ9isEuh7N31a2AiSN4sUFpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gbs7xq: GbS7XqzuTk92E7kTVaoJ9isEuh7N31a2AiSN4sUFpump"
-    },
-    {
-      "symbol": "",
-      "contract": "DeThnLgX35nhHfAQCpTH51kpypZuWP6cA56gSUzWpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dethnl: DeThnLgX35nhHfAQCpTH51kpypZuWP6cA56gSUzWpump the first launchpad where every coin becomes "
     }
   ],
   "x_adapter_status": [
@@ -8015,7 +8002,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 23
     }
   ],
   "x_narratives": [],
