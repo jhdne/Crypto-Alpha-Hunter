@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 15 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": false,
@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获22个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获23个X热点"
     }
   },
   "keywords": [
@@ -271,7 +271,6 @@
         14.11,
         14.11,
         14.11,
-        14.11,
         11.3,
         11.3,
         11.6,
@@ -279,15 +278,16 @@
         11.4,
         11.4,
         11.4,
+        11.6,
         11.6
       ],
-      "trend_status": "稳步走强",
-      "status": "open",
-      "playbook_attributed": false,
-      "closed_at": "",
-      "closed_price": 0.0,
-      "closed_roi_pct": 0.0,
-      "close_reason": "",
+      "trend_status": "⏱️ 到期结算",
+      "status": "closed",
+      "playbook_attributed": true,
+      "closed_at": "2026-12-18 12:10",
+      "closed_price": 0.1111,
+      "closed_roi_pct": 11.6,
+      "close_reason": "time_expiry",
       "effective_roi_pct": 11.6,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 12:03:52 (UTC+8)",
+  "updated_at": "2026-12-18 12:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7469,7 +7469,7 @@
     "payoff_ratio": 2.42,
     "expectancy_pct": -6.92,
     "total_tested": 80,
-    "closed_count": 77,
+    "closed_count": 78,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.59 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
@@ -7681,6 +7681,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "AQvbywLHoTPYZ7R5ZBQn4JjHqhXw9mRqzrSiyvwYpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_aqvbyw: AQvbywLHoTPYZ7R5ZBQn4JjHqhXw9mRqzrSiyvwYpump Teaching AGI how to love, one iteration at a "
+    },
+    {
+      "symbol": "",
+      "contract": "4ARkx7EpF43o5AtZMPtixXjCvudoFyor9kNvYGPmpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4arkx7: 4ARkx7EpF43o5AtZMPtixXjCvudoFyor9kNvYGPmpump Raydeon AI agents on Solana"
+    },
     {
       "symbol": "",
       "contract": "738WwDBG3ijoUaEDksy3h2yMtWRS3zs7KA2uv6H9pump",
@@ -7953,19 +7979,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_bqftfd: BqfTfd6E5MafeyQDzNtC15QZzx5K34DXMAymLr2hpump The world's most coveted assets deserve a per"
-    },
-    {
-      "symbol": "",
-      "contract": "2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2wqj35: 2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump The elves are off the clock, the gift wrap is"
     }
   ],
   "x_adapter_status": [
@@ -7982,12 +7995,6 @@
       "msg": "未配置 X_BEARER_TOKEN"
     },
     {
-      "name": "grok_x",
-      "ok": false,
-      "skipped": true,
-      "msg": "未配置 XAI_API_KEY"
-    },
-    {
       "name": "tavily_x",
       "ok": false,
       "count": 0
@@ -7995,7 +8002,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 21
+      "count": 22
     }
   ],
   "x_narratives": [],
