@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 15 条X/TVL/营收与融资情报)"
+      "msg": "正常 (实时捕获 19 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": false,
@@ -27,8 +27,8 @@
   },
   "keywords": [
     {
-      "keyword": "#Decentralized Iden",
-      "word": "#Decentralized Iden",
+      "keyword": "#Binance Buildkey T",
+      "word": "#Binance Buildkey T",
       "heat": 92,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -39,48 +39,105 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Bitcoin Sidechains",
-      "word": "#Bitcoin Sidechains",
+      "keyword": "#DeFAI",
+      "word": "#DeFAI",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Binance Launchpool",
-      "word": "#Binance Launchpool",
+      "keyword": "#CeFi",
+      "word": "#CeFi",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#AI Framework",
-      "word": "#AI Framework",
+      "keyword": "#Decentralized Iden",
+      "word": "#Decentralized Iden",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Rollup",
-      "word": "#Rollup",
+      "keyword": "#Bitcoin Sidechains",
+      "word": "#Bitcoin Sidechains",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "𝕏 [X热点共振] X实时心智飙升: $0x3636(1KOL), $6d6eQu(1KOL), $AQvbyw(1KOL), $4ARkx7(1KOL), $738WwD(1KOL), $ByMS9y(1KOL)",
-    "🔥 [全网热搜飙升] Ethena($ENA), Velo($VELO), Hyperliquid($HYPE), Bittensor($TAO), Bitcoin($BTC), Venice Token($VVV), Pump.fun($PUMP), Algorand($ALGO)",
+    "𝕏 [X热点共振] X实时心智飙升: $4DQDbQ(1KOL), $0x4A49(1KOL), $2tuwyP(1KOL), $FWOG(1KOL), $AbLfCS(1KOL), $87JRkj(1KOL)",
+    "🔥 [全网热搜飙升] Bitcoin($BTC), Hyperliquid($HYPE), MultiversX($EGLD), FLOKI($FLOKI), Zcash($ZEC), World Liberty Financial($WLFI), EigenCloud (prev. EigenLayer)($EIGEN), Initia($INIT)",
     "🌊 [链上TVL异动] CEX.IO (CEX) TVL 7日激增 +862.1% 至 $9.5M",
-    "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +420.7% 至 $8.4M",
-    "🌊 [链上TVL异动] Mezzanine (Yield) TVL 7日激增 +134.5% 至 $12.8M",
-    "🌊 [链上TVL异动] LBank (CEX) TVL 7日激增 +107.9% 至 $9.1M",
+    "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +426.5% 至 $8.5M",
+    "🌊 [链上TVL异动] Mezzanine (Yield) TVL 7日激增 +129.2% 至 $12.8M",
+    "🌊 [链上TVL异动] LBank (CEX) TVL 7日激增 +111.6% 至 $9.2M",
     "💎 [协议营收飙升] Ave.ai 24h协议营收 $32,532 (7日增长 +2590.8%)",
-    "💎 [协议营收飙升] BONK.fun Launchpad 24h协议营收 $12,646 (7日增长 +1701.4%)",
-    "💎 [协议营收飙升] Maple 24h协议营收 $19,074 (7日增长 +1197.5%)",
-    "📰 [媒体快讯] Mysten Labs联创：计划2027年Q1推出支持后量子安全的AI智能体银行账户",
-    "📰 [媒体快讯] Coinbase joins OKX in offering retail perpetual futures in Australia",
-    "📰 [媒体快讯] Block agrees to $964M penalty over Cash App anti-money laundering failures",
-    "📰 [媒体快讯] North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-    "📰 [媒体快讯] S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-    "📰 [媒体快讯] Bitcoin holds above $45K as tech stocks rally, ECB raises rates"
+    "💎 [协议营收飙升] Titan Builder 24h协议营收 $3,563,995 (7日增长 +2198.1%)",
+    "💎 [协议营收飙升] BONK.fun Launchpad 24h协议营收 $12,625 (7日增长 +1698.4%)",
+    "📰 [媒体快讯] OpenAI首份公益报告：周活达12亿，今年曾两次暂停前沿模型训练",
+    "📰 [媒体快讯] 币安Alpha将移除PUNDIAI、XCX、NS等15个代币",
+    "📰 [媒体快讯] 49家美国新闻出版商联合起诉OpenAI与微软侵犯版权",
+    "📰 [媒体快讯] 币安将通过bStocks发放QQQ、SMH、AVGO等7只股票及ETF分红",
+    "📰 [媒体快讯] THORChain已拦截针对其以太坊跨链通道的双花攻击尝试",
+    "📰 [媒体快讯] Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+    "📰 [媒体快讯] Coinbase joins OKX in offering retail perpetual futures in Australia"
   ],
   "tracks": [
+    {
+      "id": "binance-buildkey-tge",
+      "name": "Binance Buildkey TGE",
+      "source": "🔥早期资金点火",
+      "change_24h": 8.8,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "binance-buildkey-tge",
+      "赛道名称": "Binance Buildkey TGE",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 8.8,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "superchain-ecosystem",
+      "name": "Optimism Superchain Ecosystem",
+      "source": "🔥早期资金点火",
+      "change_24h": 8.3,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "superchain-ecosystem",
+      "赛道名称": "Optimism Superchain Ecosystem",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 8.3,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "defai",
+      "name": "DeFAI",
+      "source": "🔥早期资金点火",
+      "change_24h": 6.38,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "defai",
+      "赛道名称": "DeFAI",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 6.38,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "cefi",
+      "name": "CeFi",
+      "source": "🔥早期资金点火",
+      "change_24h": 5.66,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "cefi",
+      "赛道名称": "CeFi",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 5.66,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
     {
       "id": "identity",
       "name": "Decentralized Identifier (DID)",
@@ -92,20 +149,6 @@
       "赛道名称": "Decentralized Identifier (DID)",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 15.26,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "superchain-ecosystem",
-      "name": "Optimism Superchain Ecosystem",
-      "source": "🔥早期资金点火",
-      "change_24h": 14.22,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "superchain-ecosystem",
-      "赛道名称": "Optimism Superchain Ecosystem",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 14.22,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -148,48 +191,6 @@
       "赛道名称": "Robinhood Chain Meme",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 16.49,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "yield-tokenization",
-      "name": "Yield Tokenization Protocol",
-      "source": "🔥早期资金点火",
-      "change_24h": 12.81,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "yield-tokenization",
-      "赛道名称": "Yield Tokenization Protocol",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 12.81,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "bstocks-ecosystem",
-      "name": "bStocks Ecosystem",
-      "source": "🔥早期资金点火",
-      "change_24h": 12.5,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "bstocks-ecosystem",
-      "赛道名称": "bStocks Ecosystem",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 12.5,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "ton-meme-coins",
-      "name": "TON Meme",
-      "source": "🔥早期资金点火",
-      "change_24h": 26.54,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "ton-meme-coins",
-      "赛道名称": "TON Meme",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 26.54,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -7354,17 +7355,17 @@
   ],
   "alert": {
     "title": "📡 V9.0 X热点与价值资金面雷达已更新",
-    "content": "最新捕获赛道：Decentralized Identifier (DID), Optimism Superchain Ecosystem, Bitcoin Sidechains | X热点标的：24个",
-    "time": "2026-12-18 12:36"
+    "content": "最新捕获赛道：Binance Buildkey TGE, Optimism Superchain Ecosystem, DeFAI | X热点标的：25个",
+    "time": "2026-12-18 18:03"
   },
   "vc_And_news": [
     {
       "type": "𝕏 X热点",
-      "title": "X实时心智飙升: $0x3636(1KOL), $6d6eQu(1KOL), $AQvbyw(1KOL), $4ARkx7(1KOL), $738WwD(1KOL), $ByMS9y(1KOL)"
+      "title": "X实时心智飙升: $4DQDbQ(1KOL), $0x4A49(1KOL), $2tuwyP(1KOL), $FWOG(1KOL), $AbLfCS(1KOL), $87JRkj(1KOL)"
     },
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Ethena($ENA), Velo($VELO), Hyperliquid($HYPE), Bittensor($TAO), Bitcoin($BTC), Venice Token($VVV), Pump.fun($PUMP), Algorand($ALGO)"
+      "title": "全网热搜飙升: Bitcoin($BTC), Hyperliquid($HYPE), MultiversX($EGLD), FLOKI($FLOKI), Zcash($ZEC), World Liberty Financial($WLFI), EigenCloud (prev. EigenLayer)($EIGEN), Initia($INIT)"
     },
     {
       "type": "🌊 TVL异动",
@@ -7372,15 +7373,15 @@
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Twyne (Lending) TVL 7日激增 +420.7% 至 $8.4M"
+      "title": "Twyne (Lending) TVL 7日激增 +426.5% 至 $8.5M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Mezzanine (Yield) TVL 7日激增 +134.5% 至 $12.8M"
+      "title": "Mezzanine (Yield) TVL 7日激增 +129.2% 至 $12.8M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "LBank (CEX) TVL 7日激增 +107.9% 至 $9.1M"
+      "title": "LBank (CEX) TVL 7日激增 +111.6% 至 $9.2M"
     },
     {
       "type": "💎 协议营收",
@@ -7388,41 +7389,45 @@
     },
     {
       "type": "💎 协议营收",
-      "title": "BONK.fun Launchpad 24h协议营收 $12,646 (7日增长 +1701.4%)"
+      "title": "Titan Builder 24h协议营收 $3,563,995 (7日增长 +2198.1%)"
     },
     {
       "type": "💎 协议营收",
-      "title": "Maple 24h协议营收 $19,074 (7日增长 +1197.5%)"
+      "title": "BONK.fun Launchpad 24h协议营收 $12,625 (7日增长 +1698.4%)"
     },
     {
       "type": "📰 媒体快讯",
-      "title": "Mysten Labs联创：计划2027年Q1推出支持后量子安全的AI智能体银行账户"
+      "title": "OpenAI首份公益报告：周活达12亿，今年曾两次暂停前沿模型训练"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "币安Alpha将移除PUNDIAI、XCX、NS等15个代币"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "49家美国新闻出版商联合起诉OpenAI与微软侵犯版权"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "币安将通过bStocks发放QQQ、SMH、AVGO等7只股票及ETF分红"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "THORChain已拦截针对其以太坊跨链通道的双花攻击尝试"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K"
     },
     {
       "type": "📰 媒体快讯",
       "title": "Coinbase joins OKX in offering retail perpetual futures in Australia"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base"
-    },
-    {
-      "type": "📰 媒体快讯",
-      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates"
     }
   ],
   "hot_keywords": [
     {
-      "keyword": "#Decentralized Iden",
-      "word": "#Decentralized Iden",
+      "keyword": "#Binance Buildkey T",
+      "word": "#Binance Buildkey T",
       "heat": 92,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -7433,31 +7438,31 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Bitcoin Sidechains",
-      "word": "#Bitcoin Sidechains",
+      "keyword": "#DeFAI",
+      "word": "#DeFAI",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Binance Launchpool",
-      "word": "#Binance Launchpool",
+      "keyword": "#CeFi",
+      "word": "#CeFi",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#AI Framework",
-      "word": "#AI Framework",
+      "keyword": "#Decentralized Iden",
+      "word": "#Decentralized Iden",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Rollup",
-      "word": "#Rollup",
+      "keyword": "#Bitcoin Sidechains",
+      "word": "#Bitcoin Sidechains",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 18:01",
+  "updated_at": "2026-12-18 18:03:40 (UTC+8)",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7473,7 +7478,7 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.59 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
-    "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: entry_timing:2个） | 错失$SAKURA和$LAURA主要因未识别高位放量派发和过热买盘衰减迹象，需加强短期波动分析和买盘衰减指标。",
+    "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: cio_veto:1个, entry_timing:1个） | 错失$SAKURA和$LAURA主要因断点统计失误，需优化AI评分门槛和入场时机判断。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
     "consecutive_degradations": 0,
@@ -7640,21 +7645,21 @@
     ]
   },
   "trending_symbols": [
-    "ENA",
-    "VELO",
-    "HYPE",
-    "TAO",
     "BTC",
-    "VVV",
-    "PUMP",
-    "ALGO"
+    "HYPE",
+    "EGLD",
+    "FLOKI",
+    "ZEC",
+    "WLFI",
+    "EIGEN",
+    "INIT"
   ],
   "vc_entities": [],
   "allocation_matrix": [
     {
-      "track": "Decentralized Identifier (DID)",
+      "track": "Binance Buildkey TGE",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Decentralized Identifier (DID) 头部高流动性核心协议",
+      "leader": "Binance Buildkey TGE 头部高流动性核心协议",
       "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
@@ -7666,16 +7671,16 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Bitcoin Sidechains",
+      "track": "DeFAI",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Bitcoin Sidechains 头部高流动性核心协议",
+      "leader": "DeFAI 头部高流动性核心协议",
       "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Binance Launchpool",
+      "track": "CeFi",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Binance Launchpool 头部高流动性核心协议",
+      "leader": "CeFi 头部高流动性核心协议",
       "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
@@ -8021,6 +8026,12 @@
       "msg": "未配置 X_BEARER_TOKEN"
     },
     {
+      "name": "grok_x",
+      "ok": false,
+      "skipped": true,
+      "msg": "未配置 XAI_API_KEY"
+    },
+    {
       "name": "tavily_x",
       "ok": false,
       "count": 0
@@ -8034,25 +8045,38 @@
   "x_narratives": [],
   "value_protocol_leads": [
     {
-      "name": "XGLD",
-      "symbol": "UP",
-      "category": "Stablecoin Wrapper",
-      "tvl_usd": 12667996.45,
-      "tvl_change_7d": 44.63,
+      "name": "Nexo",
+      "symbol": "NEXO",
+      "category": "CEX",
+      "tvl_usd": 15593097.44,
+      "tvl_change_7d": 96.76,
       "protocol_fees_24h": 0.0,
-      "address": "solana:7Zhxshgt7Ft6pHFYMrHE1epWdWre7sJ1Af1GhEUnitas",
+      "address": "0xb62132e35a6c13ee1ee0f84dc5d40bad8d815206",
       "chains": [
+        "ethereum",
         "binance",
-        "base",
-        "ethereum"
+        "polygon",
+        "avalanche"
       ]
     },
     {
-      "name": "Hydration Lending",
-      "symbol": "HDX",
+      "name": "Blend Pools V2",
+      "symbol": "BLND",
       "category": "Lending",
-      "tvl_usd": 12859327.62,
-      "tvl_change_7d": 46.09,
+      "tvl_usd": 97239789.7,
+      "tvl_change_7d": 62.2,
+      "protocol_fees_24h": 0.0,
+      "address": "stellar:BLND-GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY",
+      "chains": [
+        "stellar"
+      ]
+    },
+    {
+      "name": "Hydration DEX",
+      "symbol": "HDX",
+      "category": "Dexs",
+      "tvl_usd": 16473608.15,
+      "tvl_change_7d": 60.17,
       "protocol_fees_24h": 0.0,
       "address": "",
       "chains": [
@@ -8063,12 +8087,25 @@
       "name": "MerlinSwap",
       "symbol": "MP",
       "category": "Dexs",
-      "tvl_usd": 6208239.6,
-      "tvl_change_7d": 59.7,
+      "tvl_usd": 6197119.11,
+      "tvl_change_7d": 59.48,
       "protocol_fees_24h": 0.0,
       "address": "merlin:0xbd40c74cb5cf9f9252b3298230cb916d80430bba",
       "chains": [
         "merlin"
+      ]
+    },
+    {
+      "name": "Unitas USDu",
+      "symbol": "UP",
+      "category": "Basis Trading",
+      "tvl_usd": 58860716.98,
+      "tvl_change_7d": 53.7,
+      "protocol_fees_24h": 0.0,
+      "address": "solana:7Zhxshgt7Ft6pHFYMrHE1epWdWre7sJ1Af1GhEUnitas",
+      "chains": [
+        "binance",
+        "solana"
       ]
     },
     {
@@ -8116,8 +8153,8 @@
       "symbol": "CLANKER",
       "category": "Launchpad",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 633.11,
-      "protocol_fees_24h": 38481.0,
+      "tvl_change_7d": 634.56,
+      "protocol_fees_24h": 38557.0,
       "address": "",
       "chains": [
         "base",
@@ -8139,30 +8176,15 @@
       ]
     },
     {
-      "name": "Borsa Perps",
-      "symbol": "BORSA PERPS",
-      "category": "Interface",
+      "name": "TRONSAVE",
+      "symbol": "TRONSAVE",
+      "category": "Services",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 302.76,
-      "protocol_fees_24h": 12425.0,
+      "tvl_change_7d": 360.09,
+      "protocol_fees_24h": 139015.0,
       "address": "",
       "chains": [
-        "hyperliquid l1"
-      ]
-    },
-    {
-      "name": "o1 Launchpad",
-      "symbol": "O1 LAUNCHPAD",
-      "category": "Launchpad",
-      "tvl_usd": 0.0,
-      "tvl_change_7d": 267.16,
-      "protocol_fees_24h": 29237.0,
-      "address": "",
-      "chains": [
-        "base",
-        "robinhood chain",
-        "monad",
-        "arc"
+        "tron"
       ]
     }
   ]
