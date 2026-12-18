@@ -264,10 +264,10 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01755,
+      "live_price": 0.01758,
       "peak_price": 0.01787,
       "peak_roi_pct": 4.44,
-      "live_roi_pct": 2.57,
+      "live_roi_pct": 2.75,
       "max_drawdown_pct": 0.0,
       "roi_history": [
         0.0,
@@ -280,16 +280,17 @@
         2.63,
         2.81,
         2.75,
-        2.57
+        2.57,
+        2.75
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 2.57,
+      "effective_roi_pct": 2.75,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7458,7 +7459,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 07:30",
+  "updated_at": "2026-12-19 07:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7682,6 +7683,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "4BrdhDkPha3WqRnWhCbHPc51U33ZogcMmgrAYnYKpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4brdhd: 4BrdhDkPha3WqRnWhCbHPc51U33ZogcMmgrAYnYKpump Cloud office for AI agents. Parallel desktops"
+    },
+    {
+      "symbol": "",
+      "contract": "4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4cprqy: 4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump Stochastic control of a bonding-curve asset. "
+    },
     {
       "symbol": "",
       "contract": "4SEbZXjtYpsxCeMPnoswTH3iGezRjsNs4UHLh5Depump",
@@ -7967,32 +7994,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_7dyrxs: 7DYrxSS1QRshHn2eeHDFDA9muMU91dhxCZon8xtVpump"
-    },
-    {
-      "symbol": "",
-      "contract": "J8Z4fqKPsTiVCXF1yKAnBxbq3eQVWr39BWK91XpLpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_j8z4fq: J8Z4fqKPsTiVCXF1yKAnBxbq3eQVWr39BWK91XpLpump"
-    },
-    {
-      "symbol": "",
-      "contract": "6QXxGJy7Bo3JdZAAjz7Hsv85wV57T9nuFVycu5mApump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6qxxgj: 6QXxGJy7Bo3JdZAAjz7Hsv85wV57T9nuFVycu5mApump Migrate any solana token before Q-day."
     }
   ],
   "x_adapter_status": [
