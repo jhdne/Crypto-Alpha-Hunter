@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获19个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获20个X热点"
     }
   },
   "keywords": [
@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 04:01",
+  "updated_at": "2026-12-19 04:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7676,6 +7676,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "66EjEDRzHXSdNzNKNyUfRXEam5vc9XnGwdmnHG8Bpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_66ejed: 66EjEDRzHXSdNzNKNyUfRXEam5vc9XnGwdmnHG8Bpump"
+    },
+    {
+      "symbol": "",
+      "contract": "J9cTn8jbHaQBTSYQUqE5fUTooqA4neivMXQzeWYtpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_j9ctn8: J9cTn8jbHaQBTSYQUqE5fUTooqA4neivMXQzeWYtpump SealCall is a privacy-focused ecosystem on So"
+    },
     {
       "symbol": "",
       "contract": "5RhYc3eCeuXcoJauq2ugnvNkkYjxyAx8Ams9no9rpump",
@@ -7909,19 +7935,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0xc02d: 0xc02D018F461483E57E52565513792b1f6ce649F0 When Mog Wojak appears all other Wojaks instant"
-    },
-    {
-      "symbol": "",
-      "contract": "Aw2vpM8LNmgNXcob5xjZXrGiGswNrS3Btnp2hSJj1ong",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_aw2vpm: Aw2vpM8LNmgNXcob5xjZXrGiGswNrS3Btnp2hSJj1ong"
     }
   ],
   "x_adapter_status": [
@@ -7945,7 +7958,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 18
+      "count": 19
     }
   ],
   "x_narratives": [],
