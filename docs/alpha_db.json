@@ -264,22 +264,23 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01711,
-      "peak_price": 0.01711,
-      "peak_roi_pct": 0.0,
-      "live_roi_pct": 0.0,
+      "live_price": 0.01714,
+      "peak_price": 0.01714,
+      "peak_roi_pct": 0.18,
+      "live_roi_pct": 0.18,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        0.0
+        0.0,
+        0.18
       ],
-      "trend_status": "新入选",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 0.0,
+      "effective_roi_pct": 0.18,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7448,22 +7449,22 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 05:50",
+  "updated_at": "2026-12-19 06:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
     "last_evolved_at": "2026-12-14 16:20",
     "last_evolved_closed_count": 77,
-    "win_rate_pct": 22.5,
-    "mfe_win_rate_pct": 33.8,
-    "avg_roi_pct": -6.9,
-    "payoff_ratio": 2.42,
-    "expectancy_pct": -6.92,
-    "total_tested": 80,
-    "closed_count": 78,
+    "win_rate_pct": 21.5,
+    "mfe_win_rate_pct": 32.9,
+    "avg_roi_pct": -7.82,
+    "payoff_ratio": 2.46,
+    "expectancy_pct": -7.85,
+    "total_tested": 79,
+    "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.59 | 🌪️ 高波Meme: 60笔, 胜率25.0%, 中位-20.1%, 盈亏比2.74",
+    "attribution_summary": "🏛️ 叙事价值: 20笔, 胜率15.0%, 中位-19.0%, 盈亏比1.59 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:2个, mc_liq:1个, discovery_gap:1个） | 错失标的主要因断点统计中的entry_timing、mc_liq和discovery_gap，需改进对极端暴涨、市值和流动性阈值、以及扫描源覆盖范围的监控。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7672,6 +7673,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "8YG19MfVSuiUVSV2QCieG6X5qrixEC2FHL5gNosbpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8yg19m: 8YG19MfVSuiUVSV2QCieG6X5qrixEC2FHL5gNosbpump They say you're crazy but you know,it's them!"
+    },
+    {
+      "symbol": "",
+      "contract": "EN4hG5VuaF4Fd5RZx8mfja39fyiVRkgNAnuE3VCKpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_en4hg5: EN4hG5VuaF4Fd5RZx8mfja39fyiVRkgNAnuE3VCKpump"
+    },
+    {
+      "symbol": "",
+      "contract": "J4BPysiqggB5ibdNHprJSuMhk4PxfWTLhzD4aNipump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_j4bpys: J4BPysiqggB5ibdNHprJSuMhk4PxfWTLhzD4aNipump ArchLiquid is building one workspace for the l"
+    },
     {
       "symbol": "",
       "contract": "CjwG7yK7t4imQS37eCYAUkWgjYmRjbZmkkHxWRbAGNTS",
@@ -7957,45 +7997,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_5gymrr: 5gymrRtVN4CahjNfbboaNmf2yy22p45eEbivWa3zyNU8 The first NU8 transaction protocol for Zcash"
-    },
-    {
-      "symbol": "",
-      "contract": "0x551d47EeC26A44249f0bbf5F2A942622129B7777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x551d: 0x551d47EeC26A44249f0bbf5F2A942622129B7777"
-    },
-    {
-      "symbol": "",
-      "contract": "0x398BcB3B6140374F8abdf4b2e6599F2e5aE96174",
-      "chain_hint": "base",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x398b: 0x398BcB3B6140374F8abdf4b2e6599F2e5aE96174 CLI Cloud is an agent-native cloud platform tha"
-    },
-    {
-      "symbol": "",
-      "contract": "AMbbT5TviS6cpjGtMuKkRcmLat5oJUeZkPdjNxTApump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ambbt5: AMbbT5TviS6cpjGtMuKkRcmLat5oJUeZkPdjNxTApump"
     }
   ],
   "x_adapter_status": [
