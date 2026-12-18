@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 00:50",
+  "updated_at": "2026-12-19 01:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7676,6 +7676,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3qq6vd: 3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump Luigi Mangione"
+    },
     {
       "symbol": "",
       "contract": "9R5bu8VxZPkNLxheKpWMdkGifeBMV4gZPFkb9Rmepump",
@@ -7987,19 +8000,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_2bc8bv: 2bc8BVqRiQRRoZP1hEP8WQJcGrkBbGLPGicBXTpfpump Sell any Solana coin with one post"
-    },
-    {
-      "symbol": "",
-      "contract": "Bud6HRY8U8sUjwPG34R6DrHfy6srqSGsXTGUQFTbpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bud6hr: Bud6HRY8U8sUjwPG34R6DrHfy6srqSGsXTGUQFTbpump Quenta is a private trading desk for AI agent"
     }
   ],
   "x_adapter_status": [
@@ -8023,7 +8023,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 27
     }
   ],
   "x_narratives": [],
