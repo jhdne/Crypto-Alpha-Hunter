@@ -269,13 +269,13 @@
       "max_drawdown_pct": -5.39,
       "roi_history": [
         14.31,
-        14.31,
         12.71,
         12.71,
         12.71,
         12.71,
         12.71,
         12.71,
+        14.01,
         14.01,
         14.01,
         14.01,
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 09:40",
+  "updated_at": "2026-12-18 09:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7681,6 +7681,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "BCJLYJ7KVKdhDCQYzK7Z4GKJfK7WVceXoZeuLu9Jpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bcjlyj: BCJLYJ7KVKdhDCQYzK7Z4GKJfK7WVceXoZeuLu9Jpump Solana Wrapped: Unwrap your year on Solana. P"
+    },
+    {
+      "symbol": "",
+      "contract": "GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gtwpay: GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump sheriff of the blockchain. star on the vest, "
+    },
     {
       "symbol": "",
       "contract": "A2iXS1EpVsoryHeGBRvipUiBbNSe4Anukkqoio8Ypump",
@@ -7979,32 +8005,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_28s5tp: 28S5tprpLEg6WvAru5ZWez54wp1Lpwj5opLXEjG6pump the quantum fwog"
-    },
-    {
-      "symbol": "",
-      "contract": "zCVMnMVnqWgP4W7X9sK3mZaqX2QxXvi87tdoqugpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_zcvmnm: zCVMnMVnqWgP4W7X9sK3mZaqX2QxXvi87tdoqugpump Red Hulk on Devil Dinosaur. An army of Red Hul"
-    },
-    {
-      "symbol": "",
-      "contract": "6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6qqbqe: 6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump katakana"
     }
   ],
   "x_adapter_status": [
@@ -8028,7 +8028,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 27
     }
   ],
   "x_narratives": [],
