@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获23个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
     }
   },
   "keywords": [
@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 04:30",
+  "updated_at": "2026-12-19 04:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7676,6 +7676,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "5gymrRtVN4CahjNfbboaNmf2yy22p45eEbivWa3zyNU8",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_5gymrr: 5gymrRtVN4CahjNfbboaNmf2yy22p45eEbivWa3zyNU8 The first NU8 transaction protocol for Zcash"
+    },
+    {
+      "symbol": "",
+      "contract": "0x551d47EeC26A44249f0bbf5F2A942622129B7777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x551d: 0x551d47EeC26A44249f0bbf5F2A942622129B7777"
+    },
     {
       "symbol": "",
       "contract": "0x398BcB3B6140374F8abdf4b2e6599F2e5aE96174",
@@ -7961,19 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_7gf4k8: 7gF4K8AyuHpUHXtUGaDsfTZtHtn4DciUeMkvJqm2pump Thumbstake puts money on not scrolling. Set a"
-    },
-    {
-      "symbol": "",
-      "contract": "3pmD6Q8MaZMx8Za4RqJKfZ2zU2m2XawtnqiBhPqopump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3pmd6q: 3pmD6Q8MaZMx8Za4RqJKfZ2zU2m2XawtnqiBhPqopump A multiplayer FPS one tab over from whatever "
     }
   ],
   "x_adapter_status": [
@@ -7997,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 21
+      "count": 22
     }
   ],
   "x_narratives": [],
