@@ -262,13 +262,12 @@
       "catalyst": "链上真实放量，合约安全，高VC筹码",
       "found_at": "2026-12-15 12:10",
       "recommended_price": 0.09955,
-      "live_price": 0.1109,
+      "live_price": 0.1111,
       "peak_price": 0.1156,
       "peak_roi_pct": 16.12,
-      "live_roi_pct": 11.4,
+      "live_roi_pct": 11.6,
       "max_drawdown_pct": -5.39,
       "roi_history": [
-        14.01,
         14.11,
         14.11,
         14.11,
@@ -279,7 +278,8 @@
         11.6,
         11.4,
         11.4,
-        11.4
+        11.4,
+        11.6
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -288,7 +288,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 11.4,
+      "effective_roi_pct": 11.6,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7457,7 +7457,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-18 11:50",
+  "updated_at": "2026-12-18 12:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7681,6 +7681,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "738WwDBG3ijoUaEDksy3h2yMtWRS3zs7KA2uv6H9pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_738wwd: 738WwDBG3ijoUaEDksy3h2yMtWRS3zs7KA2uv6H9pump An AI became a quindecillionaire."
+    },
     {
       "symbol": "",
       "contract": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
@@ -7953,19 +7966,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_2wqj35: 2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump The elves are off the clock, the gift wrap is"
-    },
-    {
-      "symbol": "",
-      "contract": "BCJLYJ7KVKdhDCQYzK7Z4GKJfK7WVceXoZeuLu9Jpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bcjlyj: BCJLYJ7KVKdhDCQYzK7Z4GKJfK7WVceXoZeuLu9Jpump Solana Wrapped: Unwrap your year on Solana. P"
     }
   ],
   "x_adapter_status": [
