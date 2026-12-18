@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获25个X热点"
     }
   },
   "keywords": [
@@ -7452,7 +7452,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 04:40",
+  "updated_at": "2026-12-19 04:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7676,6 +7676,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "3fgsLfzg2MnkNmoC5FmhkhgCo1wmg8iETDAU9V1Lpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3fgslf: 3fgsLfzg2MnkNmoC5FmhkhgCo1wmg8iETDAU9V1Lpump I've never seen a competition this fierce. Fo"
+    },
+    {
+      "symbol": "",
+      "contract": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_g67iqh: G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump"
+    },
     {
       "symbol": "",
       "contract": "5gymrRtVN4CahjNfbboaNmf2yy22p45eEbivWa3zyNU8",
@@ -7974,19 +8000,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_8tur3g: 8Tur3G1J6Quv1vaLEM2uWkwJEGNTxGDrvouVphB8pump Collective intelligence for your bags. A netw"
-    },
-    {
-      "symbol": "",
-      "contract": "7gF4K8AyuHpUHXtUGaDsfTZtHtn4DciUeMkvJqm2pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7gf4k8: 7gF4K8AyuHpUHXtUGaDsfTZtHtn4DciUeMkvJqm2pump Thumbstake puts money on not scrolling. Set a"
     }
   ],
   "x_adapter_status": [
@@ -8010,7 +8023,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 22
+      "count": 23
     }
   ],
   "x_narratives": [],
