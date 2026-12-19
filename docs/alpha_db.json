@@ -271,7 +271,6 @@
       "live_roi_pct": 10.46,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        9.76,
         10.17,
         10.29,
         10.46,
@@ -282,6 +281,7 @@
         9.99,
         9.12,
         9.35,
+        10.46,
         10.46
       ],
       "trend_status": "稳步走强",
@@ -7464,7 +7464,7 @@
       "reason": "PolitiFi涨幅显著，政策与金融结合的新兴领域"
     }
   ],
-  "updated_at": "2026-12-20 04:40",
+  "updated_at": "2026-12-20 04:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7688,6 +7688,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "4sQQ89rPZHX643LdiWS3uZx5Vd1GNrSBpCpAJ5tApump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4sqq89: 4sQQ89rPZHX643LdiWS3uZx5Vd1GNrSBpCpAJ5tApump Imagine waking up and seeing your cat's eyes "
+    },
     {
       "symbol": "",
       "contract": "7gYRrzuLgvCjWaLniuAEbNp4Z3RwQijrVLJ4gqCcpump",
@@ -7999,19 +8012,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_293ph4: 293PH4RTEskFVhvaBessrf66a4g4DkQ73eMtKVTapump project solaris"
-    },
-    {
-      "symbol": "",
-      "contract": "g7LeRtS2RgHET8UgTG5KUtx7khxUDJmiAkabN2vpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_g7lert: g7LeRtS2RgHET8UgTG5KUtx7khxUDJmiAkabN2vpump Full-Time Unemployed"
     }
   ],
   "x_adapter_status": [
