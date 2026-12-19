@@ -1,6 +1,6 @@
 {
   "schema_version": 9,
-  "updated_at": "2026-12-20 00:01",
+  "updated_at": "2026-12-20 00:02",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -3748,7 +3748,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": true,
       "updated_at": "2026-12-06 02:10"
     },
@@ -30855,39 +30855,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "EDEN",
-      "chain": "coingecko",
-      "chg_24h": -10.15,
-      "chg_7d": 131.98,
-      "pool_age_hours": 48.0,
-      "stage": "mc_liq",
-      "detail": "市值($4887.36万)或流动性($7.35万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-15 17:46"
-    },
-    {
-      "symbol": "SKYNET",
-      "chain": "solana",
-      "chg_24h": 113.243,
-      "chg_7d": 0.0,
-      "pool_age_hours": 2322.3055635254914,
-      "stage": "entry_timing",
-      "detail": "6h暴跌崩盘走势(-25.1%)，拒绝接飞刀/死猫跳",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-15 17:46"
-    },
-    {
-      "symbol": "WARTIME",
-      "chain": "eth",
-      "chg_24h": 1705.36,
-      "chg_7d": 0.0,
-      "pool_age_hours": 34.111353767911595,
-      "stage": "mc_liq",
-      "detail": "市值($970.74万)或流动性($22.98万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-15 18:02"
-    },
-    {
       "symbol": "PEARL",
       "chain": "solana",
       "chg_24h": 1279.0,
@@ -32173,6 +32140,39 @@
       "detail": "1h脉冲过猛(+25.6%)，防冲高回落",
       "had_x_signal": false,
       "recorded_at": "2026-12-19 19:41"
+    },
+    {
+      "symbol": "LAURA",
+      "chain": "eth",
+      "chg_24h": 285.423,
+      "chg_7d": 0.0,
+      "pool_age_hours": 69.96723796168963,
+      "stage": "entry_timing",
+      "detail": "6h暴跌崩盘走势(-41.3%)，拒绝接飞刀/死猫跳",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 00:02"
+    },
+    {
+      "symbol": "THREE",
+      "chain": "solana",
+      "chg_24h": 155.898,
+      "chg_7d": 0.0,
+      "pool_age_hours": 5584.046404655642,
+      "stage": "entry_timing",
+      "detail": "高位放量派发迹象(24h+185.1%, 1h-13.4%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 00:02"
+    },
+    {
+      "symbol": "SVAG",
+      "chain": "base",
+      "chg_24h": 122.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 604.2578375652763,
+      "stage": "cio_veto",
+      "detail": "AI分 45.0 / 综合分 53.9 低于门槛(68.6)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 00:02"
     }
   ]
 }
