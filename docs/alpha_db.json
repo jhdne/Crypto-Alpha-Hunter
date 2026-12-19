@@ -264,13 +264,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01829,
-      "peak_price": 0.01829,
-      "peak_roi_pct": 6.9,
-      "live_roi_pct": 6.9,
+      "live_price": 0.01847,
+      "peak_price": 0.01847,
+      "peak_roi_pct": 7.95,
+      "live_roi_pct": 7.95,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        3.33,
         2.16,
         3.16,
         3.62,
@@ -281,7 +280,8 @@
         4.68,
         4.5,
         5.84,
-        6.9
+        6.9,
+        7.95
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -290,7 +290,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 6.9,
+      "effective_roi_pct": 7.95,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7459,7 +7459,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 09:30",
+  "updated_at": "2026-12-19 09:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7467,9 +7467,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 32.5,
-    "avg_roi_pct": -7.64,
+    "avg_roi_pct": -7.63,
     "payoff_ratio": 2.33,
-    "expectancy_pct": -7.66,
+    "expectancy_pct": -7.65,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7683,6 +7683,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "nYdeRxr6P4QGF6s1i5UL8xLo3AcYctz3ggh5YbLLUEm",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_nyderx: nYdeRxr6P4QGF6s1i5UL8xLo3AcYctz3ggh5YbLLUEm A tumbleweed launchpad on Solana. Every buy is"
+    },
+    {
+      "symbol": "",
+      "contract": "D5NLbF81EbGZkc6adcf4RkfAdv34VxffP28fESjwpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_d5nlbf: D5NLbF81EbGZkc6adcf4RkfAdv34VxffP28fESjwpump the official anime coin."
+    },
     {
       "symbol": "",
       "contract": "Fj5JPdkcYqxsa7hMLjeLs9YaG7LeEeFhYxg2rbW2XPRT",
@@ -7981,32 +8007,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_bfz2d1: Bfz2D1PTyjX3JYvUWxfaXogwxCdoWENpB1Jr59vUpump We built Hatch last month and took it to $500"
-    },
-    {
-      "symbol": "",
-      "contract": "0xac8B1eCbbEea8768Ef1AA69a8F2B7EE3A9f64620",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xac8b: 0xac8B1eCbbEea8768Ef1AA69a8F2B7EE3A9f64620 The internet knows far too much about you."
-    },
-    {
-      "symbol": "",
-      "contract": "4BrdhDkPha3WqRnWhCbHPc51U33ZogcMmgrAYnYKpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4brdhd: 4BrdhDkPha3WqRnWhCbHPc51U33ZogcMmgrAYnYKpump Cloud office for AI agents. Parallel desktops"
     }
   ],
   "x_adapter_status": [
