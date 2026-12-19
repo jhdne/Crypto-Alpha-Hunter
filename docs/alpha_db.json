@@ -264,13 +264,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01756,
+      "live_price": 0.01773,
       "peak_price": 0.01787,
       "peak_roi_pct": 4.44,
-      "live_roi_pct": 2.63,
+      "live_roi_pct": 3.62,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        4.44,
         2.63,
         2.81,
         2.75,
@@ -281,16 +280,17 @@
         3.16,
         3.62,
         2.98,
-        2.63
+        2.63,
+        3.62
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 2.63,
+      "effective_roi_pct": 3.62,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7459,7 +7459,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 08:30",
+  "updated_at": "2026-12-19 08:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7467,7 +7467,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 32.5,
-    "avg_roi_pct": -7.69,
+    "avg_roi_pct": -7.68,
     "payoff_ratio": 2.46,
     "expectancy_pct": -7.75,
     "total_tested": 80,
@@ -7683,6 +7683,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "4NCDPjCYD66Y7r1FrPBia5M8z3XemtHNKJzBKmh6pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4ncdpj: 4NCDPjCYD66Y7r1FrPBia5M8z3XemtHNKJzBKmh6pump The Mario of AI gaming. 3D Platformer game ru"
+    },
     {
       "symbol": "",
       "contract": "ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump",
@@ -7994,19 +8007,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_ea8etz: Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump Artificial Golden Intelligence"
-    },
-    {
-      "symbol": "",
-      "contract": "L1TB9WDY4EtjrhtPNLCnQ55QnELvmn2QsTpjEMqM7RE",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_l1tb9w: L1TB9WDY4EtjrhtPNLCnQ55QnELvmn2QsTpjEMqM7RE"
     }
   ],
   "x_adapter_status": [
@@ -8030,7 +8030,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 24
     }
   ],
   "x_narratives": [],
