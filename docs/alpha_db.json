@@ -265,7 +265,6 @@
       "live_roi_pct": 11.46,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        13.97,
         13.44,
         13.38,
         13.09,
@@ -276,6 +275,7 @@
         12.39,
         11.98,
         11.75,
+        11.46,
         11.46
       ],
       "trend_status": "稳步走强",
@@ -7452,7 +7452,7 @@
       "reason": "24h涨幅高，固定收益领域，关注稳定收益产品"
     }
   ],
-  "updated_at": "2026-12-19 18:10",
+  "updated_at": "2026-12-19 18:21",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7676,6 +7676,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "3jzwnKwR3EemKvDKRKNz2b3KswpUjPFbCDmppaxrpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3jzwnk: 3jzwnKwR3EemKvDKRKNz2b3KswpUjPFbCDmppaxrpump The official token for The grotlings with 100"
+    },
+    {
+      "symbol": "",
+      "contract": "8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8rrdkv: 8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump Santa traded his sleigh for a Wall Street tra"
+    },
+    {
+      "symbol": "",
+      "contract": "4P9gGvK8YvvDwAvGynkUfXv748iuPdA99i3aHZ4pBAGS",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4p9ggv: 4P9gGvK8YvvDwAvGynkUfXv748iuPdA99i3aHZ4pBAGS"
+    },
     {
       "symbol": "",
       "contract": "Amd3b3bDFkHh29PUFd39HoymZUpyiRhALWkNu5mgpump",
@@ -7961,45 +8000,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x1b1a: 0x1B1a7E17d54298eC34FE0BC6e5aB11c62FcA7777 ZcashPay Entry for the Binance Privacy Hackatho"
-    },
-    {
-      "symbol": "",
-      "contract": "0x8E8b8515c53Fa71c7A0d921020b6d5AD8ba9cad5",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x8e8b: 0x8E8b8515c53Fa71c7A0d921020b6d5AD8ba9cad5"
-    },
-    {
-      "symbol": "",
-      "contract": "BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_bxrvt9: BxrVt9JfhWyL1uncmh9VWEp557reJ7pktAR38sDNpump A Solana sBPF VM in Rattle, proved against a "
-    },
-    {
-      "symbol": "",
-      "contract": "8xonavGw7EMbG1EySj3VQcxNQ86SZCTCWX3DGVe7pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8xonav: 8xonavGw7EMbG1EySj3VQcxNQ86SZCTCWX3DGVe7pump"
     }
   ],
   "x_adapter_status": [
@@ -8023,7 +8023,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 28
     }
   ],
   "x_narratives": [],
