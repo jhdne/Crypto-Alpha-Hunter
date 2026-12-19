@@ -267,13 +267,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01901,
+      "live_price": 0.01917,
       "peak_price": 0.01986,
       "peak_roi_pct": 16.07,
-      "live_roi_pct": 11.1,
+      "live_roi_pct": 12.04,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        11.75,
         12.16,
         11.51,
         11.75,
@@ -284,7 +283,8 @@
         12.22,
         11.86,
         11.81,
-        11.1
+        11.1,
+        12.04
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -293,7 +293,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 11.1,
+      "effective_roi_pct": 12.04,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7474,7 +7474,7 @@
       "reason": "DID概念持续升温，技术潜力大，市场关注度提升"
     }
   ],
-  "updated_at": "2026-12-19 20:50",
+  "updated_at": "2026-12-19 21:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7482,14 +7482,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 32.5,
-    "avg_roi_pct": -7.59,
+    "avg_roi_pct": -7.58,
     "payoff_ratio": 2.34,
-    "expectancy_pct": -7.61,
+    "expectancy_pct": -7.6,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 21笔, 胜率19.0%, 中位-18.9%, 盈亏比1.25 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
+    "attribution_summary": "🏛️ 叙事价值: 21笔, 胜率19.0%, 中位-18.9%, 盈亏比1.26 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
     "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个, entry_timing:1个） | 错失标的主要因断点市值或流动性超出闸门，及6h暴跌走势。改进方向为优化闸门设置和加强暴跌走势识别。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7700,6 +7700,19 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "2Pahv4MaTZvqsxQ8igWQB21Xr6wvsT1Fug7aTojqpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_2pahv4: 2Pahv4MaTZvqsxQ8igWQB21Xr6wvsT1Fug7aTojqpump the AI trading desk for memecoins"
+    },
+    {
+      "symbol": "",
       "contract": "0x0b00494577C64b852a3530BD2069ea88E1B67777",
       "chain_hint": "bsc",
       "mindshare_score": 23.4,
@@ -7723,19 +7736,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_8rm5dh: 8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump 𝕏troverts"
-    },
-    {
-      "symbol": "",
-      "contract": "5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5sdkcp: 5sdKCPdTRW3aj7rVwShyJhjoJqHjTRmkcpFdadfCpump Every coin gets an operator. A model, a brows"
     },
     {
       "symbol": "",
