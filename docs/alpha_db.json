@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获21个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获23个X热点"
     }
   },
   "keywords": [
@@ -271,7 +271,6 @@
       "live_roi_pct": 11.51,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        12.45,
         12.62,
         12.57,
         11.46,
@@ -281,6 +280,7 @@
         12.92,
         12.16,
         11.57,
+        11.51,
         11.51,
         11.51
       ],
@@ -7464,7 +7464,7 @@
       "reason": "24h涨幅稳定，成交额适中，NFT文化持续升温"
     }
   ],
-  "updated_at": "2026-12-20 00:31",
+  "updated_at": "2026-12-20 00:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7688,6 +7688,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0x9C654E07f0F657D202A57564c325976506007777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x9c65: 0x9C654E07f0F657D202A57564c325976506007777 The OG Elon Goat is back. 2027 is the Year of t"
+    },
+    {
+      "symbol": "ELONGOAT",
+      "contract": "",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x9c65: 0x9C654E07f0F657D202A57564c325976506007777 The OG Elon Goat is back. 2027 is the Year of t"
+    },
+    {
+      "symbol": "",
+      "contract": "0xB497Dd1b52eeEC89c2b35270730487Cb70607777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xb497: 0xB497Dd1b52eeEC89c2b35270730487Cb70607777 Market needs a Santa Claus Rally 1973 Wall Stre"
+    },
     {
       "symbol": "",
       "contract": "7tBweW1VonPJLwRQtjU6RnwpRDXPAp8K98ihiqhkpump",
@@ -7947,19 +7986,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0xb71a: 0xB71Ac4e391C0AE5f60266297fC47B9BE369ddfC8 The token is the game. A new kind of onchain ga"
-    },
-    {
-      "symbol": "",
-      "contract": "Cubs37keTQZ5yPi8ojBXBg9V3reX2rvxLYYU6as7gMHN",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cubs37: Cubs37keTQZ5yPi8ojBXBg9V3reX2rvxLYYU6as7gMHN Rent your X account and earn on autopilot. Co"
     }
   ],
   "x_adapter_status": [
@@ -7983,7 +8009,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 21
+      "count": 22
     }
   ],
   "x_narratives": [],
