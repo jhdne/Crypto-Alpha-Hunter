@@ -264,13 +264,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01857,
+      "live_price": 0.01862,
       "peak_price": 0.01886,
       "peak_roi_pct": 10.23,
-      "live_roi_pct": 8.53,
+      "live_roi_pct": 8.83,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        9.7,
         8.47,
         9.0,
         9.06,
@@ -281,7 +280,8 @@
         7.89,
         8.01,
         7.6,
-        8.53
+        8.53,
+        8.83
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -290,7 +290,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 8.53,
+      "effective_roi_pct": 8.83,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7459,7 +7459,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 11:40",
+  "updated_at": "2026-12-19 11:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7683,6 +7683,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "62ko9prPCoRFPYGpe7gTRop7fZGQspEn8YbJAYgdpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_62ko9p: 62ko9prPCoRFPYGpe7gTRop7fZGQspEn8YbJAYgdpump BIS (Biscoff) is a community-driven meme toke"
+    },
     {
       "symbol": "",
       "contract": "8EUm4fBSfqLkEvYC1cMtqUe5jRNiCSJWzcyMwVMjpump",
@@ -7994,19 +8007,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_d5nlbf: D5NLbF81EbGZkc6adcf4RkfAdv34VxffP28fESjwpump the official anime coin."
-    },
-    {
-      "symbol": "",
-      "contract": "Fj5JPdkcYqxsa7hMLjeLs9YaG7LeEeFhYxg2rbW2XPRT",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_fj5jpd: Fj5JPdkcYqxsa7hMLjeLs9YaG7LeEeFhYxg2rbW2XPRT"
     }
   ],
   "x_adapter_status": [
