@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 15 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": false,
-      "msg": "LLM 返回为空，使用量化推演保底"
+      "ok": true,
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": false,
@@ -267,13 +267,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01855,
+      "live_price": 0.0186,
       "peak_price": 0.01886,
       "peak_roi_pct": 10.23,
-      "live_roi_pct": 8.42,
+      "live_roi_pct": 8.71,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        9.0,
         9.06,
         7.66,
         10.23,
@@ -284,7 +283,8 @@
         7.6,
         8.53,
         8.83,
-        8.42
+        8.42,
+        8.71
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -293,7 +293,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 8.42,
+      "effective_roi_pct": 8.71,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7474,7 +7474,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 12:03",
+  "updated_at": "2026-12-19 12:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -8038,12 +8038,6 @@
       "msg": "未配置 X_BEARER_TOKEN"
     },
     {
-      "name": "grok_x",
-      "ok": false,
-      "skipped": true,
-      "msg": "未配置 XAI_API_KEY"
-    },
-    {
       "name": "tavily_x",
       "ok": false,
       "count": 0
@@ -8051,7 +8045,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 26
     }
   ],
   "x_narratives": [],
