@@ -267,13 +267,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01855,
+      "live_price": 0.01839,
       "peak_price": 0.01886,
       "peak_roi_pct": 10.23,
-      "live_roi_pct": 8.42,
+      "live_roi_pct": 7.48,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        9.18,
         8.18,
         7.89,
         8.01,
@@ -284,7 +283,8 @@
         8.71,
         7.77,
         7.77,
-        8.42
+        8.42,
+        7.48
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -293,7 +293,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 8.42,
+      "effective_roi_pct": 7.48,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7474,7 +7474,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 12:40",
+  "updated_at": "2026-12-19 12:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7482,14 +7482,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 32.5,
-    "avg_roi_pct": -7.62,
-    "payoff_ratio": 2.34,
-    "expectancy_pct": -7.64,
+    "avg_roi_pct": -7.63,
+    "payoff_ratio": 2.33,
+    "expectancy_pct": -7.65,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 21笔, 胜率19.0%, 中位-18.9%, 盈亏比1.24 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
+    "attribution_summary": "🏛️ 叙事价值: 21笔, 胜率19.0%, 中位-18.9%, 盈亏比1.23 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
     "missed_alpha_summary": "捕获 5 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, entry_timing:4个） | 错失标的主要因断点包括市值或流动性超出闸门、买盘占比偏弱、高位放量派发迹象以及未出现明确早期启动信号，改进方向为优化断点识别和买盘占比分析。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7700,6 +7700,19 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "4mRS4gtTx5jLTDK9pFegqAoYbr3Tt36sr5y9ZqkPpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4mrs4g: 4mRS4gtTx5jLTDK9pFegqAoYbr3Tt36sr5y9ZqkPpump"
+    },
+    {
+      "symbol": "",
       "contract": "HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7749,19 +7762,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_41yhjm: 41YhJmtHEXiWNSaX4tvno4V8TCt1XbD8yGXi67Q6pump Rizzmas3"
-    },
-    {
-      "symbol": "",
-      "contract": "EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_emz57u: EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR"
     },
     {
       "symbol": "",
