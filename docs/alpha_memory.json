@@ -1,6 +1,6 @@
 {
   "schema_version": 9,
-  "updated_at": "2026-12-20 04:51",
+  "updated_at": "2026-12-20 05:00",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -3748,7 +3748,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": true,
       "updated_at": "2026-12-06 02:10"
     },
@@ -30855,28 +30855,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "SKYNET",
-      "chain": "solana",
-      "chg_24h": 107.787,
-      "chg_7d": 0.0,
-      "pool_age_hours": 2322.5569093500903,
-      "stage": "entry_timing",
-      "detail": "6h暴跌崩盘走势(-21.3%)，拒绝接飞刀/死猫跳",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-15 18:02"
-    },
-    {
-      "symbol": "GOAT",
-      "chain": "eth",
-      "chg_24h": 450946.774,
-      "chg_7d": 0.0,
-      "pool_age_hours": 28.062768479983013,
-      "stage": "mc_liq",
-      "detail": "市值($816.17万)或流动性($21.0万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-16 00:02"
-    },
-    {
       "symbol": "WARTIME",
       "chain": "eth",
       "chg_24h": 817.822,
@@ -32173,6 +32151,28 @@
       "detail": "AI分 45.0 / 综合分 53.8 低于门槛(68.6)",
       "had_x_signal": false,
       "recorded_at": "2026-12-20 00:44"
+    },
+    {
+      "symbol": "LAURA",
+      "chain": "eth",
+      "chg_24h": 166.985,
+      "chg_7d": 0.0,
+      "pool_age_hours": 74.9325946072075,
+      "stage": "mc_liq",
+      "detail": "市值($563.55万)或流动性($18.4万)超出当前闸门",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 05:00"
+    },
+    {
+      "symbol": "THREE",
+      "chain": "solana",
+      "chg_24h": 140.418,
+      "chg_7d": 0.0,
+      "pool_age_hours": 5589.011761295596,
+      "stage": "entry_timing",
+      "detail": "6h暴跌崩盘走势(-26.9%)，拒绝接飞刀/死猫跳",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 05:00"
     }
   ]
 }
