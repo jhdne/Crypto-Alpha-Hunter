@@ -9,8 +9,8 @@
       "msg": "正常 (实时捕获 15 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": false,
@@ -39,14 +39,14 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Automated Market M",
-      "word": "#Automated Market M",
+      "keyword": "#SocialFi",
+      "word": "#SocialFi",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#SocialFi",
-      "word": "#SocialFi",
+      "keyword": "#Automated Market M",
+      "word": "#Automated Market M",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -57,15 +57,15 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Reality Ecosystem",
-      "word": "#Reality Ecosystem",
+      "keyword": "#Optimism Superchai",
+      "word": "#Optimism Superchai",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "𝕏 [X热点共振] X实时心智飙升: $EMz57U(1KOL), $749z4i(1KOL), $zGakjx(1KOL), $62ko9p(1KOL), $8EUm4f(1KOL), $4cHgcC(1KOL)",
-    "🔥 [全网热搜飙升] Bitcoin($BTC), GALA($GALA), Pepe($PEPE), Monad($MON), XRP($XRP), peaq($PEAQ), Pons($PONS), Bless($BLESS)",
+    "𝕏 [X热点共振] X实时心智飙升: $0x68A6(1KOL), $HetQEf(1KOL), $41YhJm(1KOL), $EMz57U(1KOL), $749z4i(1KOL), $zGakjx(1KOL)",
+    "🔥 [全网热搜飙升] Bitcoin($BTC), GALA($GALA), Monad($MON), XRP($XRP), Pi Network($PI), Pepe($PEPE), Sui($SUI), Zcash($ZEC)",
     "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +471.1% 至 $9.2M",
     "🌊 [链上TVL异动] Meteora DLMM Pro (Dexs) TVL 7日激增 +283.9% 至 $2.4M",
     "🌊 [链上TVL异动] Mezzanine (Yield) TVL 7日激增 +131.7% 至 $13.0M",
@@ -85,13 +85,13 @@
       "id": "robinhood-chain-meme",
       "name": "Robinhood Chain Meme",
       "source": "🔥早期资金点火",
-      "change_24h": 30.48,
+      "change_24h": 29.91,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "robinhood-chain-meme",
       "赛道名称": "Robinhood Chain Meme",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 30.48,
+      "24h涨幅(%)": 29.91,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -99,13 +99,27 @@
       "id": "virtuals-protocol-ecosystem",
       "name": "Virtuals Protocol Ecosystem",
       "source": "🔥早期资金点火",
-      "change_24h": 16.81,
+      "change_24h": 18.88,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "virtuals-protocol-ecosystem",
       "赛道名称": "Virtuals Protocol Ecosystem",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 16.81,
+      "24h涨幅(%)": 18.88,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "socialfi",
+      "name": "SocialFi",
+      "source": "🔥早期资金点火",
+      "change_24h": 10.94,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "socialfi",
+      "赛道名称": "SocialFi",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 10.94,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -120,20 +134,6 @@
       "赛道名称": "Automated Market Maker (AMM)",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 10.52,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "socialfi",
-      "name": "SocialFi",
-      "source": "🔥早期资金点火",
-      "change_24h": 10.36,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "socialfi",
-      "赛道名称": "SocialFi",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 10.36,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -7371,17 +7371,17 @@
   ],
   "alert": {
     "title": "📡 V9.0 X热点与价值资金面雷达已更新",
-    "content": "最新捕获赛道：Robinhood Chain Meme, Virtuals Protocol Ecosystem, Automated Market Maker (AMM) | X热点标的：25个",
-    "time": "2026-12-19 12:02"
+    "content": "最新捕获赛道：Robinhood Chain Meme, Virtuals Protocol Ecosystem, SocialFi | X热点标的：25个",
+    "time": "2026-12-19 12:29"
   },
   "vc_And_news": [
     {
       "type": "𝕏 X热点",
-      "title": "X实时心智飙升: $EMz57U(1KOL), $749z4i(1KOL), $zGakjx(1KOL), $62ko9p(1KOL), $8EUm4f(1KOL), $4cHgcC(1KOL)"
+      "title": "X实时心智飙升: $0x68A6(1KOL), $HetQEf(1KOL), $41YhJm(1KOL), $EMz57U(1KOL), $749z4i(1KOL), $zGakjx(1KOL)"
     },
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: Bitcoin($BTC), GALA($GALA), Pepe($PEPE), Monad($MON), XRP($XRP), peaq($PEAQ), Pons($PONS), Bless($BLESS)"
+      "title": "全网热搜飙升: Bitcoin($BTC), GALA($GALA), Monad($MON), XRP($XRP), Pi Network($PI), Pepe($PEPE), Sui($SUI), Zcash($ZEC)"
     },
     {
       "type": "🌊 TVL异动",
@@ -7450,14 +7450,14 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Automated Market M",
-      "word": "#Automated Market M",
+      "keyword": "#SocialFi",
+      "word": "#SocialFi",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#SocialFi",
-      "word": "#SocialFi",
+      "keyword": "#Automated Market M",
+      "word": "#Automated Market M",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
@@ -7468,13 +7468,13 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Reality Ecosystem",
-      "word": "#Reality Ecosystem",
+      "keyword": "#Optimism Superchai",
+      "word": "#Optimism Superchai",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 12:20",
+  "updated_at": "2026-12-19 12:30:11 (UTC+8)",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7490,7 +7490,7 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🏛️ 叙事价值: 21笔, 胜率19.0%, 中位-18.9%, 盈亏比1.23 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
-    "missed_alpha_summary": "捕获 5 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, entry_timing:4个） | 错失标的主要因断点包括市值/流动性超出闸门、买盘占比偏弱、涨幅过热、脉冲过猛及未出现启动信号，改进方向为优化断点识别与买盘分析。",
+    "missed_alpha_summary": "捕获 5 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, entry_timing:4个） | 错失标的主要因断点包括市值或流动性超出闸门、买盘占比偏弱、高位放量派发迹象以及未出现明确早期启动信号，改进方向为优化断点识别和买盘占比分析。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
     "consecutive_degradations": 0,
@@ -7659,12 +7659,12 @@
   "trending_symbols": [
     "BTC",
     "GALA",
-    "PEPE",
     "MON",
     "XRP",
-    "PEAQ",
-    "PONS",
-    "BLESS"
+    "PI",
+    "PEPE",
+    "SUI",
+    "ZEC"
   ],
   "vc_entities": [],
   "allocation_matrix": [
@@ -7683,21 +7683,34 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Automated Market Maker (AMM)",
-      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Automated Market Maker (AMM) 头部高流动性核心协议",
-      "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
-      "ratio_hint": "龙头 55% / 黑马 45%"
-    },
-    {
       "track": "SocialFi",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
       "leader": "SocialFi 头部高流动性核心协议",
       "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
       "ratio_hint": "龙头 55% / 黑马 45%"
+    },
+    {
+      "track": "Automated Market Maker (AMM)",
+      "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
+      "leader": "Automated Market Maker (AMM) 头部高流动性核心协议",
+      "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
+      "ratio_hint": "龙头 55% / 黑马 45%"
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0x68A6b52991A8632Fb15a6d5cF3470E515D457777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x68a6: 0x68A6b52991A8632Fb15a6d5cF3470E515D457777"
+    },
     {
       "symbol": "",
       "contract": "HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump",
@@ -8009,19 +8022,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_9nhvgk: 9NHVGktpZjmgtpDmM8nQUWqL5xF5tWuNShVm9M1rpump From zero to pro trader, in one ecosystem. BU"
-    },
-    {
-      "symbol": "BULLTRA",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9nhvgk: 9NHVGktpZjmgtpDmM8nQUWqL5xF5tWuNShVm9M1rpump From zero to pro trader, in one ecosystem. BU"
     }
   ],
   "x_adapter_status": [
@@ -8036,6 +8036,12 @@
       "ok": false,
       "skipped": true,
       "msg": "未配置 X_BEARER_TOKEN"
+    },
+    {
+      "name": "grok_x",
+      "ok": false,
+      "skipped": true,
+      "msg": "未配置 XAI_API_KEY"
     },
     {
       "name": "tavily_x",
