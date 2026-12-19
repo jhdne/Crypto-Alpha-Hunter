@@ -267,13 +267,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.0198,
-      "peak_price": 0.0198,
-      "peak_roi_pct": 15.72,
-      "live_roi_pct": 15.72,
+      "live_price": 0.01986,
+      "peak_price": 0.01986,
+      "peak_roi_pct": 16.07,
+      "live_roi_pct": 16.07,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        7.6,
         7.89,
         8.36,
         8.3,
@@ -284,7 +283,8 @@
         10.93,
         10.64,
         14.9,
-        15.72
+        15.72,
+        16.07
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -293,7 +293,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 15.72,
+      "effective_roi_pct": 16.07,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7474,7 +7474,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 15:10",
+  "updated_at": "2026-12-19 15:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7698,6 +7698,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "9yLfpV8TyuCV9Q6HZSeJBgrHuLe6CbVZHg8jjXKkpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9ylfpv: 9yLfpV8TyuCV9Q6HZSeJBgrHuLe6CbVZHg8jjXKkpump"
+    },
     {
       "symbol": "",
       "contract": "8xonavGw7EMbG1EySj3VQcxNQ86SZCTCWX3DGVe7pump",
@@ -8009,19 +8022,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_zgakjx: zGakjxLn32EMmrFzfvYRqo317ziUxjyAf1kcvSRpump"
-    },
-    {
-      "symbol": "",
-      "contract": "62ko9prPCoRFPYGpe7gTRop7fZGQspEn8YbJAYgdpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_62ko9p: 62ko9prPCoRFPYGpe7gTRop7fZGQspEn8YbJAYgdpump BIS (Biscoff) is a community-driven meme toke"
     }
   ],
   "x_adapter_status": [
