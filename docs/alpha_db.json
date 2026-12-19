@@ -267,13 +267,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01934,
+      "live_price": 0.01938,
       "peak_price": 0.01986,
       "peak_roi_pct": 16.07,
-      "live_roi_pct": 13.03,
+      "live_roi_pct": 13.27,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        11.86,
         11.81,
         11.1,
         12.04,
@@ -284,7 +283,8 @@
         12.8,
         12.74,
         13.03,
-        13.03
+        13.03,
+        13.27
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -293,7 +293,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 13.03,
+      "effective_roi_pct": 13.27,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7474,7 +7474,7 @@
       "reason": "DID概念持续升温，技术潜力大，市场关注度提升"
     }
   ],
-  "updated_at": "2026-12-19 22:20",
+  "updated_at": "2026-12-19 22:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7484,7 +7484,7 @@
     "mfe_win_rate_pct": 32.5,
     "avg_roi_pct": -7.56,
     "payoff_ratio": 2.34,
-    "expectancy_pct": -7.59,
+    "expectancy_pct": -7.58,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7698,6 +7698,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0x88BeF28aAB64c9285479A3b626351b24384a7777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x88be: 0x88BeF28aAB64c9285479A3b626351b24384a7777 羊年生的千金"
+    },
     {
       "symbol": "",
       "contract": "2CdkX9BtZEHZWvELMhqNs1BDEZAsDUhPZar1ixLo9pVF",
@@ -7983,19 +7996,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_3jzwnk: 3jzwnKwR3EemKvDKRKNz2b3KswpUjPFbCDmppaxrpump The official token for The grotlings with 100"
-    },
-    {
-      "symbol": "",
-      "contract": "8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8rrdkv: 8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump Santa traded his sleigh for a Wall Street tra"
     }
   ],
   "x_adapter_status": [
