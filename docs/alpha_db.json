@@ -267,13 +267,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01837,
+      "live_price": 0.01833,
       "peak_price": 0.01886,
       "peak_roi_pct": 10.23,
-      "live_roi_pct": 7.36,
+      "live_roi_pct": 7.13,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        8.01,
         7.6,
         8.53,
         8.83,
@@ -284,7 +283,8 @@
         8.42,
         7.48,
         7.42,
-        7.36
+        7.36,
+        7.13
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -293,7 +293,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 7.36,
+      "effective_roi_pct": 7.13,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7474,7 +7474,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 13:10",
+  "updated_at": "2026-12-19 13:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7482,7 +7482,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 32.5,
-    "avg_roi_pct": -7.63,
+    "avg_roi_pct": -7.64,
     "payoff_ratio": 2.33,
     "expectancy_pct": -7.66,
     "total_tested": 80,
@@ -7698,6 +7698,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "32xuv2r39ufUtCJXpdCcVdoLnDEbsihhruNE7v7Lpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_32xuv2: 32xuv2r39ufUtCJXpdCcVdoLnDEbsihhruNE7v7Lpump"
+    },
+    {
+      "symbol": "",
+      "contract": "0x983f44A976Eb43eC1fc5e6eF7F54B0b263cC7777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x983f: 0x983f44A976Eb43eC1fc5e6eF7F54B0b263cC7777"
+    },
     {
       "symbol": "",
       "contract": "7FanKGKnZvHrLQpVeeckVeLiCywi6RPZqd3rR1QUpump",
@@ -7996,32 +8022,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_2rwbih: 2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump Official $Holdmas Coin"
-    },
-    {
-      "symbol": "HOLDMAS",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_2rwbih: 2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump Official $Holdmas Coin"
-    },
-    {
-      "symbol": "",
-      "contract": "GA3TANVwyQvFj64TefGxkLrVnyhij1erLRmAr2Bipump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ga3tan: GA3TANVwyQvFj64TefGxkLrVnyhij1erLRmAr2Bipump Official Blue Gigabart token, created by Coal"
     }
   ],
   "x_adapter_status": [
@@ -8045,7 +8045,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 27
     }
   ],
   "x_narratives": [],
