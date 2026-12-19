@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获23个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
     }
   },
   "keywords": [
@@ -264,13 +264,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01768,
+      "live_price": 0.01748,
       "peak_price": 0.01787,
       "peak_roi_pct": 4.44,
-      "live_roi_pct": 3.33,
+      "live_roi_pct": 2.16,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        0.18,
         2.1,
         1.75,
         2.98,
@@ -281,16 +280,17 @@
         2.75,
         2.57,
         2.75,
-        3.33
+        3.33,
+        2.16
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 3.33,
+      "effective_roi_pct": 2.16,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7459,7 +7459,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 07:50",
+  "updated_at": "2026-12-19 08:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7467,7 +7467,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 32.5,
-    "avg_roi_pct": -7.68,
+    "avg_roi_pct": -7.7,
     "payoff_ratio": 2.46,
     "expectancy_pct": -7.75,
     "total_tested": 80,
@@ -7685,6 +7685,45 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "8itbFG8WBaKffiYZs9oLfVKLQK61PaPCNDSk1XyFwjUz",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_8itbfg: 8itbFG8WBaKffiYZs9oLfVKLQK61PaPCNDSk1XyFwjUz effective optimism ($e/opt) is a Payday coin."
+    },
+    {
+      "symbol": "",
+      "contract": "CWaY4bQ8fJd8PnJjvAzt4F6Ymku6WhzJ5ZTqtNjo22oM",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_cway4b: CWaY4bQ8fJd8PnJjvAzt4F6Ymku6WhzJ5ZTqtNjo22oM"
+    },
+    {
+      "symbol": "",
+      "contract": "0xb200000000000000000000b51DdE83Aa15c966f9",
+      "chain_hint": "base",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xb200: 0xb200000000000000000000b51DdE83Aa15c966f9"
+    },
+    {
+      "symbol": "",
       "contract": "Bfz2D1PTyjX3JYvUWxfaXogwxCdoWENpB1Jr59vUpump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7695,6 +7734,19 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_bfz2d1: Bfz2D1PTyjX3JYvUWxfaXogwxCdoWENpB1Jr59vUpump We built Hatch last month and took it to $500"
+    },
+    {
+      "symbol": "",
+      "contract": "0xac8B1eCbbEea8768Ef1AA69a8F2B7EE3A9f64620",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xac8b: 0xac8B1eCbbEea8768Ef1AA69a8F2B7EE3A9f64620 The internet knows far too much about you."
     },
     {
       "symbol": "",
@@ -7942,45 +7994,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_cjwg7y: CjwG7yK7t4imQS37eCYAUkWgjYmRjbZmkkHxWRbAGNTS"
-    },
-    {
-      "symbol": "",
-      "contract": "Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dzsv2r: Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump dedicated agent whose goal is to get rich by "
-    },
-    {
-      "symbol": "",
-      "contract": "3Ndk2KfcFVtmzsyUNWyHM3T263aEyidYPectdWmantis",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3ndk2k: 3Ndk2KfcFVtmzsyUNWyHM3T263aEyidYPectdWmantis First post quantum wallet"
-    },
-    {
-      "symbol": "",
-      "contract": "6m9sha8CTgsgFjkxQ7ZofJw3YQVAxGk4AJ4JrbBUpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_6m9sha: 6m9sha8CTgsgFjkxQ7ZofJw3YQVAxGk4AJ4JrbBUpump jīnghóngkè, my personal coin."
     }
   ],
   "x_adapter_status": [
@@ -8004,7 +8017,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 23
+      "count": 24
     }
   ],
   "x_narratives": [],
