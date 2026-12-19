@@ -267,13 +267,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01862,
+      "live_price": 0.01855,
       "peak_price": 0.01886,
       "peak_roi_pct": 10.23,
-      "live_roi_pct": 8.83,
+      "live_roi_pct": 8.42,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        8.47,
         9.0,
         9.06,
         7.66,
@@ -284,7 +283,8 @@
         8.01,
         7.6,
         8.53,
-        8.83
+        8.83,
+        8.42
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -293,7 +293,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 8.83,
+      "effective_roi_pct": 8.42,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7474,7 +7474,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 12:02:49 (UTC+8)",
+  "updated_at": "2026-12-19 12:03",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7698,6 +7698,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "41YhJmtHEXiWNSaX4tvno4V8TCt1XbD8yGXi67Q6pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_41yhjm: 41YhJmtHEXiWNSaX4tvno4V8TCt1XbD8yGXi67Q6pump Rizzmas3"
+    },
     {
       "symbol": "",
       "contract": "EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR",
@@ -8009,19 +8022,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_gmpxf6: GMPxf6tfBenCCaWmGDWkuXmYVFqwgGFv19e3ka9Upump Asian Lives Matter"
-    },
-    {
-      "symbol": "",
-      "contract": "31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_31xdyo: 31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM"
     }
   ],
   "x_adapter_status": [
