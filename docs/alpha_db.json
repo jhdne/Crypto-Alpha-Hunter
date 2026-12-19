@@ -265,13 +265,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01912,
+      "live_price": 0.01899,
       "peak_price": 0.01986,
       "peak_roi_pct": 16.07,
-      "live_roi_pct": 11.75,
+      "live_roi_pct": 10.99,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        12.27,
         13.44,
         12.92,
         12.16,
@@ -282,7 +281,8 @@
         12.39,
         11.57,
         12.16,
-        11.75
+        11.75,
+        10.99
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -291,7 +291,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 11.75,
+      "effective_roi_pct": 10.99,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7464,7 +7464,7 @@
       "reason": "PolitiFi涨幅显著，政策与金融结合的新兴领域"
     }
   ],
-  "updated_at": "2026-12-20 01:10",
+  "updated_at": "2026-12-20 01:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7472,14 +7472,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 32.5,
-    "avg_roi_pct": -7.58,
+    "avg_roi_pct": -7.59,
     "payoff_ratio": 2.34,
-    "expectancy_pct": -7.6,
+    "expectancy_pct": -7.61,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 21笔, 胜率19.0%, 中位-18.9%, 盈亏比1.26 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
+    "attribution_summary": "🏛️ 叙事价值: 21笔, 胜率19.0%, 中位-18.9%, 盈亏比1.25 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
     "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, entry_timing:1个, cio_veto:1个） | 错失标的主要因断点统计中的mc_liq、entry_timing和cio_veto，需优化闸门设置、调整买入时机和提升AI评分门槛。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7688,6 +7688,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "6zTURyeQWuepGKh3KcsPQgJT8AfSg2fNrwE1UAaipump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6ztury: 6zTURyeQWuepGKh3KcsPQgJT8AfSg2fNrwE1UAaipump"
+    },
+    {
+      "symbol": "",
+      "contract": "PSTN8kdNcwjPEk7Qz39k6wzmTffzwfQ3UYR8mhM96Fm",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_pstn8k: PSTN8kdNcwjPEk7Qz39k6wzmTffzwfQ3UYR8mhM96Fm"
+    },
     {
       "symbol": "",
       "contract": "6aVcJscMcn9sPpqzSxJf52grcq9hd3bFtzsMzmUFpump",
@@ -7960,32 +7986,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_5uqhzs: 5uQhZS4itpbgSQsTZCnhYhYPA7mkp7GDMaM1EKkBETCH AI agents that trade Solana 24/7. Describe a "
-    },
-    {
-      "symbol": "",
-      "contract": "8wDq5ScyAr2gnxpEZP8iPZadVvYAK4jpnaWLuoHupump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_8wdq5s: 8wDq5ScyAr2gnxpEZP8iPZadVvYAK4jpnaWLuoHupump Small moth, big secrets. Private AI on your o"
-    },
-    {
-      "symbol": "",
-      "contract": "0x88BeF28aAB64c9285479A3b626351b24384a7777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x88be: 0x88BeF28aAB64c9285479A3b626351b24384a7777 羊年生的千金"
     }
   ],
   "x_adapter_status": [
