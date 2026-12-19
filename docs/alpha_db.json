@@ -264,13 +264,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01748,
+      "live_price": 0.01765,
       "peak_price": 0.01787,
       "peak_roi_pct": 4.44,
-      "live_roi_pct": 2.16,
+      "live_roi_pct": 3.16,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        2.1,
         1.75,
         2.98,
         1.64,
@@ -281,16 +280,17 @@
         2.57,
         2.75,
         3.33,
-        2.16
+        2.16,
+        3.16
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 2.16,
+      "effective_roi_pct": 3.16,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7459,7 +7459,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 08:01",
+  "updated_at": "2026-12-19 08:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7467,7 +7467,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 21.2,
     "mfe_win_rate_pct": 32.5,
-    "avg_roi_pct": -7.7,
+    "avg_roi_pct": -7.69,
     "payoff_ratio": 2.46,
     "expectancy_pct": -7.75,
     "total_tested": 80,
@@ -7683,6 +7683,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0xd19fE908F78718F2db1b9a46e4d4F6f368f8893D",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xd19f: 0xd19fE908F78718F2db1b9a46e4d4F6f368f8893D"
+    },
     {
       "symbol": "",
       "contract": "8itbFG8WBaKffiYZs9oLfVKLQK61PaPCNDSk1XyFwjUz",
@@ -7981,19 +7994,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_j4bpys: J4BPysiqggB5ibdNHprJSuMhk4PxfWTLhzD4aNipump ArchLiquid is building one workspace for the l"
-    },
-    {
-      "symbol": "",
-      "contract": "CjwG7yK7t4imQS37eCYAUkWgjYmRjbZmkkHxWRbAGNTS",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cjwg7y: CjwG7yK7t4imQS37eCYAUkWgjYmRjbZmkkHxWRbAGNTS"
     }
   ],
   "x_adapter_status": [
