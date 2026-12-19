@@ -1,6 +1,6 @@
 {
   "schema_version": 9,
-  "updated_at": "2026-12-20 06:01",
+  "updated_at": "2026-12-20 06:02",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -3748,7 +3748,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": true,
       "updated_at": "2026-12-06 02:10"
     },
@@ -30855,28 +30855,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "WARTIME",
-      "chain": "eth",
-      "chg_24h": 817.822,
-      "chg_7d": 0.0,
-      "pool_age_hours": 40.11276846925418,
-      "stage": "mc_liq",
-      "detail": "市值($976.72万)或流动性($23.14万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-16 00:02"
-    },
-    {
-      "symbol": "SKYNET",
-      "chain": "solana",
-      "chg_24h": 165.099,
-      "chg_7d": 0.0,
-      "pool_age_hours": 2328.5583240445453,
-      "stage": "entry_timing",
-      "detail": "高位放量派发迹象(24h+160.6%, 1h-8.7%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-16 00:02"
-    },
-    {
       "symbol": "TWO",
       "chain": "solana",
       "chg_24h": 104.612,
@@ -32173,6 +32151,28 @@
       "detail": "6h暴跌崩盘走势(-26.9%)，拒绝接飞刀/死猫跳",
       "had_x_signal": false,
       "recorded_at": "2026-12-20 05:00"
+    },
+    {
+      "symbol": "THREE",
+      "chain": "solana",
+      "chg_24h": 185.172,
+      "chg_7d": 0.0,
+      "pool_age_hours": 5590.044927218491,
+      "stage": "cio_veto",
+      "detail": "AI分 45.0 / 综合分 56.7 低于门槛(68.6)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 06:02"
+    },
+    {
+      "symbol": "DONUT",
+      "chain": "solana",
+      "chg_24h": 114.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 36.38749898552894,
+      "stage": "security",
+      "detail": "RugCheck高危: Low Liquidity",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 06:02"
     }
   ]
 }
