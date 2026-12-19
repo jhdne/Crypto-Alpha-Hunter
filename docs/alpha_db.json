@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (实时捕获 12 条X/TVL/营收与融资情报)"
+      "msg": "正常 (实时捕获 15 条X/TVL/营收与融资情报)"
     },
     "llm": {
-      "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "ok": false,
+      "msg": "LLM 返回为空，使用量化推演保底"
     },
     "feishu": {
       "ok": false,
@@ -39,40 +39,43 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Venice Ecosystem",
-      "word": "#Venice Ecosystem",
+      "keyword": "#Automated Market M",
+      "word": "#Automated Market M",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Bitcoin Sidechains",
-      "word": "#Bitcoin Sidechains",
+      "keyword": "#SocialFi",
+      "word": "#SocialFi",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#AI Agents",
-      "word": "#AI Agents",
+      "keyword": "#Venice Ecosystem",
+      "word": "#Venice Ecosystem",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Automated Market M",
-      "word": "#Automated Market M",
+      "keyword": "#Reality Ecosystem",
+      "word": "#Reality Ecosystem",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
   "vc_news": [
-    "𝕏 [X热点共振] X实时心智飙升: $8YG19M(1KOL), $EN4hG5(1KOL), $J4BPys(1KOL), $CjwG7y(1KOL), $Dzsv2R(1KOL), $3Ndk2K(1KOL)",
-    "🔥 [全网热搜飙升] GALA($GALA), Venice Token($VVV), Bitcoin($BTC), Ethereum($ETH), NATIX Network($NATIX), Solana($SOL), Lighter($LIT), Pump.fun($PUMP)",
-    "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +454.8% 至 $8.8M",
-    "🌊 [链上TVL异动] Mezzanine (Yield) TVL 7日激增 +131.6% 至 $13.0M",
-    "🌊 [链上TVL异动] LBank (CEX) TVL 7日激增 +121.8% 至 $9.3M",
-    "🌊 [链上TVL异动] TAU Labs (Risk Curators) TVL 7日激增 +86.0% 至 $15.0M",
-    "💎 [协议营收飙升] Ave.ai 24h协议营收 $32,532 (7日增长 +2590.8%)",
-    "💎 [协议营收飙升] Titan Builder 24h协议营收 $3,610,240 (7日增长 +2227.9%)",
-    "💎 [协议营收飙升] Sat Rush 24h协议营收 $58,322 (7日增长 +1968.2%)",
+    "𝕏 [X热点共振] X实时心智飙升: $EMz57U(1KOL), $749z4i(1KOL), $zGakjx(1KOL), $62ko9p(1KOL), $8EUm4f(1KOL), $4cHgcC(1KOL)",
+    "🔥 [全网热搜飙升] Bitcoin($BTC), GALA($GALA), Pepe($PEPE), Monad($MON), XRP($XRP), peaq($PEAQ), Pons($PONS), Bless($BLESS)",
+    "🌊 [链上TVL异动] Twyne (Lending) TVL 7日激增 +471.1% 至 $9.2M",
+    "🌊 [链上TVL异动] Meteora DLMM Pro (Dexs) TVL 7日激增 +283.9% 至 $2.4M",
+    "🌊 [链上TVL异动] Mezzanine (Yield) TVL 7日激增 +131.7% 至 $13.0M",
+    "🌊 [链上TVL异动] LBank (CEX) TVL 7日激增 +131.3% 至 $9.6M",
+    "💎 [协议营收飙升] Strata Markets 24h协议营收 $30,868 (7日增长 +5079.2%)",
+    "💎 [协议营收飙升] Ave.ai 24h协议营收 $30,161 (7日增长 +2421.8%)",
+    "💎 [协议营收飙升] Titan Builder 24h协议营收 $3,687,893 (7日增长 +2288.9%)",
+    "📰 [媒体快讯] 美国 HYPE 现货 ETF 单日净流入 229.81 万美元",
+    "📰 [媒体快讯] 美国 ZEC 现货 ETF 单日净流入 158.48 万美元",
+    "📰 [媒体快讯] Orbit Chain黑客2小时前花费500万枚DAI买入3216枚ETH",
     "📰 [媒体快讯] Texas adopts new power grid fees for Bitcoin miners, AI data centers",
     "📰 [媒体快讯] Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
     "📰 [媒体快讯] Bitget secures Dubai license for spot and margin crypto trading"
@@ -82,13 +85,13 @@
       "id": "robinhood-chain-meme",
       "name": "Robinhood Chain Meme",
       "source": "🔥早期资金点火",
-      "change_24h": 19.28,
+      "change_24h": 30.48,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "robinhood-chain-meme",
       "赛道名称": "Robinhood Chain Meme",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 19.28,
+      "24h涨幅(%)": 30.48,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -96,13 +99,41 @@
       "id": "virtuals-protocol-ecosystem",
       "name": "Virtuals Protocol Ecosystem",
       "source": "🔥早期资金点火",
-      "change_24h": 12.95,
+      "change_24h": 16.81,
       "reason": "板块成交放量启动，中小市值标的弹性极佳",
       "status": "已批准",
       "赛道ID": "virtuals-protocol-ecosystem",
       "赛道名称": "Virtuals Protocol Ecosystem",
       "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 12.95,
+      "24h涨幅(%)": 16.81,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "automated-market-maker-amm",
+      "name": "Automated Market Maker (AMM)",
+      "source": "🔥早期资金点火",
+      "change_24h": 10.52,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "automated-market-maker-amm",
+      "赛道名称": "Automated Market Maker (AMM)",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 10.52,
+      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "socialfi",
+      "name": "SocialFi",
+      "source": "🔥早期资金点火",
+      "change_24h": 10.36,
+      "reason": "板块成交放量启动，中小市值标的弹性极佳",
+      "status": "已批准",
+      "赛道ID": "socialfi",
+      "赛道名称": "SocialFi",
+      "发现来源": "🔥早期资金点火",
+      "24h涨幅(%)": 10.36,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     },
@@ -159,34 +190,6 @@
       "赛道名称": "Binance Buildkey TGE",
       "发现来源": "🔥早期资金点火",
       "24h涨幅(%)": 10.25,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "cybersecurity",
-      "name": "Cybersecurity",
-      "source": "🔥早期资金点火",
-      "change_24h": 7.18,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "cybersecurity",
-      "赛道名称": "Cybersecurity",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 7.18,
-      "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "superchain-ecosystem",
-      "name": "Optimism Superchain Ecosystem",
-      "source": "🔥早期资金点火",
-      "change_24h": 6.52,
-      "reason": "板块成交放量启动，中小市值标的弹性极佳",
-      "status": "已批准",
-      "赛道ID": "superchain-ecosystem",
-      "赛道名称": "Optimism Superchain Ecosystem",
-      "发现来源": "🔥早期资金点火",
-      "24h涨幅(%)": 6.52,
       "AI赛道简评": "板块成交放量启动，中小市值标的弹性极佳",
       "人工状态": "允许深挖"
     }
@@ -7368,45 +7371,57 @@
   ],
   "alert": {
     "title": "📡 V9.0 X热点与价值资金面雷达已更新",
-    "content": "最新捕获赛道：Robinhood Chain Meme, Virtuals Protocol Ecosystem, Venice Ecosystem | X热点标的：25个",
-    "time": "2026-12-19 06:03"
+    "content": "最新捕获赛道：Robinhood Chain Meme, Virtuals Protocol Ecosystem, Automated Market Maker (AMM) | X热点标的：25个",
+    "time": "2026-12-19 12:02"
   },
   "vc_And_news": [
     {
       "type": "𝕏 X热点",
-      "title": "X实时心智飙升: $8YG19M(1KOL), $EN4hG5(1KOL), $J4BPys(1KOL), $CjwG7y(1KOL), $Dzsv2R(1KOL), $3Ndk2K(1KOL)"
+      "title": "X实时心智飙升: $EMz57U(1KOL), $749z4i(1KOL), $zGakjx(1KOL), $62ko9p(1KOL), $8EUm4f(1KOL), $4cHgcC(1KOL)"
     },
     {
       "type": "🔥 热搜飙升",
-      "title": "全网热搜飙升: GALA($GALA), Venice Token($VVV), Bitcoin($BTC), Ethereum($ETH), NATIX Network($NATIX), Solana($SOL), Lighter($LIT), Pump.fun($PUMP)"
+      "title": "全网热搜飙升: Bitcoin($BTC), GALA($GALA), Pepe($PEPE), Monad($MON), XRP($XRP), peaq($PEAQ), Pons($PONS), Bless($BLESS)"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Twyne (Lending) TVL 7日激增 +454.8% 至 $8.8M"
+      "title": "Twyne (Lending) TVL 7日激增 +471.1% 至 $9.2M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "Mezzanine (Yield) TVL 7日激增 +131.6% 至 $13.0M"
+      "title": "Meteora DLMM Pro (Dexs) TVL 7日激增 +283.9% 至 $2.4M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "LBank (CEX) TVL 7日激增 +121.8% 至 $9.3M"
+      "title": "Mezzanine (Yield) TVL 7日激增 +131.7% 至 $13.0M"
     },
     {
       "type": "🌊 TVL异动",
-      "title": "TAU Labs (Risk Curators) TVL 7日激增 +86.0% 至 $15.0M"
+      "title": "LBank (CEX) TVL 7日激增 +131.3% 至 $9.6M"
     },
     {
       "type": "💎 协议营收",
-      "title": "Ave.ai 24h协议营收 $32,532 (7日增长 +2590.8%)"
+      "title": "Strata Markets 24h协议营收 $30,868 (7日增长 +5079.2%)"
     },
     {
       "type": "💎 协议营收",
-      "title": "Titan Builder 24h协议营收 $3,610,240 (7日增长 +2227.9%)"
+      "title": "Ave.ai 24h协议营收 $30,161 (7日增长 +2421.8%)"
     },
     {
       "type": "💎 协议营收",
-      "title": "Sat Rush 24h协议营收 $58,322 (7日增长 +1968.2%)"
+      "title": "Titan Builder 24h协议营收 $3,687,893 (7日增长 +2288.9%)"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "美国 HYPE 现货 ETF 单日净流入 229.81 万美元"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "美国 ZEC 现货 ETF 单日净流入 158.48 万美元"
+    },
+    {
+      "type": "📰 媒体快讯",
+      "title": "Orbit Chain黑客2小时前花费500万枚DAI买入3216枚ETH"
     },
     {
       "type": "📰 媒体快讯",
@@ -7435,31 +7450,31 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Venice Ecosystem",
-      "word": "#Venice Ecosystem",
+      "keyword": "#Automated Market M",
+      "word": "#Automated Market M",
       "heat": 88,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Bitcoin Sidechains",
-      "word": "#Bitcoin Sidechains",
+      "keyword": "#SocialFi",
+      "word": "#SocialFi",
       "heat": 86,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#AI Agents",
-      "word": "#AI Agents",
+      "keyword": "#Venice Ecosystem",
+      "word": "#Venice Ecosystem",
       "heat": 84,
       "reason": "板块量能温和放大，早期资金净流入居前"
     },
     {
-      "keyword": "#Automated Market M",
-      "word": "#Automated Market M",
+      "keyword": "#Reality Ecosystem",
+      "word": "#Reality Ecosystem",
       "heat": 82,
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 11:50",
+  "updated_at": "2026-12-19 12:02:49 (UTC+8)",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7475,7 +7490,7 @@
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
     "attribution_summary": "🏛️ 叙事价值: 21笔, 胜率19.0%, 中位-18.9%, 盈亏比1.24 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
-    "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:3个, mc_liq:1个） | 错失标的主要因断点拦截，需优化买盘衰减、市值流动性阈值及豁免深洗盘策略。",
+    "missed_alpha_summary": "捕获 5 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, entry_timing:4个） | 错失标的主要因断点包括市值/流动性超出闸门、买盘占比偏弱、涨幅过热、脉冲过猛及未出现启动信号，改进方向为优化断点识别与买盘分析。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
     "consecutive_degradations": 0,
@@ -7642,14 +7657,14 @@
     ]
   },
   "trending_symbols": [
-    "GALA",
-    "VVV",
     "BTC",
-    "ETH",
-    "NATIX",
-    "SOL",
-    "LIT",
-    "PUMP"
+    "GALA",
+    "PEPE",
+    "MON",
+    "XRP",
+    "PEAQ",
+    "PONS",
+    "BLESS"
   ],
   "vc_entities": [],
   "allocation_matrix": [
@@ -7668,21 +7683,60 @@
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Venice Ecosystem",
+      "track": "Automated Market Maker (AMM)",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Venice Ecosystem 头部高流动性核心协议",
+      "leader": "Automated Market Maker (AMM) 头部高流动性核心协议",
       "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
       "ratio_hint": "龙头 55% / 黑马 45%"
     },
     {
-      "track": "Bitcoin Sidechains",
+      "track": "SocialFi",
       "trend_thesis": "板块成交放量启动，中小市值标的弹性极佳",
-      "leader": "Bitcoin Sidechains 头部高流动性核心协议",
+      "leader": "SocialFi 头部高流动性核心协议",
       "dark_horse": "X多KOL热议且安全审计通过的早期链上协议",
       "ratio_hint": "龙头 55% / 黑马 45%"
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_emz57u: EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR"
+    },
+    {
+      "symbol": "",
+      "contract": "749z4iauB95WxLS81H82JVX7fTtBDc6i4eXr27jCpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_749z4i: 749z4iauB95WxLS81H82JVX7fTtBDc6i4eXr27jCpump Best pair"
+    },
+    {
+      "symbol": "",
+      "contract": "zGakjxLn32EMmrFzfvYRqo317ziUxjyAf1kcvSRpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_zgakjx: zGakjxLn32EMmrFzfvYRqo317ziUxjyAf1kcvSRpump"
+    },
     {
       "symbol": "",
       "contract": "62ko9prPCoRFPYGpe7gTRop7fZGQspEn8YbJAYgdpump",
@@ -7968,45 +8022,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_31xdyo: 31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM"
-    },
-    {
-      "symbol": "",
-      "contract": "Fm9oWmpi71d8bwVyFoYcNB2cpVb2WBdq5pfUpbuppump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_fm9owm: Fm9oWmpi71d8bwVyFoYcNB2cpVb2WBdq5pfUpbuppump RigTop: Linux CPU, GPU, and RAM Monitoring in"
-    },
-    {
-      "symbol": "",
-      "contract": "nYdeRxr6P4QGF6s1i5UL8xLo3AcYctz3ggh5YbLLUEm",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_nyderx: nYdeRxr6P4QGF6s1i5UL8xLo3AcYctz3ggh5YbLLUEm A tumbleweed launchpad on Solana. Every buy is"
-    },
-    {
-      "symbol": "",
-      "contract": "D5NLbF81EbGZkc6adcf4RkfAdv34VxffP28fESjwpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_d5nlbf: D5NLbF81EbGZkc6adcf4RkfAdv34VxffP28fESjwpump the official anime coin."
     }
   ],
   "x_adapter_status": [
@@ -8023,6 +8038,12 @@
       "msg": "未配置 X_BEARER_TOKEN"
     },
     {
+      "name": "grok_x",
+      "ok": false,
+      "skipped": true,
+      "msg": "未配置 XAI_API_KEY"
+    },
+    {
       "name": "tavily_x",
       "ok": false,
       "count": 0
@@ -8030,17 +8051,29 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 28
+      "count": 27
     }
   ],
   "x_narratives": [],
   "value_protocol_leads": [
     {
+      "name": "Meteora DLMM Pro",
+      "symbol": "MET",
+      "category": "Dexs",
+      "tvl_usd": 2408114.92,
+      "tvl_change_7d": 283.95,
+      "protocol_fees_24h": 0.0,
+      "address": "solana:METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+      "chains": [
+        "solana"
+      ]
+    },
+    {
       "name": "Blend Pools V2",
       "symbol": "BLND",
       "category": "Lending",
-      "tvl_usd": 95941450.46,
-      "tvl_change_7d": 70.8,
+      "tvl_usd": 98238056.4,
+      "tvl_change_7d": 74.8,
       "protocol_fees_24h": 0.0,
       "address": "stellar:BLND-GDJEHTBE6ZHUXSWFI642DCGLUOECLHPF3KSXHPXTSTJ7E3JF6MQ5EZYY",
       "chains": [
@@ -8051,8 +8084,8 @@
       "name": "Hydration Lending",
       "symbol": "HDX",
       "category": "Lending",
-      "tvl_usd": 13078871.42,
-      "tvl_change_7d": 48.51,
+      "tvl_usd": 13298831.92,
+      "tvl_change_7d": 50.8,
       "protocol_fees_24h": 0.0,
       "address": "",
       "chains": [
@@ -8064,8 +8097,8 @@
       "symbol": "AVE.AI",
       "category": "Trading App",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 2590.82,
-      "protocol_fees_24h": 32532.0,
+      "tvl_change_7d": 2421.82,
+      "protocol_fees_24h": 30161.0,
       "address": "",
       "chains": [
         "base",
@@ -8079,72 +8112,50 @@
       "symbol": "SAT RUSH",
       "category": "Gamified Mining",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 1968.16,
-      "protocol_fees_24h": 58322.0,
+      "tvl_change_7d": 1862.95,
+      "protocol_fees_24h": 61833.0,
       "address": "",
       "chains": [
         "solana"
       ]
     },
     {
-      "name": "Maple",
-      "symbol": "MAPLE",
-      "category": "Lending",
+      "name": "Suigar",
+      "symbol": "SUIGAR",
+      "category": "Luck Games",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 1197.55,
-      "protocol_fees_24h": 19074.0,
-      "address": "",
-      "chains": [
-        "ethereum",
-        "off chain"
-      ]
-    },
-    {
-      "name": "Phygitals",
-      "symbol": "PHYGITALS",
-      "category": "Physical TCG",
-      "tvl_usd": 0.0,
-      "tvl_change_7d": 919.56,
-      "protocol_fees_24h": 14804.0,
-      "address": "",
-      "chains": [
-        "solana"
-      ]
-    },
-    {
-      "name": "CARDZ.GAME",
-      "symbol": "CARDZ.GAME",
-      "category": "Physical TCG",
-      "tvl_usd": 0.0,
-      "tvl_change_7d": 516.72,
-      "protocol_fees_24h": 26636.0,
+      "tvl_change_7d": 1706.83,
+      "protocol_fees_24h": 11383.0,
       "address": "",
       "chains": [
         "sui"
       ]
     },
     {
-      "name": "Lighter LLP",
-      "symbol": "LIGHTER LLP",
-      "category": "Derivatives",
+      "name": "Saturn",
+      "symbol": "SATURN",
+      "category": "Stablecoin Wrapper",
       "tvl_usd": 0.0,
-      "tvl_change_7d": 496.53,
-      "protocol_fees_24h": 54016.0,
-      "address": "",
-      "chains": [
-        "zklighter"
-      ]
-    },
-    {
-      "name": "NEMO Trading",
-      "symbol": "NEMO TRADING",
-      "category": "Risk Curators",
-      "tvl_usd": 0.0,
-      "tvl_change_7d": 490.93,
-      "protocol_fees_24h": 24423.0,
+      "tvl_change_7d": 612.07,
+      "protocol_fees_24h": 307969.0,
       "address": "",
       "chains": [
         "ethereum"
+      ]
+    },
+    {
+      "name": "Upshift",
+      "symbol": "UPSHIFT",
+      "category": "Onchain Capital Allocator",
+      "tvl_usd": 0.0,
+      "tvl_change_7d": 387.16,
+      "protocol_fees_24h": 489156.0,
+      "address": "",
+      "chains": [
+        "ethereum",
+        "avalanche",
+        "base",
+        "hyperliquid l1"
       ]
     }
   ]
