@@ -265,13 +265,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01861,
+      "live_price": 0.01873,
       "peak_price": 0.01986,
       "peak_roi_pct": 16.07,
-      "live_roi_pct": 8.77,
+      "live_roi_pct": 9.47,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        12.39,
         11.57,
         12.16,
         11.75,
@@ -282,7 +281,8 @@
         9.18,
         8.83,
         8.71,
-        8.77
+        8.77,
+        9.47
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -291,7 +291,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 8.77,
+      "effective_roi_pct": 9.47,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7464,7 +7464,7 @@
       "reason": "PolitiFi涨幅显著，政策与金融结合的新兴领域"
     }
   ],
-  "updated_at": "2026-12-20 02:30",
+  "updated_at": "2026-12-20 02:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7472,9 +7472,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 32.5,
-    "avg_roi_pct": -7.62,
+    "avg_roi_pct": -7.61,
     "payoff_ratio": 2.34,
-    "expectancy_pct": -7.64,
+    "expectancy_pct": -7.63,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7688,6 +7688,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0x0d3A335aE5257B57511Dc2F7a05712f6D75e7777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x0d3a: 0x0d3A335aE5257B57511Dc2F7a05712f6D75e7777 Djungelskog"
+    },
     {
       "symbol": "",
       "contract": "Bh153bF55f9jnd7bQmpteqypJY22jvcEMw8bWTsHpump",
@@ -7986,19 +7999,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_8j1y1h: 8J1Y1HgeVf9sbF5jiAZW7GChjkH7WT5ak8oqzGMtpump"
-    },
-    {
-      "symbol": "",
-      "contract": "7LKMGsDhNg17SSy5N8PnBupHRHYqUyQEai4VwXT6pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7lkmgs: 7LKMGsDhNg17SSy5N8PnBupHRHYqUyQEai4VwXT6pump Two of the fastest chains finally trade as on"
     }
   ],
   "x_adapter_status": [
