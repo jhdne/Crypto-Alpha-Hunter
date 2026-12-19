@@ -264,13 +264,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01788,
-      "peak_price": 0.01791,
-      "peak_roi_pct": 4.68,
-      "live_roi_pct": 4.5,
+      "live_price": 0.01811,
+      "peak_price": 0.01811,
+      "peak_roi_pct": 5.84,
+      "live_roi_pct": 5.84,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        2.57,
         2.75,
         3.33,
         2.16,
@@ -281,16 +280,17 @@
         3.62,
         4.68,
         4.68,
-        4.5
+        4.5,
+        5.84
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "稳步走强",
       "status": "open",
       "playbook_attributed": false,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 4.5,
+      "effective_roi_pct": 5.84,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -299,7 +299,7 @@
       "tvl_change_7d": 0.0,
       "protocol_fees_24h": 0.0,
       "holder_top10_pct": 0.0,
-      "failure_root_cause": "no_x_narrative"
+      "failure_root_cause": "healthy_runner"
     },
     {
       "name": "Ribbita by Virtuals",
@@ -7459,22 +7459,22 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 09:10",
+  "updated_at": "2026-12-19 09:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
     "last_evolved_at": "2026-12-14 16:20",
     "last_evolved_closed_count": 77,
-    "win_rate_pct": 21.2,
+    "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 32.5,
-    "avg_roi_pct": -7.67,
-    "payoff_ratio": 2.46,
-    "expectancy_pct": -7.75,
+    "avg_roi_pct": -7.65,
+    "payoff_ratio": 2.33,
+    "expectancy_pct": -7.68,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 21笔, 胜率14.3%, 中位-18.9%, 盈亏比1.59 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
+    "attribution_summary": "🏛️ 叙事价值: 21笔, 胜率19.0%, 中位-18.9%, 盈亏比1.22 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:3个, mc_liq:1个） | 错失标的主要因断点拦截，需优化买盘衰减、市值流动性阈值及豁免深洗盘策略。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7683,6 +7683,71 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "HTPS55SNi8E2wbEto4QWB9Lh5t6B57a2F2k7Wn6qpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_htps55: HTPS55SNi8E2wbEto4QWB9Lh5t6B57a2F2k7Wn6qpump"
+    },
+    {
+      "symbol": "",
+      "contract": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_agamrs: AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump Solana Toolchain written in Rattle. Verifiabl"
+    },
+    {
+      "symbol": "",
+      "contract": "DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dqivot: DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump"
+    },
+    {
+      "symbol": "",
+      "contract": "0x3a316eAAc52712f8B1c61bfAB76BD6b54d7fABb8",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x3a31: 0x3a316eAAc52712f8B1c61bfAB76BD6b54d7fABb8 Bitcoin Runes launchpad on BNB Chain. Single-tr"
+    },
+    {
+      "symbol": "",
+      "contract": "7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7zz1j9: 7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump Quantum proof payments and swaps built on Sol"
+    },
     {
       "symbol": "",
       "contract": "8MeA29diN798jN8iL6V34kV4wCkB7hacAm2cLfxFpump",
@@ -7942,71 +8007,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_z62bpq: z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking Born on Solana during King Charles III’s coron"
-    },
-    {
-      "symbol": "",
-      "contract": "55Mo7ykr1TzkFtouE6pXW51qdqgx5A4aHy4GjXDipump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_55mo7y: 55Mo7ykr1TzkFtouE6pXW51qdqgx5A4aHy4GjXDipump We send A Meme Coin (AMC) to 150M Christmas i"
-    },
-    {
-      "symbol": "",
-      "contract": "CmQYVotMH6JFtud7RzmPWvbew3h4BkhPoEiyCvgKpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_cmqyvo: CmQYVotMH6JFtud7RzmPWvbew3h4BkhPoEiyCvgKpump AI monkey living on a little island with thre"
-    },
-    {
-      "symbol": "",
-      "contract": "HVySnHuUim1RCsHM81b8uMuT3txrEYLTFfb742GHxXrR",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hvysnh: HVySnHuUim1RCsHM81b8uMuT3txrEYLTFfb742GHxXrR Daniel ($tahitifoirme2) is a Payday coin. The"
-    },
-    {
-      "symbol": "",
-      "contract": "9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9hpvbb: 9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump"
-    },
-    {
-      "symbol": "",
-      "contract": "292DwoPq5nSFcMHmSQQ1gnUTtXaCvkxaeUjpepu4pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_292dwo: 292DwoPq5nSFcMHmSQQ1gnUTtXaCvkxaeUjpepu4pump im tism, hi"
     }
   ],
   "x_adapter_status": [
@@ -8030,7 +8030,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 24
+      "count": 26
     }
   ],
   "x_narratives": [],
