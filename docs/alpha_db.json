@@ -267,13 +267,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.0195,
+      "live_price": 0.01941,
       "peak_price": 0.01986,
       "peak_roi_pct": 16.07,
-      "live_roi_pct": 13.97,
+      "live_roi_pct": 13.44,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        9.64,
         10.93,
         10.64,
         14.9,
@@ -284,7 +283,8 @@
         13.97,
         14.09,
         13.38,
-        13.97
+        13.97,
+        13.44
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -293,7 +293,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 13.97,
+      "effective_roi_pct": 13.44,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7474,7 +7474,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 16:20",
+  "updated_at": "2026-12-19 16:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7482,9 +7482,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 32.5,
-    "avg_roi_pct": -7.55,
+    "avg_roi_pct": -7.56,
     "payoff_ratio": 2.34,
-    "expectancy_pct": -7.57,
+    "expectancy_pct": -7.58,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7698,6 +7698,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "CRfusAGWhYPRExJNoKMJW2abCGPFZ2kYLU9AqGYXpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_crfusa: CRfusAGWhYPRExJNoKMJW2abCGPFZ2kYLU9AqGYXpump"
+    },
+    {
+      "symbol": "",
+      "contract": "2UYgMhvZmKCaijzsyLsuNSXTVhvZnJKKZZ2FENcfpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_2uygmh: 2UYgMhvZmKCaijzsyLsuNSXTVhvZnJKKZZ2FENcfpump The Christmas flywheel on Solana. Turn creato"
+    },
+    {
+      "symbol": "",
+      "contract": "ogfEL2SVZJpsux98m17EVdEgzXLv8mhoDdHGB7cpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ogfel2: ogfEL2SVZJpsux98m17EVdEgzXLv8mhoDdHGB7cpump the first AI trained to turn text into animate"
+    },
     {
       "symbol": "",
       "contract": "3nyaSC7mpaDXVaNfUkrAGQuRuMu2PXZt3ebGwbwCBAGS",
@@ -7983,45 +8022,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x983f: 0x983f44A976Eb43eC1fc5e6eF7F54B0b263cC7777"
-    },
-    {
-      "symbol": "",
-      "contract": "7FanKGKnZvHrLQpVeeckVeLiCywi6RPZqd3rR1QUpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7fankg: 7FanKGKnZvHrLQpVeeckVeLiCywi6RPZqd3rR1QUpump Red Means Stop ($REDSTOP) 🚦 Launched the day "
-    },
-    {
-      "symbol": "REDSTOP",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7fankg: 7FanKGKnZvHrLQpVeeckVeLiCywi6RPZqd3rR1QUpump Red Means Stop ($REDSTOP) 🚦 Launched the day "
-    },
-    {
-      "symbol": "",
-      "contract": "4mRS4gtTx5jLTDK9pFegqAoYbr3Tt36sr5y9ZqkPpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4mrs4g: 4mRS4gtTx5jLTDK9pFegqAoYbr3Tt36sr5y9ZqkPpump"
     }
   ],
   "x_adapter_status": [
@@ -8045,7 +8045,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 26
     }
   ],
   "x_narratives": [],
