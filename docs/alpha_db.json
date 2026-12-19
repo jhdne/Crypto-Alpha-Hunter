@@ -265,13 +265,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01881,
+      "live_price": 0.0188,
       "peak_price": 0.01986,
       "peak_roi_pct": 16.07,
-      "live_roi_pct": 9.94,
+      "live_roi_pct": 9.88,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        8.47,
         9.18,
         8.83,
         8.71,
@@ -282,7 +281,8 @@
         10.29,
         10.46,
         10.05,
-        9.94
+        9.94,
+        9.88
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -291,7 +291,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 9.94,
+      "effective_roi_pct": 9.88,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7464,7 +7464,7 @@
       "reason": "PolitiFi涨幅显著，政策与金融结合的新兴领域"
     }
   ],
-  "updated_at": "2026-12-20 03:40",
+  "updated_at": "2026-12-20 03:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7688,6 +7688,45 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0x3B24B3D4A808c90F883604aC5445C88BD14206Ef",
+      "chain_hint": "base",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x3b24: 0x3B24B3D4A808c90F883604aC5445C88BD14206Ef $RLHF · Reinforcement Learning from Holder Feed"
+    },
+    {
+      "symbol": "RLHF",
+      "contract": "",
+      "chain_hint": "base",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x3b24: 0x3B24B3D4A808c90F883604aC5445C88BD14206Ef $RLHF · Reinforcement Learning from Holder Feed"
+    },
+    {
+      "symbol": "",
+      "contract": "4MocN1mZtMc237QAWUCN5FC6ZYM1hmthYaCp6Sgepump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4mocn1: 4MocN1mZtMc237QAWUCN5FC6ZYM1hmthYaCp6Sgepump"
+    },
     {
       "symbol": "",
       "contract": "Ry9DXCANFh5kkdw2jTWg9fKngqYan1jLjQvqkAbpump",
@@ -7973,45 +8012,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x9c65: 0x9C654E07f0F657D202A57564c325976506007777 The OG Elon Goat is back. 2027 is the Year of t"
-    },
-    {
-      "symbol": "ELONGOAT",
-      "contract": "",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x9c65: 0x9C654E07f0F657D202A57564c325976506007777 The OG Elon Goat is back. 2027 is the Year of t"
-    },
-    {
-      "symbol": "",
-      "contract": "0xB497Dd1b52eeEC89c2b35270730487Cb70607777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xb497: 0xB497Dd1b52eeEC89c2b35270730487Cb70607777 Market needs a Santa Claus Rally 1973 Wall Stre"
-    },
-    {
-      "symbol": "",
-      "contract": "7tBweW1VonPJLwRQtjU6RnwpRDXPAp8K98ihiqhkpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_7tbwew: 7tBweW1VonPJLwRQtjU6RnwpRDXPAp8K98ihiqhkpump"
     }
   ],
   "x_adapter_status": [
@@ -8035,7 +8035,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 27
+      "count": 26
     }
   ],
   "x_narratives": [],
