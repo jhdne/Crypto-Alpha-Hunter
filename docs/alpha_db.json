@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获23个X热点"
     }
   },
   "keywords": [
@@ -273,7 +273,6 @@
       "live_roi_pct": 13.03,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        12.22,
         11.86,
         11.81,
         11.1,
@@ -284,6 +283,7 @@
         12.45,
         12.8,
         12.74,
+        13.03,
         13.03
       ],
       "trend_status": "稳步走强",
@@ -7474,7 +7474,7 @@
       "reason": "DID概念持续升温，技术潜力大，市场关注度提升"
     }
   ],
-  "updated_at": "2026-12-19 22:10",
+  "updated_at": "2026-12-19 22:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7698,6 +7698,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "2CdkX9BtZEHZWvELMhqNs1BDEZAsDUhPZar1ixLo9pVF",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_2cdkx9: 2CdkX9BtZEHZWvELMhqNs1BDEZAsDUhPZar1ixLo9pVF"
+    },
+    {
+      "symbol": "",
+      "contract": "0xB71Ac4e391C0AE5f60266297fC47B9BE369ddfC8",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xb71a: 0xB71Ac4e391C0AE5f60266297fC47B9BE369ddfC8 The token is the game. A new kind of onchain ga"
+    },
     {
       "symbol": "",
       "contract": "zRGoDtHFY6Pnmdyk9HS4hFH9kJbJ1UEJwhJAANApump",
@@ -7970,45 +7996,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_8rrdkv: 8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump Santa traded his sleigh for a Wall Street tra"
-    },
-    {
-      "symbol": "",
-      "contract": "4P9gGvK8YvvDwAvGynkUfXv748iuPdA99i3aHZ4pBAGS",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4p9ggv: 4P9gGvK8YvvDwAvGynkUfXv748iuPdA99i3aHZ4pBAGS"
-    },
-    {
-      "symbol": "",
-      "contract": "Amd3b3bDFkHh29PUFd39HoymZUpyiRhALWkNu5mgpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_amd3b3: Amd3b3bDFkHh29PUFd39HoymZUpyiRhALWkNu5mgpump"
-    },
-    {
-      "symbol": "",
-      "contract": "0x1143B5F1519658091C77284Bf22e32E2503D7777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x1143: 0x1143B5F1519658091C77284Bf22e32E2503D7777 SpaceSheep. A sheep headed for space. The meado"
     }
   ],
   "x_adapter_status": [
@@ -8032,7 +8019,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 23
+      "count": 22
     }
   ],
   "x_narratives": [],
