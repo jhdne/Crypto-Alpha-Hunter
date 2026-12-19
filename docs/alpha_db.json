@@ -265,13 +265,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01883,
+      "live_price": 0.01881,
       "peak_price": 0.01986,
       "peak_roi_pct": 16.07,
-      "live_roi_pct": 10.05,
+      "live_roi_pct": 9.94,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        8.42,
         8.47,
         9.18,
         8.83,
@@ -282,7 +281,8 @@
         10.17,
         10.29,
         10.46,
-        10.05
+        10.05,
+        9.94
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -291,7 +291,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 10.05,
+      "effective_roi_pct": 9.94,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7464,7 +7464,7 @@
       "reason": "PolitiFi涨幅显著，政策与金融结合的新兴领域"
     }
   ],
-  "updated_at": "2026-12-20 03:31",
+  "updated_at": "2026-12-20 03:40",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7688,6 +7688,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "Ry9DXCANFh5kkdw2jTWg9fKngqYan1jLjQvqkAbpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ry9dxc: Ry9DXCANFh5kkdw2jTWg9fKngqYan1jLjQvqkAbpump Most tokens do nothing useful, and this cat do"
+    },
     {
       "symbol": "",
       "contract": "GfD4fSTrtEnE4A3TExk3yH1j2AJLWPML8pdBvWaspump",
@@ -7999,19 +8012,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_7tbwew: 7tBweW1VonPJLwRQtjU6RnwpRDXPAp8K98ihiqhkpump"
-    },
-    {
-      "symbol": "",
-      "contract": "0xbb14fabb3f0e89c561b620e325bc7323639e7777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xbb14: 0xbb14fabb3f0e89c561b620e325bc7323639e7777 Proved code, for BSC."
     }
   ],
   "x_adapter_status": [
