@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获20个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获21个X热点"
     }
   },
   "keywords": [
@@ -271,7 +271,6 @@
       "live_roi_pct": 11.51,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        13.27,
         12.45,
         12.62,
         12.57,
@@ -282,6 +281,7 @@
         12.92,
         12.16,
         11.57,
+        11.51,
         11.51
       ],
       "trend_status": "稳步走强",
@@ -7464,7 +7464,7 @@
       "reason": "24h涨幅稳定，成交额适中，NFT文化持续升温"
     }
   ],
-  "updated_at": "2026-12-20 00:20",
+  "updated_at": "2026-12-20 00:31",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7688,6 +7688,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "7tBweW1VonPJLwRQtjU6RnwpRDXPAp8K98ihiqhkpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_7tbwew: 7tBweW1VonPJLwRQtjU6RnwpRDXPAp8K98ihiqhkpump"
+    },
+    {
+      "symbol": "",
+      "contract": "0xbb14fabb3f0e89c561b620e325bc7323639e7777",
+      "chain_hint": "bsc",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xbb14: 0xbb14fabb3f0e89c561b620e325bc7323639e7777 Proved code, for BSC."
+    },
     {
       "symbol": "",
       "contract": "2rfK7xSbWkTox33i2DhepWPs5uMEBp5aFgVFirZupump",
@@ -7934,19 +7960,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_cubs37: Cubs37keTQZ5yPi8ojBXBg9V3reX2rvxLYYU6as7gMHN Rent your X account and earn on autopilot. Co"
-    },
-    {
-      "symbol": "",
-      "contract": "5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_5ic6bd: 5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump Shrink is a launchpad on pump where every cre"
     }
   ],
   "x_adapter_status": [
@@ -7970,7 +7983,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 20
+      "count": 21
     }
   ],
   "x_narratives": [],
