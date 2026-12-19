@@ -264,13 +264,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01848,
+      "live_price": 0.01841,
       "peak_price": 0.01886,
       "peak_roi_pct": 10.23,
-      "live_roi_pct": 8.01,
+      "live_roi_pct": 7.6,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        6.9,
         7.95,
         9.7,
         8.47,
@@ -281,7 +280,8 @@
         9.18,
         8.18,
         7.89,
-        8.01
+        8.01,
+        7.6
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -290,7 +290,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 8.01,
+      "effective_roi_pct": 7.6,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7459,7 +7459,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 11:20",
+  "updated_at": "2026-12-19 11:30",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7474,7 +7474,7 @@
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 21笔, 胜率19.0%, 中位-18.9%, 盈亏比1.24 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
+    "attribution_summary": "🏛️ 叙事价值: 21笔, 胜率19.0%, 中位-18.9%, 盈亏比1.23 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
     "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: entry_timing:3个, mc_liq:1个） | 错失标的主要因断点拦截，需优化买盘衰减、市值流动性阈值及豁免深洗盘策略。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7683,6 +7683,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "4AkgkX7CP93dXwpZTP4WtRdXc6y88tLs47qnjRK8pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4akgkx: 4AkgkX7CP93dXwpZTP4WtRdXc6y88tLs47qnjRK8pump"
+    },
+    {
+      "symbol": "",
+      "contract": "Fvj4hcjyjxfwMYRCdwYb7rw4BU5GSHGCtdLNPAsDpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_fvj4hc: Fvj4hcjyjxfwMYRCdwYb7rw4BU5GSHGCtdLNPAsDpump"
+    },
     {
       "symbol": "",
       "contract": "EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump",
@@ -7981,32 +8007,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_57fqww: 57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC Clavicular Coin ($Clavicular) is a Payday coi"
-    },
-    {
-      "symbol": "",
-      "contract": "HTPS55SNi8E2wbEto4QWB9Lh5t6B57a2F2k7Wn6qpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_htps55: HTPS55SNi8E2wbEto4QWB9Lh5t6B57a2F2k7Wn6qpump"
-    },
-    {
-      "symbol": "",
-      "contract": "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_agamrs: AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump Solana Toolchain written in Rattle. Verifiabl"
     }
   ],
   "x_adapter_status": [
