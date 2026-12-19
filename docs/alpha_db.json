@@ -267,13 +267,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01839,
+      "live_price": 0.01838,
       "peak_price": 0.01886,
       "peak_roi_pct": 10.23,
-      "live_roi_pct": 7.48,
+      "live_roi_pct": 7.42,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        8.18,
         7.89,
         8.01,
         7.6,
@@ -284,7 +283,8 @@
         7.77,
         7.77,
         8.42,
-        7.48
+        7.48,
+        7.42
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -293,7 +293,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 7.48,
+      "effective_roi_pct": 7.42,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7474,7 +7474,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-19 12:50",
+  "updated_at": "2026-12-19 13:00",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7484,7 +7484,7 @@
     "mfe_win_rate_pct": 32.5,
     "avg_roi_pct": -7.63,
     "payoff_ratio": 2.33,
-    "expectancy_pct": -7.65,
+    "expectancy_pct": -7.66,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7908,19 +7908,6 @@
     },
     {
       "symbol": "",
-      "contract": "0xB47C50e7A2B125DAa7D6a4c464Fa306A75967777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0xb47c: 0xB47C50e7A2B125DAa7D6a4c464Fa306A75967777 well well well"
-    },
-    {
-      "symbol": "",
       "contract": "CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -8022,6 +8009,19 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_upzs5u: uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump I am the original dev of Tipcoin on Jito that "
+    },
+    {
+      "symbol": "",
+      "contract": "9NHVGktpZjmgtpDmM8nQUWqL5xF5tWuNShVm9M1rpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_9nhvgk: 9NHVGktpZjmgtpDmM8nQUWqL5xF5tWuNShVm9M1rpump From zero to pro trader, in one ecosystem. BU"
     }
   ],
   "x_adapter_status": [
