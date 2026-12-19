@@ -259,13 +259,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01912,
+      "live_price": 0.01919,
       "peak_price": 0.01986,
       "peak_roi_pct": 16.07,
-      "live_roi_pct": 11.75,
+      "live_roi_pct": 12.16,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        12.97,
         12.45,
         12.39,
         11.98,
@@ -276,7 +275,8 @@
         11.46,
         11.22,
         10.75,
-        11.75
+        11.75,
+        12.16
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -285,7 +285,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 11.75,
+      "effective_roi_pct": 12.16,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7452,7 +7452,7 @@
       "reason": "24h涨幅高，固定收益领域，关注稳定收益产品"
     }
   ],
-  "updated_at": "2026-12-19 19:10",
+  "updated_at": "2026-12-19 19:20",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7460,7 +7460,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 32.5,
-    "avg_roi_pct": -7.58,
+    "avg_roi_pct": -7.57,
     "payoff_ratio": 2.34,
     "expectancy_pct": -7.6,
     "total_tested": 80,
@@ -7676,6 +7676,19 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0xb200000000000000000000D3838F16d623c38E06",
+      "chain_hint": "base",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xb200: 0xb200000000000000000000D3838F16d623c38E06 robot body, human brain."
+    },
     {
       "symbol": "",
       "contract": "CMr6L8oFooyMeyAXgAR29UothnVWwgL8ydMdEjoeAG4e",
@@ -7987,19 +8000,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_dpdwmw: DPdwMWXyo8tn4cVEP4G5znxKjL5NqsaHiRMGajhjpump $WCR (World Callout Record) - Live on PumpFun"
-    },
-    {
-      "symbol": "WCR",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_dpdwmw: DPdwMWXyo8tn4cVEP4G5znxKjL5NqsaHiRMGajhjpump $WCR (World Callout Record) - Live on PumpFun"
     }
   ],
   "x_adapter_status": [
@@ -8023,7 +8023,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 25
     }
   ],
   "x_narratives": [],
