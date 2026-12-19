@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获25个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
     }
   },
   "keywords": [
@@ -259,13 +259,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01985,
+      "live_price": 0.01967,
       "peak_price": 0.01986,
       "peak_roi_pct": 16.07,
-      "live_roi_pct": 16.01,
+      "live_roi_pct": 14.96,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        9.88,
         9.59,
         9.99,
         9.12,
@@ -276,7 +275,8 @@
         10.23,
         9.99,
         11.4,
-        16.01
+        16.01,
+        14.96
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -285,7 +285,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 16.01,
+      "effective_roi_pct": 14.96,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7452,7 +7452,7 @@
       "reason": "Fixed Interest协议营收增长，固定收益产品吸引力强"
     }
   ],
-  "updated_at": "2026-12-20 05:40",
+  "updated_at": "2026-12-20 05:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7460,14 +7460,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 32.5,
-    "avg_roi_pct": -7.53,
+    "avg_roi_pct": -7.54,
     "payoff_ratio": 2.35,
-    "expectancy_pct": -7.55,
+    "expectancy_pct": -7.56,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 21笔, 胜率19.0%, 中位-18.9%, 盈亏比1.28 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
+    "attribution_summary": "🏛️ 叙事价值: 21笔, 胜率19.0%, 中位-18.9%, 盈亏比1.27 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
     "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, entry_timing:1个） | 错失$LAURA和$THREE主要因断点市值/流动性超出闸门和6h暴跌走势，需优化闸门设置和加强趋势判断。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7676,6 +7676,58 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "3PDVLNDHMxUTBRZidbf3X9DiRJ8PNqpWfvXwWQmEpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_3pdvln: 3PDVLNDHMxUTBRZidbf3X9DiRJ8PNqpWfvXwWQmEpump"
+    },
+    {
+      "symbol": "",
+      "contract": "EHZ3LJUdrcWJCKYxtmvfwyvBeTLSRnp7eebtfj83pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_ehz3lj: EHZ3LJUdrcWJCKYxtmvfwyvBeTLSRnp7eebtfj83pump"
+    },
+    {
+      "symbol": "",
+      "contract": "EdGH3rrwzVvyvfxxs575qg358dZAgp3NKfj2N4L9pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_edgh3r: EdGH3rrwzVvyvfxxs575qg358dZAgp3NKfj2N4L9pump Chose your KOL and fight with other players w"
+    },
+    {
+      "symbol": "",
+      "contract": "CMhYo6s2An3y2KAgJ5dVNDGAuTP8fEh3prYzuV1vpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_cmhyo6: CMhYo6s2An3y2KAgJ5dVNDGAuTP8fEh3prYzuV1vpump Santapepe is dropping rare pepes down the chi"
+    },
     {
       "symbol": "",
       "contract": "Cd9Zfwvap9LU1hrqjpPufjPGHE5e4dJp1CwQRBrN6pE5",
@@ -7935,71 +7987,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_gfd4fs: GfD4fSTrtEnE4A3TExk3yH1j2AJLWPML8pdBvWaspump dis is dawae"
-    },
-    {
-      "symbol": "",
-      "contract": "HJBYhpWYxmSQHQjySRvZFDwpN98F9RQPn9tdBQmmpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_hjbyhp: HJBYhpWYxmSQHQjySRvZFDwpN98F9RQPn9tdBQmmpump"
-    },
-    {
-      "symbol": "",
-      "contract": "EyrxoJbqA8CB9mpMFJCG7jPPo3zwTTiXBSueZa8bpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_eyrxoj: EyrxoJbqA8CB9mpMFJCG7jPPo3zwTTiXBSueZa8bpump Unofficial chip supplier to the world’s bigge"
-    },
-    {
-      "symbol": "",
-      "contract": "96ZSmmN5WMdvwpdEBCyW6TcrB3dh3af1G3FgP2N3pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_96zsmm: 96ZSmmN5WMdvwpdEBCyW6TcrB3dh3af1G3FgP2N3pump Swooplet is an AI built by independent develo"
-    },
-    {
-      "symbol": "",
-      "contract": "0x6F984066609066E1618bd5f65d33f036F6817777",
-      "chain_hint": "bsc",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x6f98: 0x6F984066609066E1618bd5f65d33f036F6817777"
-    },
-    {
-      "symbol": "",
-      "contract": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9pxxzh: 9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump Instar is an AI that starts with no body. It "
     }
   ],
   "x_adapter_status": [
@@ -8023,7 +8010,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 25
+      "count": 23
     }
   ],
   "x_narratives": [],
