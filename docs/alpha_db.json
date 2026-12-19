@@ -22,7 +22,7 @@
     },
     "x_radar": {
       "ok": true,
-      "msg": "活跃(public_x_bridge) | 捕获24个X热点"
+      "msg": "活跃(public_x_bridge) | 捕获25个X热点"
     }
   },
   "keywords": [
@@ -259,13 +259,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01967,
-      "peak_price": 0.01986,
-      "peak_roi_pct": 16.07,
-      "live_roi_pct": 14.96,
+      "live_price": 0.01987,
+      "peak_price": 0.01987,
+      "peak_roi_pct": 16.13,
+      "live_roi_pct": 16.13,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        9.59,
         9.99,
         9.12,
         9.35,
@@ -276,7 +275,8 @@
         9.99,
         11.4,
         16.01,
-        14.96
+        14.96,
+        16.13
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -285,7 +285,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 14.96,
+      "effective_roi_pct": 16.13,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7452,7 +7452,7 @@
       "reason": "Fixed Interest协议营收增长，固定收益产品吸引力强"
     }
   ],
-  "updated_at": "2026-12-20 05:50",
+  "updated_at": "2026-12-20 06:00",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7460,14 +7460,14 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 32.5,
-    "avg_roi_pct": -7.54,
+    "avg_roi_pct": -7.52,
     "payoff_ratio": 2.35,
-    "expectancy_pct": -7.56,
+    "expectancy_pct": -7.55,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
     "worst_pick": "$EMMY (-99.9%)",
-    "attribution_summary": "🏛️ 叙事价值: 21笔, 胜率19.0%, 中位-18.9%, 盈亏比1.27 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
+    "attribution_summary": "🏛️ 叙事价值: 21笔, 胜率19.0%, 中位-18.9%, 盈亏比1.28 | 🌪️ 高波Meme: 59笔, 胜率23.7%, 中位-20.3%, 盈亏比2.8",
     "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: mc_liq:1个, entry_timing:1个） | 错失$LAURA和$THREE主要因断点市值/流动性超出闸门和6h暴跌走势，需优化闸门设置和加强趋势判断。",
     "best_generation": 1494,
     "best_expectancy_pct": -7.83,
@@ -7676,6 +7676,71 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_c4klpy: C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump e/opt — Effective Optimism Optimism isn't jus"
+    },
+    {
+      "symbol": "",
+      "contract": "293YDhaTfzimbWxmYsM9ev2rLEURLi6NZK4fh5cRpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_293ydh: 293YDhaTfzimbWxmYsM9ev2rLEURLi6NZK4fh5cRpump $Bl0b is an autonomous digital companion livi"
+    },
+    {
+      "symbol": "BL0B",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_293ydh: 293YDhaTfzimbWxmYsM9ev2rLEURLi6NZK4fh5cRpump $Bl0b is an autonomous digital companion livi"
+    },
+    {
+      "symbol": "",
+      "contract": "BXjvZtEhdt7FXcwbheV2qZnEPNEoJiPcquX2yW5pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bxjvzt: BXjvZtEhdt7FXcwbheV2qZnEPNEoJiPcquX2yW5pump Most tokens do nothing useful, and this cat do"
+    },
+    {
+      "symbol": "",
+      "contract": "EH49WUDKum9mRtDu2XXaEvs5uvgfAwtxJjH3B9HVpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_eh49wu: EH49WUDKum9mRtDu2XXaEvs5uvgfAwtxJjH3B9HVpump"
+    },
     {
       "symbol": "",
       "contract": "3PDVLNDHMxUTBRZidbf3X9DiRJ8PNqpWfvXwWQmEpump",
@@ -7935,58 +8000,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_0x3b24: 0x3B24B3D4A808c90F883604aC5445C88BD14206Ef $RLHF · Reinforcement Learning from Holder Feed"
-    },
-    {
-      "symbol": "RLHF",
-      "contract": "",
-      "chain_hint": "base",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x3b24: 0x3B24B3D4A808c90F883604aC5445C88BD14206Ef $RLHF · Reinforcement Learning from Holder Feed"
-    },
-    {
-      "symbol": "",
-      "contract": "4MocN1mZtMc237QAWUCN5FC6ZYM1hmthYaCp6Sgepump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_4mocn1: 4MocN1mZtMc237QAWUCN5FC6ZYM1hmthYaCp6Sgepump"
-    },
-    {
-      "symbol": "",
-      "contract": "Ry9DXCANFh5kkdw2jTWg9fKngqYan1jLjQvqkAbpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_ry9dxc: Ry9DXCANFh5kkdw2jTWg9fKngqYan1jLjQvqkAbpump Most tokens do nothing useful, and this cat do"
-    },
-    {
-      "symbol": "",
-      "contract": "GfD4fSTrtEnE4A3TExk3yH1j2AJLWPML8pdBvWaspump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_gfd4fs: GfD4fSTrtEnE4A3TExk3yH1j2AJLWPML8pdBvWaspump dis is dawae"
     }
   ],
   "x_adapter_status": [
@@ -8010,7 +8023,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 23
+      "count": 25
     }
   ],
   "x_narratives": [],
