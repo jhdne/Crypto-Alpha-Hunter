@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-21 06:00",
+  "updated_at": "2026-12-21 06:03",
   "stats": {
     "cases_count": 113,
     "rejections_count": 1500,
@@ -505,54 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "AGI",
-      "chain": "base",
-      "track_lane": "hot",
-      "chg_24h": 146.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 592.0472556870513,
-      "stage": "hot_timing",
-      "detail": "1h真实买盘占比偏弱(52.7% < 54.0%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 01:03"
-    },
-    {
-      "symbol": "PNUT",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 138.896,
-      "chg_7d": 0.0,
-      "pool_age_hours": 18721.93722707775,
-      "stage": "mc_liq",
-      "detail": "市值($589.53万)或流动性($89.32万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 01:03"
-    },
-    {
-      "symbol": "LAMPORT",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 1023.694,
-      "chg_7d": 0.0,
-      "pool_age_hours": 1078.456017483539,
-      "stage": "hot_timing",
-      "detail": "1h真实买盘占比偏弱(49.7% < 54.0%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 02:07"
-    },
-    {
-      "symbol": "PEPEMAS",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 475.814,
-      "chg_7d": 0.0,
-      "pool_age_hours": 51.86712861034605,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +590.0%, 5m加速 0.3x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 02:07"
-    },
-    {
       "symbol": "ETHER",
       "chain": "eth",
       "track_lane": "hot",
@@ -647,6 +599,54 @@
       "detail": "1h真实买盘占比偏弱(40.0% < 54.0%)",
       "had_x_signal": false,
       "recorded_at": "2026-12-21 05:18"
+    },
+    {
+      "symbol": "ETHER",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 232.134,
+      "chg_7d": 0.0,
+      "pool_age_hours": 46.116438010070055,
+      "stage": "hot_timing",
+      "detail": "6h深跌崩盘(-35.8%)，拒绝接飞刀",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-21 06:03"
+    },
+    {
+      "symbol": "LAMPORT",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 225.642,
+      "chg_7d": 0.0,
+      "pool_age_hours": 1082.3903269167079,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(52.5% < 54.0%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-21 06:03"
+    },
+    {
+      "symbol": "PEPEMAS",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 222.518,
+      "chg_7d": 0.0,
+      "pool_age_hours": 55.80143804834949,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +208.9%, 5m加速 0.9x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-21 06:03"
+    },
+    {
+      "symbol": "AGI",
+      "chain": "base",
+      "track_lane": "hot",
+      "chg_24h": 122.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 597.0590215479665,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(50.0% < 54.0%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-21 06:03"
     }
   ]
 }
