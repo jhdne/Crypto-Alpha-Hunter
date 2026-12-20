@@ -277,7 +277,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-20 16:52",
+  "updated_at": "2026-12-20 17:00",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -472,10 +472,10 @@
   "watchlist_value": [],
   "funnel_stats": {
     "hot": {
-      "raw": 136,
-      "blacklist_or_dup": 12,
-      "mc_liq": 91,
-      "timing": 33,
+      "raw": 109,
+      "blacklist_or_dup": 1,
+      "mc_liq": 83,
+      "timing": 25,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -483,136 +483,18 @@
     "value": {
       "watchlist_checked": 0,
       "watchlist_promoted": 0,
-      "raw": 27,
-      "mc_liq_age": 9,
+      "raw": 20,
+      "mc_liq_age": 4,
       "fundamental_fail": 7,
       "deep_ai_fail": 0,
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-20 16:52"
+    "updated_at": "2026-12-20 17:00"
   },
   "schema_version": 10,
-  "hot_tracks": [
-    {
-      "id": "sidechain",
-      "name": "SideChain",
-      "source": "🔥热点爆发",
-      "change_24h": 5.72,
-      "reason": "板块量价强势轮动"
-    },
-    {
-      "id": "venice-ecosystem",
-      "name": "Venice Ecosystem",
-      "source": "🔥热点爆发",
-      "change_24h": 5.61,
-      "reason": "板块量价强势轮动"
-    },
-    {
-      "id": "binance-buildkey-tge",
-      "name": "Binance Buildkey TGE",
-      "source": "🔥热点爆发",
-      "change_24h": 5.5,
-      "reason": "板块量价强势轮动"
-    },
-    {
-      "id": "bitcoin-layer-2",
-      "name": "Bitcoin Sidechains",
-      "source": "🔥热点爆发",
-      "change_24h": 4.88,
-      "reason": "板块量价强势轮动"
-    }
-  ],
-  "potential_tracks": [
-    {
-      "id": "farm",
-      "name": "Farm",
-      "stage": "资金加速",
-      "tvl_m": 324.3,
-      "tvl_change_7d": 24.27,
-      "rising_protocols": 2,
-      "vc_deals_recent": 0,
-      "potential_score": 89.0,
-      "reason": "TVL $324M (7d +24.3%) | 2个协议资金净流入 | 近期VC融资0笔"
-    },
-    {
-      "id": "liquid-staking",
-      "name": "Liquid Staking",
-      "stage": "潜伏蓄势",
-      "tvl_m": 34617.9,
-      "tvl_change_7d": 3.42,
-      "rising_protocols": 9,
-      "vc_deals_recent": 0,
-      "potential_score": 77.3,
-      "reason": "TVL $34618M (7d +3.4%) | 9个协议资金净流入 | 近期VC融资0笔"
-    },
-    {
-      "id": "options-vault",
-      "name": "Options Vault",
-      "stage": "潜伏蓄势",
-      "tvl_m": 44.4,
-      "tvl_change_7d": 13.29,
-      "rising_protocols": 1,
-      "vc_deals_recent": 0,
-      "potential_score": 71.1,
-      "reason": "TVL $44M (7d +13.3%) | 1个协议资金净流入 | 近期VC融资0笔"
-    },
-    {
-      "id": "staking-pool",
-      "name": "Staking Pool",
-      "stage": "潜伏蓄势",
-      "tvl_m": 9667.0,
-      "tvl_change_7d": 8.75,
-      "rising_protocols": 1,
-      "vc_deals_recent": 0,
-      "potential_score": 64.7,
-      "reason": "TVL $9667M (7d +8.7%) | 1个协议资金净流入 | 近期VC融资0笔"
-    },
-    {
-      "id": "cdp",
-      "name": "CDP",
-      "stage": "潜伏蓄势",
-      "tvl_m": 5750.5,
-      "tvl_change_7d": 5.79,
-      "rising_protocols": 1,
-      "vc_deals_recent": 0,
-      "potential_score": 60.6,
-      "reason": "TVL $5750M (7d +5.8%) | 1个协议资金净流入 | 近期VC融资0笔"
-    },
-    {
-      "id": "prediction-market",
-      "name": "Prediction Market",
-      "stage": "潜伏蓄势",
-      "tvl_m": 308.0,
-      "tvl_change_7d": 3.28,
-      "rising_protocols": 2,
-      "vc_deals_recent": 0,
-      "potential_score": 59.6,
-      "reason": "TVL $308M (7d +3.3%) | 2个协议资金净流入 | 近期VC融资0笔"
-    },
-    {
-      "id": "crypto-card-issuer",
-      "name": "Crypto Card Issuer",
-      "stage": "潜伏蓄势",
-      "tvl_m": 293.5,
-      "tvl_change_7d": 4.27,
-      "rising_protocols": 1,
-      "vc_deals_recent": 0,
-      "potential_score": 58.5,
-      "reason": "TVL $294M (7d +4.3%) | 1个协议资金净流入 | 近期VC融资0笔"
-    },
-    {
-      "id": "derivatives",
-      "name": "Derivatives",
-      "stage": "潜伏蓄势",
-      "tvl_m": 1574.5,
-      "tvl_change_7d": 3.14,
-      "rising_protocols": 1,
-      "vc_deals_recent": 0,
-      "potential_score": 56.9,
-      "reason": "TVL $1574M (7d +3.1%) | 1个协议资金净流入 | 近期VC融资0笔"
-    }
-  ],
+  "hot_tracks": [],
+  "potential_tracks": [],
   "archived_projects": [
     {
       "name": "Catecoin",
@@ -9728,31 +9610,5 @@
       "铁律2（含明确量化条件）：对于叙事价值，胜率低于10%时，限制仓位至5%。",
       "铁律3（含明确量化条件）：当单笔交易24小时涨幅超过1000%时，自动触发止损机制。"
     ]
-  },
-  "watchlist_value": [],
-  "funnel_stats": {
-    "hot": {
-      "raw": 149,
-      "blacklist_or_dup": 9,
-      "mc_liq": 118,
-      "timing": 21,
-      "security": 1,
-      "ai_veto": 0,
-      "selected": 0
-    },
-    "value": {
-      "watchlist_checked": 0,
-      "watchlist_promoted": 0,
-      "raw": 20,
-      "mc_liq_age": 4,
-      "fundamental_fail": 7,
-      "deep_ai_fail": 0,
-      "added_to_watchlist": 0,
-      "direct_entry_ready": 0
-    },
-    "updated_at": "2026-12-20 16:52"
-  },
-  "schema_version": 10,
-  "hot_tracks": [],
-  "potential_tracks": []
+  }
 }
