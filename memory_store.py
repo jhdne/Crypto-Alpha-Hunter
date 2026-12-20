@@ -1,4 +1,4 @@
-# memory_store.py - V10.0 情景记忆库、Schema校验Playbook、反事实影子回测与持久化单调递增账本
+# memory_store.py - V10.1 情景记忆库、Schema校验Playbook、旧版规则隔离与持久化单调递增账本
 from datetime import datetime, timedelta, timezone
 import json
 import math
@@ -97,7 +97,6 @@ def save_ledger(ledger: dict, path: str = None) -> None:
     os.makedirs(os.path.dirname(target) or ".", exist_ok=True)
     ledger["schema_version"] = 10
     ledger["updated_at"] = _now_str()
-    # 账本保留最近 1000 笔完整明细用于统计，同时 total_closed_ever 与 lane_counts 永久单调递增不回退
     if len(ledger.get("trades") or []) > 1000:
         ledger["trades"] = ledger["trades"][-1000:]
     with open(target, "w", encoding="utf-8") as f:
@@ -213,7 +212,11 @@ def sanitize_playbook(raw: dict, mode: str = "defense") -> dict:
     }
 
 
-def sanitize_memory(mem: dict) -> dict:
+def sanitize_memory(mem: dict, source_schema_version: int = 10) -> dict:
+    """
+    清洗记忆库，并将未带 track_lane 的旧版 V8/V9 遗留 Playbook 自动隔离（active=False, legacy=True），
+    防止旧策略规则在 V10 双轨零样本阶段造成反向扣分污染。
+    """
     cleaned_pbs = []
     seen_titles = set()
     for pb in mem.get("playbooks") or []:
@@ -230,11 +233,57 @@ def sanitize_memory(mem: dict) -> dict:
         merged["hits"] = int(merged.get("hits") or 0)
         merged["wins"] = int(merged.get("wins") or 0)
         merged["win_rate"] = float(merged.get("win_rate") or 0.5)
-        merged["active"] = bool(merged.get("active", True))
+
+        has_lane = bool((merged.get("conditions") or {}).get("track_lane"))
+        is_legacy_pb = bool(merged.get("legacy")) or (source_schema_version < 10 and not has_lane) or (not has_lane and merged["hits"] >= 1)
+        if is_legacy_pb:
+            merged["legacy"] = True
+            merged["active"] = False
+        else:
+            merged["legacy"] = False
+            merged["active"] = bool(merged.get("active", True))
+
         cleaned_pbs.append(merged)
     mem["playbooks"] = cleaned_pbs[:30]
     mem["schema_version"] = 10
     return mem
+
+
+def build_ui_memory_summary(mem: dict) -> dict:
+    """为前端生成 <15KB 轻量级记忆摘要，避免浏览器每次下载 1MB 全量 alpha_memory.json"""
+    pbs = mem.get("playbooks") or []
+    compact_pbs = [
+        {
+            "id": pb.get("id", ""),
+            "mode": pb.get("mode", "defense"),
+            "title": pb.get("title", ""),
+            "condition_desc": pb.get("condition_desc", ""),
+            "conditions": pb.get("conditions") or {},
+            "action": pb.get("action", "penalize"),
+            "score_delta": float(pb.get("score_delta") or 0.0),
+            "hits": int(pb.get("hits") or 0),
+            "wins": int(pb.get("wins") or 0),
+            "win_rate": float(pb.get("win_rate") or 0.5),
+            "active": bool(pb.get("active", False)),
+            "legacy": bool(pb.get("legacy", False)) or not bool((pb.get("conditions") or {}).get("track_lane")),
+        }
+        for pb in pbs[:30]
+    ]
+    v10_active = [p for p in compact_pbs if p["active"] and not p["legacy"]]
+    legacy_isolated = [p for p in compact_pbs if p["legacy"] or not p["active"]]
+    return {
+        "schema_version": 10,
+        "updated_at": str(mem.get("updated_at") or _now_str()),
+        "stats": {
+            "cases_count": len(mem.get("cases") or []),
+            "rejections_count": len(mem.get("rejections") or []),
+            "missed_alpha_count": len(mem.get("missed_alpha") or []),
+            "v10_active_playbooks": len(v10_active),
+            "legacy_isolated_playbooks": len(legacy_isolated),
+        },
+        "playbooks": compact_pbs,
+        "recent_missed_alpha": (mem.get("missed_alpha") or [])[-12:],
+    }
 
 
 def load_memory(path: str = None) -> dict:
@@ -244,12 +293,13 @@ def load_memory(path: str = None) -> dict:
             with open(target, "r", encoding="utf-8") as f:
                 data = json.load(f)
                 if isinstance(data, dict):
+                    src_ver = int(data.get("schema_version") or 9)
                     base = _default_memory()
                     for k in ("cases", "playbooks", "rejections", "missed_alpha"):
                         if isinstance(data.get(k), list):
                             base[k] = data[k]
                     base["updated_at"] = str(data.get("updated_at") or "")
-                    return sanitize_memory(base)
+                    return sanitize_memory(base, source_schema_version=src_ver)
         except Exception as e:
             log.warning("读取记忆库 %s 失败: %s", target, e)
     return _default_memory()
@@ -399,8 +449,8 @@ def _match_conditions(item: dict, conds: dict) -> bool:
 def shadow_backtest_playbook(mem: dict, playbook: dict) -> tuple:
     """
     V10.0 反事实影子回测：
-    - defense 规则不得误杀历史大赢家（命中样本平均收益 > 5% 或赢家占比 >= 50% 直接拒绝）；
-    - offense 规则不得放大历史大输家（命中样本平均收益 < -10% 直接拒绝）。
+    - defense 规则不得误杀历史大赢家；
+    - offense 规则不得放大历史大输家。
     """
     cases = mem.get("cases") or []
     conds = playbook.get("conditions") or {}
@@ -444,6 +494,8 @@ def upsert_playbooks(mem: dict, new_playbooks: list, mode: str = "defense", run_
             pb["conditions"] = san["conditions"]
             pb["action"] = san["action"]
             pb["score_delta"] = san["score_delta"]
+            pb["legacy"] = False
+            pb["active"] = True
             pb["updated_at"] = _now_str()
             accepted.append(pb)
         else:
@@ -459,6 +511,7 @@ def upsert_playbooks(mem: dict, new_playbooks: list, mode: str = "defense", run_
                 "wins": int(raw.get("wins") or 0) if isinstance(raw, dict) else 0,
                 "win_rate": float(raw.get("win_rate") or 0.5) if isinstance(raw, dict) else 0.5,
                 "active": True,
+                "legacy": False,
                 "updated_at": _now_str(),
             }
             existing.append(pb)
@@ -482,6 +535,8 @@ def update_playbook_performance(mem: dict, project: dict, roi_pct: float) -> int
     updated = 0
 
     for pb in playbooks:
+        if pb.get("legacy"):
+            continue
         matched = False
         if pb_ids:
             matched = pb.get("id") in pb_ids
@@ -533,7 +588,7 @@ def retrieve_relevant_context(mem: dict, item: dict, top_k_cases: int = 3) -> di
     score_adjustment = 0.0
     exempt_deadcat = False
     for pb in mem.get("playbooks") or []:
-        if not pb.get("active", True):
+        if not pb.get("active", True) or pb.get("legacy"):
             continue
         if _match_conditions(item, pb.get("conditions") or {}):
             matched_playbook_ids.append(pb.get("id"))

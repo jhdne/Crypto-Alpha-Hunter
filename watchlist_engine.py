@@ -1,4 +1,4 @@
-# watchlist_engine.py - V10.0 价值项目候选池状态机 + GeckoTerminal 4H K线买点择时引擎
+# watchlist_engine.py - V10.1 价值项目候选池状态机 + GeckoTerminal 4H K线买点择时与蜡烛数据持久化引擎
 from datetime import datetime, timedelta, timezone
 import math
 import requests
@@ -41,6 +41,20 @@ def _parse_dt(ts_str: str):
         return datetime.strptime(ts_str[:16], "%Y-%m-%d %H:%M").replace(tzinfo=TZ_BJ)
     except Exception:
         return None
+
+
+def _round_price(val: float) -> float:
+    """按价格量级智能保留有效精度，避免 JSON 体积膨胀"""
+    v = float(val or 0.0)
+    if v <= 0:
+        return 0.0
+    if v < 0.0001:
+        return round(v, 10)
+    if v < 0.01:
+        return round(v, 8)
+    if v < 10.0:
+        return round(v, 6)
+    return round(v, 4)
 
 
 def calc_ema(values: list, period: int) -> float:
@@ -146,7 +160,10 @@ def fetch_dex_ohlcv_4h(chain: str, pool_address: str, contract: str = "", limit:
 
 
 def analyze_kline_structure(candles: list) -> dict:
-    """基于 4H K线计算 EMA20/EMA50/RSI14/布林宽度/14日高点回撤/量能比与支撑阻力位"""
+    """
+    基于 4H K线计算 EMA20/EMA50/RSI14/布林宽度/14日高点回撤/量能比与支撑阻力位，
+    并附带最近 28 根精简 OHLCV 蜡烛数组 ([ts, o, h, l, c, v]) 供前端直接渲染 K 线图。
+    """
     if not candles or len(candles) < 15:
         return {}
     closes = [c["close"] for c in candles]
@@ -178,32 +195,44 @@ def analyze_kline_structure(candles: list) -> dict:
     vol_ratio = round(last["volume"] / max(vol_ma20, 1e-9), 2)
     is_bull_bar = last["close"] >= last["open"] and last["close"] >= prev["close"] * 0.995
 
-    # 目标回踩击球区与突破位
-    pullback_high = round(min(ema20 * 1.02, h_14d * 0.88), 8)
-    pullback_low = round(max(l_14d * 1.02, min(ema50 * 0.96, ema20 * 0.92)), 8)
+    pullback_high = _round_price(min(ema20 * 1.02, h_14d * 0.88))
+    pullback_low = _round_price(max(l_14d * 1.02, min(ema50 * 0.96, ema20 * 0.92)))
     if pullback_low > pullback_high:
-        pullback_low, pullback_high = round(pullback_high * 0.92, 8), pullback_high
+        pullback_low, pullback_high = _round_price(pullback_high * 0.92), pullback_high
+
+    compact_candles = [
+        [
+            int(c.get("ts") or 0),
+            _round_price(c.get("open", 0.0)),
+            _round_price(c.get("high", 0.0)),
+            _round_price(c.get("low", 0.0)),
+            _round_price(c.get("close", 0.0)),
+            round(float(c.get("volume") or 0.0), 1),
+        ]
+        for c in candles[-28:]
+    ]
 
     return {
         "bars": len(candles),
-        "close": cur_p,
-        "ema20": round(ema20, 8),
-        "ema50": round(ema50, 8),
+        "close": _round_price(cur_p),
+        "ema20": _round_price(ema20),
+        "ema50": _round_price(ema50),
         "rsi14": rsi14,
         "bb_width_pct": bb_width,
-        "high_14d": round(h_14d, 8),
-        "low_14d": round(l_14d, 8),
-        "high_5d": round(h_5d, 8),
-        "low_5d": round(l_5d, 8),
+        "high_14d": _round_price(h_14d),
+        "low_14d": _round_price(l_14d),
+        "high_5d": _round_price(h_5d),
+        "low_5d": _round_price(l_5d),
         "drawdown_14d_pct": drawdown_14d_pct,
         "dist_ema20_pct": dist_ema20_pct,
         "vol_ratio_4h": vol_ratio,
         "is_bull_bar": is_bull_bar,
+        "candles": compact_candles,
         "target_entry_zone": {
             "pullback_low": pullback_low,
             "pullback_high": pullback_high,
-            "breakout_above": round(h_5d * 1.01, 8),
-            "invalidation_below": round(l_14d * 0.92, 8),
+            "breakout_above": _round_price(h_5d * 1.01),
+            "invalidation_below": _round_price(l_14d * 0.92),
         },
     }
 
@@ -226,11 +255,9 @@ def evaluate_value_entry_timing(item: dict, candles: list = None) -> dict:
         is_bull = kline["is_bull_bar"]
         cur_p = kline["close"]
         h_5d = kline["high_5d"]
-        ema20 = kline["ema20"]
         ema50 = kline["ema50"]
         zone = kline["target_entry_zone"]
 
-        # 一票否决：过热远离均线（追高风险）
         if dist20 > cfg["max_ema20_ext_pct"] or rsi >= 72.0:
             return {
                 "ready": False,
@@ -241,7 +268,6 @@ def evaluate_value_entry_timing(item: dict, candles: list = None) -> dict:
                 "kline_snapshot": kline,
             }
 
-        # 一票否决：单边破位接飞刀
         if dd14 < -45.0 and rsi < 30.0 and not is_bull:
             return {
                 "ready": False,
@@ -252,34 +278,31 @@ def evaluate_value_entry_timing(item: dict, candles: list = None) -> dict:
                 "kline_snapshot": kline,
             }
 
-        # 买点 1：健康回调企稳击球区（中线低吸）
         in_pullback = (-cfg["pullback_max_pct"] <= dd14 <= -cfg["pullback_min_pct"]) or (-6.0 <= dist20 <= 3.5)
         if in_pullback and cfg["rsi_low"] <= rsi <= cfg["rsi_high"] and is_bull and cur_p >= ema50 * 0.92:
             return {
                 "ready": True,
-                "signal_label": "💎 4H回调企稳击球区",
+                "signal_label": "4H回调企稳击球区",
                 "timing_score": 90.0,
                 "wait_reason": "",
                 "target_entry_zone": zone,
                 "kline_snapshot": kline,
             }
 
-        # 买点 2：波动收敛 + 放量突破 5 日箱体（右侧启动）
         if cur_p >= h_5d * 0.995 and vol_r >= cfg["breakout_vol_mult"] and dist20 <= cfg["max_ema20_ext_pct"] and rsi <= 68.0:
             return {
                 "ready": True,
-                "signal_label": "🚀 4H放量突破箱体",
+                "signal_label": "4H放量突破箱体",
                 "timing_score": 88.0,
                 "wait_reason": "",
                 "target_entry_zone": zone,
                 "kline_snapshot": kline,
             }
 
-        # 买点 3：极致低波横盘蓄势（布林收口 + 站上EMA20 + 温和放量）
         if bb_w <= 16.0 and 0.0 <= dist20 <= 6.0 and 45.0 <= rsi <= 62.0 and is_bull and vol_r >= 1.1:
             return {
                 "ready": True,
-                "signal_label": "💎 低波收口蓄势启动",
+                "signal_label": "低波收口蓄势启动",
                 "timing_score": 86.0,
                 "wait_reason": "",
                 "target_entry_zone": zone,
@@ -295,22 +318,21 @@ def evaluate_value_entry_timing(item: dict, candles: list = None) -> dict:
             "kline_snapshot": kline,
         }
 
-    # 无 4H K线时的结构化多周期 DEX 兜底判定
     price = float(item.get("price") or 0.0)
     chg_1h = float(item.get("chg_1h") or 0.0)
     chg_6h = float(item.get("chg_6h") or 0.0)
     chg_24h = float(item.get("chg_24h") or 0.0)
     buy_1h = float(item.get("buy_ratio_1h") or item.get("buy_ratio") or 50.0)
     zone = {
-        "pullback_low": round(price * 0.88, 8) if price > 0 else 0.0,
-        "pullback_high": round(price * 0.95, 8) if price > 0 else 0.0,
-        "breakout_above": round(price * 1.06, 8) if price > 0 else 0.0,
-        "invalidation_below": round(price * 0.78, 8) if price > 0 else 0.0,
+        "pullback_low": _round_price(price * 0.88) if price > 0 else 0.0,
+        "pullback_high": _round_price(price * 0.95) if price > 0 else 0.0,
+        "breakout_above": _round_price(price * 1.06) if price > 0 else 0.0,
+        "invalidation_below": _round_price(price * 0.78) if price > 0 else 0.0,
     }
     if -8.0 <= chg_24h <= 18.0 and -5.0 <= chg_6h <= 8.0 and 0.5 <= chg_1h <= 8.0 and buy_1h >= 53.0:
         return {
             "ready": True,
-            "signal_label": "💎 价值温和企稳启动(DEX)",
+            "signal_label": "价值温和企稳启动(DEX)",
             "timing_score": 82.0,
             "wait_reason": "",
             "target_entry_zone": zone,
@@ -384,8 +406,7 @@ def refresh_watchlist_and_promote(
     """
     巡检候选池中的所有 WATCHING 标的：
     1. 校验过期 (EXPIRED) 与基本面/流动性/结构破位失效 (INVALIDATED)；
-    2. 校验 4H 买点是否触发 -> 晋级 ENTRY_READY 并返回给 job2 直接发出买入信号！
-    返回: (updated_watchlist, promoted_ready_items)
+    2. 校验 4H 买点是否触发 -> 晋级 ENTRY_READY 并保留最新 4H 蜡烛快照推送给前端展示。
     """
     cfg = config.WATCHLIST_CONFIG
     now = _now_dt()
@@ -400,7 +421,6 @@ def refresh_watchlist_and_promote(
     for raw in watchlist or []:
         w = normalize_watchlist_item(raw)
         if w["state"] != "WATCHING":
-            # 保留最近失效/晋级记录供追溯（最多保留 3 天）
             exp_dt = _parse_dt(w.get("last_checked_at"))
             if exp_dt and (now - exp_dt).days <= 3:
                 updated.append(w)
@@ -441,7 +461,6 @@ def refresh_watchlist_and_promote(
             if snap.get("pool_address"):
                 w["pool_address"] = snap["pool_address"]
 
-        # 刷新 TVL 异动检查基本面是否恶化
         lead = leads_map.get(w["symbol"])
         if lead:
             w["tvl_usd"] = float(lead.get("tvl_usd") or w["tvl_usd"])
@@ -451,7 +470,6 @@ def refresh_watchlist_and_promote(
         w["last_checked_at"] = now_str
         w["check_count"] = int(w.get("check_count") or 0) + 1
 
-        # 失效判定：流动性枯竭 / TVL 断崖下跌 / 跌破结构失效位
         inv_below = float((w.get("target_entry_zone") or {}).get("invalidation_below") or 0.0)
         if w["liq_usd"] > 0 and w["liq_usd"] < cfg["min_liq_usd_keep"]:
             w["state"] = "INVALIDATED"
@@ -484,13 +502,12 @@ def refresh_watchlist_and_promote(
                 "entry_timing": timing["signal_label"],
                 "promoted_from_watchlist": True,
             })
-            log.info("🎯 [候选池晋级买点] $%s (%s) 触发 %s @ $%.6g", w["symbol"], w["chain"], timing["signal_label"], w["price"])
+            log.info("[候选池晋级买点] $%s (%s) 触发 %s @ $%.6g", w["symbol"], w["chain"], timing["signal_label"], w["price"])
         else:
             w["wait_reason"] = timing["wait_reason"]
 
         updated.append(w)
 
-    # 控制候选池容量（WATCHING 优先按基本面分保留）
     watching = [x for x in updated if x["state"] == "WATCHING"]
     others = [x for x in updated if x["state"] != "WATCHING"]
     watching.sort(key=lambda x: (x["fundamental_score"], x["ai_score"]), reverse=True)

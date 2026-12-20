@@ -1,4 +1,4 @@
-# job1_track_finder.py - V10.0 真热点赛道 × 潜力潜伏赛道雷达 + DeFiLlama 精确协议线索引擎
+# job1_track_finder.py - V10.1 真热点赛道 × 潜力潜伏赛道雷达 + DeFiLlama 精确协议线索（过滤 CEX 噪音与极值毛刺）
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 try:
@@ -24,6 +24,12 @@ GARBAGE_KEYWORDS = [
     "cex", "centralized", "bridge",
 ]
 
+CEX_ENTITIES = [
+    "lbank", "binance", "okx", "bybit", "bitget", "kucoin", "gate.io", "gate",
+    "mexc", "htx", "huobi", "kraken", "coinbase", "crypto.com", "bitfinex",
+    "upbit", "bithumb", "deribit", "(cex)",
+]
+
 FALLBACK_CORE_SECTORS = [
     {"id": "artificial-intelligence", "name": "AI & Agent 智能体协议", "market_cap_change_24h": 6.8, "volume_24h": 1850000000},
     {"id": "decentralized-finance-defi", "name": "DeFi 真实营收与衍生品", "market_cap_change_24h": 4.5, "volume_24h": 2400000000},
@@ -37,6 +43,25 @@ FALLBACK_CORE_SECTORS = [
 def is_garbage_track(cat_id, cat_name=""):
     text = f"{cat_id} {cat_name}".lower()
     return any(k in text for k in GARBAGE_KEYWORDS)
+
+
+def is_cex_protocol(name: str, category: str = "") -> bool:
+    """剔除中心化交易所（如 LBank (CEX)）混入链上协议 TVL/营收快讯"""
+    cat_l = str(category or "").strip().lower()
+    if cat_l == "cex" or "centralized" in cat_l:
+        return True
+    text = f"{name} {category}".lower()
+    return any(k in text for k in CEX_ENTITIES)
+
+
+def _fmt_pct_capped(val: float) -> str:
+    """对低基数产生的极端百分比毛刺（如 +108896.5%）做前端展示截断"""
+    v = float(val or 0.0)
+    if v > 999.0:
+        return "+999%+"
+    if v < -99.9:
+        return "-99.9%"
+    return f"{v:+.1f}%"
 
 
 def _clean_protocol_address(raw_addr: str) -> tuple:
@@ -110,8 +135,8 @@ def _fetch_cg_trending(headers):
                     hot_names.append(f"{item.get('name')}(${sym})")
         if hot_names:
             line = f"全网热搜飙升: {', '.join(hot_names[:8])}"
-            buzz.append(f"🔥 [全网热搜飙升] {', '.join(hot_names[:8])}")
-            structured.append({"type": "🔥 热搜飙升", "title": line})
+            buzz.append(f"[全网热搜飙升] {', '.join(hot_names[:8])}")
+            structured.append({"type": "热搜飙升", "title": line})
     except Exception as e:
         log.debug("CoinGecko trending 获取异常: %s", e)
     return buzz, structured, symbols
@@ -125,6 +150,8 @@ def _fetch_llama_raises(headers):
         for idx, r in enumerate(raises):
             name = str(r.get("name", "")).strip()
             sec = str(r.get("category") or r.get("sector") or "Web3").strip()
+            if is_cex_protocol(name, sec):
+                continue
             if name:
                 vc_entities.append(name.lower())
             if sec and not is_garbage_track(sec, sec):
@@ -133,8 +160,8 @@ def _fetch_llama_raises(headers):
                 amt = f"${r.get('amount')}M" if r.get("amount") else "数百万美元"
                 lead = ", ".join(r.get("leadInvestors", [])[:2]) or "知名机构"
                 title_text = f"{name} ({sec}) 获 {amt} 融资，领投: {lead}"
-                buzz.append(f"💰 [一级VC融资] {title_text}")
-                structured.append({"type": "💰 VC融资", "title": title_text})
+                buzz.append(f"[一级VC融资] {title_text}")
+                structured.append({"type": "VC融资", "title": title_text})
     except Exception as e:
         log.debug("DeFiLlama raises 获取异常: %s", e)
     return buzz, structured, vc_entities, vc_sector_counts
@@ -150,7 +177,10 @@ def _fetch_llama_protocols_and_categories(headers):
         for p in protocols:
             if not isinstance(p, dict):
                 continue
+            name = str(p.get("name") or "").strip()
             cat = str(p.get("category") or "").strip()
+            if is_cex_protocol(name, cat):
+                continue
             tvl = float(p.get("tvl") or 0.0)
             chg7 = float(p.get("change_7d") or 0.0)
             mcap = float(p.get("mcap") or 0.0)
@@ -169,13 +199,14 @@ def _fetch_llama_protocols_and_categories(headers):
             chains = [str(c).lower() for c in (p.get("chains") or []) if str(c).lower() in config.ALLOWED_CHAINS]
             if (
                 sym and sym != "-" and len(sym) <= 12
+                and not is_garbage_track(cat, name)
                 and 1_000_000.0 <= tvl <= 500_000_000.0
                 and chg7 >= 10.0
                 and (mcap == 0.0 or 500_000.0 <= mcap <= 85_000_000.0)
                 and (contract or gecko_id or chains)
             ):
                 leads.append({
-                    "name": str(p.get("name") or sym).strip(),
+                    "name": name or sym,
                     "symbol": sym,
                     "gecko_id": gecko_id,
                     "category": cat or "DeFi",
@@ -188,11 +219,11 @@ def _fetch_llama_protocols_and_categories(headers):
                     "chains": chains[:4],
                 })
 
-        leads.sort(key=lambda x: (x["tvl_change_7d"], x["tvl_usd"]), reverse=True)
+        leads.sort(key=lambda x: (min(x["tvl_change_7d"], 500.0), x["tvl_usd"]), reverse=True)
         for ld in leads[:4]:
-            title_text = f"{ld['name']} (${ld['symbol']}, {ld['category']}) TVL 7日 +{ld['tvl_change_7d']:.1f}% 至 ${ld['tvl_usd']/1e6:.1f}M"
-            buzz.append(f"🌊 [链上TVL异动] {title_text}")
-            structured.append({"type": "🌊 TVL异动", "title": title_text})
+            title_text = f"{ld['name']} (${ld['symbol']}, {ld['category']}) TVL 7日 {_fmt_pct_capped(ld['tvl_change_7d'])} 至 ${ld['tvl_usd']/1e6:.1f}M"
+            buzz.append(f"[链上TVL异动] {title_text}")
+            structured.append({"type": "TVL异动", "title": title_text})
     except Exception as e:
         log.debug("DeFiLlama protocols 获取异常: %s", e)
     return buzz, structured, leads[:25], cat_stats
@@ -209,10 +240,11 @@ def _fetch_llama_fees_leaders(headers):
         protos = res.get("protocols") or []
         valid = [
             p for p in protos
-            if float(p.get("total24h") or 0) >= 8_000.0
+            if not is_cex_protocol(str(p.get("name") or ""), str(p.get("category") or ""))
+            and float(p.get("total24h") or 0) >= 8_000.0
             and float(p.get("change_7d") or 0) >= 10.0
         ]
-        valid.sort(key=lambda x: (float(x.get("change_7d") or 0), float(x.get("total24h") or 0)), reverse=True)
+        valid.sort(key=lambda x: (min(float(x.get("change_7d") or 0), 500.0), float(x.get("total24h") or 0)), reverse=True)
         for idx, p in enumerate(valid[:20]):
             fees_24h = float(p.get("total24h") or 0)
             chg7 = float(p.get("change_7d") or 0)
@@ -234,9 +266,9 @@ def _fetch_llama_fees_leaders(headers):
                     "chains": chains[:4],
                 })
             if idx < 4:
-                title_text = f"{name} 24h协议营收 ${fees_24h:,.0f} (7日增长 +{chg7:.1f}%)"
-                buzz.append(f"💎 [协议营收飙升] {title_text}")
-                structured.append({"type": "💎 协议营收", "title": title_text})
+                title_text = f"{name} 24h协议营收 ${fees_24h:,.0f} (7日增长 {_fmt_pct_capped(chg7)})"
+                buzz.append(f"[协议营收飙升] {title_text}")
+                structured.append({"type": "协议营收", "title": title_text})
     except Exception as e:
         log.debug("DeFiLlama fees 获取异常: %s", e)
     return buzz, structured, leads
@@ -252,9 +284,9 @@ def _fetch_rss(rss_url, headers):
         feed = feedparser.parse(resp.content)
         for entry in feed.entries[:10]:
             title = entry.get("title", "").strip()
-            if any(k in title.lower() for k in keywords):
-                buzz.append(f"📰 [媒体快讯] {title[:80]}")
-                structured.append({"type": "📰 媒体快讯", "title": title[:80]})
+            if any(k in title.lower() for k in keywords) and not is_cex_protocol(title):
+                buzz.append(f"[媒体快讯] {title[:80]}")
+                structured.append({"type": "媒体快讯", "title": title[:80]})
     except Exception as e:
         log.debug("RSS (%s) 获取异常: %s", rss_url, e)
     return buzz, structured
@@ -263,6 +295,8 @@ def _fetch_rss(rss_url, headers):
 def build_potential_sectors_quant(cat_stats: dict, vc_sector_counts: dict) -> list:
     ranked = []
     for cat, st in (cat_stats or {}).items():
+        if is_cex_protocol(cat, cat) or is_garbage_track(cat, cat):
+            continue
         if st["tvl"] < 15_000_000.0 or st["total_cnt"] < 2:
             continue
         avg_chg7 = st["weighted_chg7"] / max(st["tvl"], 1.0)
@@ -314,11 +348,11 @@ def get_market_buzz_and_vc(db):
         if x_hot:
             top_x = [f"${t['symbol'] or t['contract'][:6]}({t['unique_authors']}源)" for t in x_hot[:6]]
             line = f"社交/全网热议飙升: {', '.join(top_x)}"
-            buzz_strings.append(f"📡 [全网热点共振] {line}")
-            structured_news.append({"type": "📡 社交热点", "title": line})
+            buzz_strings.append(f"[全网热点共振] {line}")
+            structured_news.append({"type": "社交热点", "title": line})
         for n in x_narrs[:3]:
-            buzz_strings.append(f"📡 [热点叙事] {n}")
-            structured_news.append({"type": "📡 热点叙事", "title": n})
+            buzz_strings.append(f"[热点叙事] {n}")
+            structured_news.append({"type": "热点叙事", "title": n})
 
         db["x_hot_tokens"] = x_hot
         db["x_narratives"] = x_narrs
@@ -377,7 +411,7 @@ def get_market_buzz_and_vc(db):
 
 
 def run():
-    log.info("执行 V10.0 Job1：真热点赛道 + 资金潜伏潜力赛道 + DeFiLlama 精确协议线索雷达...")
+    log.info("执行 V10.1 Job1：真热点赛道 + 资金潜伏潜力赛道 + DeFiLlama 精确协议线索雷达...")
     db = migrate_db_to_v10(notifier.load_local_db())
     db.setdefault("api_status", {})
 
@@ -412,10 +446,10 @@ def run():
     {{"keyword": "ai agent", "heat": 95, "reason": "具体链上热词与催化方向"}}
   ],
   "hot_tracks": [
-    {{"id": "真实赛道ID", "name": "热点赛道名", "source": "🔥热点爆发", "change_24h": 6.5, "reason": "为什么是当前最强热点赛道"}}
+    {{"id": "真实赛道ID", "name": "热点赛道名", "source": "热点爆发", "change_24h": 6.5, "reason": "为什么是当前最强热点赛道"}}
   ],
   "potential_tracks": [
-    {{"id": "潜力赛道ID", "name": "潜力赛道名", "source": "💎资金潜伏", "tvl_change_7d": 12.0, "reason": "为什么具备中周期价值埋伏潜力"}}
+    {{"id": "潜力赛道ID", "name": "潜力赛道名", "source": "资金潜伏", "tvl_change_7d": 12.0, "reason": "为什么具备中周期价值埋伏潜力"}}
   ],
   "allocation_matrix": [
     {{
@@ -462,21 +496,21 @@ def run():
             {
                 "id": c["id"],
                 "name": c["name"],
-                "source": "🔥热点爆发",
+                "source": "热点爆发",
                 "change_24h": round(float(c.get("market_cap_change_24h") or 0), 2),
                 "reason": "板块量价强势轮动",
             }
-            for c in cg_cats[:4]
+            for c in cg_cats[:5]
         ]
 
     if ai_pot_tracks:
         merged_pot = []
-        for pt in ai_pot_tracks[:4]:
-            if isinstance(pt, dict) and pt.get("name"):
+        for pt in ai_pot_tracks[:5]:
+            if isinstance(pt, dict) and pt.get("name") and not is_cex_protocol(str(pt["name"])):
                 merged_pot.append({
                     "id": str(pt.get("id") or pt["name"]).lower().replace(" ", "-"),
                     "name": str(pt["name"]),
-                    "source": str(pt.get("source") or "💎资金潜伏"),
+                    "source": str(pt.get("source") or "资金潜伏"),
                     "stage": "资金潜伏",
                     "tvl_change_7d": round(float(pt.get("tvl_change_7d") or 0.0), 2),
                     "reason": str(pt.get("reason") or "TVL与VC资金持续流入"),
@@ -498,18 +532,18 @@ def run():
 
     db["hot_keywords"] = ai_keywords
     db["keywords"] = ai_keywords
-    db["hot_tracks"] = ai_hot_tracks[:5]
+    db["hot_tracks"] = [t for t in ai_hot_tracks[:5] if isinstance(t, dict) and not is_cex_protocol(str(t.get("name") or ""))]
     db["allocation_matrix"] = allocation_matrix[:6]
 
     unified_tracks = []
-    for pick in (ai_hot_tracks[:4] + (db.get("potential_tracks") or [])[:4]):
+    for pick in (db["hot_tracks"][:4] + (db.get("potential_tracks") or [])[:4]):
         if not isinstance(pick, dict):
             continue
         tid = str(pick.get("id") or pick.get("name") or "").strip()
         tname = str(pick.get("name") or tid).strip()
-        if not tid or is_garbage_track(tid, tname):
+        if not tid or is_garbage_track(tid, tname) or is_cex_protocol(tname):
             continue
-        tsource = str(pick.get("source") or "🔥热点爆发")
+        tsource = str(pick.get("source") or "热点爆发")
         tchg = round(float(pick.get("change_24h") or pick.get("tvl_change_7d") or 0.0), 2)
         treason = str(pick.get("reason") or "资金持续流入")
         unified_tracks.append({
@@ -538,7 +572,7 @@ def run():
     db["tracks"] = unified_tracks[:8]
     bj_time = (datetime.now(timezone.utc) + timedelta(hours=8)).strftime("%Y-%m-%d %H:%M")
     db["alert"] = {
-        "title": "📡 V10.0 双轨赛道与真协议线索雷达已更新",
+        "title": "V10.1 双轨赛道与真协议线索雷达已更新",
         "content": f"热点赛道 {len(db['hot_tracks'])} 个 | 潜力赛道 {len(db['potential_tracks'])} 个 | 价值协议线索 {len(db.get('value_protocol_leads') or [])} 个",
         "time": bj_time,
     }
