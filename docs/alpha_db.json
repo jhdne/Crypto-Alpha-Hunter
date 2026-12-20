@@ -265,13 +265,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01858,
+      "live_price": 0.01872,
       "peak_price": 0.01987,
       "peak_roi_pct": 16.13,
-      "live_roi_pct": 8.59,
+      "live_roi_pct": 9.41,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        7.19,
         6.14,
         6.55,
         8.88,
@@ -282,7 +281,8 @@
         9.41,
         9.41,
         9.41,
-        8.59
+        8.59,
+        9.41
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -291,7 +291,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 8.59,
+      "effective_roi_pct": 9.41,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7464,7 +7464,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-20 13:01",
+  "updated_at": "2026-12-20 13:10",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7472,9 +7472,9 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 32.5,
-    "avg_roi_pct": -7.62,
+    "avg_roi_pct": -7.61,
     "payoff_ratio": 2.34,
-    "expectancy_pct": -7.64,
+    "expectancy_pct": -7.63,
     "total_tested": 80,
     "closed_count": 77,
     "best_pick": "$LONGCAT (+317.3%)",
@@ -7688,6 +7688,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "0x196Baa0913EC546E06678C21991ba936E44177C7",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x196b: 0x196Baa0913EC546E06678C21991ba936E44177C7 Elon Musk is back in Path of Exile 2, this time"
+    },
+    {
+      "symbol": "ULTIMATE",
+      "contract": "",
+      "chain_hint": "ethereum",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0x196b: 0x196Baa0913EC546E06678C21991ba936E44177C7 Elon Musk is back in Path of Exile 2, this time"
+    },
     {
       "symbol": "",
       "contract": "9f9vSV5U2yXmJJFuYBM46jqCKMBpcMgmmMLhkfAUpump",
@@ -7986,32 +8012,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_7e2mr8: 7e2mR8Y6V2h1JY7711BbjAQ2ccgUxY1M8Stn4ygKpump"
-    },
-    {
-      "symbol": "",
-      "contract": "0x7F6212b46dDe466c27997913C8012f0D6f21B5c1",
-      "chain_hint": "ethereum",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_0x7f62: 0x7F6212b46dDe466c27997913C8012f0D6f21B5c1"
-    },
-    {
-      "symbol": "",
-      "contract": "AvMFKuCV9oFwM1YBRe6MSRUeEfVhQPSsuDghWzCpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_avmfku: AvMFKuCV9oFwM1YBRe6MSRUeEfVhQPSsuDghWzCpump Built а lір-reading review dеѕk tοdаy.︇ Zoomed"
     }
   ],
   "x_adapter_status": [
