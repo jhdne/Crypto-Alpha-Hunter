@@ -180,91 +180,32 @@
     }
   </style>
 </head>
-<body class="min-h-screen flex flex-col lg:flex-row">
-
-  <!-- ================= Left Navigation Rail (Slim & Quiet) ================= -->
-  <aside class="surface-rail hidden lg:flex lg:flex-col lg:w-52 shrink-0 sticky top-0 h-screen select-none">
-    <!-- Brand -->
-    <div class="px-5 h-14 divider-b flex items-center gap-2.5">
-      <div class="w-6 h-6 rounded-md bg-emerald-500/15 flex items-center justify-center text-emerald-400 mono font-bold text-xs">
-        α
-      </div>
-      <span class="text-sm font-semibold tracking-tight text-slate-100">Alpha Hunter</span>
-      <span class="mono text-[10px] text-slate-500 ml-auto">V10</span>
-    </div>
-
-    <!-- Primary Workspaces -->
-    <nav class="p-2.5 flex-1 space-y-0.5" aria-label="主工作区导航">
-      <button type="button" data-nav="signals" onclick="switchView('signals')" class="nav-btn is-active w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs">
-        <span class="flex items-center gap-2.5">
-          <svg class="w-3.5 h-3.5 shrink-0 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-          <span>作战台</span>
-        </span>
-        <span id="nav-badge-signals" class="mono text-[10px] text-emerald-400">0</span>
-      </button>
-
-      <button type="button" data-nav="radar" onclick="switchView('radar')" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs">
-        <span class="flex items-center gap-2.5">
-          <svg class="w-3.5 h-3.5 shrink-0 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="5"/><line x1="12" y1="2" x2="12" y2="6"/></svg>
-          <span>赛道雷达</span>
-        </span>
-        <span id="nav-badge-radar" class="mono text-[10px] text-slate-500">0</span>
-      </button>
-
-      <button type="button" data-nav="lab" onclick="switchView('lab')" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs">
-        <span class="flex items-center gap-2.5">
-          <svg class="w-3.5 h-3.5 shrink-0 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 9V3"/><path d="M14 9V3"/><path d="M6.864 18.364A9 9 0 0 0 17.136 18.364L14 9h-4z"/></svg>
-          <span>进化实验室</span>
-        </span>
-        <span id="nav-badge-lab" class="mono text-[10px] text-slate-500">G1</span>
-      </button>
-
-      <button type="button" data-nav="ledger" onclick="switchView('ledger')" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs">
-        <span class="flex items-center gap-2.5">
-          <svg class="w-3.5 h-3.5 shrink-0 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-          <span>战绩账本</span>
-        </span>
-        <span id="nav-badge-ledger" class="mono text-[10px] text-slate-500">0</span>
-      </button>
-    </nav>
-
-    <!-- Quiet System Footer -->
-    <div class="px-4 py-3.5 divider-t space-y-2.5 text-[11px]">
-      <div class="flex items-center justify-between">
-        <span id="rail-source-badge" class="mono text-[10px] text-sky-400">检测中</span>
-        <span id="rail-updated-at" class="mono text-[10px] text-slate-500">--</span>
-      </div>
-      <div class="flex items-center gap-1.5">
-        <label class="flex-1 text-center cursor-pointer py-1.5 rounded-md bg-white/[0.04] hover:bg-white/[0.08] text-slate-400 hover:text-slate-200 transition">
-          导入 JSON
-          <input type="file" accept=".json" onchange="loadLocalJsonFile(event)" class="hidden" />
-        </label>
-        <button type="button" onclick="refreshLiveData()" class="px-2.5 py-1.5 rounded-md bg-white/[0.04] hover:bg-white/[0.08] text-slate-400 hover:text-slate-200 transition" title="重新拉取数据">
-          刷新
-        </button>
-      </div>
-    </div>
-  </aside>
-
-  <!-- ================= Main Workspace Column ================= -->
-  <div class="flex-1 flex flex-col min-w-0">
-
-    <!-- Ultra-Minimal Top Bar -->
-    <header class="surface-topbar sticky top-0 z-30 h-14 px-4 lg:px-8 flex items-center justify-between gap-4">
-      <div class="flex items-center gap-2.5 min-w-0">
-        <div class="lg:hidden w-6 h-6 rounded-md bg-emerald-500/15 flex items-center justify-center text-emerald-400 mono font-bold text-xs">α</div>
-        <h1 id="topbar-title" class="text-sm font-semibold text-slate-100 truncate">作战台</h1>
-      </div>
-
-      <div class="flex items-center gap-3 text-[11px] text-slate-400">
-        <span class="hidden sm:inline-flex items-center gap-1.5">
-          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-          <span id="top-time-pill" class="mono">--</span>
-        </span>
-        <button type="button" id="btn-demo-toggle" onclick="resetToDemoData()" class="hidden text-sky-400 hover:text-sky-300 transition">
-          恢复示例
-        </button>
-      </div>
+<body class="min-h-screen pb-20">
+    <!-- Sticky Top Command Bar -->
+    <header class="border-b border-slate-800/90 bg-[#070a0f]/95 sticky top-0 z-50 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-emerald-500/15 border border-emerald-500/40 flex items-center justify-center text-emerald-300 font-mono font-bold text-sm">α</div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <h1 class="text-sm sm:text-base font-bold text-slate-100 tracking-tight">Crypto Alpha Hunter</h1>
+                        <span class="font-mono text-[10px] px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/40 font-semibold">V10.0 DUAL-LANE</span>
+                    </div>
+                    <nav class="flex items-center gap-3 mt-0.5 text-[11px] text-slate-400">
+                        <a href="#sec-evolution" class="hover:text-slate-100 transition">双轨进化</a>
+                        <a href="#sec-watchlist" class="hover:text-amber-300 transition">候选池(0)</a>
+                        <a href="#sec-today" class="hover:text-emerald-300 transition">今日买点(0)</a>
+                        <a href="#sec-tracks" class="hover:text-sky-300 transition">双赛道雷达</a>
+                        <a href="#sec-history" class="hover:text-slate-100 transition">历史归档</a>
+                    </nav>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 flex-wrap">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] bg-[#0d131d] border border-slate-800 text-slate-200"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>多模型AI</span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] bg-[#0d131d] border border-slate-800 text-slate-200"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Tavily/CG</span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] bg-[#0d131d] border border-slate-800 text-slate-200"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>单调账本V10</span><span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] bg-[#0d131d] border border-slate-800 text-slate-200"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>飞书同步</span>
+                <span class="font-mono text-[11px] text-slate-300 bg-[#0d131d] px-2.5 py-1 rounded-md border border-slate-800">2026-12-20 18:41</span>
+                <a href="https://open.larksuite.com" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-100 text-xs font-medium border border-slate-700 transition">飞书控制台 ↗</a>
+            </div>
+        </div>
     </header>
 
     <!-- Mobile Navigation Bar -->
@@ -275,10 +216,69 @@
       <button type="button" data-nav="ledger" onclick="switchView('ledger')" class="nav-btn shrink-0 px-3 py-1.5 rounded-md text-xs">战绩账本</button>
     </nav>
 
-    <!-- Global Non-Blocking Error Banner -->
-    <div id="globalErrorBanner" class="hidden mx-4 lg:mx-8 mt-4 px-4 py-2.5 rounded-lg bg-rose-500/10 border border-rose-500/25 text-rose-200 text-xs flex items-center justify-between gap-3">
-      <span id="globalErrorText"></span>
-      <button type="button" onclick="dismissError()" class="text-rose-300 hover:text-white text-xs">关闭</button>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                
+    <div class="term-panel border-t-2 border-t-amber-500/80 rounded-xl p-5 flex flex-col justify-between gap-4">
+        <div>
+            <div class="flex flex-wrap items-start justify-between gap-2 pb-3 border-b border-slate-800/80">
+                <div>
+                    <div class="flex items-center gap-2 flex-wrap">
+                        <h3 class="text-sm font-bold text-slate-100">⚡ 极速热点轨 (Hot Pulse)</h3>
+                        <span class="font-mono text-[11px] px-2 py-0.5 rounded border font-semibold bg-amber-500/15 text-amber-300 border-amber-500/40">GEN #1</span>
+                    </div>
+                    <p class="text-xs text-slate-400 mt-0.5">m5/h1 放量加速度 · 真实买盘 · 分批移动止盈</p>
+                </div>
+                <div class="text-right font-mono text-[11px] text-slate-400">
+                    <div>账本累计 <strong class="text-slate-100">0</strong> 笔</div>
+                    <div>距下代进化 <span class="text-slate-200">0/5</span></div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-3 sm:grid-cols-6 gap-2 mt-3.5 font-mono">
+                <div class="p-2.5 rounded-lg bg-[#090d14] border border-slate-800/90">
+                    <div class="text-[11px] text-slate-400 font-sans">实盘胜率</div>
+                    <div class="text-sm font-bold text-slate-100 mt-0.5">0.0%</div>
+                </div>
+                <div class="p-2.5 rounded-lg bg-[#090d14] border border-slate-800/90">
+                    <div class="text-[11px] text-slate-400 font-sans">选币MFE</div>
+                    <div class="text-sm font-bold text-sky-300 mt-0.5">0.0%</div>
+                </div>
+                <div class="p-2.5 rounded-lg bg-[#090d14] border border-slate-800/90">
+                    <div class="text-[11px] text-slate-400 font-sans">利润捕获</div>
+                    <div class="text-sm font-bold text-emerald-300 mt-0.5">0.0%</div>
+                </div>
+                <div class="p-2.5 rounded-lg bg-[#090d14] border border-slate-800/90">
+                    <div class="text-[11px] text-slate-400 font-sans">单笔期望</div>
+                    <div class="text-sm font-bold text-emerald-400 mt-0.5">+0.0%</div>
+                </div>
+                <div class="p-2.5 rounded-lg bg-[#090d14] border border-slate-800/90">
+                    <div class="text-[11px] text-slate-400 font-sans">盈亏比</div>
+                    <div class="text-sm font-bold text-amber-300 mt-0.5">1.00</div>
+                </div>
+                <div class="p-2.5 rounded-lg bg-[#090d14] border border-slate-800/90">
+                    <div class="text-[11px] text-slate-400 font-sans">即刻打损</div>
+                    <div class="text-sm font-bold text-slate-200 mt-0.5">0%</div>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap gap-1.5 mt-3"><span class="font-mono text-[11px] px-2 py-0.5 rounded bg-[#090d14] border border-slate-800 text-slate-300">市值 $8W~$500W</span><span class="font-mono text-[11px] px-2 py-0.5 rounded bg-[#090d14] border border-slate-800 text-slate-300">5m加速 &gt;= 1.40x</span><span class="font-mono text-[11px] px-2 py-0.5 rounded bg-[#090d14] border border-slate-800 text-slate-300">1h买盘 &gt;= 54.0%</span><span class="font-mono text-[11px] px-2 py-0.5 rounded bg-[#090d14] border border-slate-800 text-slate-300">均笔 &gt;= $25</span><span class="font-mono text-[11px] px-2 py-0.5 rounded bg-[#090d14] border border-slate-800 text-slate-300">分批 +40% / 回撤 15%</span><span class="font-mono text-[11px] px-2 py-0.5 rounded bg-[#090d14] border border-slate-800 text-slate-300">止损 -18% · 36h</span></div>
+
+            <div class="mt-3 p-3 rounded-lg bg-[#090d14] border border-slate-800/80 text-xs leading-relaxed">
+                <div class="flex items-center justify-between text-[11px] text-slate-400 mb-1">
+                    <span class="font-semibold text-slate-300">最新进化归因</span>
+                    <span class="font-mono">尚未触发回测</span>
+                </div>
+                <p class="text-slate-300">V10.0 极速热点轨初始基线：m5/h1量价加速度 + 真实大单买盘 + 分批移动止盈。</p>
+            </div>
+        </div>
+
+        <details class="rounded-lg bg-[#090d14] border border-slate-800/90 px-3 py-2">
+            <summary class="cursor-pointer text-xs text-slate-300 hover:text-slate-100 font-medium flex items-center justify-between select-none">
+                <span>🔍 查看本轮筛选漏斗诊断（透明排障）</span>
+                <span class="font-mono text-[11px] text-slate-400">展开 ▾</span>
+            </summary>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-2"><div class="px-2.5 py-2 rounded bg-[#070a0f] border border-slate-800/90 text-center"><div class="text-[11px] text-slate-400">原始扫描</div><div class="font-mono text-sm mt-0.5 text-slate-200">121</div></div><div class="px-2.5 py-2 rounded bg-[#070a0f] border border-slate-800/90 text-center"><div class="text-[11px] text-slate-400">黑名单/去重</div><div class="font-mono text-sm mt-0.5 text-slate-400">13</div></div><div class="px-2.5 py-2 rounded bg-[#070a0f] border border-slate-800/90 text-center"><div class="text-[11px] text-slate-400">市值/LP拦截</div><div class="font-mono text-sm mt-0.5 text-slate-400">75</div></div><div class="px-2.5 py-2 rounded bg-[#070a0f] border border-slate-800/90 text-center"><div class="text-[11px] text-slate-400">5m/1h买点拦</div><div class="font-mono text-sm mt-0.5 text-amber-300">32</div></div><div class="px-2.5 py-2 rounded bg-[#070a0f] border border-slate-800/90 text-center"><div class="text-[11px] text-slate-400">合约审计拦</div><div class="font-mono text-sm mt-0.5 text-rose-300">0</div></div><div class="px-2.5 py-2 rounded bg-[#070a0f] border border-slate-800/90 text-center"><div class="text-[11px] text-slate-400">AI快审否决</div><div class="font-mono text-sm mt-0.5 text-rose-300">1</div></div><div class="px-2.5 py-2 rounded bg-[#070a0f] border border-slate-800/90 text-center"><div class="text-[11px] text-slate-400">最终入选</div><div class="font-mono text-sm mt-0.5 text-emerald-300 font-bold">0</div></div></div>
+        </details>
     </div>
 
     <!-- Main Scrollable Viewport -->
@@ -327,9 +327,16 @@
           </div>
         </div>
 
-        <!-- Signals / Watchlist Grid Container -->
-        <div id="signals-content-area" class="grid grid-cols-1 xl:grid-cols-2 gap-4"></div>
-      </section>
+        <details class="rounded-lg bg-[#090d14] border border-slate-800/90 px-3 py-2">
+            <summary class="cursor-pointer text-xs text-slate-300 hover:text-slate-100 font-medium flex items-center justify-between select-none">
+                <span>🔍 查看本轮筛选漏斗诊断（透明排障）</span>
+                <span class="font-mono text-[11px] text-slate-400">展开 ▾</span>
+            </summary>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-2"><div class="px-2.5 py-2 rounded bg-[#070a0f] border border-slate-800/90 text-center"><div class="text-[11px] text-slate-400">候选池巡检</div><div class="font-mono text-sm mt-0.5 text-sky-300">0</div></div><div class="px-2.5 py-2 rounded bg-[#070a0f] border border-slate-800/90 text-center"><div class="text-[11px] text-slate-400">候选池晋级</div><div class="font-mono text-sm mt-0.5 text-emerald-300 font-bold">0</div></div><div class="px-2.5 py-2 rounded bg-[#070a0f] border border-slate-800/90 text-center"><div class="text-[11px] text-slate-400">新协议扫描</div><div class="font-mono text-sm mt-0.5 text-slate-200">21</div></div><div class="px-2.5 py-2 rounded bg-[#070a0f] border border-slate-800/90 text-center"><div class="text-[11px] text-slate-400">市值/池龄拦</div><div class="font-mono text-sm mt-0.5 text-slate-400">6</div></div><div class="px-2.5 py-2 rounded bg-[#070a0f] border border-slate-800/90 text-center"><div class="text-[11px] text-slate-400">基本面未过</div><div class="font-mono text-sm mt-0.5 text-amber-300">7</div></div><div class="px-2.5 py-2 rounded bg-[#070a0f] border border-slate-800/90 text-center"><div class="text-[11px] text-slate-400">3-Agent淘汰</div><div class="font-mono text-sm mt-0.5 text-rose-300">0</div></div><div class="px-2.5 py-2 rounded bg-[#070a0f] border border-slate-800/90 text-center"><div class="text-[11px] text-slate-400">新入候选池</div><div class="font-mono text-sm mt-0.5 text-amber-300 font-bold">0</div></div><div class="px-2.5 py-2 rounded bg-[#070a0f] border border-slate-800/90 text-center"><div class="text-[11px] text-slate-400">直推买点</div><div class="font-mono text-sm mt-0.5 text-emerald-300 font-bold">0</div></div></div>
+        </details>
+    </div>
+    
+            </div>
 
       <!-- =========================================================
            VIEW 2: SECTOR & INTELLIGENCE RADAR
