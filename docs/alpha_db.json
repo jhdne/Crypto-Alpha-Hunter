@@ -265,13 +265,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01856,
+      "live_price": 0.01853,
       "peak_price": 0.01987,
       "peak_roi_pct": 16.13,
-      "live_roi_pct": 8.47,
+      "live_roi_pct": 8.3,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        8.59,
         9.41,
         8.88,
         8.07,
@@ -282,7 +281,8 @@
         8.07,
         8.65,
         7.6,
-        8.47
+        8.47,
+        8.3
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -291,7 +291,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 8.47,
+      "effective_roi_pct": 8.3,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7464,7 +7464,7 @@
       "reason": "板块量能温和放大，早期资金净流入居前"
     }
   ],
-  "updated_at": "2026-12-20 14:50",
+  "updated_at": "2026-12-20 15:01",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7688,6 +7688,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "GsuhvbhfQc9G5kdVLbYGrTatWkdwY4AziZxvVciSpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_gsuhvb: GsuhvbhfQc9G5kdVLbYGrTatWkdwY4AziZxvVciSpump two antennae, zero thoughts, max signal."
+    },
+    {
+      "symbol": "",
+      "contract": "4AAZxBDv1cs5Eo6srhu73ZhW4kiYU5B98KLeagm4pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4aazxb: 4AAZxBDv1cs5Eo6srhu73ZhW4kiYU5B98KLeagm4pump An economy of autonomous minds, built to reac"
+    },
     {
       "symbol": "",
       "contract": "3VuvNb9pKoFRQgCwSrfmAgDAa99EySTAJEPGfHKGETCH",
@@ -7986,32 +8012,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_76m1xz: 76m1xzM2osoTsSLHV9gJz9NRHtwneG56iguEJerqpump"
-    },
-    {
-      "symbol": "",
-      "contract": "Co5KwSRHV4PWwfnFs5z9teBaSFmrXVzKihwaPsy5pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_co5kws: Co5KwSRHV4PWwfnFs5z9teBaSFmrXVzKihwaPsy5pump The world's first fully autonomous AI-run mem"
-    },
-    {
-      "symbol": "",
-      "contract": "3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3dhmm1: 3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump JAPAN’S ANSWER TO MOO DENG 🦛🍖 meet nikumaru ("
     }
   ],
   "x_adapter_status": [
@@ -8035,7 +8035,7 @@
     {
       "name": "public_x_bridge",
       "ok": true,
-      "count": 26
+      "count": 27
     }
   ],
   "x_narratives": [],
