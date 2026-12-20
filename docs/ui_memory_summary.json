@@ -1,0 +1,651 @@
+{
+  "schema_version": 10,
+  "updated_at": "2026-12-20 18:54",
+  "stats": {
+    "cases_count": 113,
+    "rejections_count": 1500,
+    "missed_alpha_count": 120,
+    "v10_active_playbooks": 0,
+    "legacy_isolated_playbooks": 30
+  },
+  "playbooks": [
+    {
+      "id": "pb_defense_1",
+      "mode": "defense",
+      "title": "高风险避坑",
+      "condition_desc": "当样本市值超过100万且买盘比例超过55%时触发",
+      "conditions": {
+        "min_mc_wan": 100.0,
+        "min_buy_ratio": 55.0
+      },
+      "action": "penalize",
+      "score_delta": -6.0,
+      "hits": 24,
+      "wins": 19,
+      "win_rate": 0.792,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_offense_2",
+      "mode": "offense",
+      "title": "二波洗盘突破豁免",
+      "condition_desc": "币龄>24小时、买盘占比>=55%且流动性>=3万时，豁免6小时深洗盘拦截",
+      "conditions": {
+        "min_pool_age_hours": 24.0,
+        "min_liq_wan": 3.0,
+        "min_buy_ratio": 55.0,
+        "min_chg_1h": 1.0
+      },
+      "action": "exempt_deadcat",
+      "score_delta": 5.0,
+      "hits": 5,
+      "wins": 1,
+      "win_rate": 0.2,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_3",
+      "mode": "defense",
+      "title": "高波动风险规避",
+      "condition_desc": "当24小时内涨幅超过1000%时触发降权/避坑",
+      "conditions": {
+        "min_chg_24h": 1000.0
+      },
+      "action": "avoid",
+      "score_delta": -10.0,
+      "hits": 23,
+      "wins": 18,
+      "win_rate": 0.783,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_4",
+      "mode": "defense",
+      "title": "高买盘风险规避",
+      "condition_desc": "当买盘比例超过60%时触发降权/避坑",
+      "conditions": {
+        "min_buy_ratio": 60.0
+      },
+      "action": "avoid",
+      "score_delta": -8.0,
+      "hits": 46,
+      "wins": 32,
+      "win_rate": 0.696,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_5",
+      "mode": "defense",
+      "title": "风险预警",
+      "condition_desc": "市值低于25万且买盘比例超过55%的资产",
+      "conditions": {
+        "min_mc_wan": 200.0,
+        "min_buy_ratio": 55.0
+      },
+      "action": "penalize",
+      "score_delta": -6.0,
+      "hits": 8,
+      "wins": 5,
+      "win_rate": 0.625,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_6",
+      "mode": "defense",
+      "title": "高风险样本规避",
+      "condition_desc": "当样本市值超过100万，买盘比例超过60%，24小时涨幅超过1000%时触发。",
+      "conditions": {
+        "min_mc_wan": 100.0,
+        "min_chg_24h": 1000.0,
+        "min_buy_ratio": 60.0
+      },
+      "action": "avoid",
+      "score_delta": -10.0,
+      "hits": 4,
+      "wins": 3,
+      "win_rate": 0.75,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_7",
+      "mode": "defense",
+      "title": "风险规避",
+      "condition_desc": "当样本市值低于200.0万且买盘比例超过55.0%时触发",
+      "conditions": {
+        "min_mc_wan": 200.0,
+        "min_buy_ratio": 55.0
+      },
+      "action": "penalize",
+      "score_delta": -6.0,
+      "hits": 8,
+      "wins": 5,
+      "win_rate": 0.625,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_8",
+      "mode": "defense",
+      "title": "极微盘避坑",
+      "condition_desc": "当投资标的市值低于15万时触发",
+      "conditions": {
+        "min_mc_wan": 15.0
+      },
+      "action": "avoid",
+      "score_delta": -5.0,
+      "hits": 75,
+      "wins": 56,
+      "win_rate": 0.747,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_9",
+      "mode": "defense",
+      "title": "极端涨幅限制",
+      "condition_desc": "当资产24小时内涨幅超过1500%时触发。",
+      "conditions": {
+        "min_chg_24h": 1500.0
+      },
+      "action": "penalize",
+      "score_delta": -10.0,
+      "hits": 16,
+      "wins": 12,
+      "win_rate": 0.75,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_10",
+      "mode": "defense",
+      "title": "高市值风险规避",
+      "condition_desc": "当资产市值超过200万且买盘比例超过55%时触发",
+      "conditions": {
+        "min_mc_wan": 200.0,
+        "min_buy_ratio": 55.0
+      },
+      "action": "penalize",
+      "score_delta": -6.0,
+      "hits": 8,
+      "wins": 5,
+      "win_rate": 0.625,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_11",
+      "mode": "defense",
+      "title": "极端买盘比例规避",
+      "condition_desc": "当买盘比例超过65%时触发降权/避坑",
+      "conditions": {
+        "min_buy_ratio": 65.0
+      },
+      "action": "avoid",
+      "score_delta": -8.0,
+      "hits": 32,
+      "wins": 19,
+      "win_rate": 0.594,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_12",
+      "mode": "defense",
+      "title": "亏损样本限制",
+      "condition_desc": "当样本24小时涨幅超过1500%时触发",
+      "conditions": {
+        "min_chg_24h": 1500.0
+      },
+      "action": "penalize",
+      "score_delta": -8.0,
+      "hits": 16,
+      "wins": 12,
+      "win_rate": 0.75,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_13",
+      "mode": "defense",
+      "title": "高市值亏损规避",
+      "condition_desc": "当Meme高市值段均值亏损时触发",
+      "conditions": {
+        "min_mc_wan": 200.0
+      },
+      "action": "penalize",
+      "score_delta": -5.0,
+      "hits": 10,
+      "wins": 5,
+      "win_rate": 0.5,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_14",
+      "mode": "defense",
+      "title": "极微盘表现不佳规避",
+      "condition_desc": "当极微盘表现不佳时",
+      "conditions": {
+        "min_mc_wan": 25.0
+      },
+      "action": "avoid",
+      "score_delta": -4.0,
+      "hits": 71,
+      "wins": 52,
+      "win_rate": 0.732,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_15",
+      "mode": "defense",
+      "title": "高追样本亏损规避",
+      "condition_desc": "当24h涨幅上限触发亏损时触发",
+      "conditions": {
+        "min_chg_24h": 10.0
+      },
+      "action": "penalize",
+      "score_delta": -3.0,
+      "hits": 59,
+      "wins": 47,
+      "win_rate": 0.797,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_16",
+      "mode": "defense",
+      "title": "收紧仓位",
+      "condition_desc": "当市值低于200万且买盘比例超过55%时触发。",
+      "conditions": {
+        "min_mc_wan": 200.0,
+        "min_buy_ratio": 55.0
+      },
+      "action": "penalize",
+      "score_delta": -6.0,
+      "hits": 8,
+      "wins": 5,
+      "win_rate": 0.625,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_17",
+      "mode": "defense",
+      "title": "市值门槛",
+      "condition_desc": "市值低于15万时触发",
+      "conditions": {
+        "min_mc_wan": 15.0
+      },
+      "action": "avoid",
+      "score_delta": -5.0,
+      "hits": 75,
+      "wins": 56,
+      "win_rate": 0.747,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_18",
+      "mode": "defense",
+      "title": "买盘比例限制",
+      "condition_desc": "当样本买盘比例超过55%时触发",
+      "conditions": {
+        "min_buy_ratio": 55.0
+      },
+      "action": "avoid",
+      "score_delta": -5.0,
+      "hits": 78,
+      "wins": 60,
+      "win_rate": 0.769,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_19",
+      "mode": "defense",
+      "title": "市值门槛提升",
+      "condition_desc": "当投资标的市值低于预设门槛时触发",
+      "conditions": {
+        "min_mc_wan": 25.0
+      },
+      "action": "penalize",
+      "score_delta": -3.0,
+      "hits": 71,
+      "wins": 52,
+      "win_rate": 0.732,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_21",
+      "mode": "defense",
+      "title": "收紧Meme投资",
+      "condition_desc": "当Meme资产市值段均值亏损时触发",
+      "conditions": {
+        "min_mc_wan": 200.0
+      },
+      "action": "penalize",
+      "score_delta": -5.0,
+      "hits": 10,
+      "wins": 5,
+      "win_rate": 0.5,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_22",
+      "mode": "defense",
+      "title": "提高极微盘门槛",
+      "condition_desc": "当极微盘表现不佳时触发",
+      "conditions": {
+        "min_mc_wan": 25.0
+      },
+      "action": "penalize",
+      "score_delta": -3.0,
+      "hits": 71,
+      "wins": 52,
+      "win_rate": 0.732,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_23",
+      "mode": "defense",
+      "title": "限制高追样本",
+      "condition_desc": "当24小时涨幅上限过高时触发",
+      "conditions": {
+        "min_chg_24h": 1000.0
+      },
+      "action": "penalize",
+      "score_delta": -4.0,
+      "hits": 23,
+      "wins": 18,
+      "win_rate": 0.783,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_24",
+      "mode": "defense",
+      "title": "亏损样本处理",
+      "condition_desc": "当样本24小时涨幅超过100%时触发",
+      "conditions": {
+        "min_chg_24h": 100.0
+      },
+      "action": "penalize",
+      "score_delta": -5.0,
+      "hits": 41,
+      "wins": 34,
+      "win_rate": 0.829,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_25",
+      "mode": "defense",
+      "title": "避免高风险样本",
+      "condition_desc": "当样本市值低于15万且24小时涨幅超过27.3%时触发",
+      "conditions": {
+        "min_mc_wan": 200.0,
+        "max_buy_ratio": 55.0
+      },
+      "action": "penalize",
+      "score_delta": -6.0,
+      "hits": 2,
+      "wins": 0,
+      "win_rate": 0.5,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_26",
+      "mode": "defense",
+      "title": "市值门槛调整",
+      "condition_desc": "当交易对象市值低于25万时触发。",
+      "conditions": {
+        "min_mc_wan": 25000.0
+      },
+      "action": "penalize",
+      "score_delta": -1.5,
+      "hits": 0,
+      "wins": 0,
+      "win_rate": 0.5,
+      "active": true,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_27",
+      "mode": "defense",
+      "title": "止损规则",
+      "condition_desc": "单笔亏损超过市值5%或24小时涨幅超过1500%",
+      "conditions": {
+        "min_chg_24h": 1500.0
+      },
+      "action": "penalize",
+      "score_delta": -5.0,
+      "hits": 16,
+      "wins": 12,
+      "win_rate": 0.75,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_28",
+      "mode": "defense",
+      "title": "降权规则",
+      "condition_desc": "当投资市值超过100万，买盘比例超过65%，24小时涨幅超过1000%时触发。",
+      "conditions": {
+        "min_mc_wan": 100.0,
+        "min_chg_24h": 1000.0,
+        "min_buy_ratio": 65.0
+      },
+      "action": "penalize",
+      "score_delta": -10.0,
+      "hits": 4,
+      "wins": 3,
+      "win_rate": 0.75,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_29",
+      "mode": "defense",
+      "title": "止损保护",
+      "condition_desc": "当样本买盘比例超过55%时触发",
+      "conditions": {
+        "min_buy_ratio": 55.0
+      },
+      "action": "penalize",
+      "score_delta": -5.0,
+      "hits": 78,
+      "wins": 60,
+      "win_rate": 0.769,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_30",
+      "mode": "defense",
+      "title": "高涨幅避坑",
+      "condition_desc": "当24小时内涨幅超过预设上限时触发降权/避坑。",
+      "conditions": {
+        "min_chg_24h": 1000.0
+      },
+      "action": "avoid",
+      "score_delta": -10.0,
+      "hits": 23,
+      "wins": 18,
+      "win_rate": 0.783,
+      "active": false,
+      "legacy": true
+    },
+    {
+      "id": "pb_defense_31",
+      "mode": "defense",
+      "title": "低市值避坑",
+      "condition_desc": "当样本市值低于25万时触发",
+      "conditions": {
+        "min_mc_wan": 25.0
+      },
+      "action": "avoid",
+      "score_delta": -5.0,
+      "hits": 71,
+      "wins": 52,
+      "win_rate": 0.732,
+      "active": false,
+      "legacy": true
+    }
+  ],
+  "recent_missed_alpha": [
+    {
+      "symbol": "SEED",
+      "chain": "base",
+      "chg_24h": 132.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 747.5375501543283,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(53.0% < 53.4%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 12:13"
+    },
+    {
+      "symbol": "MEH",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 213768.015,
+      "chg_7d": 0.0,
+      "pool_age_hours": 36.248536776767835,
+      "stage": "mc_liq",
+      "detail": "市值($578.26万)或流动性($18.8万)超出当前闸门",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 16:49"
+    },
+    {
+      "symbol": "FLOKIMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 341.689,
+      "chg_7d": 0.0,
+      "pool_age_hours": 39.38187010731962,
+      "stage": "mc_liq",
+      "detail": "市值($871.59万)或流动性($23.13万)超出当前闸门",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 16:49"
+    },
+    {
+      "symbol": "MEH",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 332929.568,
+      "chg_7d": 0.0,
+      "pool_age_hours": 37.485885077317555,
+      "stage": "mc_liq",
+      "detail": "市值($578.26万)或流动性($18.8万)超出当前闸门",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 18:03"
+    },
+    {
+      "symbol": "ETHER",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 1096.076,
+      "chg_7d": 0.0,
+      "pool_age_hours": 34.11588509016567,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +802.2%, 5m加速 1.0x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 18:03"
+    },
+    {
+      "symbol": "FLOKIMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 361.233,
+      "chg_7d": 0.0,
+      "pool_age_hours": 40.61921840588252,
+      "stage": "mc_liq",
+      "detail": "市值($871.59万)或流动性($23.13万)超出当前闸门",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 18:03"
+    },
+    {
+      "symbol": "PNUT",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 100.658,
+      "chg_7d": 0.0,
+      "pool_age_hours": 18714.949438983134,
+      "stage": "mc_liq",
+      "detail": "市值($589.53万)或流动性($89.32万)超出当前闸门",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 18:03"
+    },
+    {
+      "symbol": "MEH",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 224614.44,
+      "chg_7d": 0.0,
+      "pool_age_hours": 38.279759906199246,
+      "stage": "mc_liq",
+      "detail": "市值($578.26万)或流动性($18.8万)超出当前闸门",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 18:51"
+    },
+    {
+      "symbol": "ETHER",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 832.813,
+      "chg_7d": 0.0,
+      "pool_age_hours": 34.90975991249084,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +789.6%, 5m加速 0.7x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 18:51"
+    },
+    {
+      "symbol": "PEPEMAS",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 459.645,
+      "chg_7d": 0.0,
+      "pool_age_hours": 44.59476459165414,
+      "stage": "hot_timing",
+      "detail": "疑似微额机器人刷单(1h均笔$21.0 < $25)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 18:51"
+    },
+    {
+      "symbol": "FLOKIMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 322.849,
+      "chg_7d": 0.0,
+      "pool_age_hours": 41.413093235757614,
+      "stage": "mc_liq",
+      "detail": "市值($871.59万)或流动性($23.13万)超出当前闸门",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 18:51"
+    },
+    {
+      "symbol": "PNUT",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 100.111,
+      "chg_7d": 0.0,
+      "pool_age_hours": 18715.743097888033,
+      "stage": "mc_liq",
+      "detail": "市值($589.53万)或流动性($89.32万)超出当前闸门",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 18:51"
+    }
+  ]
+}
