@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-20 19:15",
+  "updated_at": "2026-12-20 19:23",
   "stats": {
     "cases_count": 113,
     "rejections_count": 1500,
@@ -505,65 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "SEED",
-      "chain": "base",
-      "chg_24h": 132.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 747.5375501543283,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(53.0% < 53.4%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-20 12:13"
-    },
-    {
-      "symbol": "MEH",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 213768.015,
-      "chg_7d": 0.0,
-      "pool_age_hours": 36.248536776767835,
-      "stage": "mc_liq",
-      "detail": "市值($578.26万)或流动性($18.8万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-20 16:49"
-    },
-    {
-      "symbol": "FLOKIMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 341.689,
-      "chg_7d": 0.0,
-      "pool_age_hours": 39.38187010731962,
-      "stage": "mc_liq",
-      "detail": "市值($871.59万)或流动性($23.13万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-20 16:49"
-    },
-    {
-      "symbol": "MEH",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 332929.568,
-      "chg_7d": 0.0,
-      "pool_age_hours": 37.485885077317555,
-      "stage": "mc_liq",
-      "detail": "市值($578.26万)或流动性($18.8万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-20 18:03"
-    },
-    {
-      "symbol": "ETHER",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 1096.076,
-      "chg_7d": 0.0,
-      "pool_age_hours": 34.11588509016567,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +802.2%, 5m加速 1.0x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-20 18:03"
-    },
-    {
       "symbol": "FLOKIMAS",
       "chain": "eth",
       "track_lane": "hot",
@@ -646,6 +587,66 @@
       "detail": "市值($589.53万)或流动性($89.32万)超出当前闸门",
       "had_x_signal": false,
       "recorded_at": "2026-12-20 18:51"
+    },
+    {
+      "symbol": "MEH",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 28043.803,
+      "chg_7d": 0.0,
+      "pool_age_hours": 38.77124093029234,
+      "stage": "hot_timing",
+      "detail": "6h深跌崩盘(-78.0%)，拒绝接飞刀",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 19:20"
+    },
+    {
+      "symbol": "ETHER",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 669.295,
+      "chg_7d": 0.0,
+      "pool_age_hours": 35.40124093592167,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +636.8%, 5m加速 0.6x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 19:20"
+    },
+    {
+      "symbol": "PEPEMAS",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 452.852,
+      "chg_7d": 0.0,
+      "pool_age_hours": 45.08624539415042,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(48.9% < 54.0%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 19:20"
+    },
+    {
+      "symbol": "FLOKIMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 248.669,
+      "chg_7d": 0.0,
+      "pool_age_hours": 41.90457425998317,
+      "stage": "mc_liq",
+      "detail": "市值($871.59万)或流动性($23.13万)超出当前闸门",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 19:20"
+    },
+    {
+      "symbol": "PNUT",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 102.263,
+      "chg_7d": 0.0,
+      "pool_age_hours": 18716.23457868735,
+      "stage": "mc_liq",
+      "detail": "市值($589.53万)或流动性($89.32万)超出当前闸门",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 19:20"
     }
   ]
 }
