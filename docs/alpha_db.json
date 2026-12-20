@@ -265,13 +265,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01872,
+      "live_price": 0.01866,
       "peak_price": 0.01987,
       "peak_roi_pct": 16.13,
-      "live_roi_pct": 9.41,
+      "live_roi_pct": 9.06,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        11.63,
         11.34,
         9.64,
         10.52,
@@ -282,7 +281,8 @@
         10.05,
         9.82,
         9.41,
-        9.41
+        9.41,
+        9.06
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -291,7 +291,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 9.41,
+      "effective_roi_pct": 9.06,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7464,7 +7464,7 @@
       "reason": "Reality Ecosystem概念兴起，虚拟现实应用前景广阔"
     }
   ],
-  "updated_at": "2026-12-20 09:50",
+  "updated_at": "2026-12-20 10:00",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7688,6 +7688,32 @@
     }
   ],
   "x_hot_tokens": [
+    {
+      "symbol": "",
+      "contract": "6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_6feqwt: 6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH"
+    },
+    {
+      "symbol": "",
+      "contract": "0xB2000000000000000000004142e2a7F3734B2487",
+      "chain_hint": "base",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xb200: 0xB2000000000000000000004142e2a7F3734B2487"
+    },
     {
       "symbol": "",
       "contract": "GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump",
@@ -7986,32 +8012,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_9ey1gm: 9ey1Gmz9391ptEEiBDLJCg5JAVjQZ1faAeYxusBwpump Boobillions ($BOOBILLIONS) turns a neon-pink "
-    },
-    {
-      "symbol": "BOOBILLIONS",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_9ey1gm: 9ey1Gmz9391ptEEiBDLJCg5JAVjQZ1faAeYxusBwpump Boobillions ($BOOBILLIONS) turns a neon-pink "
-    },
-    {
-      "symbol": "",
-      "contract": "EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_eya6cr: EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump Santana, the festive anime AI agent, is now b"
     }
   ],
   "x_adapter_status": [
