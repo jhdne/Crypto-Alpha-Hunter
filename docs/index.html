@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Crypto Alpha Hunter V10.0 · 双轨量化投研终端</title>
+  <title>Crypto Alpha Hunter V10.1 · 双轨量化投研终端</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,11 +16,11 @@
       --bg-rail: #0a0d14;
       --bg-surface: #0f131c;
       --bg-surface-hover: #141a26;
-      --border-hairline: rgba(255, 255, 255, 0.06);
-      --border-strong: rgba(255, 255, 255, 0.12);
+      --border-hairline: rgba(255, 255, 255, 0.07);
+      --border-strong: rgba(255, 255, 255, 0.14);
       --text-primary: #f8fafc;
-      --text-secondary: #8b95a5;
-      --text-muted: #525d70;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
       --accent-emerald: #10b981;
       --accent-rose: #f43f5e;
       --accent-amber: #f59e0b;
@@ -46,14 +46,24 @@
       font-variant-numeric: tabular-nums;
     }
 
-    /* Flat Surface Hierarchy (Zero Nested Box Clutter) */
+    /* High-contrast native dropdowns on Windows/Chrome */
+    select {
+      background-color: #0f131c;
+      color: #f8fafc;
+    }
+    select option {
+      background-color: #0f131c;
+      color: #f8fafc;
+    }
+
+    /* Flat Surface Hierarchy */
     .surface-rail {
       background-color: var(--bg-rail);
       border-right: 1px solid var(--border-hairline);
     }
 
     .surface-topbar {
-      background-color: rgba(8, 10, 15, 0.86);
+      background-color: rgba(8, 10, 15, 0.88);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-hairline);
     }
@@ -85,16 +95,16 @@
 
     .nav-btn:hover {
       color: var(--text-primary);
-      background-color: rgba(255, 255, 255, 0.035);
+      background-color: rgba(255, 255, 255, 0.04);
     }
 
     .nav-btn.is-active {
       color: #ffffff;
-      background-color: rgba(255, 255, 255, 0.07);
+      background-color: rgba(255, 255, 255, 0.08);
       font-weight: 600;
     }
 
-    /* Level-1 Underline Tabs (Replaces Heavy Boxed Tab Groups) */
+    /* Level-1 Underline Tabs */
     .tab-underline {
       position: relative;
       color: var(--text-secondary);
@@ -131,12 +141,12 @@
 
     .seg-btn:hover {
       color: var(--text-primary);
-      background-color: rgba(255, 255, 255, 0.04);
+      background-color: rgba(255, 255, 255, 0.05);
     }
 
     .seg-btn.is-active {
       color: #ffffff;
-      background-color: rgba(255, 255, 255, 0.09);
+      background-color: rgba(255, 255, 255, 0.11);
       font-weight: 500;
     }
 
@@ -148,7 +158,7 @@
 
     /* Slide-over Drawer */
     .drawer-backdrop {
-      background: rgba(3, 5, 10, 0.68);
+      background: rgba(3, 5, 10, 0.72);
       backdrop-filter: blur(4px);
     }
 
@@ -182,7 +192,7 @@
 </head>
 <body class="min-h-screen flex flex-col lg:flex-row">
 
-  <!-- ================= Left Navigation Rail (Slim & Quiet) ================= -->
+  <!-- ================= Left Navigation Rail ================= -->
   <aside class="surface-rail hidden lg:flex lg:flex-col lg:w-52 shrink-0 sticky top-0 h-screen select-none">
     <!-- Brand -->
     <div class="px-5 h-14 divider-b flex items-center gap-2.5">
@@ -190,14 +200,14 @@
         α
       </div>
       <span class="text-sm font-semibold tracking-tight text-slate-100">Alpha Hunter</span>
-      <span class="mono text-[10px] text-slate-500 ml-auto">V10</span>
+      <span class="mono text-[10px] text-slate-400 ml-auto">V10.1</span>
     </div>
 
     <!-- Primary Workspaces -->
     <nav class="p-2.5 flex-1 space-y-0.5" aria-label="主工作区导航">
       <button type="button" data-nav="signals" onclick="switchView('signals')" class="nav-btn is-active w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs">
         <span class="flex items-center gap-2.5">
-          <svg class="w-3.5 h-3.5 shrink-0 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <svg class="w-3.5 h-3.5 shrink-0 opacity-85" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
           <span>作战台</span>
         </span>
         <span id="nav-badge-signals" class="mono text-[10px] text-emerald-400">0</span>
@@ -205,41 +215,41 @@
 
       <button type="button" data-nav="radar" onclick="switchView('radar')" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs">
         <span class="flex items-center gap-2.5">
-          <svg class="w-3.5 h-3.5 shrink-0 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="5"/><line x1="12" y1="2" x2="12" y2="6"/></svg>
+          <svg class="w-3.5 h-3.5 shrink-0 opacity-85" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="5"/><line x1="12" y1="2" x2="12" y2="6"/></svg>
           <span>赛道雷达</span>
         </span>
-        <span id="nav-badge-radar" class="mono text-[10px] text-slate-500">0</span>
+        <span id="nav-badge-radar" class="mono text-[10px] text-slate-400">0</span>
       </button>
 
       <button type="button" data-nav="lab" onclick="switchView('lab')" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs">
         <span class="flex items-center gap-2.5">
-          <svg class="w-3.5 h-3.5 shrink-0 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 9V3"/><path d="M14 9V3"/><path d="M6.864 18.364A9 9 0 0 0 17.136 18.364L14 9h-4z"/></svg>
+          <svg class="w-3.5 h-3.5 shrink-0 opacity-85" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 9V3"/><path d="M14 9V3"/><path d="M6.864 18.364A9 9 0 0 0 17.136 18.364L14 9h-4z"/></svg>
           <span>进化实验室</span>
         </span>
-        <span id="nav-badge-lab" class="mono text-[10px] text-slate-500">G1</span>
+        <span id="nav-badge-lab" class="mono text-[10px] text-slate-400">G1</span>
       </button>
 
       <button type="button" data-nav="ledger" onclick="switchView('ledger')" class="nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs">
         <span class="flex items-center gap-2.5">
-          <svg class="w-3.5 h-3.5 shrink-0 opacity-80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          <svg class="w-3.5 h-3.5 shrink-0 opacity-85" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
           <span>战绩账本</span>
         </span>
-        <span id="nav-badge-ledger" class="mono text-[10px] text-slate-500">0</span>
+        <span id="nav-badge-ledger" class="mono text-[10px] text-slate-400">0</span>
       </button>
     </nav>
 
-    <!-- Quiet System Footer -->
+    <!-- System Footer -->
     <div class="px-4 py-3.5 divider-t space-y-2.5 text-[11px]">
-      <div class="flex items-center justify-between">
-        <span id="rail-source-badge" class="mono text-[10px] text-sky-400">检测中</span>
-        <span id="rail-updated-at" class="mono text-[10px] text-slate-500">--</span>
+      <div class="flex items-center justify-between gap-2">
+        <span id="rail-source-badge" class="mono text-[10px] text-sky-400">加载中</span>
+        <span id="rail-updated-at" class="mono text-[10px] text-slate-400 truncate">--</span>
       </div>
       <div class="flex items-center gap-1.5">
-        <label class="flex-1 text-center cursor-pointer py-1.5 rounded-md bg-white/[0.04] hover:bg-white/[0.08] text-slate-400 hover:text-slate-200 transition">
+        <label class="flex-1 text-center cursor-pointer py-1.5 rounded-md bg-white/[0.05] hover:bg-white/[0.1] text-slate-300 hover:text-white transition">
           导入 JSON
           <input type="file" accept=".json" onchange="loadLocalJsonFile(event)" class="hidden" />
         </label>
-        <button type="button" onclick="refreshLiveData()" class="px-2.5 py-1.5 rounded-md bg-white/[0.04] hover:bg-white/[0.08] text-slate-400 hover:text-slate-200 transition" title="重新拉取数据">
+        <button type="button" onclick="refreshLiveData()" class="px-2.5 py-1.5 rounded-md bg-white/[0.05] hover:bg-white/[0.1] text-slate-300 hover:text-white transition" title="重新拉取数据">
           刷新
         </button>
       </div>
@@ -249,20 +259,21 @@
   <!-- ================= Main Workspace Column ================= -->
   <div class="flex-1 flex flex-col min-w-0">
 
-    <!-- Ultra-Minimal Top Bar -->
+    <!-- Top Bar -->
     <header class="surface-topbar sticky top-0 z-30 h-14 px-4 lg:px-8 flex items-center justify-between gap-4">
       <div class="flex items-center gap-2.5 min-w-0">
         <div class="lg:hidden w-6 h-6 rounded-md bg-emerald-500/15 flex items-center justify-center text-emerald-400 mono font-bold text-xs">α</div>
         <h1 id="topbar-title" class="text-sm font-semibold text-slate-100 truncate">作战台</h1>
+        <span id="topbar-source-pill" class="hidden sm:inline-block mono text-[10px] px-2 py-0.5 rounded bg-white/[0.05] text-slate-400">检测中</span>
       </div>
 
-      <div class="flex items-center gap-3 text-[11px] text-slate-400">
+      <div class="flex items-center gap-3 text-[11px] text-slate-300">
         <span class="hidden sm:inline-flex items-center gap-1.5">
-          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-          <span id="top-time-pill" class="mono">--</span>
+          <span id="top-status-dot" class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+          <span id="top-time-pill" class="mono text-slate-400">--</span>
         </span>
-        <button type="button" id="btn-demo-toggle" onclick="resetToDemoData()" class="hidden text-sky-400 hover:text-sky-300 transition">
-          恢复示例
+        <button type="button" id="btn-demo-toggle" onclick="resetToDemoData()" class="px-2.5 py-1 rounded-md bg-white/[0.05] hover:bg-white/[0.1] text-sky-300 hover:text-sky-200 transition">
+          示例预览
         </button>
       </div>
     </header>
@@ -276,9 +287,9 @@
     </nav>
 
     <!-- Global Non-Blocking Error Banner -->
-    <div id="globalErrorBanner" class="hidden mx-4 lg:mx-8 mt-4 px-4 py-2.5 rounded-lg bg-rose-500/10 border border-rose-500/25 text-rose-200 text-xs flex items-center justify-between gap-3">
+    <div id="globalErrorBanner" class="hidden mx-4 lg:mx-8 mt-4 px-4 py-2.5 rounded-lg bg-rose-500/10 border border-rose-500/30 text-rose-200 text-xs flex items-center justify-between gap-3">
       <span id="globalErrorText"></span>
-      <button type="button" onclick="dismissError()" class="text-rose-300 hover:text-white text-xs">关闭</button>
+      <button type="button" onclick="dismissError()" class="text-rose-200 hover:text-white text-xs shrink-0">关闭</button>
     </div>
 
     <!-- Main Scrollable Viewport -->
@@ -288,25 +299,25 @@
            VIEW 1: SIGNALS WORKBENCH (Default Home)
       ========================================================== -->
       <section id="view-signals" class="view-section space-y-6">
-        <!-- Unified Single-Row Metric Strip (Replaces 4 Heavy KPI Boxes) -->
+        <!-- Unified Single-Row Metric Strip -->
         <div id="signals-kpi-strip" class="surface-card rounded-xl grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-white/[0.06]"></div>
 
-        <!-- Clean Underline Tabs + Quiet Secondary Filters -->
+        <!-- Underline Tabs + Secondary Filters -->
         <div class="flex flex-wrap items-center justify-between gap-4 divider-b">
           <div class="flex items-center gap-6" role="tablist">
             <button type="button" id="sig-subtab-today" onclick="setSignalTab('today')" class="tab-underline is-active text-xs">
-              今日买点 <span id="cnt-subtab-today" class="mono ml-1 text-slate-500">0</span>
+              今日买点 <span id="cnt-subtab-today" class="mono ml-1 text-slate-400">0</span>
             </button>
             <button type="button" id="sig-subtab-watchlist" onclick="setSignalTab('watchlist')" class="tab-underline text-xs">
-              价值候选池 <span id="cnt-subtab-watchlist" class="mono ml-1 text-slate-500">0</span>
+              价值候选池 <span id="cnt-subtab-watchlist" class="mono ml-1 text-slate-400">0</span>
             </button>
           </div>
 
           <div class="flex flex-wrap items-center gap-2 pb-2.5">
             <div class="relative">
-              <svg class="w-3.5 h-3.5 text-slate-500 absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <svg class="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
               <input id="signalSearchInput" type="search" oninput="renderSignalsView()" placeholder="搜索代币 / 链..."
-                     class="pl-8 pr-3 py-1 rounded-md text-xs bg-white/[0.03] text-slate-100 placeholder-slate-500 border border-white/[0.06] focus:border-sky-400 w-40 sm:w-48" />
+                     class="pl-8 pr-3 py-1 rounded-md text-xs bg-white/[0.04] text-slate-100 placeholder-slate-400 border border-white/[0.08] focus:border-sky-400 w-40 sm:w-48" />
             </div>
 
             <!-- Filters for Today Signals -->
@@ -335,15 +346,14 @@
            VIEW 2: SECTOR & INTELLIGENCE RADAR
       ========================================================== -->
       <section id="view-radar" class="view-section hidden space-y-6">
-        <!-- Hot vs Potential Dual Column (Clean Divide-y Lists, Zero Card-in-Card) -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
           <!-- Hot Tracks -->
           <div class="surface-card rounded-xl p-5 flex flex-col gap-4">
             <div class="flex items-center justify-between">
-              <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-300">已爆发热点赛道</h2>
+              <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-200">已爆发热点赛道</h2>
               <span class="mono text-[10px] text-amber-400">24H 轮动</span>
             </div>
-            <div id="radar-hot-tracks" class="divide-y divide-white/[0.05]"></div>
+            <div id="radar-hot-tracks" class="divide-y divide-white/[0.06]"></div>
             <div class="pt-3 divider-t">
               <div id="radar-keywords" class="flex flex-wrap gap-1.5"></div>
             </div>
@@ -352,21 +362,21 @@
           <!-- Potential Tracks -->
           <div class="surface-card rounded-xl p-5 flex flex-col gap-4">
             <div class="flex items-center justify-between">
-              <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-300">资金潜伏潜力赛道</h2>
+              <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-200">资金潜伏潜力赛道</h2>
               <span class="mono text-[10px] text-sky-400">7D TVL + VC</span>
             </div>
-            <div id="radar-potential-tracks" class="divide-y divide-white/[0.05]"></div>
+            <div id="radar-potential-tracks" class="divide-y divide-white/[0.06]"></div>
           </div>
         </div>
 
         <!-- Allocation Matrix Table -->
         <div class="surface-card rounded-xl overflow-hidden">
           <div class="px-5 py-3.5 divider-b flex items-center justify-between">
-            <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-300">前瞻配置矩阵</h2>
+            <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-200">前瞻配置矩阵</h2>
           </div>
           <div class="overflow-x-auto">
             <table class="w-full text-left text-xs">
-              <thead class="text-[11px] text-slate-500">
+              <thead class="text-[11px] text-slate-400">
                 <tr class="divider-b">
                   <th class="py-2.5 px-5 font-medium">赛道</th>
                   <th class="py-2.5 px-4 font-medium">趋势推演</th>
@@ -383,7 +393,7 @@
         <!-- Categorized Intelligence Feed -->
         <div class="surface-card rounded-xl p-5 space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-3">
-            <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-300">链上情报流</h2>
+            <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-200">链上情报流</h2>
             <div class="flex items-center gap-0.5">
               <button type="button" data-news-filter="all" onclick="setRadarNewsFilter('all')" class="seg-btn is-active px-2.5 py-1 rounded-md text-[11px]">全部</button>
               <button type="button" data-news-filter="tvl" onclick="setRadarNewsFilter('tvl')" class="seg-btn px-2.5 py-1 rounded-md text-[11px]">TVL</button>
@@ -407,32 +417,34 @@
         <div class="grid grid-cols-1 xl:grid-cols-2 gap-5">
           <div class="surface-card rounded-xl p-5 space-y-3.5">
             <div class="flex items-center justify-between">
-              <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-300">热点轨筛选漏斗</h2>
-              <span class="mono text-[10px] text-amber-400">HOT</span>
+              <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-200">热点轨筛选漏斗</h2>
+              <span class="mono text-[10px] text-amber-400">HOT LANE</span>
             </div>
             <div id="lab-funnel-hot"></div>
           </div>
 
           <div class="surface-card rounded-xl p-5 space-y-3.5">
             <div class="flex items-center justify-between">
-              <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-300">价值轨筛选漏斗</h2>
-              <span class="mono text-[10px] text-sky-400">VALUE</span>
+              <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-200">价值轨筛选漏斗</h2>
+              <span class="mono text-[10px] text-sky-400">VALUE LANE</span>
             </div>
             <div id="lab-funnel-value"></div>
           </div>
         </div>
 
+        <!-- Missed Alpha Retro Callout -->
+        <div id="lab-missed-alpha-box" class="surface-card rounded-xl p-5 space-y-3"></div>
+
         <!-- Verified Guardrails Comparison Table & Isolated Playbooks -->
         <div class="grid grid-cols-1 xl:grid-cols-12 gap-5">
-          <!-- Guardrails Table -->
           <div class="xl:col-span-7 surface-card rounded-xl overflow-hidden">
             <div class="px-5 py-3.5 divider-b flex items-center justify-between">
-              <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-300">双轨生效参数</h2>
+              <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-200">双轨生效参数</h2>
               <span class="mono text-[10px] text-emerald-400">CODE VERIFIED</span>
             </div>
             <div class="overflow-x-auto">
               <table class="w-full text-left text-xs">
-                <thead class="text-[11px] text-slate-500">
+                <thead class="text-[11px] text-slate-400">
                   <tr class="divider-b">
                     <th class="py-2.5 px-5 font-medium">维度</th>
                     <th class="py-2.5 px-4 font-medium text-amber-400">热点轨</th>
@@ -442,19 +454,19 @@
                 <tbody id="lab-params-tbody" class="divide-y divide-white/[0.05] mono"></tbody>
               </table>
             </div>
-            <div id="lab-rules-box" class="px-5 py-3.5 divider-t space-y-1.5 text-[11px] text-slate-400"></div>
+            <div id="lab-rules-box" class="px-5 py-3.5 divider-t space-y-1.5 text-[11px] text-slate-300"></div>
           </div>
 
           <!-- Playbook Ledger (V10 Active vs Legacy Isolated) -->
           <div class="xl:col-span-5 surface-card rounded-xl p-5 flex flex-col gap-3">
             <div class="flex items-center justify-between gap-2">
-              <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-300">Playbook 规则</h2>
+              <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-200">Playbook 规则</h2>
               <div class="flex items-center gap-0.5">
                 <button type="button" data-pb-tab="v10" onclick="setPlaybookTab('v10')" class="seg-btn is-active px-2 py-1 rounded text-[11px]">V10 生效</button>
                 <button type="button" data-pb-tab="legacy" onclick="setPlaybookTab('legacy')" class="seg-btn px-2 py-1 rounded text-[11px]">旧版隔离</button>
               </div>
             </div>
-            <div id="lab-playbooks-list" class="divide-y divide-white/[0.05] max-h-80 overflow-y-auto pr-1"></div>
+            <div id="lab-playbooks-list" class="divide-y divide-white/[0.05] max-h-96 overflow-y-auto pr-1"></div>
           </div>
         </div>
       </section>
@@ -463,14 +475,13 @@
            VIEW 4: PERFORMANCE LEDGER (V10 vs Legacy Read-only)
       ========================================================== -->
       <section id="view-ledger" class="view-section hidden space-y-5">
-        <!-- Underline Tabs + Compact Filters -->
         <div class="flex flex-wrap items-center justify-between gap-4 divider-b">
           <div class="flex items-center gap-6">
             <button type="button" id="ledger-tab-v10" onclick="setLedgerTab('v10')" class="tab-underline is-active text-xs">
-              V10 现役与结算 <span id="cnt-ledger-v10" class="mono ml-1 text-slate-500">0</span>
+              V10 现役与结算 <span id="cnt-ledger-v10" class="mono ml-1 text-slate-400">0</span>
             </button>
             <button type="button" id="ledger-tab-legacy" onclick="setLedgerTab('legacy')" class="tab-underline text-xs">
-              V8/V9 历史归档 <span id="cnt-ledger-legacy" class="mono ml-1 text-slate-500">0</span>
+              V8/V9 历史归档 <span id="cnt-ledger-legacy" class="mono ml-1 text-slate-400">0</span>
             </button>
           </div>
 
@@ -481,7 +492,7 @@
               <button type="button" data-ledger-lane="value" onclick="setLedgerLane('value')" class="seg-btn px-2.5 py-1 rounded-md text-[11px]">价值</button>
             </div>
 
-            <select id="ledgerSortSelect" onchange="renderLedgerView()" class="px-2.5 py-1 rounded-md text-[11px] bg-white/[0.03] text-slate-300 border border-white/[0.07]">
+            <select id="ledgerSortSelect" onchange="renderLedgerView()" class="px-2.5 py-1 rounded-md text-[11px] bg-[#0f131c] text-slate-200 border border-white/[0.1]">
               <option value="time_desc">最新发现</option>
               <option value="roi_desc">盈亏最高</option>
               <option value="roi_asc">盈亏最低</option>
@@ -491,8 +502,8 @@
         </div>
 
         <!-- Legacy Read-only Notice -->
-        <div id="ledger-legacy-notice" class="hidden px-4 py-2 rounded-lg bg-amber-500/[0.08] text-amber-300/90 text-xs">
-          当前为 V8/V9 历史归档基准库（只读），已与 V10 双轨进化账本彻底隔离。
+        <div id="ledger-legacy-notice" class="hidden px-4 py-2.5 rounded-lg bg-amber-500/[0.09] border border-amber-500/20 text-amber-200 text-xs">
+          当前为 V8/V9 历史归档基准库（只读），已与 V10 双轨进化账本彻底隔离，不参与当前参数回测。
         </div>
 
         <!-- Unified Single-Row Ledger Summary Strip -->
@@ -502,7 +513,7 @@
         <div class="surface-card rounded-xl overflow-hidden">
           <div class="overflow-x-auto">
             <table class="w-full text-left text-xs">
-              <thead class="text-[11px] text-slate-500">
+              <thead class="text-[11px] text-slate-400">
                 <tr class="divider-b">
                   <th class="py-3 px-4 font-medium">标的 / 时间</th>
                   <th class="py-3 px-3 font-medium">评分</th>
@@ -521,7 +532,7 @@
     </main>
   </div>
 
-  <!-- ================= Right Slide-Over Detail Drawer (L2/L3 Progressive Disclosure) ================= -->
+  <!-- ================= Right Slide-Over Detail Drawer ================= -->
   <div id="detailDrawerWrap" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
     <div class="drawer-backdrop absolute inset-0" onclick="closeDrawer()"></div>
     <aside id="detailDrawerPanel" class="drawer-panel absolute right-0 top-0 bottom-0 w-full max-w-lg flex flex-col shadow-2xl">
@@ -533,7 +544,7 @@
           </div>
           <p id="drawerSubtitle" class="text-xs text-slate-400 mt-0.5 truncate">--</p>
         </div>
-        <button type="button" onclick="closeDrawer()" class="p-1.5 rounded-lg hover:bg-white/10 text-slate-400 hover:text-white transition" aria-label="关闭抽屉">
+        <button type="button" onclick="closeDrawer()" class="p-1.5 rounded-lg hover:bg-white/10 text-slate-300 hover:text-white transition" aria-label="关闭抽屉">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
         </button>
       </div>
@@ -547,16 +558,29 @@
     已复制合约地址
   </div>
 
-  <!-- Optional Local Offline Data Bundle (Generated by notifier.py for file:// direct preview) -->
+  <!-- Optional Local Offline Data Bundle (Generated by notifier.py for file:// preview) -->
   <script src="./data_bundle.js"></script>
 
   <script>
     "use strict";
 
     /* =========================================================================
-       1. APPLICATION STATE & VIEW METADATA
+       1. APPLICATION STATE & METADATA
     ========================================================================= */
-// ... existing code ... -->
+    const APP_STATE = {
+      activeView: "signals",      // "signals" | "radar" | "lab" | "ledger"
+      signalTab: "today",         // "today" | "watchlist"
+      laneFilter: "all",          // "all" | "hot" | "value" | "promoted"
+      watchlistFilter: "WATCHING",// "WATCHING" | "ENTRY_READY" | "INACTIVE" | "ALL"
+      radarNewsFilter: "all",     // "all" | "tvl" | "fees" | "vc" | "social"
+      playbookTab: "v10",         // "v10" | "legacy"
+      ledgerTab: "v10",           // "v10" | "legacy"
+      ledgerLane: "all",          // "all" | "hot" | "value"
+      sourceMode: "loading",      // "live" | "bundle" | "demo" | "local" | "loading"
+      liveSnapshot: null,         // cached live/bundle payload for toggling back from Demo
+      db: {},
+      ledger: { trades: [] },
+      memory: { playbooks: [], recent_missed_alpha: [], stats: {} },
       drawerLookup: {
         projects: [],
         watchlist: [],
@@ -573,13 +597,145 @@
       ledger: { title: "战绩账本" }
     };
 
-    // Crisp Lucide-style Candlestick K-Line Icon SVG
     const KLINE_ICON_SVG = `<svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5v4"/><rect x="7" y="9" width="4" height="6" rx="1"/><path d="M9 15v4"/><path d="M17 3v4"/><rect x="15" y="7" width="4" height="8" rx="1"/><path d="M17 15v6"/></svg>`;
 
     const CEX_NOISE_PATTERNS = ["lbank", "binance", "okx", "bybit", "bitget", "kucoin", "gate.io", "(cex)"];
 
     /* =========================================================================
-       2. BUILT-IN V10.0 DEMO DATASET (Fallback for Sandboxed Preview / Offline)
+       2. FORMATTING, SANITIZATION & HELPERS
+    ========================================================================= */
+    function num(val, fallback) {
+      const n = Number(val);
+      return Number.isFinite(n) ? n : (fallback === undefined ? 0 : fallback);
+    }
+
+    function esc(str) {
+      return String(str == null ? "" : str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function safeUrl(raw, fallback) {
+      const s = String(raw || "").trim();
+      if (/^https?:\/\//i.test(s)) return s;
+      return fallback || "#";
+    }
+
+    function fmtPrice(p) {
+      const v = num(p, 0);
+      if (v <= 0) return "--";
+      if (v >= 1000) return "$" + v.toLocaleString("en-US", { maximumFractionDigits: 2 });
+      if (v >= 1) return "$" + v.toFixed(4).replace(/0+$/, "").replace(/\.$/, "");
+      if (v >= 0.01) return "$" + v.toFixed(5).replace(/0+$/, "").replace(/\.$/, "");
+      if (v >= 0.0001) return "$" + v.toFixed(6).replace(/0+$/, "").replace(/\.$/, "");
+      return "$" + v.toFixed(8).replace(/0+$/, "").replace(/\.$/, "");
+    }
+
+    function fmtSignedPct(val, digits) {
+      const d = digits === undefined ? 1 : digits;
+      const v = num(val, 0);
+      if (v > 999) return "+999%+";
+      if (v < -99.9) return "-99.9%";
+      return (v >= 0 ? "+" : "") + v.toFixed(d) + "%";
+    }
+
+    function fmtCompactUsd(val) {
+      const v = num(val, 0);
+      if (v <= 0) return "$0";
+      if (v >= 1e9) return "$" + (v / 1e9).toFixed(2) + "B";
+      if (v >= 1e6) return "$" + (v / 1e6).toFixed(2) + "M";
+      if (v >= 1e3) return "$" + (v / 1e3).toFixed(1) + "K";
+      return "$" + v.toFixed(0);
+    }
+
+    function shortCA(ca) {
+      const s = String(ca || "").trim();
+      if (!s) return "无合约";
+      if (s.length <= 12) return s;
+      return s.slice(0, 6) + "…" + s.slice(-4);
+    }
+
+    function inferLane(item) {
+      if (!item || typeof item !== "object") return "hot";
+      const explicit = String(item.track_lane || "").trim().toLowerCase();
+      if (explicit === "value" || explicit === "hot") return explicit;
+      const t = String(item.project_type || item.opp_type || "");
+      if (t.includes("价值") || t.includes("协议") || t.includes("叙事")) return "value";
+      return "hot";
+    }
+
+    function isCexNoise(text) {
+      const low = String(text || "").toLowerCase();
+      return CEX_NOISE_PATTERNS.some(pat => low.includes(pat));
+    }
+
+    function getTodayBJ() {
+      const now = new Date();
+      const bjMs = now.getTime() + (now.getTimezoneOffset() + 480) * 60000;
+      const d = new Date(bjMs);
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      return `${y}-${m}-${day}`;
+    }
+
+    function showError(msg) {
+      const wrap = document.getElementById("globalErrorBanner");
+      const txt = document.getElementById("globalErrorText");
+      if (wrap && txt) {
+        txt.textContent = msg;
+        wrap.classList.remove("hidden");
+      }
+    }
+
+    window.dismissError = function dismissError() {
+      const wrap = document.getElementById("globalErrorBanner");
+      if (wrap) wrap.classList.add("hidden");
+    };
+
+    function showToast(msg) {
+      const el = document.getElementById("copyToast");
+      if (!el) return;
+      el.textContent = msg || "已完成";
+      el.classList.remove("hidden");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.add("hidden"), 2000);
+    }
+
+    window.copyCA = function copyCA(ca) {
+      const text = String(ca || "").trim();
+      if (!text) return;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(
+          () => showToast(`已复制合约：${shortCA(text)}`),
+          () => fallbackCopy(text)
+        );
+      } else {
+        fallbackCopy(text);
+      }
+    };
+
+    function fallbackCopy(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast(`已复制合约：${shortCA(text)}`);
+      } catch (_) {
+        showToast("复制失败，请手动选中");
+      }
+      document.body.removeChild(ta);
+    }
+
+    /* =========================================================================
+       3. BUILT-IN V10.1 DEMO DATASET (Fallback & Manual Preview)
     ========================================================================= */
     function buildDemoCandles(closes, baseVol) {
       const nowSec = Math.floor(Date.now() / 1000);
@@ -599,62 +755,372 @@
       });
     }
 
-    function getTodayBJ() {
-// ... existing code ... -->
-              catalyst: "TVL 7日净流入 +21.4%，24h 协议费用创 30 日新高且回踩 EMA20 缩量企稳",
-              report: "Base 链核心收益聚合枢纽，真实协议年化营收 $17M，当前 P/S 仅 0.73x 具备显著安全边际；4H 回调至 $1.72~$1.84 击球区后收阳企稳，由候选池自动晋级。",
-              target_entry_zone: {
-                invalidation_below: 1.54,
-                pullback_low: 1.72,
-                pullback_high: 1.84,
-                breakout_above: 2.08
-              },
-              kline_snapshot: {
-                rsi14: 48.6,
-                dist_ema20_pct: 1.8,
-                candles: buildDemoCandles([1.48,1.52,1.58,1.64,1.71,1.76,1.88,1.96,2.05,2.02,1.95,1.91,1.86,1.81,1.77,1.74,1.76,1.79,1.83,1.87,1.91,1.89,1.92,1.94], 68000)
-              },
-              deep_eval: {
-                verdict: "核心价值标的",
-// ... existing code ... -->
-              catalyst: "5m 成交额加速 3.15x + 3 位链上聪明钱地址同步加仓，均笔 $238 排除刷单",
-              report: "Solana 多智能体协作框架题材，RugCheck 通过且 Top10 筹码 28.4% 分布健康；1h 真实买盘 64.2%，严格按 +40% 止盈半仓、-18% 硬止损执行。",
-              kline_snapshot: {
-                rsi14: 61.5,
-                dist_ema20_pct: 6.4,
-                candles: buildDemoCandles([0.0172,0.0178,0.0181,0.0176,0.0184,0.0191,0.0189,0.0196,0.0204,0.0210,0.0203,0.0212,0.0221,0.0218,0.0226,0.0234,0.0241,0.0238,0.0245,0.0258,0.0272,0.0281,0.0276,0.0289], 112000)
-              },
-              status: "open",
-              trend_status: "稳步走强",
-// ... existing code ... -->
-              target_entry_zone: {
-                invalidation_below: 1.58,
-                pullback_low: 1.88,
-                pullback_high: 2.06,
-                breakout_above: 2.52
-              },
-              kline_snapshot: {
-                rsi14: 73.2,
-                dist_ema20_pct: 11.8,
-                candles: buildDemoCandles([1.62,1.66,1.70,1.74,1.72,1.79,1.85,1.90,1.94,1.92,1.99,2.08,2.14,2.22,2.31,2.42,2.48,2.44,2.39,2.35,2.38,2.33,2.30,2.28], 85000)
-              },
-              deep_eval: {
-                verdict: "核心价值标的",
-// ... existing code ... -->
-              target_entry_zone: {
-                invalidation_below: 0.49,
-                pullback_low: 0.54,
-                pullback_high: 0.595,
-                breakout_above: 0.68
-              },
-              kline_snapshot: {
-                rsi14: 49.0,
-                dist_ema20_pct: 2.1,
-                candles: buildDemoCandles([0.52,0.54,0.57,0.61,0.65,0.67,0.66,0.64,0.62,0.63,0.60,0.58,0.57,0.59,0.61,0.63,0.62,0.60,0.59,0.605,0.612,0.608,0.618,0.615], 34000)
-              },
-              deep_eval: {
-                verdict: "潜力观察标的",
-// ... existing code ... -->
+    function buildDemoDataset() {
+      const today = getTodayBJ();
+      const db = {
+        schema_version: 10,
+        updated_at: `${today} 18:55:00 (UTC+8)`,
+        hot_keywords: [
+          { keyword: "AI Agent", heat: 96, reason: "多智能体链上协作框架资金净流入" },
+          { keyword: "DeFAI", heat: 92, reason: "自动化收益协议成交额加速" },
+          { keyword: "RWA Yield", heat: 88, reason: "稳定生息协议 TVL 7日连续爬升" },
+          { keyword: "Base Native", heat: 85, reason: "Base DEX 活跃地址创月内新高" }
+        ],
+        hot_tracks: [
+          { id: "ai-agents", name: "AI & Agent 智能体协议", source: "热点爆发", change_24h: 8.4, reason: "Solana 与 Base 链上智能体工具成交额连续 24h 放大" },
+          { id: "defai", name: "DeFAI 自动化资管", source: "热点爆发", change_24h: 6.2, reason: "真实手续费回流叠加头部 KOL 讨论升温" }
+        ],
+        potential_tracks: [
+          { id: "rwa-yield", name: "RWA / PayFi 真实收益", stage: "资金加速", tvl_m: 186.4, tvl_change_7d: 18.7, rising_protocols: 5, vc_deals_recent: 3, reason: "TVL $186M (7d +18.7%) | 5个协议资金净流入 | 近期VC融资3笔" },
+          { id: "perp-dex", name: "链上衍生品与做市协议", stage: "潜伏蓄势", tvl_m: 124.0, tvl_change_7d: 11.2, rising_protocols: 4, vc_deals_recent: 2, reason: "TVL $124M (7d +11.2%) | 协议营收与费率同步抬升" }
+        ],
+        allocation_matrix: [
+          { track: "AI & Agent 智能体", trend_thesis: "短周期资金弹性最强，关注有真实调用量的中小盘标的", leader: "链上 Agent 调度底座", dark_horse: "低估值多智能体协作工具", ratio_hint: "价值协议 60% / 热点弹性 40%" },
+          { track: "RWA / PayFi 真实收益", trend_thesis: "TVL 与 24h 营收双升，回踩 EMA20 具高赔率安全边际", leader: "Base 链原生收益聚合协议", dark_horse: "低 P/S 链上票据结算协议", ratio_hint: "价值协议 70% / 热点弹性 30%" }
+        ],
+        vc_And_news: [
+          { type: "TVL异动", title: "AeroYield ($AYLD, DeFi) TVL 7日 +21.4% 至 $46.8M" },
+          { type: "协议营收", title: "MeshVault 24h协议营收 $48,200 (7日增长 +34.5%)" },
+          { type: "VC融资", title: "NexusPay (PayFi) 获 $12M 融资，领投: Polychain, Variant" },
+          { type: "社交热点", title: "社交/全网热议飙升: $AGNT(6源), $AYLD(4源), $VLT(3源)" }
+        ],
+        funnel_stats: {
+          updated_at: `${today} 18:50`,
+          hot: { raw: 148, blacklist_or_dup: 26, mc_liq: 79, timing: 36, security: 4, ai_veto: 2, selected: 1 },
+          value: { watchlist_checked: 6, watchlist_promoted: 1, raw: 24, mc_liq_age: 11, fundamental_fail: 8, deep_ai_fail: 2, added_to_watchlist: 2, direct_entry_ready: 0 }
+        },
+        evolution_state: {
+          schema_version: 10,
+          generation: 3,
+          last_evolved_at: `${today} 16:00`,
+          total_closed_ever: 14,
+          win_rate_pct: 57.1,
+          mfe_win_rate_pct: 71.4,
+          expectancy_pct: 14.8,
+          missed_alpha_summary: "捕获 3 个>24h币龄翻倍漏网热点（断点分布: mc_liq:2个, hot_timing:1个）| 重点关注市值接近上限的高换手二次启动标的。",
+          tactical_rules: [
+            "【热点轨硬闸门】市值$8W~$500W，5m放量>=1.40x，1h买盘>=54.0%，均笔>=$25；+40%止盈半仓并保本，+50%起15%移动回撤。",
+            "【价值轨+候选池】仅链上DEX协议($50W~$8000W)，基本面>=65且深评>=68；未到买点入候选池等4H回踩/突破；+50%止盈4成，止损-25%。"
+          ],
+          lanes: {
+            hot: {
+              generation: 3,
+              last_evolved_at: `${today} 16:00`,
+              total_closed_ever: 10,
+              win_rate_pct: 50.0,
+              mfe_hit_rate_pct: 70.0,
+              immediate_sl_rate_pct: 20.0,
+              profit_capture_ratio: 54.2,
+              avg_roi_pct: 12.6,
+              median_roi_pct: 8.4,
+              payoff_ratio: 2.35,
+              expectancy_pct: 11.4,
+              guardrails: { min_mc_wan: 8, max_mc_wan: 500, min_liq_wan: 1.8, min_vol_1h_wan: 1.2, min_vol_accel_5m: 1.4, min_buy_ratio_1h: 54.0, min_avg_tx_usd_1h: 25, max_1h_pump_limit: 45, max_24h_pump_limit: 180, min_score_threshold: 68 },
+              exit_params: { hard_sl_pct: -18, partial_tp_trigger_pct: 40, partial_tp_portion: 0.5, breakeven_floor_pct: 3, trailing_activate_pct: 50, trailing_retrace_pct: 15, max_hold_hours: 36 },
+              evolution_reason: "热点轨 MFE 命中率 70%，分批移动止盈有效锁住二波利润，维持当前入场闸门。"
+            },
+            value: {
+              generation: 2,
+              last_evolved_at: `${today} 12:00`,
+              total_closed_ever: 4,
+              win_rate_pct: 75.0,
+              mfe_hit_rate_pct: 75.0,
+              immediate_sl_rate_pct: 0.0,
+              profit_capture_ratio: 68.0,
+              avg_roi_pct: 26.5,
+              median_roi_pct: 24.0,
+              payoff_ratio: 3.1,
+              expectancy_pct: 22.8,
+              guardrails: { min_mc_wan: 50, max_mc_wan: 8000, min_liq_wan: 5.0, min_pool_age_hours: 72, min_fundamental_score: 65, min_ai_score: 68, min_score_threshold: 70 },
+              exit_params: { hard_sl_pct: -25, partial_tp_trigger_pct: 50, partial_tp_portion: 0.4, breakeven_floor_pct: 2, trailing_activate_pct: 70, trailing_retrace_pct: 18, max_hold_hours: 720 },
+              evolution_reason: "候选池 4H 回踩买点胜率 75%，延续先基本面深评后等结构击球区机制。"
+            }
+          }
+        },
+        projects: [
+          {
+            trade_id: "base:0xaeroxdemo@1",
+            name: "AeroYield Protocol",
+            symbol: "AYLD",
+            chain: "base",
+            contract: "0x8a9c4b6e2f1d7a3c5e9b0f2a4d6c8e1b3f5a7c9d",
+            track_lane: "value",
+            project_type: "🏛️ 价值协议",
+            track: "Base 真实收益协议",
+            price: 1.82,
+            recommended_price: 1.82,
+            live_price: 1.94,
+            peak_price: 1.98,
+            live_roi_pct: 6.6,
+            effective_roi_pct: 6.6,
+            peak_roi_pct: 8.8,
+            max_drawdown_pct: -1.4,
+            roi_history: [0.0, 2.1, 4.5, 6.6],
+            mc_wan: 1240,
+            liq_wan: 96,
+            vol_wan: 310,
+            tvl_usd: 46800000,
+            tvl_change_7d: 21.4,
+            protocol_fees_24h: 46500,
+            mc_to_tvl: 0.26,
+            ps_ratio: 0.73,
+            mc_fdv_ratio: 68.5,
+            commits_4w: 29,
+            vc_hits: ["Variant", "Base Ecosystem"],
+            fundamental_score: 86,
+            score: 85.4,
+            promoted_from_watchlist: true,
+            entry_timing: "💎 候选池4H回踩EMA20企稳",
+            catalyst: "TVL 7日净流入 +21.4%，24h 协议费用创 30 日新高且回踩 EMA20 缩量企稳",
+            report: "Base 链核心收益聚合枢纽，真实协议年化营收 $17M，当前 P/S 仅 0.73x 具备显著安全边际；4H 回调至 $1.72~$1.84 击球区后收阳企稳，由候选池自动晋级。",
+            status: "open",
+            trend_status: "稳步走强",
+            stop_loss_pct: -25,
+            take_profit_pct: 50,
+            position_tier: "标准建仓(3-5%)",
+            found_at: `${today} 16:20`,
+            target_entry_zone: { invalidation_below: 1.54, pullback_low: 1.72, pullback_high: 1.84, breakout_above: 2.08 },
+            kline_snapshot: {
+              rsi14: 48.6,
+              dist_ema20_pct: 1.8,
+              candles: buildDemoCandles([1.48,1.52,1.58,1.64,1.71,1.76,1.88,1.96,2.05,2.02,1.95,1.91,1.86,1.81,1.77,1.74,1.76,1.79,1.83,1.87,1.91,1.89,1.92,1.94], 68000)
+            },
+            deep_eval: {
+              verdict: "核心价值标的",
+              moat_summary: "Base 生态头部收益路由与流动性聚合器，真实协议费用持续创高",
+              valuation_comment: "MC/TVL=0.26x，P/S=0.73x，68.5%高流通无短期巨额解锁",
+              risk_flags: ["大盘回调引发 TVL 联动波动"],
+              bull_view: "TVL 与 24h 协议营收同步高增，估值倍数处于同类最低四分位。",
+              bear_view: "若激励补贴退坡需观察自然留存率是否维持在 75% 以上。"
+            }
+          },
+          {
+            trade_id: "solana:agntdemo@1",
+            name: "AgentMesh AI",
+            symbol: "AGNT",
+            chain: "solana",
+            contract: "7xK9pLm3qR8vN2wB5yT1zF4hJ6cD9eU2aS8mP4nQpump",
+            track_lane: "hot",
+            project_type: "⚡ 热点脉冲",
+            track: "AI Agent 协作框架",
+            price: 0.0258,
+            recommended_price: 0.0258,
+            live_price: 0.0289,
+            peak_price: 0.0302,
+            live_roi_pct: 12.0,
+            effective_roi_pct: 12.0,
+            peak_roi_pct: 17.1,
+            max_drawdown_pct: -3.2,
+            roi_history: [0.0, 4.2, 9.8, 12.0],
+            mc_wan: 168,
+            liq_wan: 22.4,
+            vol_wan: 145,
+            vol_accel_5m: 3.15,
+            buy_ratio_1h: 64.2,
+            avg_tx_usd_1h: 238,
+            chg_1h: 14.5,
+            chg_24h: 42.0,
+            holder_top10_pct: 28.4,
+            score: 82.6,
+            entry_timing: "⚡ 5m资金爆量点火(3.15x)",
+            catalyst: "5m 成交额加速 3.15x + 3 位链上聪明钱地址同步加仓，均笔 $238 排除刷单",
+            report: "Solana 多智能体协作框架题材，RugCheck 通过且 Top10 筹码 28.4% 分布健康；1h 真实买盘 64.2%，严格按 +40% 止盈半仓、-18% 硬止损执行。",
+            status: "open",
+            trend_status: "稳步走强",
+            stop_loss_pct: -18,
+            take_profit_pct: 40,
+            position_tier: "轻仓狙击(1-2%)",
+            found_at: `${today} 17:45`,
+            kline_snapshot: {
+              rsi14: 61.5,
+              dist_ema20_pct: 6.4,
+              candles: buildDemoCandles([0.0172,0.0178,0.0181,0.0176,0.0184,0.0191,0.0189,0.0196,0.0204,0.0210,0.0203,0.0212,0.0221,0.0218,0.0226,0.0234,0.0241,0.0238,0.0245,0.0258,0.0272,0.0281,0.0276,0.0289], 112000)
+            }
+          }
+        ],
+        watchlist_value: [
+          {
+            key: "arbitrum:0xmeshvault",
+            name: "MeshVault Finance",
+            symbol: "MVLT",
+            chain: "arbitrum",
+            contract: "0x4c1d9e8f2a7b3c6d5e0f1a2b3c4d5e6f7a8b9c0d",
+            track: "链上衍生品与做市",
+            state: "WATCHING",
+            price: 2.28,
+            added_price: 2.34,
+            mc_wan: 2850,
+            liq_wan: 145,
+            tvl_usd: 82000000,
+            tvl_change_7d: 16.2,
+            protocol_fees_24h: 48200,
+            mc_to_tvl: 0.35,
+            ps_ratio: 1.62,
+            mc_fdv_ratio: 62.0,
+            commits_4w: 22,
+            fundamental_score: 84,
+            ai_score: 81,
+            wait_reason: "短线过热(RSI 73.2 / 偏离EMA20 +11.8%)，耐心等待回踩 $1.88~$2.06 击球区",
+            catalyst: "V3 跨链保证金引擎上线，近 7 日协议费用增速 +34.5%",
+            report: "真实做市现金流强劲，但 4H 刚经历连阳拉升，不追高，等回踩结构支撑再介入。",
+            target_entry_zone: { invalidation_below: 1.58, pullback_low: 1.88, pullback_high: 2.06, breakout_above: 2.52 },
+            kline_snapshot: {
+              rsi14: 73.2,
+              dist_ema20_pct: 11.8,
+              candles: buildDemoCandles([1.62,1.66,1.70,1.74,1.72,1.79,1.85,1.90,1.94,1.92,1.99,2.08,2.14,2.22,2.31,2.42,2.48,2.44,2.39,2.35,2.38,2.33,2.30,2.28], 85000)
+            },
+            deep_eval: {
+              verdict: "核心价值标的",
+              moat_summary: "Arbitrum 链上永续合约做市金库，协议费用 40% 回购销毁",
+              valuation_comment: "P/S 1.62x 具备重估空间，但短线需消化获利盘",
+              risk_flags: ["短线超买回调风险"]
+            }
+          },
+          {
+            key: "base:0xpayfi",
+            name: "RelayPay Protocol",
+            symbol: "RPAY",
+            chain: "base",
+            contract: "0x9b2e1c4a8d7f6e5a3b2c1d0e9f8a7b6c5d4e3f2a",
+            track: "RWA / PayFi",
+            state: "WATCHING",
+            price: 0.615,
+            added_price: 0.60,
+            mc_wan: 920,
+            liq_wan: 54,
+            tvl_usd: 19500000,
+            tvl_change_7d: 14.0,
+            protocol_fees_24h: 12400,
+            mc_to_tvl: 0.47,
+            ps_ratio: 2.03,
+            mc_fdv_ratio: 58.0,
+            commits_4w: 16,
+            fundamental_score: 77,
+            ai_score: 74,
+            wait_reason: "箱体缩量整理中，等待放量突破 $0.68 或回踩 $0.54~$0.595",
+            catalyst: "稳定币跨境清算量连续 3 周环比增长 +25%",
+            report: "基本面扎实且布林带收口，进入候选池等待方向选择。",
+            target_entry_zone: { invalidation_below: 0.49, pullback_low: 0.54, pullback_high: 0.595, breakout_above: 0.68 },
+            kline_snapshot: {
+              rsi14: 49.0,
+              dist_ema20_pct: 2.1,
+              candles: buildDemoCandles([0.52,0.54,0.57,0.61,0.65,0.67,0.66,0.64,0.62,0.63,0.60,0.58,0.57,0.59,0.61,0.63,0.62,0.60,0.59,0.605,0.612,0.608,0.618,0.615], 34000)
+            },
+            deep_eval: {
+              verdict: "潜力观察标的",
+              moat_summary: "轻量级链上稳定币清结算协议",
+              valuation_comment: "估值适中，等待放量突破确认主升",
+              risk_flags: ["DEX 流动性深度中等"]
+            }
+          }
+        ],
+        archived_projects: [
+          {
+            symbol: "LEGACY1",
+            name: "Legacy Sample Token",
+            chain: "solana",
+            contract: "LegacySampleContract1111111111111111111111",
+            track_lane: "hot",
+            price: 0.012,
+            recommended_price: 0.012,
+            live_price: 0.0168,
+            effective_roi_pct: 40.0,
+            peak_roi_pct: 62.5,
+            max_drawdown_pct: -8.0,
+            roi_history: [0, 18, 62.5, 40],
+            score: 79.0,
+            status: "closed",
+            trend_status: "✅ 移动止盈落袋",
+            found_at: "2026-12-18 14:20"
+          }
+        ]
+      };
+
+      const ledger = {
+        schema_version: 10,
+        total_closed_ever: 1,
+        lane_counts: { hot: 1, value: 0 },
+        trades: [
+          {
+            trade_id: "solana:demo_closed_1",
+            symbol: "PULSE",
+            name: "PulseNet AI",
+            chain: "solana",
+            track_lane: "hot",
+            score: 81.2,
+            price: 0.01,
+            recommended_price: 0.01,
+            live_price: 0.0152,
+            realized_roi_pct: 52.0,
+            effective_roi_pct: 52.0,
+            peak_roi_pct: 74.0,
+            max_drawdown_pct: -6.5,
+            status: "closed",
+            trend_status: "✅ 移动止盈落袋",
+            found_at: `${today} 09:15`,
+            closed_at: `${today} 15:30`
+          }
+        ]
+      };
+
+      const memory = {
+        schema_version: 10,
+        stats: { cases_count: 14, rejections_count: 320, missed_alpha_count: 12, v10_active_playbooks: 1, legacy_isolated_playbooks: 2 },
+        playbooks: [
+          {
+            id: "pb_offense_v10_1",
+            mode: "offense",
+            title: "二波洗盘放量反包豁免",
+            condition_desc: "热点轨币龄>24h、1h买盘>=56%且LP>=3万时，豁免6h深洗盘拦截",
+            conditions: { track_lane: "hot", min_pool_age_hours: 24, min_liq_wan: 3, min_buy_ratio_1h: 56 },
+            action: "exempt_deadcat",
+            score_delta: 5.0,
+            hits: 6,
+            wins: 4,
+            win_rate: 0.667,
+            active: true,
+            legacy: false
+          },
+          {
+            id: "pb_legacy_1",
+            mode: "defense",
+            title: "旧版高买盘误杀规则(已隔离)",
+            condition_desc: "V9 历史遗留规则：未区分双轨，已彻底隔离不参与打分",
+            conditions: { min_buy_ratio: 60 },
+            action: "avoid",
+            score_delta: -8.0,
+            hits: 46,
+            wins: 32,
+            win_rate: 0.696,
+            active: false,
+            legacy: true
+          }
+        ],
+        recent_missed_alpha: [
+          { symbol: "MEH", chain: "eth", track_lane: "hot", chg_24h: 320.5, stage: "mc_liq", detail: "市值($578W)超出热点轨上限($500W)", recorded_at: `${today} 18:03` }
+        ]
+      };
+
+      return { db, ledger, memory };
+    }
+
+    /* =========================================================================
+       4. SVG VISUALIZATIONS (Sparkline, 4H Candlestick K-Line, Entry Zone Bar)
+    ========================================================================= */
+    function buildSparklineSVG(history, fallbackRoi) {
+      let pts = Array.isArray(history) ? history.map(v => num(v, 0)).filter(v => Math.abs(v) <= 5000) : [];
+      if (pts.length < 2) {
+        pts = [0, num(fallbackRoi, 0)];
+      }
+      const w = 64, h = 20, pad = 2;
+      const minV = Math.min(...pts);
+      const maxV = Math.max(...pts);
+      const span = Math.max(maxV - minV, 1e-6);
+      const coords = pts.map((v, i) => {
+        const x = pad + (i / (pts.length - 1)) * (w - pad * 2);
+        const y = pad + ((maxV - v) / span) * (h - pad * 2);
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      }).join(" ");
       const last = pts[pts.length - 1];
       const stroke = last >= 0 ? "#10b981" : "#f43f5e";
       return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" class="shrink-0" aria-hidden="true">
@@ -691,19 +1157,15 @@
       return res;
     }
 
-    /**
-     * Institutional Native SVG 4H K-Line Candlestick Chart
-     * Renders OHLC candles, wicks, volume histogram, EMA20 overlay, and Target Entry Zone band.
-     */
     function buildKlineChartSVG(item) {
       const kline = (item && item.kline_snapshot) || {};
-      const candles = normalizeCandles(kline.candles || item.candles);
+      const candles = normalizeCandles(kline.candles || (item && item.candles));
       if (candles.length < 4) {
         return `
-          <div class="rounded-lg bg-[#080a0f] border border-white/[0.06] p-5 text-center space-y-1.5">
-            <div class="inline-flex items-center justify-center text-slate-500">${KLINE_ICON_SVG}</div>
-            <div class="text-xs text-slate-400">暂无本地缓存的 4H OHLCV 蜡烛数据</div>
-            <div class="text-[11px] text-slate-500">可点击右上角「实时 DEX K线」加载交互式盘口图表</div>
+          <div class="rounded-lg bg-[#080a0f] border border-white/[0.07] p-5 text-center space-y-1.5">
+            <div class="inline-flex items-center justify-center text-slate-400">${KLINE_ICON_SVG}</div>
+            <div class="text-xs text-slate-300">暂无本地缓存的 4H OHLCV 蜡烛数据</div>
+            <div class="text-[11px] text-slate-400">可点击右上角「实时 DEX K线」加载交互式盘口图表</div>
           </div>
         `;
       }
@@ -739,35 +1201,32 @@
       const stepX = plotW / candles.length;
       const bodyW = Math.max(3, Math.min(10, stepX * 0.58));
 
-      // Grid lines + right price axis
       const gridTicks = [maxP, (maxP + minP) / 2, minP];
       const gridSvg = gridTicks.map(val => {
         const y = yOf(val).toFixed(1);
         return `
-          <line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
-          <text x="${W - padR + 5}" y="${(Number(y) + 3).toFixed(1)}" fill="#64748b" font-size="9" font-family="JetBrains Mono, monospace">${esc(fmtPrice(val))}</text>
+          <line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+          <text x="${W - padR + 5}" y="${(Number(y) + 3).toFixed(1)}" fill="#94a3b8" font-size="9" font-family="JetBrains Mono, monospace">${esc(fmtPrice(val))}</text>
         `;
       }).join("");
 
-      // Optional Target Entry Zone band & levels
       let zoneSvg = "";
       if (zLo > 0 && zHi > 0 && zHi >= minP && zLo <= maxP) {
         const y1 = Math.max(padT, yOf(zHi));
         const y2 = Math.min(padT + priceH, yOf(zLo));
         if (y2 > y1) {
-          zoneSvg += `<rect x="${padL}" y="${y1.toFixed(1)}" width="${plotW}" height="${(y2 - y1).toFixed(1)}" fill="rgba(16,185,129,0.10)" />`;
+          zoneSvg += `<rect x="${padL}" y="${y1.toFixed(1)}" width="${plotW}" height="${(y2 - y1).toFixed(1)}" fill="rgba(16,185,129,0.12)" />`;
         }
       }
       if (zBrk > 0 && zBrk >= minP && zBrk <= maxP) {
         const y = yOf(zBrk).toFixed(1);
-        zoneSvg += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="rgba(56,189,248,0.45)" stroke-dasharray="3 3" stroke-width="1" />`;
+        zoneSvg += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="rgba(56,189,248,0.55)" stroke-dasharray="3 3" stroke-width="1" />`;
       }
       if (zInv > 0 && zInv >= minP && zInv <= maxP) {
         const y = yOf(zInv).toFixed(1);
-        zoneSvg += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="rgba(244,63,94,0.45)" stroke-dasharray="3 3" stroke-width="1" />`;
+        zoneSvg += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="rgba(244,63,94,0.55)" stroke-dasharray="3 3" stroke-width="1" />`;
       }
 
-      // EMA20 overlay polyline
       const emaArr = calcEmaSeries(candles.map(c => c.c), Math.min(12, candles.length));
       const emaPts = emaArr.map((v, i) => {
         const cx = (padL + i * stepX + stepX / 2).toFixed(1);
@@ -775,7 +1234,6 @@
         return `${cx},${cy}`;
       }).join(" ");
 
-      // Candlesticks & volume bars
       const barsSvg = candles.map((c, i) => {
         const cx = padL + i * stepX + stepX / 2;
         const isUp = c.c >= c.o;
@@ -794,7 +1252,7 @@
             <title>${esc(tip)}</title>
             <line x1="${cx.toFixed(1)}" y1="${yH.toFixed(1)}" x2="${cx.toFixed(1)}" y2="${yL.toFixed(1)}" stroke="${color}" stroke-width="1.1" />
             <rect x="${(cx - bodyW / 2).toFixed(1)}" y="${top.toFixed(1)}" width="${bodyW.toFixed(1)}" height="${bh.toFixed(1)}" rx="0.8" fill="${color}" />
-            <rect x="${(cx - bodyW / 2).toFixed(1)}" y="${vy.toFixed(1)}" width="${bodyW.toFixed(1)}" height="${vh.toFixed(1)}" fill="${color}" fill-opacity="0.28" />
+            <rect x="${(cx - bodyW / 2).toFixed(1)}" y="${vy.toFixed(1)}" width="${bodyW.toFixed(1)}" height="${vh.toFixed(1)}" fill="${color}" fill-opacity="0.3" />
           </g>
         `;
       }).join("");
@@ -804,30 +1262,140 @@
       const lastColor = lastC.c >= lastC.o ? "#10b981" : "#f43f5e";
 
       return `
-        <div class="rounded-lg bg-[#080a0f] border border-white/[0.06] p-2.5 space-y-1.5">
-          <div class="flex items-center justify-between px-1 text-[10px] mono text-slate-500">
+        <div class="rounded-lg bg-[#080a0f] border border-white/[0.07] p-2.5 space-y-1.5">
+          <div class="flex items-center justify-between px-1 text-[10px] mono text-slate-400">
             <span class="flex items-center gap-2">
-              <span class="text-slate-300">4H K线 (${candles.length}根)</span>
+              <span class="text-slate-200">4H K线 (${candles.length}根)</span>
               <span class="text-sky-400">EMA</span>
-              ${zLo > 0 && zHi > 0 ? `<span class="text-emerald-400/90">■ 击球区</span>` : ""}
+              ${zLo > 0 && zHi > 0 ? `<span class="text-emerald-400">■ 击球区</span>` : ""}
             </span>
-            <span class="text-slate-300">最新 ${fmtPrice(lastC.c)}</span>
+            <span class="text-slate-200">最新 ${fmtPrice(lastC.c)}</span>
           </div>
           <svg viewBox="0 0 ${W} ${H}" class="w-full h-auto block" role="img" aria-label="4H K线蜡烛图">
             ${gridSvg}
             ${zoneSvg}
-            <line x1="${padL}" y1="${volTop - 3}" x2="${W - padR}" y2="${volTop - 3}" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+            <line x1="${padL}" y1="${volTop - 3}" x2="${W - padR}" y2="${volTop - 3}" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
             ${barsSvg}
-            <polyline fill="none" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.85" points="${emaPts}" />
-            <line x1="${padL}" y1="${lastY}" x2="${W - padR}" y2="${lastY}" stroke="${lastColor}" stroke-dasharray="2 2" stroke-opacity="0.6" stroke-width="1" />
+            <polyline fill="none" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.88" points="${emaPts}" />
+            <line x1="${padL}" y1="${lastY}" x2="${W - padR}" y2="${lastY}" stroke="${lastColor}" stroke-dasharray="2 2" stroke-opacity="0.65" stroke-width="1" />
           </svg>
         </div>
       `;
     }
 
-    /**
-     * Visual Price Entry-Zone Range Bar for Value Watchlist items:
-// ... existing code ... -->
+    function buildEntryZoneBar(item) {
+      const z = (item && item.target_entry_zone) || {};
+      const cur = num(item && (item.live_price || item.price), 0);
+      const inv = num(z.invalidation_below, 0);
+      const lo = num(z.pullback_low, 0);
+      const hi = num(z.pullback_high, 0);
+      const brk = num(z.breakout_above, 0);
+      const vals = [inv, lo, hi, brk, cur].filter(v => v > 0);
+      if (vals.length < 2) return "";
+
+      const minV = Math.min(...vals) * 0.96;
+      const maxV = Math.max(...vals) * 1.04;
+      const span = Math.max(maxV - minV, 1e-9);
+      const pct = v => Math.max(0, Math.min(100, ((v - minV) / span) * 100));
+
+      const zLeft = lo > 0 ? pct(lo) : 0;
+      const zWidth = (lo > 0 && hi > lo) ? Math.max(4, pct(hi) - zLeft) : 0;
+      const curPos = cur > 0 ? pct(cur) : 50;
+
+      return `
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between text-[10px] mono text-slate-400">
+            <span>失效 ${inv > 0 ? fmtPrice(inv) : "--"}</span>
+            <span class="text-emerald-400">击球区 ${lo > 0 && hi > 0 ? `${fmtPrice(lo)}~${fmtPrice(hi)}` : "--"}</span>
+            <span class="text-sky-400">突破 ${brk > 0 ? fmtPrice(brk) : "--"}</span>
+          </div>
+          <div class="relative h-2 rounded-full bg-white/[0.06] overflow-visible">
+            ${zWidth > 0 ? `<div class="absolute top-0 bottom-0 rounded-full bg-emerald-500/35 border border-emerald-400/50" style="left:${zLeft.toFixed(1)}%;width:${zWidth.toFixed(1)}%;"></div>` : ""}
+            <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-2.5 h-2.5 rounded-full bg-slate-100 border-2 border-[#080a0f] shadow" style="left:${curPos.toFixed(1)}%;" title="当前价 ${esc(fmtPrice(cur))}"></div>
+          </div>
+        </div>
+      `;
+    }
+
+    /* =========================================================================
+       5. NAVIGATION & FILTER CONTROLLERS
+    ========================================================================= */
+    window.switchView = function switchView(view) {
+      if (!VIEW_META[view]) return;
+      APP_STATE.activeView = view;
+      document.querySelectorAll(".view-section").forEach(sec => {
+        sec.classList.toggle("hidden", sec.id !== `view-${view}`);
+      });
+      document.querySelectorAll("[data-nav]").forEach(btn => {
+        btn.classList.toggle("is-active", btn.getAttribute("data-nav") === view);
+      });
+      const titleEl = document.getElementById("topbar-title");
+      if (titleEl) titleEl.textContent = VIEW_META[view].title;
+      renderActiveView();
+    };
+
+    window.setSignalTab = function setSignalTab(tab) {
+      APP_STATE.signalTab = tab === "watchlist" ? "watchlist" : "today";
+      const tToday = document.getElementById("sig-subtab-today");
+      const tWl = document.getElementById("sig-subtab-watchlist");
+      const fToday = document.getElementById("today-filter-group");
+      const fWl = document.getElementById("watchlist-filter-group");
+      if (tToday) tToday.classList.toggle("is-active", APP_STATE.signalTab === "today");
+      if (tWl) tWl.classList.toggle("is-active", APP_STATE.signalTab === "watchlist");
+      if (fToday) fToday.classList.toggle("hidden", APP_STATE.signalTab !== "today");
+      if (fWl) fWl.classList.toggle("hidden", APP_STATE.signalTab !== "watchlist");
+      renderSignalsView();
+    };
+
+    window.setLaneFilter = function setLaneFilter(val) {
+      APP_STATE.laneFilter = val || "all";
+      document.querySelectorAll("[data-lane-filter]").forEach(btn => {
+        btn.classList.toggle("is-active", btn.getAttribute("data-lane-filter") === APP_STATE.laneFilter);
+      });
+      renderSignalsView();
+    };
+
+    window.setWatchlistFilter = function setWatchlistFilter(val) {
+      APP_STATE.watchlistFilter = val || "WATCHING";
+      document.querySelectorAll("[data-wl-filter]").forEach(btn => {
+        btn.classList.toggle("is-active", btn.getAttribute("data-wl-filter") === APP_STATE.watchlistFilter);
+      });
+      renderSignalsView();
+    };
+
+    window.setRadarNewsFilter = function setRadarNewsFilter(val) {
+      APP_STATE.radarNewsFilter = val || "all";
+      document.querySelectorAll("[data-news-filter]").forEach(btn => {
+        btn.classList.toggle("is-active", btn.getAttribute("data-news-filter") === APP_STATE.radarNewsFilter);
+      });
+      renderRadarView();
+    };
+
+    window.setPlaybookTab = function setPlaybookTab(val) {
+      APP_STATE.playbookTab = val === "legacy" ? "legacy" : "v10";
+      document.querySelectorAll("[data-pb-tab]").forEach(btn => {
+        btn.classList.toggle("is-active", btn.getAttribute("data-pb-tab") === APP_STATE.playbookTab);
+      });
+      renderLabView();
+    };
+
+    window.setLedgerTab = function setLedgerTab(val) {
+      APP_STATE.ledgerTab = val === "legacy" ? "legacy" : "v10";
+      const tV10 = document.getElementById("ledger-tab-v10");
+      const tLeg = document.getElementById("ledger-tab-legacy");
+      if (tV10) tV10.classList.toggle("is-active", APP_STATE.ledgerTab === "v10");
+      if (tLeg) tLeg.classList.toggle("is-active", APP_STATE.ledgerTab === "legacy");
+      renderLedgerView();
+    };
+
+    window.setLedgerLane = function setLedgerLane(val) {
+      APP_STATE.ledgerLane = val || "all";
+      document.querySelectorAll("[data-ledger-lane]").forEach(btn => {
+        btn.classList.toggle("is-active", btn.getAttribute("data-ledger-lane") === APP_STATE.ledgerLane);
+      });
+      renderLedgerView();
+    };
+
     /* =========================================================================
        6. SLIDE-OVER DETAIL DRAWER (L2/L3 Research & Risk Review)
     ========================================================================= */
@@ -836,6 +1404,16 @@
       if (APP_STATE.drawerCurrent) {
         openItemDrawer(APP_STATE.drawerCurrent.bucket, APP_STATE.drawerCurrent.index, true);
       }
+    };
+
+    window.closeDrawer = function closeDrawer() {
+      const wrap = document.getElementById("detailDrawerWrap");
+      const panel = document.getElementById("detailDrawerPanel");
+      if (panel) panel.classList.remove("is-open");
+      if (wrap) {
+        setTimeout(() => wrap.classList.add("hidden"), 180);
+      }
+      APP_STATE.drawerCurrent = null;
     };
 
     window.openItemDrawer = function openItemDrawer(bucket, index, preserveMode) {
@@ -854,6 +1432,7 @@
         const chainSlug = String(item.chain || "solana").toLowerCase();
         const contract = String(item.contract || "");
         const de = item.deep_eval || {};
+        const dexUrl = safeUrl(item.dex_url, contract ? `https://dexscreener.com/${chainSlug}/${contract}` : `https://dexscreener.com/search?q=${encodeURIComponent(sym)}`);
 
         const titleEl = document.getElementById("drawerTitle");
         const badgeEl = document.getElementById("drawerBadge");
@@ -877,23 +1456,23 @@
 
         // 1. Key Financial Snapshot
         bodyHtml += `
-          <div class="grid grid-cols-3 gap-2.5 p-3.5 rounded-xl bg-[#111622] border border-white/[0.06] mono">
+          <div class="grid grid-cols-3 gap-2.5 p-3.5 rounded-xl bg-[#111622] border border-white/[0.07] mono">
             <div>
-              <div class="text-[10px] text-slate-500 font-sans">现价 / 入场价</div>
+              <div class="text-[10px] text-slate-400 font-sans">现价 / 入场价</div>
               <div class="text-sm font-bold text-slate-100 mt-0.5">${fmtPrice(item.live_price || item.price)}</div>
             </div>
             <div>
-              <div class="text-[10px] text-slate-500 font-sans">市值 / LP</div>
+              <div class="text-[10px] text-slate-400 font-sans">市值 / LP</div>
               <div class="text-sm font-semibold text-slate-200 mt-0.5">$${num(item.mc_wan, 0).toFixed(0)}W / $${num(item.liq_wan, 0).toFixed(0)}W</div>
             </div>
             <div>
-              <div class="text-[10px] text-slate-500 font-sans">${isWatchlist ? "基本面 / AI分" : "综合评分"}</div>
+              <div class="text-[10px] text-slate-400 font-sans">${isWatchlist ? "基本面 / AI分" : "综合评分"}</div>
               <div class="text-sm font-bold text-emerald-400 mt-0.5">${isWatchlist ? `${num(item.fundamental_score, 0).toFixed(0)} / ${num(item.ai_score, 0).toFixed(0)}` : num(item.score, 0).toFixed(1)}</div>
             </div>
           </div>
         `;
 
-        // 1.5 Interactive K-Line Chart Panel (Native 4H SVG Candlestick / Live DEX Embed)
+        // 1.5 Interactive K-Line Chart Panel
         const dexEmbedUrl = contract
           ? `https://dexscreener.com/${encodeURIComponent(chainSlug)}/${encodeURIComponent(contract)}?embed=1&theme=dark&trades=0&info=0`
           : "";
@@ -904,7 +1483,7 @@
         bodyHtml += `
           <div class="space-y-2">
             <div class="flex items-center justify-between">
-              <div class="inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-300">
+              <div class="inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-200">
                 <span class="text-emerald-400">${KLINE_ICON_SVG}</span>
                 <span>K 线走势</span>
               </div>
@@ -917,39 +1496,830 @@
           </div>
         `;
 
-        // 2. Price Entry Zone (for Watchlist) OR Risk-Reward Exit Rules (for Active/Closed Signals)
-// ... existing code ... -->
-              <!-- Quiet Footer -->
+        // 2. Entry Zone OR Risk-Reward Exit Rules
+        if (isWatchlist || (item.target_entry_zone && num(item.target_entry_zone.pullback_low, 0) > 0)) {
+          bodyHtml += `
+            <div class="p-3.5 rounded-xl bg-[#0f131c] border border-white/[0.07] space-y-2.5">
+              <div class="flex items-center justify-between text-[11px]">
+                <span class="font-semibold text-slate-200">4H 价格击球区与结构位</span>
+                <span class="mono text-slate-400">RSI14: ${num(item.kline_snapshot && item.kline_snapshot.rsi14, 50).toFixed(1)}</span>
+              </div>
+              ${buildEntryZoneBar(item)}
+              <p class="text-[11px] text-slate-300 leading-relaxed">${esc(item.wait_reason || item.entry_timing || "关注回踩与突破结构")}</p>
+            </div>
+          `;
+        } else {
+          const roi = num(item.effective_roi_pct, num(item.live_roi_pct, 0));
+          bodyHtml += `
+            <div class="p-3.5 rounded-xl bg-[#0f131c] border border-white/[0.07] space-y-2">
+              <div class="flex items-center justify-between text-[11px]">
+                <span class="font-semibold text-slate-200">仓位与止盈止损纪律</span>
+                <span class="mono text-slate-300">${esc(item.position_tier || (lane === "value" ? "标准建仓(3-5%)" : "轻仓狙击(1-2%)"))}</span>
+              </div>
+              <div class="grid grid-cols-3 gap-2 pt-1 mono text-[11px]">
+                <div class="p-2 rounded bg-white/[0.03]"><div class="text-[10px] text-slate-400 font-sans">综合盈亏</div><div class="${roi >= 0 ? "text-emerald-400" : "text-rose-400"} font-semibold">${fmtSignedPct(roi)}</div></div>
+                <div class="p-2 rounded bg-white/[0.03]"><div class="text-[10px] text-slate-400 font-sans">分批止盈</div><div class="text-emerald-300">+${num(item.take_profit_pct, lane === "value" ? 50 : 40).toFixed(0)}%</div></div>
+                <div class="p-2 rounded bg-white/[0.03]"><div class="text-[10px] text-slate-400 font-sans">硬止损线</div><div class="text-rose-300">${num(item.stop_loss_pct, lane === "value" ? -25 : -18).toFixed(0)}%</div></div>
+              </div>
+            </div>
+          `;
+        }
+
+        // 3. On-Chain / Fundamental Metrics
+        const metricsRows = lane === "value"
+          ? [
+              ["协议 TVL", item.tvl_usd ? `${fmtCompactUsd(item.tvl_usd)} (${fmtSignedPct(item.tvl_change_7d)})` : "--"],
+              ["24h 协议营收", item.protocol_fees_24h ? fmtCompactUsd(item.protocol_fees_24h) : "--"],
+              ["MC/TVL · P/S", `${num(item.mc_to_tvl, 0).toFixed(2)}x · ${num(item.ps_ratio, 0).toFixed(2)}x`],
+              ["MC/FDV · 代码提交", `${num(item.mc_fdv_ratio, 0).toFixed(1)}% · ${num(item.commits_4w, 0)}次/30d`]
+            ]
+          : [
+              ["5m 量能加速", `${num(item.vol_accel_5m, 0).toFixed(2)}x`],
+              ["1h 真实买盘", `${num(item.buy_ratio_1h || item.buy_ratio, 50).toFixed(1)}%`],
+              ["1h 均笔成交", item.avg_tx_usd_1h ? `$${num(item.avg_tx_usd_1h, 0).toFixed(0)}` : "--"],
+              ["1h / 24h 涨跌", `${fmtSignedPct(item.chg_1h)} / ${fmtSignedPct(item.chg_24h)}`]
+            ];
+
+        bodyHtml += `
+          <div class="grid grid-cols-2 gap-2.5">
+            ${metricsRows.map(([k, v]) => `
+              <div class="p-3 rounded-lg bg-[#0f131c] border border-white/[0.06]">
+                <div class="text-[10px] text-slate-400">${esc(k)}</div>
+                <div class="mono text-xs font-semibold text-slate-100 mt-1">${esc(v)}</div>
+              </div>
+            `).join("")}
+          </div>
+        `;
+
+        // 4. AI Research & Multi-Agent Debate
+        bodyHtml += `
+          <div class="space-y-3 p-4 rounded-xl bg-[#0f131c] border border-white/[0.07]">
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-semibold text-slate-200">AI 投研简评与催化</span>
+              ${de.verdict ? `<span class="mono text-[10px] px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300">${esc(de.verdict)}</span>` : ""}
+            </div>
+            ${item.catalyst ? `<p class="text-[11px] text-amber-300/95 leading-relaxed">⚡ ${esc(item.catalyst)}</p>` : ""}
+            <p class="text-xs text-slate-200 leading-relaxed">${esc(item.report || de.moat_summary || "暂无详细研报摘要")}</p>
+            ${de.valuation_comment ? `<p class="text-[11px] text-sky-300/90 leading-relaxed">估值：${esc(de.valuation_comment)}</p>` : ""}
+            ${de.bull_view ? `<div class="p-2.5 rounded bg-emerald-500/[0.07] text-[11px] text-emerald-200"><strong class="text-emerald-400">多头：</strong>${esc(de.bull_view)}</div>` : ""}
+            ${de.bear_view ? `<div class="p-2.5 rounded bg-rose-500/[0.07] text-[11px] text-rose-200"><strong class="text-rose-400">风控：</strong>${esc(de.bear_view)}</div>` : ""}
+            ${riskPills ? `<div class="flex flex-wrap gap-1.5 pt-1">${riskPills}</div>` : ""}
+          </div>
+        `;
+
+        // 5. Contract Address
+        if (contract) {
+          bodyHtml += `
+            <div class="p-3 rounded-lg bg-[#080a0f] border border-white/[0.06] flex items-center justify-between gap-2">
+              <span class="mono text-[11px] text-slate-300 break-all">${esc(contract)}</span>
+              <button type="button" data-copy-ca="${esc(contract)}" onclick="copyCA(this.getAttribute('data-copy-ca'))" class="shrink-0 px-2.5 py-1 rounded bg-white/[0.08] hover:bg-white/[0.15] text-slate-100 text-[11px] transition">复制</button>
+            </div>
+          `;
+        }
+
+        if (bodyEl) bodyEl.innerHTML = bodyHtml;
+        if (footEl) {
+          footEl.innerHTML = `
+            <span class="mono text-[11px] text-slate-400">${esc(item.found_at || item.added_at || "--")}</span>
+            <div class="flex items-center gap-2">
+              <a href="${esc(dexUrl)}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-md bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 font-medium text-xs transition">打开 DEX ↗</a>
+              <button type="button" onclick="closeDrawer()" class="px-3 py-1.5 rounded-md bg-white/[0.07] hover:bg-white/[0.12] text-slate-200 text-xs transition">关闭</button>
+            </div>
+          `;
+        }
+
+        const wrap = document.getElementById("detailDrawerWrap");
+        const panel = document.getElementById("detailDrawerPanel");
+        if (wrap) wrap.classList.remove("hidden");
+        requestAnimationFrame(() => {
+          if (panel) panel.classList.add("is-open");
+        });
+      } catch (err) {
+        showError("打开标的详情抽屉失败：" + err.message);
+      }
+    };
+
+    /* =========================================================================
+       7. VIEW RENDERERS (Signals, Radar, Lab, Ledger)
+    ========================================================================= */
+    function updateGlobalChrome() {
+      const db = APP_STATE.db || {};
+      const evo = db.evolution_state || {};
+      const lanes = evo.lanes || {};
+      const today = getTodayBJ();
+      const allProjects = Array.isArray(db.projects) ? db.projects : [];
+      const todayProjects = allProjects.filter(p => String(p.found_at || "").slice(0, 10) === today);
+      const watchlist = Array.isArray(db.watchlist_value) ? db.watchlist_value : [];
+      const wlWatching = watchlist.filter(w => String(w.state || "WATCHING").toUpperCase() === "WATCHING");
+      const hotTracks = Array.isArray(db.hot_tracks) ? db.hot_tracks : (Array.isArray(db.tracks) ? db.tracks : []);
+      const potTracks = Array.isArray(db.potential_tracks) ? db.potential_tracks : [];
+      const archived = Array.isArray(db.archived_projects) ? db.archived_projects : [];
+
+      const setTxt = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+      setTxt("nav-badge-signals", String(todayProjects.length + wlWatching.length));
+      setTxt("nav-badge-radar", String(hotTracks.length + potTracks.length));
+      setTxt("nav-badge-lab", `G${num((lanes.hot && lanes.hot.generation) || evo.generation, 1)}`);
+      setTxt("nav-badge-ledger", String(allProjects.length || archived.length));
+
+      setTxt("cnt-subtab-today", String(todayProjects.length));
+      setTxt("cnt-subtab-watchlist", String(watchlist.length));
+      setTxt("cnt-ledger-v10", String(buildV10LedgerList().length));
+      setTxt("cnt-ledger-legacy", String(archived.length));
+
+      const updatedRaw = String(db.updated_at || (APP_STATE.ledger && APP_STATE.ledger.updated_at) || "--");
+      const shortTime = updatedRaw.replace(/\s*\(UTC\+8\)/, "").slice(5, 16) || "--";
+      setTxt("rail-updated-at", shortTime);
+      setTxt("top-time-pill", updatedRaw.replace(/\s*\(UTC\+8\)/, "") || "--");
+
+      const modeMap = {
+        live: { label: "实时 JSON", cls: "text-emerald-400", dot: "bg-emerald-400" },
+        bundle: { label: "离线同步包", cls: "text-sky-400", dot: "bg-sky-400" },
+        local: { label: "本地导入", cls: "text-amber-400", dot: "bg-amber-400" },
+        demo: { label: "示例演示", cls: "text-amber-400", dot: "bg-amber-400" },
+        loading: { label: "同步中", cls: "text-slate-400", dot: "bg-slate-400" }
+      };
+      const meta = modeMap[APP_STATE.sourceMode] || modeMap.live;
+      const railBadge = document.getElementById("rail-source-badge");
+      if (railBadge) {
+        railBadge.textContent = meta.label;
+        railBadge.className = `mono text-[10px] ${meta.cls}`;
+      }
+      const topPill = document.getElementById("topbar-source-pill");
+      if (topPill) {
+        topPill.textContent = meta.label;
+        topPill.className = `hidden sm:inline-block mono text-[10px] px-2 py-0.5 rounded bg-white/[0.05] ${meta.cls}`;
+      }
+      const dot = document.getElementById("top-status-dot");
+      if (dot) dot.className = `w-1.5 h-1.5 rounded-full ${meta.dot}`;
+
+      const demoBtn = document.getElementById("btn-demo-toggle");
+      if (demoBtn) {
+        if (APP_STATE.sourceMode === "demo" && APP_STATE.liveSnapshot) {
+          demoBtn.textContent = "返回实时数据";
+        } else {
+          demoBtn.textContent = "示例预览";
+        }
+      }
+    }
+
+    function renderSignalsView() {
+      const db = APP_STATE.db || {};
+      const evo = db.evolution_state || {};
+      const lanes = evo.lanes || {};
+      const hotLane = lanes.hot || {};
+      const valLane = lanes.value || {};
+      const funnel = db.funnel_stats || {};
+      const today = getTodayBJ();
+
+      const allProjects = Array.isArray(db.projects) ? db.projects : [];
+      const todayProjects = allProjects.filter(p => String(p.found_at || "").slice(0, 10) === today);
+      const watchlist = Array.isArray(db.watchlist_value) ? db.watchlist_value : [];
+      const wlWatching = watchlist.filter(w => String(w.state || "WATCHING").toUpperCase() === "WATCHING");
+      const archivedCnt = Array.isArray(db.archived_projects) ? db.archived_projects.length : 0;
+
+      // 1. KPI Strip
+      const kpiEl = document.getElementById("signals-kpi-strip");
+      if (kpiEl) {
+        const exp = num(evo.expectancy_pct, 0);
+        const totalClosed = num(evo.total_closed_ever, (APP_STATE.ledger && APP_STATE.ledger.total_closed_ever) || 0);
+        const rawScanned = num(funnel.hot && funnel.hot.raw, 0) + num(funnel.value && funnel.value.raw, 0);
+        kpiEl.innerHTML = `
+          <div class="p-4 lg:px-5 space-y-1">
+            <div class="text-[11px] text-slate-400">今日买点信号</div>
+            <div class="flex items-baseline gap-2">
+              <span class="mono text-xl font-bold text-slate-100">${todayProjects.length}</span>
+              <span class="text-[11px] text-slate-400">现役总计 ${allProjects.length}</span>
+            </div>
+          </div>
+          <div class="p-4 lg:px-5 space-y-1">
+            <div class="text-[11px] text-slate-400">价值候选观察池</div>
+            <div class="flex items-baseline gap-2">
+              <span class="mono text-xl font-bold text-sky-400">${wlWatching.length}</span>
+              <span class="text-[11px] text-slate-400">总追踪 ${watchlist.length}</span>
+            </div>
+          </div>
+          <div class="p-4 lg:px-5 space-y-1">
+            <div class="text-[11px] text-slate-400">V10 双轨结算 / 期望</div>
+            <div class="flex items-baseline gap-2">
+              <span class="mono text-xl font-bold ${exp >= 0 ? "text-emerald-400" : "text-rose-400"}">${fmtSignedPct(exp)}</span>
+              <span class="text-[11px] text-slate-400">已结 ${totalClosed} 笔 · 归档 ${archivedCnt}</span>
+            </div>
+          </div>
+          <div class="p-4 lg:px-5 space-y-1">
+            <div class="text-[11px] text-slate-400">双轨进化与最近扫盘</div>
+            <div class="flex items-baseline gap-2">
+              <span class="mono text-xl font-bold text-amber-400">G${num(hotLane.generation, 1)} / G${num(valLane.generation, 1)}</span>
+              <span class="text-[11px] text-slate-400">本轮初筛 ${rawScanned} 池</span>
+            </div>
+          </div>
+        `;
+      }
+
+      const container = document.getElementById("signals-content-area");
+      if (!container) return;
+      const query = String((document.getElementById("signalSearchInput") || {}).value || "").trim().toLowerCase();
+
+      if (APP_STATE.signalTab === "today") {
+        // Show today's signals; if 0 today but active V10 open projects exist, include open ones? Keep strict today tab, and guide clearly if empty.
+        let list = todayProjects.slice();
+        if (APP_STATE.laneFilter === "hot") list = list.filter(p => inferLane(p) === "hot");
+        else if (APP_STATE.laneFilter === "value") list = list.filter(p => inferLane(p) === "value");
+        else if (APP_STATE.laneFilter === "promoted") list = list.filter(p => Boolean(p.promoted_from_watchlist));
+
+        if (query) {
+          list = list.filter(p => `${p.symbol} ${p.name} ${p.chain} ${p.track} ${p.catalyst} ${p.contract}`.toLowerCase().includes(query));
+        }
+
+        APP_STATE.drawerLookup.projects = list;
+
+        if (!list.length) {
+          const hotF = funnel.hot || {};
+          const valF = funnel.value || {};
+          const diagLine = num(hotF.raw, 0) > 0 || num(valF.raw, 0) > 0
+            ? `最近一轮扫描：热点轨初筛 ${num(hotF.raw, 0)} 个（市值/LP拦 ${num(hotF.mc_liq, 0)}、5m/1h择时拦 ${num(hotF.timing, 0)}、安全/AI拦 ${num(hotF.security, 0) + num(hotF.ai_veto, 0)}）；价值轨初筛 ${num(valF.raw, 0)} 个。`
+            : `V10 双轨已干净起跑，当前尚未触发满足硬闸门的今日买点；历史 ${archivedCnt} 条 V8/V9 战绩已完整保存在「战绩账本 → V8/V9 历史归档」。`;
+
+          container.innerHTML = `
+            <div class="xl:col-span-2 surface-card rounded-xl p-8 text-center space-y-4">
+              <div class="w-10 h-10 mx-auto rounded-full bg-white/[0.05] flex items-center justify-center text-slate-300 mono text-sm">0</div>
+              <div class="space-y-1.5 max-w-xl mx-auto">
+                <h3 class="text-sm font-semibold text-slate-100">${query ? "未找到匹配的今日信号" : "今日暂无触发买点的双轨信号"}</h3>
+                <p class="text-xs text-slate-400 leading-relaxed">${esc(diagLine)}</p>
+              </div>
+              <div class="flex flex-wrap items-center justify-center gap-2 pt-1">
+                <button type="button" onclick="switchView('lab')" class="px-3.5 py-1.5 rounded-md bg-white/[0.07] hover:bg-white/[0.12] text-slate-100 text-xs transition">查看筛选漏斗诊断</button>
+                <button type="button" onclick="switchView('radar')" class="px-3.5 py-1.5 rounded-md bg-white/[0.05] hover:bg-white/[0.1] text-slate-300 text-xs transition">查看赛道雷达</button>
+                ${allProjects.length > 0 ? `<button type="button" onclick="switchView('ledger');setLedgerTab('v10')" class="px-3.5 py-1.5 rounded-md bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 text-xs transition">查看 ${allProjects.length} 条 V10 现役标的</button>` : ""}
+                ${archivedCnt > 0 ? `<button type="button" onclick="switchView('ledger');setLedgerTab('legacy')" class="px-3.5 py-1.5 rounded-md bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 text-xs transition">查阅 ${archivedCnt} 条 V8/V9 归档</button>` : ""}
+                <button type="button" onclick="resetToDemoData()" class="px-3.5 py-1.5 rounded-md bg-sky-500/15 hover:bg-sky-500/25 text-sky-300 text-xs transition">预览完整终端示例</button>
+              </div>
+            </div>
+          `;
+          return;
+        }
+
+        container.innerHTML = list.map((p, idx) => {
+          const lane = inferLane(p);
+          const ca = String(p.contract || "");
+          const chain = String(p.chain || "solana").toUpperCase();
+          const dexUrl = safeUrl(p.dex_url, ca ? `https://dexscreener.com/${String(p.chain || "solana").toLowerCase()}/${ca}` : `https://dexscreener.com/search?q=${encodeURIComponent(p.symbol || "")}`);
+          const roi = num(p.effective_roi_pct, num(p.live_roi_pct, 0));
+
+          const metricStrip = lane === "value"
+            ? `
+              <div><span class="text-slate-400">TVL</span> <span class="mono text-slate-200">${p.tvl_usd ? fmtCompactUsd(p.tvl_usd) : "--"}</span></div>
+              <div><span class="text-slate-400">24h营收</span> <span class="mono text-slate-200">${p.protocol_fees_24h ? fmtCompactUsd(p.protocol_fees_24h) : "--"}</span></div>
+              <div><span class="text-slate-400">P/S</span> <span class="mono text-sky-300">${num(p.ps_ratio, 0) > 0 ? num(p.ps_ratio, 0).toFixed(2) + "x" : "--"}</span></div>
+            `
+            : `
+              <div><span class="text-slate-400">5m加速</span> <span class="mono text-amber-300">${num(p.vol_accel_5m, 0).toFixed(2)}x</span></div>
+              <div><span class="text-slate-400">1h买盘</span> <span class="mono text-emerald-300">${num(p.buy_ratio_1h || p.buy_ratio, 50).toFixed(1)}%</span></div>
+              <div><span class="text-slate-400">均笔</span> <span class="mono text-slate-200">${p.avg_tx_usd_1h ? "$" + num(p.avg_tx_usd_1h, 0).toFixed(0) : "--"}</span></div>
+            `;
+
+          return `
+            <article onclick="openItemDrawer('projects', ${idx})" class="surface-card surface-card-interactive rounded-xl p-5 flex flex-col gap-3.5 cursor-pointer">
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <span class="w-2 h-2 rounded-full shrink-0 ${lane === "value" ? "bg-sky-400" : "bg-amber-400"}"></span>
+                    <span class="mono text-sm font-bold text-slate-100">$${esc(p.symbol)}</span>
+                    <span class="text-xs text-slate-400 truncate">${esc(p.name)}</span>
+                    <span class="mono text-[10px] px-1.5 py-0.5 rounded bg-white/[0.06] text-slate-300">${esc(chain)}</span>
+                    ${p.promoted_from_watchlist ? `<span class="mono text-[10px] px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-300">候选晋级</span>` : ""}
+                  </div>
+                  <div class="text-[11px] text-slate-400 mt-1">${esc(p.track || "链上标的")} · ${esc(p.entry_timing || "")}</div>
+                </div>
+                <div class="text-right shrink-0">
+                  <div class="mono text-base font-bold text-emerald-400">${num(p.score, 0).toFixed(1)}</div>
+                  <div class="mono text-[11px] ${roi >= 0 ? "text-emerald-400/90" : "text-rose-400"}">${fmtSignedPct(roi)}</div>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-3 gap-2 py-2.5 px-3 rounded-lg bg-white/[0.025] text-[11px]">
+                <div><span class="text-slate-400">价格</span> <span class="mono text-slate-100">${fmtPrice(p.live_price || p.price)}</span></div>
+                <div><span class="text-slate-400">市值</span> <span class="mono text-slate-200">$${num(p.mc_wan, 0).toFixed(0)}W</span></div>
+                <div><span class="text-slate-400">LP</span> <span class="mono text-slate-200">$${num(p.liq_wan, 0).toFixed(1)}W</span></div>
+                ${metricStrip}
+              </div>
+
+              <div class="space-y-1.5 text-xs">
+                ${p.catalyst ? `<p class="text-amber-300/90 text-[11px] leading-snug">⚡ ${esc(p.catalyst)}</p>` : ""}
+                <p class="text-slate-300 leading-relaxed line-clamp-2">${esc(p.report || "已通过量化与安全校验")}</p>
+              </div>
+
               <div class="pt-3 divider-t flex items-center justify-between gap-2 text-[11px]">
-                <span class="mono text-slate-500">${esc(String(p.found_at || "").slice(11, 16) || "--")} · ${esc(shortCA(ca))}</span>
+                <span class="mono text-slate-400">${esc(String(p.found_at || "").slice(11, 16) || "--")} · ${esc(shortCA(ca))}</span>
                 <div class="flex items-center gap-3" onclick="event.stopPropagation()">
-                  ${ca ? `<button type="button" data-copy-ca="${esc(ca)}" onclick="copyCA(this.getAttribute('data-copy-ca'))" class="text-slate-400 hover:text-slate-100 transition">复制 CA</button>` : ""}
-                  <button type="button" onclick="openItemDrawer('projects', ${idx})" class="inline-flex items-center gap-1 text-slate-300 hover:text-white transition" title="查看K线与尽调">${KLINE_ICON_SVG}<span>K线</span></button>
+                  ${ca ? `<button type="button" data-copy-ca="${esc(ca)}" onclick="copyCA(this.getAttribute('data-copy-ca'))" class="text-slate-300 hover:text-white transition">复制 CA</button>` : ""}
+                  <button type="button" onclick="openItemDrawer('projects', ${idx})" class="inline-flex items-center gap-1 text-slate-200 hover:text-white transition" title="查看K线与尽调">${KLINE_ICON_SVG}<span>K线</span></button>
                   <a href="${esc(dexUrl)}" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 transition">DEX ↗</a>
                 </div>
               </div>
             </article>
           `;
         }).join("");
-// ... existing code ... -->
-            <div class="pt-3 divider-t flex items-center justify-between gap-2 text-[11px]">
-              <span class="text-slate-400 truncate max-w-[58%]">${esc(w.wait_reason || w.invalidate_reason || "等待买点")}</span>
-              <div class="flex items-center gap-3 shrink-0" onclick="event.stopPropagation()">
-                ${ca ? `<button type="button" data-copy-ca="${esc(ca)}" onclick="copyCA(this.getAttribute('data-copy-ca'))" class="text-slate-400 hover:text-slate-100 transition">复制 CA</button>` : ""}
-                <button type="button" onclick="openItemDrawer('watchlist', ${idx})" class="inline-flex items-center gap-1 text-slate-300 hover:text-white transition" title="查看4H K线结构">${KLINE_ICON_SVG}<span>K线</span></button>
-                <a href="${esc(dexUrl)}" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:text-sky-300 transition">DEX ↗</a>
+      } else {
+        // Watchlist Tab
+        let list = watchlist.slice();
+        const wf = APP_STATE.watchlistFilter;
+        if (wf === "WATCHING") list = list.filter(w => String(w.state || "WATCHING").toUpperCase() === "WATCHING");
+        else if (wf === "ENTRY_READY") list = list.filter(w => String(w.state || "").toUpperCase() === "ENTRY_READY");
+        else if (wf === "INACTIVE") list = list.filter(w => ["INVALIDATED", "EXPIRED"].includes(String(w.state || "").toUpperCase()));
+
+        if (query) {
+          list = list.filter(w => `${w.symbol} ${w.name} ${w.chain} ${w.track} ${w.wait_reason} ${w.contract}`.toLowerCase().includes(query));
+        }
+
+        APP_STATE.drawerLookup.watchlist = list;
+
+        if (!list.length) {
+          container.innerHTML = `
+            <div class="xl:col-span-2 surface-card rounded-xl p-8 text-center space-y-3">
+              <div class="text-sm font-semibold text-slate-100">当前筛选下暂无价值候选协议</div>
+              <p class="text-xs text-slate-400 max-w-lg mx-auto leading-relaxed">
+                价值轨会在基本面评分 ≥ 65 且 3-Agent 深评 ≥ 68 但 4H K线尚未回踩击球区时，自动将协议收入候选池跟踪，触发结构买点后自动晋级。
+              </p>
+              <div class="pt-1 flex items-center justify-center gap-2">
+                <button type="button" onclick="setWatchlistFilter('ALL')" class="px-3 py-1.5 rounded-md bg-white/[0.06] hover:bg-white/[0.12] text-slate-200 text-xs transition">查看全部状态</button>
+                <button type="button" onclick="switchView('lab')" class="px-3 py-1.5 rounded-md bg-white/[0.06] hover:bg-white/[0.12] text-slate-300 text-xs transition">查看价值轨漏斗</button>
               </div>
             </div>
-          </article>
-        `;
-      }).join("");
+          `;
+          return;
+        }
+
+        const stateStyle = {
+          WATCHING: "bg-sky-500/15 text-sky-300 border border-sky-500/30",
+          ENTRY_READY: "bg-emerald-500/15 text-emerald-300 border border-emerald-500/30",
+          INVALIDATED: "bg-rose-500/15 text-rose-300 border border-rose-500/30",
+          EXPIRED: "bg-slate-500/20 text-slate-300 border border-slate-500/30"
+        };
+
+        container.innerHTML = list.map((w, idx) => {
+          const st = String(w.state || "WATCHING").toUpperCase();
+          const ca = String(w.contract || "");
+          const dexUrl = safeUrl(w.dex_url, ca ? `https://dexscreener.com/${String(w.chain || "base").toLowerCase()}/${ca}` : `https://dexscreener.com/search?q=${encodeURIComponent(w.symbol || "")}`);
+
+          return `
+            <article onclick="openItemDrawer('watchlist', ${idx})" class="surface-card surface-card-interactive rounded-xl p-5 flex flex-col gap-3.5 cursor-pointer">
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2 flex-wrap">
+                    <span class="mono text-sm font-bold text-slate-100">$${esc(w.symbol)}</span>
+                    <span class="text-xs text-slate-400 truncate">${esc(w.name)}</span>
+                    <span class="mono text-[10px] px-1.5 py-0.5 rounded bg-white/[0.06] text-slate-300">${esc(String(w.chain || "").toUpperCase())}</span>
+                    <span class="mono text-[10px] px-1.5 py-0.5 rounded ${stateStyle[st] || stateStyle.WATCHING}">${esc(st)}</span>
+                  </div>
+                  <div class="text-[11px] text-slate-400 mt-1">${esc(w.track || "价值协议")} · 现价 <span class="mono text-slate-200">${fmtPrice(w.price)}</span></div>
+                </div>
+                <div class="text-right shrink-0 mono">
+                  <div class="text-xs text-sky-300 font-semibold">基本面 ${num(w.fundamental_score, 0).toFixed(0)}</div>
+                  <div class="text-[11px] text-slate-400">AI ${num(w.ai_score, 0).toFixed(0)}</div>
+                </div>
+              </div>
+
+              ${buildEntryZoneBar(w)}
+
+              <div class="grid grid-cols-4 gap-2 py-2 px-3 rounded-lg bg-white/[0.025] text-[11px]">
+                <div><div class="text-[10px] text-slate-400">市值</div><div class="mono text-slate-200">$${num(w.mc_wan, 0).toFixed(0)}W</div></div>
+                <div><div class="text-[10px] text-slate-400">TVL</div><div class="mono text-slate-200">${w.tvl_usd ? fmtCompactUsd(w.tvl_usd) : "--"}</div></div>
+                <div><div class="text-[10px] text-slate-400">24h营收</div><div class="mono text-slate-200">${w.protocol_fees_24h ? fmtCompactUsd(w.protocol_fees_24h) : "--"}</div></div>
+                <div><div class="text-[10px] text-slate-400">P/S</div><div class="mono text-sky-300">${num(w.ps_ratio, 0) > 0 ? num(w.ps_ratio, 0).toFixed(2) + "x" : "--"}</div></div>
+              </div>
+
+              <div class="pt-3 divider-t flex items-center justify-between gap-2 text-[11px]">
+                <span class="text-slate-300 truncate max-w-[58%]">${esc(w.wait_reason || w.invalidate_reason || "等待 4H 买点")}</span>
+                <div class="flex items-center gap-3 shrink-0" onclick="event.stopPropagation()">
+                  ${ca ? `<button type="button" data-copy-ca="${esc(ca)}" onclick="copyCA(this.getAttribute('data-copy-ca'))" class="text-slate-300 hover:text-white transition">复制 CA</button>` : ""}
+                  <button type="button" onclick="openItemDrawer('watchlist', ${idx})" class="inline-flex items-center gap-1 text-slate-200 hover:text-white transition" title="查看4H K线结构">${KLINE_ICON_SVG}<span>K线</span></button>
+                  <a href="${esc(dexUrl)}" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:text-sky-300 transition">DEX ↗</a>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
     }
-// ... existing code ... -->
+
+    function renderRadarView() {
+      const db = APP_STATE.db || {};
+      const hotTracks = (Array.isArray(db.hot_tracks) && db.hot_tracks.length ? db.hot_tracks : (db.tracks || []))
+        .filter(t => t && !isCexNoise(t.name || t["赛道名称"]));
+      const potTracks = (Array.isArray(db.potential_tracks) ? db.potential_tracks : [])
+        .filter(t => t && !isCexNoise(t.name));
+      const keywords = Array.isArray(db.hot_keywords) && db.hot_keywords.length ? db.hot_keywords : (db.keywords || []);
+      const matrix = Array.isArray(db.allocation_matrix) ? db.allocation_matrix : [];
+
+      const hotEl = document.getElementById("radar-hot-tracks");
+      if (hotEl) {
+        hotEl.innerHTML = hotTracks.length
+          ? hotTracks.map(t => {
+              const name = t.name || t["赛道名称"] || t.id || "热点赛道";
+              const chg = num(t.change_24h != null ? t.change_24h : t["24h涨幅(%)"], 0);
+              const reason = t.reason || t["AI赛道简评"] || "板块量能放大";
+              return `
+                <div class="py-3 first:pt-0 last:pb-0 flex items-start justify-between gap-3">
+                  <div class="min-w-0 space-y-1">
+                    <div class="text-xs font-semibold text-slate-100">${esc(name)}</div>
+                    <p class="text-[11px] text-slate-400 leading-relaxed">${esc(reason)}</p>
+                  </div>
+                  <span class="mono text-xs font-semibold shrink-0 ${chg >= 0 ? "text-emerald-400" : "text-rose-400"}">${fmtSignedPct(chg)}</span>
+                </div>
+              `;
+            }).join("")
+          : `<div class="py-6 text-center text-xs text-slate-400">暂无热点赛道数据，等待 Job1 赛道雷达更新</div>`;
+      }
+
+      const kwEl = document.getElementById("radar-keywords");
+      if (kwEl) {
+        kwEl.innerHTML = keywords.length
+          ? keywords.map(k => {
+              const w = typeof k === "string" ? k : (k.keyword || k.word || "");
+              const heat = typeof k === "object" ? num(k.heat, 0) : 0;
+              return `<span class="px-2.5 py-1 rounded-md bg-white/[0.04] border border-white/[0.07] text-[11px] text-slate-200 mono">#${esc(w)}${heat > 0 ? ` <span class="text-amber-400">${heat}</span>` : ""}</span>`;
+            }).join("")
+          : `<span class="text-[11px] text-slate-500">暂无叙事热词</span>`;
+      }
+
+      const potEl = document.getElementById("radar-potential-tracks");
+      if (potEl) {
+        potEl.innerHTML = potTracks.length
+          ? potTracks.map(p => {
+              const chg7 = num(p.tvl_change_7d, 0);
+              return `
+                <div class="py-3 first:pt-0 last:pb-0 flex items-start justify-between gap-3">
+                  <div class="min-w-0 space-y-1">
+                    <div class="flex items-center gap-2">
+                      <span class="text-xs font-semibold text-slate-100">${esc(p.name || p.id)}</span>
+                      <span class="mono text-[10px] px-1.5 py-0.5 rounded bg-sky-500/15 text-sky-300">${esc(p.stage || p.source || "资金潜伏")}</span>
+                    </div>
+                    <p class="text-[11px] text-slate-400 leading-relaxed">${esc(p.reason || "TVL 净流入与 VC 融资聚集")}</p>
+                  </div>
+                  <span class="mono text-xs font-semibold shrink-0 text-sky-400">${fmtSignedPct(chg7)}</span>
+                </div>
+              `;
+            }).join("")
+          : `<div class="py-6 text-center text-xs text-slate-400">暂无潜伏赛道数据</div>`;
+      }
+
+      const matEl = document.getElementById("radar-matrix-tbody");
+      if (matEl) {
+        matEl.innerHTML = matrix.length
+          ? matrix.map(m => `
+              <tr class="hover:bg-white/[0.02]">
+                <td class="py-3 px-5 font-semibold text-slate-100 whitespace-nowrap">${esc(m.track)}</td>
+                <td class="py-3 px-4 text-slate-300 leading-relaxed">${esc(m.trend_thesis)}</td>
+                <td class="py-3 px-4 text-slate-300">${esc(m.leader)}</td>
+                <td class="py-3 px-4 text-sky-300">${esc(m.dark_horse)}</td>
+                <td class="py-3 px-5 text-right mono text-slate-300 whitespace-nowrap">${esc(m.ratio_hint)}</td>
+              </tr>
+            `).join("")
+          : `<tr><td colspan="5" class="py-6 text-center text-xs text-slate-400">暂无前瞻配置矩阵数据</td></tr>`;
+      }
+
+      // Categorized News Feed
+      const rawNews = Array.isArray(db.vc_And_news) && db.vc_And_news.length
+        ? db.vc_And_news
+        : (Array.isArray(db.vc_news) ? db.vc_news.map(s => ({ type: "链上快讯", title: String(s) })) : []);
+
+      const filteredNews = rawNews
+        .filter(n => n && !isCexNoise(n.title || n))
+        .filter(n => {
+          const nf = APP_STATE.radarNewsFilter;
+          if (nf === "all") return true;
+          const combined = `${n.type || ""} ${n.title || ""}`.toLowerCase();
+          if (nf === "tvl") return combined.includes("tvl");
+          if (nf === "fees") return combined.includes("营收") || combined.includes("fees");
+          if (nf === "vc") return combined.includes("vc") || combined.includes("融资");
+          if (nf === "social") return combined.includes("社交") || combined.includes("热搜") || combined.includes("叙事") || combined.includes("媒体");
+          return true;
+        });
+
+      const newsEl = document.getElementById("radar-news-list");
+      if (newsEl) {
+        newsEl.innerHTML = filteredNews.length
+          ? filteredNews.map(n => {
+              const t = String(n.type || "快讯");
+              const tagCls = t.includes("TVL") ? "bg-sky-500/15 text-sky-300"
+                : t.includes("营收") ? "bg-emerald-500/15 text-emerald-300"
+                : t.includes("VC") || t.includes("融资") ? "bg-amber-500/15 text-amber-300"
+                : "bg-white/[0.07] text-slate-300";
+              return `
+                <div class="py-2.5 flex items-start gap-2.5 text-xs">
+                  <span class="shrink-0 mono text-[10px] px-2 py-0.5 rounded ${tagCls}">${esc(t)}</span>
+                  <span class="text-slate-200 leading-relaxed">${esc(n.title || "")}</span>
+                </div>
+              `;
+            }).join("")
+          : `<div class="py-6 text-center text-xs text-slate-400">当前分类下暂无链上情报</div>`;
+      }
+    }
+
+    function buildFunnelBars(rows, accentClass) {
+      const maxVal = Math.max(1, ...rows.map(r => num(r.val, 0)));
+      return `
+        <div class="space-y-2.5">
+          ${rows.map(r => {
+            const v = num(r.val, 0);
+            const pct = Math.min(100, Math.round((v / maxVal) * 100));
+            return `
+              <div class="space-y-1">
+                <div class="flex items-center justify-between text-[11px]">
+                  <span class="text-slate-300">${esc(r.label)}</span>
+                  <span class="mono text-slate-100 font-semibold">${v}</span>
+                </div>
+                <div class="h-1.5 rounded-full bg-white/[0.06] overflow-hidden">
+                  <div class="h-full rounded-full ${r.cls || accentClass}" style="width:${pct}%"></div>
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `;
+    }
+
+    function renderLabView() {
+      const db = APP_STATE.db || {};
+      const evo = db.evolution_state || {};
+      const lanes = evo.lanes || {};
+      const hot = lanes.hot || {};
+      const val = lanes.value || {};
+      const funnel = db.funnel_stats || {};
+      const mem = APP_STATE.memory || {};
+
+      // 1. Dual-lane telemetry cards
+      const lanesGrid = document.getElementById("lab-lanes-grid");
+      if (lanesGrid) {
+        const cards = [
+          { key: "hot", title: "极速热点脉冲轨 (HOT)", accent: "text-amber-400", badge: "bg-amber-500/15 text-amber-300", data: hot },
+          { key: "value", title: "价值协议深挖轨 (VALUE)", accent: "text-sky-400", badge: "bg-sky-500/15 text-sky-300", data: val }
+        ];
+        lanesGrid.innerHTML = cards.map(c => {
+          const d = c.data;
+          const exp = num(d.expectancy_pct, 0);
+          return `
+            <div class="surface-card rounded-xl p-5 space-y-4">
+              <div class="flex items-center justify-between gap-2">
+                <div>
+                  <h3 class="text-xs font-semibold ${c.accent}">${esc(c.title)}</h3>
+                  <div class="text-[11px] text-slate-400 mt-0.5">最近进化：${esc(d.last_evolved_at || "尚未触发回测")}</div>
+                </div>
+                <span class="mono text-xs font-bold px-2.5 py-1 rounded ${c.badge}">Gen #${num(d.generation, 1)}</span>
+              </div>
+
+              <div class="grid grid-cols-3 sm:grid-cols-6 gap-2.5 mono text-xs">
+                <div class="p-2.5 rounded-lg bg-white/[0.03]"><div class="text-[10px] text-slate-400 font-sans">累计平仓</div><div class="font-bold text-slate-100 mt-0.5">${num(d.total_closed_ever, 0)}</div></div>
+                <div class="p-2.5 rounded-lg bg-white/[0.03]"><div class="text-[10px] text-slate-400 font-sans">胜率</div><div class="font-bold text-slate-100 mt-0.5">${num(d.win_rate_pct, 0).toFixed(1)}%</div></div>
+                <div class="p-2.5 rounded-lg bg-white/[0.03]"><div class="text-[10px] text-slate-400 font-sans">MFE 命中</div><div class="font-bold text-emerald-400 mt-0.5">${num(d.mfe_hit_rate_pct, 0).toFixed(1)}%</div></div>
+                <div class="p-2.5 rounded-lg bg-white/[0.03]"><div class="text-[10px] text-slate-400 font-sans">利润捕获</div><div class="font-bold text-sky-300 mt-0.5">${num(d.profit_capture_ratio, 0).toFixed(1)}%</div></div>
+                <div class="p-2.5 rounded-lg bg-white/[0.03]"><div class="text-[10px] text-slate-400 font-sans">盈亏比</div><div class="font-bold text-slate-100 mt-0.5">${num(d.payoff_ratio, 1).toFixed(2)}</div></div>
+                <div class="p-2.5 rounded-lg bg-white/[0.03]"><div class="text-[10px] text-slate-400 font-sans">期望收益</div><div class="font-bold ${exp >= 0 ? "text-emerald-400" : "text-rose-400"} mt-0.5">${fmtSignedPct(exp)}</div></div>
+              </div>
+
+              <p class="text-[11px] text-slate-300 leading-relaxed pt-2 divider-t">${esc(d.evolution_reason || "等待样本结算触发解耦进化")}</p>
+            </div>
+          `;
+        }).join("");
+      }
+
+      // 2. Funnel diagnostics
+      const hf = funnel.hot || {};
+      const vf = funnel.value || {};
+      const funnelHotEl = document.getElementById("lab-funnel-hot");
+      if (funnelHotEl) {
+        funnelHotEl.innerHTML = Object.keys(hf).length
+          ? buildFunnelBars([
+              { label: "原始扫描池子 (raw)", val: hf.raw },
+              { label: "黑名单 / 已存在去重", val: hf.blacklist_or_dup, cls: "bg-slate-500" },
+              { label: "市值 / 流动性硬闸门拦截", val: hf.mc_liq, cls: "bg-rose-500/75" },
+              { label: "5m放量 / 1h买盘 / 均笔刷单拦截", val: hf.timing, cls: "bg-amber-500/80" },
+              { label: "合约安全审计拦截", val: hf.security, cls: "bg-rose-400/80" },
+              { label: "LLM 快审淘汰", val: hf.ai_veto, cls: "bg-purple-400/75" },
+              { label: "最终入选买点 (selected)", val: hf.selected, cls: "bg-emerald-400" }
+            ], "bg-amber-400")
+          : `<div class="py-6 text-center text-xs text-slate-400">暂无热点轨漏斗统计</div>`;
+      }
+
+      const funnelValEl = document.getElementById("lab-funnel-value");
+      if (funnelValEl) {
+        funnelValEl.innerHTML = Object.keys(vf).length
+          ? buildFunnelBars([
+              { label: "巡检候选池 (watchlist_checked)", val: vf.watchlist_checked, cls: "bg-sky-400" },
+              { label: "候选池晋级买点 (promoted)", val: vf.watchlist_promoted, cls: "bg-emerald-400" },
+              { label: "价值协议初筛池 (raw)", val: vf.raw, cls: "bg-sky-500/80" },
+              { label: "市值 / LP / 池龄(<72h) 拦截", val: vf.mc_liq_age, cls: "bg-rose-500/75" },
+              { label: "基本面硬锚定/分数不足", val: vf.fundamental_fail, cls: "bg-amber-500/80" },
+              { label: "3-Agent 深度投委会淘汰", val: vf.deep_ai_fail, cls: "bg-purple-400/75" },
+              { label: "新入候选观察池 (added_to_watchlist)", val: vf.added_to_watchlist, cls: "bg-sky-300" },
+              { label: "直接满足买点入选 (direct_ready)", val: vf.direct_entry_ready, cls: "bg-emerald-400" }
+            ], "bg-sky-400")
+          : `<div class="py-6 text-center text-xs text-slate-400">暂无价值轨漏斗统计</div>`;
+      }
+
+      // 2.5 Missed Alpha Retro Box
+      const missedBox = document.getElementById("lab-missed-alpha-box");
+      if (missedBox) {
+        const missedList = Array.isArray(mem.recent_missed_alpha) ? mem.recent_missed_alpha.slice(-8).reverse() : [];
+        missedBox.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-200">漏网翻倍热点断点复盘 (>24h 币龄)</h2>
+            <span class="mono text-[10px] text-slate-400">累计记录 ${(mem.stats && mem.stats.missed_alpha_count) || missedList.length} 条</span>
+          </div>
+          <p class="text-xs text-slate-300 leading-relaxed">${esc(evo.missed_alpha_summary || "尚未触发漏网复盘")}</p>
+          ${missedList.length ? `
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-2.5 pt-1">
+              ${missedList.map(m => `
+                <div class="p-3 rounded-lg bg-white/[0.025] border border-white/[0.06] space-y-1">
+                  <div class="flex items-center justify-between gap-2 mono text-xs">
+                    <span class="font-semibold text-slate-100">$${esc(m.symbol)} <span class="text-[10px] text-slate-400">${esc(String(m.chain || "").toUpperCase())}</span></span>
+                    <span class="text-emerald-400">${fmtSignedPct(m.chg_24h || m.chg_7d)}</span>
+                  </div>
+                  <div class="text-[11px] text-amber-300/90 mono">[${esc(m.stage || "filtered")}]</div>
+                  <div class="text-[11px] text-slate-400 line-clamp-2">${esc(m.detail || "")}</div>
+                </div>
+              `).join("")}
+            </div>
+          ` : ""}
+        `;
+      }
+
+      // 3. Guardrails comparison table
+      const hg = hot.guardrails || {};
+      const he = hot.exit_params || {};
+      const vg = val.guardrails || {};
+      const ve = val.exit_params || {};
+      const paramsTbody = document.getElementById("lab-params-tbody");
+      if (paramsTbody) {
+        const rows = [
+          ["市值区间 ($万)", `$${num(hg.min_mc_wan, 8)}W ~ $${num(hg.max_mc_wan, 500)}W`, `$${num(vg.min_mc_wan, 50)}W ~ $${num(vg.max_mc_wan, 8000)}W`],
+          ["最低流动性 LP", `$${num(hg.min_liq_wan, 1.8)}W`, `$${num(vg.min_liq_wan, 5)}W`],
+          ["核心入场门槛", `5m≥${num(hg.min_vol_accel_5m, 1.4)}x · 1h买盘≥${num(hg.min_buy_ratio_1h, 54)}%`, `池龄≥${num(vg.min_pool_age_hours, 72)}h · 基本面≥${num(vg.min_fundamental_score, 65)}`],
+          ["防刷单 / AI 门槛", `均笔≥$${num(hg.min_avg_tx_usd_1h, 25)} · 总分≥${num(hg.min_score_threshold, 68)}`, `AI深评≥${num(vg.min_ai_score, 68)} · 总分≥${num(vg.min_score_threshold, 70)}`],
+          ["分批止盈与保本", `+${num(he.partial_tp_trigger_pct, 40)}% 止盈${Math.round(num(he.partial_tp_portion, 0.5)*100)}% · 保本+${num(he.breakeven_floor_pct, 3)}%`, `+${num(ve.partial_tp_trigger_pct, 50)}% 止盈${Math.round(num(ve.partial_tp_portion, 0.4)*100)}% · 保本+${num(ve.breakeven_floor_pct, 2)}%`],
+          ["移动止盈 / 硬止损", `+${num(he.trailing_activate_pct, 50)}%起${num(he.trailing_retrace_pct, 15)}%回撤 / ${num(he.hard_sl_pct, -18)}%`, `+${num(ve.trailing_activate_pct, 70)}%起${num(ve.trailing_retrace_pct, 18)}%回撤 / ${num(ve.hard_sl_pct, -25)}%`],
+          ["最长持仓周期", `${num(he.max_hold_hours, 36)} 小时`, `${Math.round(num(ve.max_hold_hours, 720) / 24)} 天 (${num(ve.max_hold_hours, 720)}h)`]
+        ];
+        paramsTbody.innerHTML = rows.map(([k, hVal, vVal]) => `
+          <tr>
+            <td class="py-2.5 px-5 font-sans text-slate-300">${esc(k)}</td>
+            <td class="py-2.5 px-4 text-slate-200">${esc(hVal)}</td>
+            <td class="py-2.5 px-5 text-slate-200">${esc(vVal)}</td>
+          </tr>
+        `).join("");
+      }
+
+      const rulesBox = document.getElementById("lab-rules-box");
+      if (rulesBox) {
+        const rules = Array.isArray(evo.tactical_rules) ? evo.tactical_rules : [];
+        rulesBox.innerHTML = rules.length
+          ? rules.map(r => `<p class="leading-relaxed">• ${esc(r)}</p>`).join("")
+          : `<p class="text-slate-400">暂无合成战术规则</p>`;
+      }
+
+      // 4. Playbook List (V10 active vs Legacy isolated)
+      const pbEl = document.getElementById("lab-playbooks-list");
+      if (pbEl) {
+        const allPbs = Array.isArray(mem.playbooks) ? mem.playbooks : [];
+        const v10Pbs = allPbs.filter(p => p && p.active && !p.legacy && p.conditions && p.conditions.track_lane);
+        const legPbs = allPbs.filter(p => p && !(p.active && !p.legacy && p.conditions && p.conditions.track_lane));
+        const list = APP_STATE.playbookTab === "v10" ? v10Pbs : legPbs;
+
+        pbEl.innerHTML = list.length
+          ? list.map(pb => {
+              const isOffense = pb.mode === "offense";
+              const wr = Math.round(num(pb.win_rate, 0.5) * 100);
+              return `
+                <div class="py-3 first:pt-0 space-y-1.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-1.5 min-w-0">
+                      <span class="mono text-[10px] px-1.5 py-0.5 rounded shrink-0 ${isOffense ? "bg-emerald-500/15 text-emerald-300" : "bg-rose-500/15 text-rose-300"}">${isOffense ? "进攻" : "防御"}</span>
+                      <span class="text-xs font-semibold text-slate-100 truncate">${esc(pb.title)}</span>
+                    </div>
+                    <span class="mono text-[11px] shrink-0 ${num(pb.score_delta, 0) >= 0 ? "text-emerald-400" : "text-rose-400"}">${num(pb.score_delta, 0) >= 0 ? "+" : ""}${num(pb.score_delta, 0).toFixed(1)}</span>
+                  </div>
+                  <p class="text-[11px] text-slate-400 leading-relaxed">${esc(pb.condition_desc || JSON.stringify(pb.conditions || {}))}</p>
+                  <div class="flex items-center justify-between text-[10px] mono text-slate-400">
+                    <span>命中 ${num(pb.hits, 0)} · 胜率 ${wr}%</span>
+                    <span>${pb.legacy ? "已隔离(不参与V10打分)" : (pb.active ? "生效中" : "已停用")}</span>
+                  </div>
+                </div>
+              `;
+            }).join("")
+          : `<div class="py-8 text-center text-xs text-slate-400 space-y-1">
+               <div>${APP_STATE.playbookTab === "v10" ? "V10 暂无生效 Playbook（等待首轮平仓样本通过影子回测后生成）" : "暂无旧版隔离规则"}</div>
+               ${APP_STATE.playbookTab === "v10" && legPbs.length ? `<button type="button" onclick="setPlaybookTab('legacy')" class="text-sky-400 hover:underline text-[11px] mt-1">查看 ${legPbs.length} 条已隔离旧版规则 →</button>` : ""}
+             </div>`;
+      }
+    }
+
+    function buildV10LedgerList() {
+      const db = APP_STATE.db || {};
+      const ledgerTrades = (APP_STATE.ledger && Array.isArray(APP_STATE.ledger.trades)) ? APP_STATE.ledger.trades : [];
+      const activeProjects = Array.isArray(db.projects) ? db.projects : [];
+      const map = new Map();
+
+      for (const p of activeProjects) {
+        if (!p || !p.symbol) continue;
+        const k = p.trade_id || `${p.chain || ""}:${p.contract || p.symbol}@${String(p.found_at || "").slice(0, 16)}`;
+        map.set(k, p);
+      }
+      for (const t of ledgerTrades) {
+        if (!t || !t.symbol) continue;
+        const k = t.trade_id || `${t.chain || ""}:${t.key || t.symbol}@${String(t.found_at || "").slice(0, 16)}`;
+        if (!map.has(k)) {
+          map.set(k, {
+            ...t,
+            effective_roi_pct: t.realized_roi_pct,
+            live_roi_pct: t.realized_roi_pct,
+            status: "closed",
+            trend_status: t.trend_status || (t.close_reason === "stop_loss" ? "🛑 触发止损" : "✅ 已结算")
+          });
+        }
+      }
+      return Array.from(map.values());
+    }
+
+    function renderLedgerView() {
+      const db = APP_STATE.db || {};
+      const isV10 = APP_STATE.ledgerTab === "v10";
+      const notice = document.getElementById("ledger-legacy-notice");
+      if (notice) notice.classList.toggle("hidden", isV10);
+
+      const sourceList = isV10 ? buildV10LedgerList() : (Array.isArray(db.archived_projects) ? db.archived_projects : []);
+      if (isV10) APP_STATE.drawerLookup.projects = sourceList;
+      else APP_STATE.drawerLookup.legacy = sourceList;
+
+      let filtered = sourceList.slice();
+      if (APP_STATE.ledgerLane !== "all") {
+        filtered = filtered.filter(p => inferLane(p) === APP_STATE.ledgerLane);
+      }
+
+      const sortBy = (document.getElementById("ledgerSortSelect") || {}).value || "time_desc";
+      const getRoi = p => num(p.effective_roi_pct, num(p.realized_roi_pct, num(p.live_roi_pct, 0)));
+      filtered.sort((a, b) => {
+        if (sortBy === "roi_desc") return getRoi(b) - getRoi(a);
+        if (sortBy === "roi_asc") return getRoi(a) - getRoi(b);
+        if (sortBy === "score_desc") return num(b.score, 0) - num(a.score, 0);
+        return String(b.found_at || "").localeCompare(String(a.found_at || ""));
+      });
+
+      // Summary Strip
+      const sumEl = document.getElementById("ledger-summary-strip");
+      if (sumEl) {
+        const total = filtered.length;
+        const closed = filtered.filter(p => p.status === "closed").length;
+        const rois = filtered.map(getRoi);
+        const wins = rois.filter(r => r >= 5).length;
+        const winRate = total ? (wins / total) * 100 : 0;
+        const avgRoi = total ? rois.reduce((s, x) => s + x, 0) / total : 0;
+        const bestP = total ? filtered.reduce((best, cur) => getRoi(cur) > getRoi(best) ? cur : best, filtered[0]) : null;
+        const worstP = total ? filtered.reduce((worst, cur) => getRoi(cur) < getRoi(worst) ? cur : worst, filtered[0]) : null;
+
+        sumEl.innerHTML = `
+          <div class="p-4 lg:px-5 space-y-1">
+            <div class="text-[11px] text-slate-400">标的样本 / 已结算</div>
+            <div class="mono text-lg font-bold text-slate-100">${total} <span class="text-xs font-normal text-slate-400">/ ${closed} 笔</span></div>
+          </div>
+          <div class="p-4 lg:px-5 space-y-1">
+            <div class="text-[11px] text-slate-400">有效胜率 (≥+5%)</div>
+            <div class="mono text-lg font-bold text-emerald-400">${winRate.toFixed(1)}%</div>
+          </div>
+          <div class="p-4 lg:px-5 space-y-1">
+            <div class="text-[11px] text-slate-400">平均综合盈亏</div>
+            <div class="mono text-lg font-bold ${avgRoi >= 0 ? "text-emerald-400" : "text-rose-400"}">${fmtSignedPct(avgRoi)}</div>
+          </div>
+          <div class="p-4 lg:px-5 space-y-1">
+            <div class="text-[11px] text-slate-400">最佳 / 最差标的</div>
+            <div class="mono text-xs font-semibold text-slate-200 truncate">
+              ${bestP ? `<span class="text-emerald-400">$${esc(bestP.symbol)} ${fmtSignedPct(getRoi(bestP))}</span>` : "--"}
+              <span class="text-slate-600 mx-1">/</span>
+              ${worstP ? `<span class="text-rose-400">$${esc(worstP.symbol)} ${fmtSignedPct(getRoi(worstP))}</span>` : "--"}
+            </div>
+          </div>
+        `;
+      }
+
+      const tbody = document.getElementById("ledger-tbody");
+      if (!tbody) return;
+      if (!filtered.length) {
+        const archivedCnt = Array.isArray(db.archived_projects) ? db.archived_projects.length : 0;
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="6" class="py-10 text-center space-y-2">
+              <div class="text-xs text-slate-300">${isV10 ? "V10 现役与结算账本暂无记录" : "历史归档为空"}</div>
+              ${isV10 && archivedCnt > 0 ? `<button type="button" onclick="setLedgerTab('legacy')" class="text-xs text-amber-300 hover:underline">切换到 V8/V9 历史归档查看 ${archivedCnt} 条历史战绩 →</button>` : ""}
+            </td>
+          </tr>
+        `;
+        return;
+      }
+
       const bucketName = isV10 ? "projects" : "legacy";
       tbody.innerHTML = filtered.map(p => {
         const idx = sourceList.indexOf(p);
         const lane = inferLane(p);
-        const roi = num(p.effective_roi_pct, num(p.live_roi_pct, 0));
+        const roi = getRoi(p);
         const peak = num(p.peak_roi_pct, 0);
         const dd = num(p.max_drawdown_pct, 0);
         const spark = buildSparklineSVG(p.roi_history, roi);
@@ -957,35 +2327,35 @@
         const dexUrl = safeUrl(p.dex_url, `https://dexscreener.com/search?q=${encodeURIComponent(p.symbol || "")}`);
 
         return `
-          <tr onclick="openItemDrawer('${bucketName}', ${idx})" class="hover:bg-white/[0.025] cursor-pointer transition">
+          <tr onclick="openItemDrawer('${bucketName}', ${idx})" class="hover:bg-white/[0.03] cursor-pointer transition">
             <td class="py-3 px-4">
               <div class="flex items-center gap-2">
                 <span class="w-1.5 h-1.5 rounded-full shrink-0 ${lane === "value" ? "bg-sky-400" : "bg-amber-400"}"></span>
                 <span class="mono font-semibold text-slate-100">$${esc(p.symbol)}</span>
-                <span class="mono text-[10px] text-slate-500">${esc(String(p.chain || "").toUpperCase())}</span>
+                <span class="mono text-[10px] text-slate-400">${esc(String(p.chain || "").toUpperCase())}</span>
               </div>
-              <div class="text-[11px] text-slate-500 mt-0.5 mono">${esc(String(p.found_at || "--").slice(5, 16))}</div>
+              <div class="text-[11px] text-slate-400 mt-0.5 mono">${esc(String(p.found_at || "--").slice(5, 16))}</div>
             </td>
-            <td class="py-3 px-3 mono text-slate-300">${num(p.score, 0).toFixed(1)}</td>
+            <td class="py-3 px-3 mono text-slate-200">${num(p.score, 0).toFixed(1)}</td>
             <td class="py-3 px-3 mono text-[11px] text-slate-400">
-              ${fmtPrice(p.recommended_price || p.price)} <span class="text-slate-600">→</span> <span class="text-slate-200">${fmtPrice(p.live_price || p.price)}</span>
+              ${fmtPrice(p.recommended_price || p.price)} <span class="text-slate-600">→</span> <span class="text-slate-100">${fmtPrice(p.live_price || p.price)}</span>
             </td>
             <td class="py-3 px-3">
               <div class="flex items-center gap-2.5">
                 ${spark}
-                <span class="text-[11px] text-slate-400">${esc(statusLabel)}</span>
+                <span class="text-[11px] text-slate-300">${esc(statusLabel)}</span>
               </div>
             </td>
             <td class="py-3 px-3 text-right mono font-semibold ${roi >= 0 ? "text-emerald-400" : "text-rose-400"}">${fmtSignedPct(roi)}</td>
             <td class="py-3 px-4 text-right mono text-[11px]">
               <div class="inline-flex items-center justify-end gap-3">
                 <span>
-                  <span class="text-emerald-400/80">${fmtSignedPct(peak)}</span>
+                  <span class="text-emerald-400/90">${fmtSignedPct(peak)}</span>
                   <span class="text-slate-600 mx-1">/</span>
-                  <span class="text-rose-400/80">${fmtSignedPct(dd)}</span>
+                  <span class="text-rose-400/90">${fmtSignedPct(dd)}</span>
                 </span>
                 <a href="${esc(dexUrl)}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()"
-                   class="inline-flex items-center gap-1 text-slate-400 hover:text-emerald-400 transition" title="打开 DEX K线">
+                   class="inline-flex items-center gap-1 text-slate-300 hover:text-emerald-400 transition" title="打开 DEX K线">
                   ${KLINE_ICON_SVG}
                 </a>
               </div>
@@ -994,21 +2364,53 @@
         `;
       }).join("");
     }
-// ... existing code ... -->
+
+    function renderActiveView() {
+      updateGlobalChrome();
+      if (APP_STATE.activeView === "signals") renderSignalsView();
+      else if (APP_STATE.activeView === "radar") renderRadarView();
+      else if (APP_STATE.activeView === "lab") renderLabView();
+      else if (APP_STATE.activeView === "ledger") renderLedgerView();
+    }
+
+    /* =========================================================================
+       8. DATA LOADING, LOCAL JSON IMPORT & BOOTSTRAP
+    ========================================================================= */
+    async function fetchJsonSafe(path) {
+      if (window.location.protocol === "file:") return null;
+      try {
+        const sep = path.includes("?") ? "&" : "?";
+        const resp = await fetch(`${path}${sep}_ts=${Date.now()}`, { cache: "no-store" });
+        if (!resp.ok) return null;
+        return await resp.json();
+      } catch (_) {
+        return null;
+      }
+    }
+
+    window.refreshLiveData = async function refreshLiveData() {
+      dismissError();
+      APP_STATE.sourceMode = "loading";
+      updateGlobalChrome();
+
+      const liveDb = await fetchJsonSafe("./alpha_db.json");
       if (liveDb && typeof liveDb === "object") {
         const [liveLedger, liveMemSummary] = await Promise.all([
           fetchJsonSafe("./trade_ledger.json"),
           fetchJsonSafe("./ui_memory_summary.json")
         ]);
+        const memData = liveMemSummary || (await fetchJsonSafe("./alpha_memory.json")) || { playbooks: [] };
         APP_STATE.db = liveDb;
         APP_STATE.ledger = liveLedger || { trades: [] };
-        APP_STATE.memory = liveMemSummary || (await fetchJsonSafe("./alpha_memory.json")) || { playbooks: [] };
+        APP_STATE.memory = memData;
         APP_STATE.sourceMode = "live";
+        APP_STATE.liveSnapshot = { db: liveDb, ledger: APP_STATE.ledger, memory: memData, mode: "live" };
       } else if (window.__ALPHA_BUNDLE__ && typeof window.__ALPHA_BUNDLE__.db === "object") {
         APP_STATE.db = window.__ALPHA_BUNDLE__.db;
         APP_STATE.ledger = window.__ALPHA_BUNDLE__.ledger || { trades: [] };
         APP_STATE.memory = window.__ALPHA_BUNDLE__.memory || { playbooks: [] };
-        APP_STATE.sourceMode = "live";
+        APP_STATE.sourceMode = "bundle";
+        APP_STATE.liveSnapshot = { db: APP_STATE.db, ledger: APP_STATE.ledger, memory: APP_STATE.memory, mode: "bundle" };
       } else {
         const demo = buildDemoDataset();
         APP_STATE.db = demo.db;
@@ -1018,4 +2420,71 @@
       }
       renderActiveView();
     };
-// ... existing code ... -->
+
+    window.resetToDemoData = function resetToDemoData() {
+      dismissError();
+      if (APP_STATE.sourceMode === "demo" && APP_STATE.liveSnapshot) {
+        APP_STATE.db = APP_STATE.liveSnapshot.db;
+        APP_STATE.ledger = APP_STATE.liveSnapshot.ledger;
+        APP_STATE.memory = APP_STATE.liveSnapshot.memory;
+        APP_STATE.sourceMode = APP_STATE.liveSnapshot.mode;
+        showToast("已切回实时数据");
+      } else {
+        const demo = buildDemoDataset();
+        APP_STATE.db = demo.db;
+        APP_STATE.ledger = demo.ledger;
+        APP_STATE.memory = demo.memory;
+        APP_STATE.sourceMode = "demo";
+        showToast("已加载 V10.1 完整示例数据");
+      }
+      renderActiveView();
+    };
+
+    window.loadLocalJsonFile = function loadLocalJsonFile(event) {
+      const file = event && event.target && event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result || "{}"));
+          if (!parsed || typeof parsed !== "object") throw new Error("JSON 根节点必须是对象");
+
+          if (Array.isArray(parsed.trades) && !parsed.evolution_state) {
+            APP_STATE.ledger = parsed;
+            showToast(`已导入账本：${file.name}`);
+          } else if (Array.isArray(parsed.playbooks) && !parsed.evolution_state) {
+            APP_STATE.memory = parsed;
+            showToast(`已导入记忆摘要：${file.name}`);
+          } else {
+            APP_STATE.db = parsed;
+            APP_STATE.sourceMode = "local";
+            showToast(`已导入数据库：${file.name}`);
+          }
+          dismissError();
+          renderActiveView();
+        } catch (err) {
+          showError(`导入 ${file.name} 失败：${err.message}`);
+        } finally {
+          event.target.value = "";
+        }
+      };
+      reader.onerror = () => showError(`读取文件 ${file.name} 失败`);
+      reader.readAsText(file, "utf-8");
+    };
+
+    // Keyboard shortcut: ESC closes drawer
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape" && APP_STATE.drawerCurrent) {
+        closeDrawer();
+      }
+    });
+
+    // Bootstrap on DOMContentLoaded
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", () => { refreshLiveData(); });
+    } else {
+      refreshLiveData();
+    }
+  </script>
+</body>
+</html>
