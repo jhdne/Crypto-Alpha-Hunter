@@ -1,6 +1,6 @@
 {
   "schema_version": 9,
-  "updated_at": "2026-12-20 12:10",
+  "updated_at": "2026-12-20 12:13",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -30855,39 +30855,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "TWO",
-      "chain": "eth",
-      "chg_24h": 10986.641,
-      "chg_7d": 0.0,
-      "pool_age_hours": 24.89408409502771,
-      "stage": "mc_liq",
-      "detail": "市值($1099.38万)或流动性($24.74万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-16 06:02"
-    },
-    {
-      "symbol": "WARTIME",
-      "chain": "eth",
-      "chg_24h": 491.379,
-      "chg_7d": 0.0,
-      "pool_age_hours": 46.124084103769725,
-      "stage": "mc_liq",
-      "detail": "市值($1244.74万)或流动性($26.44万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-16 06:02"
-    },
-    {
-      "symbol": "LAST",
-      "chain": "solana",
-      "chg_24h": 385.833,
-      "chg_7d": 0.0,
-      "pool_age_hours": 26.046861911151144,
-      "stage": "entry_timing",
-      "detail": "6h暴跌崩盘走势(-26.3%)，拒绝接飞刀/死猫跳",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-16 06:02"
-    },
-    {
       "symbol": "SKYNET",
       "chain": "solana",
       "chg_24h": 251.68,
@@ -32173,6 +32140,39 @@
       "detail": "买盘占比偏弱(53.0% < 53.4%)",
       "had_x_signal": false,
       "recorded_at": "2026-12-20 12:03"
+    },
+    {
+      "symbol": "RATTLE",
+      "chain": "solana",
+      "chg_24h": 10092.803,
+      "chg_7d": 0.0,
+      "pool_age_hours": 26.591648005975618,
+      "stage": "entry_timing",
+      "detail": "涨幅过热且买盘衰减(24h+12617.1%, 1h+25.2%, 买盘54.3%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 12:13"
+    },
+    {
+      "symbol": "LAMPORT",
+      "chain": "solana",
+      "chg_24h": 415.419,
+      "chg_7d": 0.0,
+      "pool_age_hours": 1064.5452591237095,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(52.9% < 53.4%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 12:13"
+    },
+    {
+      "symbol": "SEED",
+      "chain": "base",
+      "chg_24h": 132.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 747.5375501543283,
+      "stage": "entry_timing",
+      "detail": "买盘占比偏弱(53.0% < 53.4%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-20 12:13"
     }
   ]
 }
