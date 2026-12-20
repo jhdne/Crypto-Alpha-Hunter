@@ -214,8 +214,8 @@ def sanitize_playbook(raw: dict, mode: str = "defense") -> dict:
 
 def sanitize_memory(mem: dict, source_schema_version: int = 10) -> dict:
     """
-    清洗记忆库，并将未带 track_lane 的旧版 V8/V9 遗留 Playbook 自动隔离（active=False, legacy=True），
-    防止旧策略规则在 V10 双轨零样本阶段造成反向扣分污染。
+    清洗记忆库，并将所有未绑定 track_lane 的旧版遗留 Playbook 彻底隔离（active=False, legacy=True），
+    防止旧策略规则（含零命中旧规则）在 V10 双轨阶段造成跨轨污染或前端状态矛盾。
     """
     cleaned_pbs = []
     seen_titles = set()
@@ -235,7 +235,7 @@ def sanitize_memory(mem: dict, source_schema_version: int = 10) -> dict:
         merged["win_rate"] = float(merged.get("win_rate") or 0.5)
 
         has_lane = bool((merged.get("conditions") or {}).get("track_lane"))
-        is_legacy_pb = bool(merged.get("legacy")) or (source_schema_version < 10 and not has_lane) or (not has_lane and merged["hits"] >= 1)
+        is_legacy_pb = bool(merged.get("legacy")) or (not has_lane) or (source_schema_version < 10 and not has_lane)
         if is_legacy_pb:
             merged["legacy"] = True
             merged["active"] = False
@@ -252,8 +252,11 @@ def sanitize_memory(mem: dict, source_schema_version: int = 10) -> dict:
 def build_ui_memory_summary(mem: dict) -> dict:
     """为前端生成 <15KB 轻量级记忆摘要，避免浏览器每次下载 1MB 全量 alpha_memory.json"""
     pbs = mem.get("playbooks") or []
-    compact_pbs = [
-        {
+    compact_pbs = []
+    for pb in pbs[:30]:
+        has_lane = bool((pb.get("conditions") or {}).get("track_lane"))
+        is_legacy = bool(pb.get("legacy", False)) or (not has_lane)
+        compact_pbs.append({
             "id": pb.get("id", ""),
             "mode": pb.get("mode", "defense"),
             "title": pb.get("title", ""),
@@ -264,11 +267,9 @@ def build_ui_memory_summary(mem: dict) -> dict:
             "hits": int(pb.get("hits") or 0),
             "wins": int(pb.get("wins") or 0),
             "win_rate": float(pb.get("win_rate") or 0.5),
-            "active": bool(pb.get("active", False)),
-            "legacy": bool(pb.get("legacy", False)) or not bool((pb.get("conditions") or {}).get("track_lane")),
-        }
-        for pb in pbs[:30]
-    ]
+            "active": False if is_legacy else bool(pb.get("active", False)),
+            "legacy": is_legacy,
+        })
     v10_active = [p for p in compact_pbs if p["active"] and not p["legacy"]]
     legacy_isolated = [p for p in compact_pbs if p["legacy"] or not p["active"]]
     return {
