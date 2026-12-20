@@ -229,15 +229,16 @@
       "catalyst": "BITCOIN SIDECHAIN热点共振，链上资金活跃",
       "found_at": "2026-12-21 02:30",
       "recommended_price": 0.0001565,
-      "live_price": 0.0001565,
-      "peak_price": 0.0001565,
-      "peak_roi_pct": 0.0,
-      "live_roi_pct": 0.0,
+      "live_price": 0.0001647,
+      "peak_price": 0.0001647,
+      "peak_roi_pct": 5.24,
+      "live_roi_pct": 5.24,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        0.0
+        0.0,
+        5.24
       ],
-      "trend_status": "新入选",
+      "trend_status": "稳步走强",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -250,7 +251,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 0.0,
+      "effective_roi_pct": 5.24,
       "turnover_24h": 74.1,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -327,13 +328,12 @@
       "catalyst": "Solana链上热点共振，资金加速度明显",
       "found_at": "2026-12-20 21:31",
       "recommended_price": 0.0020718094111322038,
-      "live_price": 0.002193709756,
+      "live_price": 0.002120954726,
       "peak_price": 0.002265777288,
       "peak_roi_pct": 9.36,
-      "live_roi_pct": 5.88,
+      "live_roi_pct": 2.37,
       "max_drawdown_pct": -5.54,
       "roi_history": [
-        -1.49,
         -0.96,
         -0.86,
         -0.81,
@@ -344,9 +344,10 @@
         7.06,
         7.59,
         8.12,
-        5.88
+        5.88,
+        2.37
       ],
-      "trend_status": "稳步走强",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -359,7 +360,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 5.88,
+      "effective_roi_pct": 2.37,
       "turnover_24h": 23.9,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -475,7 +476,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-21 02:30",
+  "updated_at": "2026-12-21 02:45",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -669,13 +670,13 @@
   "watchlist_value": [],
   "funnel_stats": {
     "hot": {
-      "raw": 100,
-      "blacklist_or_dup": 1,
-      "mc_liq": 69,
-      "timing": 29,
+      "raw": 128,
+      "blacklist_or_dup": 2,
+      "mc_liq": 99,
+      "timing": 27,
       "security": 0,
       "ai_veto": 0,
-      "selected": 1
+      "selected": 0
     },
     "value": {
       "watchlist_checked": 0,
@@ -687,7 +688,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-21 02:30"
+    "updated_at": "2026-12-21 02:45"
   },
   "schema_version": 10,
   "hot_tracks": [
