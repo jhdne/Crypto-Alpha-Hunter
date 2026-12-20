@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-21 00:30",
+  "updated_at": "2026-12-21 00:31",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -7971,20 +7971,20 @@
       "chain": "solana",
       "contract": "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump",
       "track_lane": "hot",
-      "price": 0.0006010291416354414,
-      "mc_wan": 58.52,
-      "liq_wan": 5.22,
-      "chg_1h": -2.44,
-      "chg_6h": 163.33,
-      "chg_24h": 1205.36,
-      "vol_accel_5m": 0.42,
-      "buy_ratio_1h": 63.3,
+      "price": 0.0006034584026546439,
+      "mc_wan": 57.37,
+      "liq_wan": 5.18,
+      "chg_1h": -4.36,
+      "chg_6h": 158.14,
+      "chg_24h": 1179.6,
+      "vol_accel_5m": 0.47,
+      "buy_ratio_1h": 63.1,
       "pool_age_hours": 50.3,
       "x_mindshare_score": 0.0,
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
-      "reject_reason": "24h高热且短线衰减(24h +1205.4%, 5m加速 0.4x)",
-      "rejected_at": "2026-12-21 00:30"
+      "reject_reason": "24h高热且短线衰减(24h +1179.6%, 5m加速 0.5x)",
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "bsc:0x1ba42e5193dfa8b03d15dd1b86a3113bbbef8eeb",
@@ -8941,7 +8941,7 @@
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
       "reject_reason": "1h真实买盘占比偏弱(30.8% < 54.0%)",
-      "rejected_at": "2026-12-21 00:30"
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "base:0xf4d97f2da56e8c3098f3a8d538db630a2606a024",
@@ -11293,7 +11293,7 @@
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
       "reject_reason": "疑似微额机器人刷单(1h均笔$14.2 < $25)",
-      "rejected_at": "2026-12-21 00:30"
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "solana:8j1rjyzn5s3zhfqm19mmy3pb7gw3cjj3cm6vxczgpump",
@@ -11803,7 +11803,7 @@
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
       "reject_reason": "1h量能不足($0.00W < $1.20W)",
-      "rejected_at": "2026-12-21 00:30"
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "solana:cjwg7yk7t4imqs37ecyaukwgjymrjbzmkkhxwrbagnts",
@@ -13285,7 +13285,7 @@
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
       "reject_reason": "6h深跌崩盘(-65.2%)，拒绝接飞刀",
-      "rejected_at": "2026-12-21 00:30"
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "bsc:0x382c89fafe6a52e3d0c9cc2f49d29913b6587777",
@@ -20851,7 +20851,7 @@
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
       "reject_reason": "1h量能不足($0.00W < $1.20W)",
-      "rejected_at": "2026-12-21 00:30"
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "polygon:0xc098ff539aa6354860d3d26753c673217b258d68",
@@ -20872,7 +20872,7 @@
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
       "reject_reason": "1h量能不足($0.00W < $1.20W)",
-      "rejected_at": "2026-12-21 00:30"
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "polygon:0xcaad057542a0019d716fdecec4ae021aed26c72c",
@@ -22452,20 +22452,20 @@
       "chain": "solana",
       "contract": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
       "track_lane": "hot",
-      "price": 0.0011397329886048734,
-      "mc_wan": 111.47,
-      "liq_wan": 8.29,
-      "chg_1h": 30.08,
-      "chg_6h": 27.17,
-      "chg_24h": 4793.66,
-      "vol_accel_5m": 0.5,
-      "buy_ratio_1h": 55.0,
+      "price": 0.0011052883140122648,
+      "mc_wan": 108.02,
+      "liq_wan": 8.23,
+      "chg_1h": 23.56,
+      "chg_6h": 22.66,
+      "chg_24h": 4641.99,
+      "vol_accel_5m": 0.18,
+      "buy_ratio_1h": 54.8,
       "pool_age_hours": 21.7,
       "x_mindshare_score": 0.0,
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
-      "reject_reason": "24h高热且短线衰减(24h +4793.7%, 5m加速 0.5x)",
-      "rejected_at": "2026-12-21 00:30"
+      "reject_reason": "24h高热且短线衰减(24h +4642.0%, 5m加速 0.2x)",
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "solana:2tfz3wstiqaahfh2pnj2vvobrid1tkrdvjczfpdkpump",
@@ -24346,7 +24346,7 @@
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
       "reject_reason": "6h深跌崩盘(-26.9%)，拒绝接飞刀",
-      "rejected_at": "2026-12-21 00:30"
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "solana:fv22hpwnmbekmgvewd8xt7jvhssobkcjvjhvtc2ppump",
@@ -25905,20 +25905,20 @@
       "chain": "solana",
       "contract": "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun",
       "track_lane": "hot",
-      "price": 0.0010270621776782465,
-      "mc_wan": 102.65,
-      "liq_wan": 8.0,
-      "chg_1h": 22.65,
-      "chg_6h": -19.93,
-      "chg_24h": 1300.14,
-      "vol_accel_5m": 0.4,
-      "buy_ratio_1h": 43.0,
-      "pool_age_hours": 1076.8,
+      "price": 0.0010250545520727658,
+      "mc_wan": 99.54,
+      "liq_wan": 8.05,
+      "chg_1h": 18.93,
+      "chg_6h": -22.36,
+      "chg_24h": 1257.69,
+      "vol_accel_5m": 0.49,
+      "buy_ratio_1h": 43.2,
+      "pool_age_hours": 1076.9,
       "x_mindshare_score": 0.0,
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
-      "reject_reason": "1h真实买盘占比偏弱(43.0% < 54.0%)",
-      "rejected_at": "2026-12-21 00:30"
+      "reject_reason": "1h真实买盘占比偏弱(43.2% < 54.0%)",
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "solana:hbquhv7s6jxv58zwgxfg3rsvgodmwvgtj4ru5ihisav7",
@@ -26893,7 +26893,7 @@
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
       "reject_reason": "1h量能不足($0.00W < $1.20W)",
-      "rejected_at": "2026-12-21 00:30"
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "base:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
@@ -27254,12 +27254,12 @@
       "chg_24h": -2.01,
       "vol_accel_5m": 0.01,
       "buy_ratio_1h": 78.9,
-      "pool_age_hours": 214.7,
+      "pool_age_hours": 214.8,
       "x_mindshare_score": 0.0,
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
       "reject_reason": "1h量能不足($0.00W < $1.20W)",
-      "rejected_at": "2026-12-21 00:30"
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "solana:9f9vsv5u2yxmjjfuybm46jqckmbpcmgmmmlhkfaupump",
@@ -27838,7 +27838,7 @@
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
       "reject_reason": "1h量能不足($0.00W < $1.20W)",
-      "rejected_at": "2026-12-21 00:30"
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "solana:a44fhtqiigvt6jjvw4oxfxhdn4moio44wzmy7hfbpump",
@@ -30000,20 +30000,20 @@
       "chain": "solana",
       "contract": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
       "track_lane": "hot",
-      "price": 0.003570848056431769,
-      "mc_wan": 356.09,
-      "liq_wan": 24.62,
-      "chg_1h": 0.77,
-      "chg_6h": 4.47,
-      "chg_24h": 0.1,
-      "vol_accel_5m": 0.44,
-      "buy_ratio_1h": 74.3,
+      "price": 0.003562323574955091,
+      "mc_wan": 355.9,
+      "liq_wan": 24.63,
+      "chg_1h": 2.64,
+      "chg_6h": 4.72,
+      "chg_24h": -0.02,
+      "vol_accel_5m": 0.45,
+      "buy_ratio_1h": 72.1,
       "pool_age_hours": 5608.4,
       "x_mindshare_score": 0.0,
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
-      "reject_reason": "缺乏5m/1h资金加速度(5m加速=0.44x < 1.40x)",
-      "rejected_at": "2026-12-21 00:30"
+      "reject_reason": "缺乏5m/1h资金加速度(5m加速=0.45x < 1.40x)",
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "polygon:0xbbba073c31bf03b8acf7c28ef0738decf3695683",
@@ -30034,7 +30034,7 @@
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
       "reject_reason": "1h量能不足($0.01W < $1.20W)",
-      "rejected_at": "2026-12-21 00:30"
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "base:0xedaacd94792a20677a3fc28e4ba3651e37f19580",
@@ -30252,20 +30252,20 @@
       "chain": "eth",
       "contract": "0x28cb370e56027eeeab4ce81dae411d18fb5b79f2",
       "track_lane": "hot",
-      "price": 0.00455970316567453,
-      "mc_wan": 450.77,
-      "liq_wan": 16.77,
-      "chg_1h": 54.18,
-      "chg_6h": 286.67,
-      "chg_24h": 1361.62,
-      "vol_accel_5m": 0.43,
-      "buy_ratio_1h": 79.3,
+      "price": 0.00433719780104827,
+      "mc_wan": 428.78,
+      "liq_wan": 16.61,
+      "chg_1h": 46.65,
+      "chg_6h": 267.8,
+      "chg_24h": 1290.29,
+      "vol_accel_5m": 0.75,
+      "buy_ratio_1h": 78.4,
       "pool_age_hours": 40.6,
       "x_mindshare_score": 0.0,
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
-      "reject_reason": "1h垂直爆拉过猛(+54.2% > +45%)",
-      "rejected_at": "2026-12-21 00:30"
+      "reject_reason": "1h垂直爆拉过猛(+46.7% > +45%)",
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "base:0x68141d60728580a0ecd0907b03bfb9a2f3cf346b",
@@ -30622,7 +30622,7 @@
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
       "reject_reason": "1h量能不足($0.00W < $1.20W)",
-      "rejected_at": "2026-12-21 00:30"
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "solana:bgc13qhbmrskbhn8f6w2w2c8a2eczrpq55ihkvy8moon",
@@ -30958,7 +30958,7 @@
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
       "reject_reason": "1h真实买盘占比偏弱(51.6% < 54.0%)",
-      "rejected_at": "2026-12-21 00:30"
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "solana:fknfixhvw6qafvqtutrb6xf5mbeg6j6rtpqbv2entqmk",
@@ -31042,7 +31042,7 @@
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
       "reject_reason": "1h真实买盘占比偏弱(50.7% < 54.0%)",
-      "rejected_at": "2026-12-21 00:30"
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "bsc:0x57033147023a88f89a95334c8cf43022a3047777",
@@ -31105,7 +31105,7 @@
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
       "reject_reason": "1h量能不足($0.00W < $1.20W)",
-      "rejected_at": "2026-12-21 00:30"
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "polygon:0xeb7ac98e4fff85faba8ecaa10d0ded182b3294af",
@@ -31121,12 +31121,12 @@
       "chg_24h": -2.22,
       "vol_accel_5m": 0.0,
       "buy_ratio_1h": 21.4,
-      "pool_age_hours": 233.8,
+      "pool_age_hours": 233.9,
       "x_mindshare_score": 0.0,
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
       "reject_reason": "1h量能不足($0.00W < $1.20W)",
-      "rejected_at": "2026-12-21 00:30"
+      "rejected_at": "2026-12-21 00:31"
     },
     {
       "key": "solana:vvv4udrywr7slafphzqxwrcw7myxkmgctitxuvj8g8c",
@@ -31147,7 +31147,7 @@
       "quant_score": 0.0,
       "reject_stage": "hot_timing",
       "reject_reason": "1h真实买盘占比偏弱(42.1% < 54.0%)",
-      "rejected_at": "2026-12-21 00:30"
+      "rejected_at": "2026-12-21 00:31"
     }
   ],
   "missed_alpha": [
