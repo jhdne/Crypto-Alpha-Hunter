@@ -265,13 +265,12 @@
       "catalyst": "AI Agent赛道早期资金共振",
       "found_at": "2026-12-19 05:50",
       "recommended_price": 0.01711,
-      "live_price": 0.01892,
+      "live_price": 0.01886,
       "peak_price": 0.01987,
       "peak_roi_pct": 16.13,
-      "live_roi_pct": 10.58,
+      "live_roi_pct": 10.23,
       "max_drawdown_pct": 0.0,
       "roi_history": [
-        11.46,
         11.22,
         11.1,
         11.22,
@@ -282,7 +281,8 @@
         11.34,
         9.64,
         10.52,
-        10.58
+        10.58,
+        10.23
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -291,7 +291,7 @@
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
-      "effective_roi_pct": 10.58,
+      "effective_roi_pct": 10.23,
       "chg_7d": 0.0,
       "x_mindshare_score": 0.0,
       "x_authors_count": 0,
@@ -7464,7 +7464,7 @@
       "reason": "Reality Ecosystem概念兴起，虚拟现实应用前景广阔"
     }
   ],
-  "updated_at": "2026-12-20 08:40",
+  "updated_at": "2026-12-20 08:50",
   "evolution_state": {
     "schema_version": 9,
     "generation": 1514,
@@ -7472,7 +7472,7 @@
     "last_evolved_closed_count": 77,
     "win_rate_pct": 22.5,
     "mfe_win_rate_pct": 32.5,
-    "avg_roi_pct": -7.59,
+    "avg_roi_pct": -7.6,
     "payoff_ratio": 2.34,
     "expectancy_pct": -7.62,
     "total_tested": 80,
@@ -7690,6 +7690,71 @@
   "x_hot_tokens": [
     {
       "symbol": "",
+      "contract": "293gbBCoYhJfFUx3V45hpz3LVABhFhAp9GNhzmyzpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_293gbb: 293gbBCoYhJfFUx3V45hpz3LVABhFhAp9GNhzmyzpump zibzob"
+    },
+    {
+      "symbol": "",
+      "contract": "Bko3KKq7UqMt31axr69zaG5PBpk984tHnDFzfrKQpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_bko3kk: Bko3KKq7UqMt31axr69zaG5PBpk984tHnDFzfrKQpump The capital layer for memecoins."
+    },
+    {
+      "symbol": "",
+      "contract": "DhUe294TyUG76UnJ4cABSRs3xH9HqGQ3Uf9imXb8pump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_dhue29: DhUe294TyUG76UnJ4cABSRs3xH9HqGQ3Uf9imXb8pump"
+    },
+    {
+      "symbol": "",
+      "contract": "4E5ojAxWowDXqsqbh49EZ5n3hUASB2ATDThkYwWFpump",
+      "chain_hint": "solana",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_4e5oja: 4E5ojAxWowDXqsqbh49EZ5n3hUASB2ATDThkYwWFpump An economy of autonomous AI agents on Solana "
+    },
+    {
+      "symbol": "",
+      "contract": "0xb200000000000000000000ABd712BF7c5B338A04",
+      "chain_hint": "base",
+      "mindshare_score": 23.4,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 X社交信号",
+      "sources": [
+        "dex_x_profile"
+      ],
+      "summary": "@dex_x_profile_0xb200: 0xb200000000000000000000ABd712BF7c5B338A04"
+    },
+    {
+      "symbol": "",
       "contract": "FKk7SPEQcRK1tuyBJ61s7VimFxKBJjbL9mCNrYh5pump",
       "chain_hint": "solana",
       "mindshare_score": 23.4,
@@ -7699,7 +7764,7 @@
       "sources": [
         "dex_x_profile"
       ],
-      "summary": "@dex_x_profile_fkk7sp: FKk7SPEQcRK1tuyBJ61s7VimFxKBJjbL9mCNrYh5pump lip reader"
+      "summary": "@dex_x_profile_fkk7sp: FKk7SPEQcRK1tuyBJ61s7VimFxKBJjbL9mCNrYh5pump Zoomed mouth inspector + word-by-word caption"
     },
     {
       "symbol": "",
@@ -7947,71 +8012,6 @@
         "dex_x_profile"
       ],
       "summary": "@dex_x_profile_5kgqqt: 5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump Strategy arm of @otc_labs, the first yield be"
-    },
-    {
-      "symbol": "",
-      "contract": "Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_fv22hp: Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump The Stonks man suits up as Santa and rings th"
-    },
-    {
-      "symbol": "",
-      "contract": "EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_eayueq: EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump Time to Declaude"
-    },
-    {
-      "symbol": "",
-      "contract": "3wjzgJ8RufK2LEp7hCxKtWmZAnDBdQZinkTHVS3QfJEb",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_3wjzgj: 3wjzgJ8RufK2LEp7hCxKtWmZAnDBdQZinkTHVS3QfJEb Programmable vault on Solana: daily sip, tast"
-    },
-    {
-      "symbol": "",
-      "contract": "As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_as3pzg: As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump Press the plunger to light the snowy town squ"
-    },
-    {
-      "symbol": "",
-      "contract": "AspeYeNtymGNq2WAL4rCM3Q1L6H7pEZJf82pQzKfpump",
-      "chain_hint": "solana",
-      "mindshare_score": 23.4,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 X社交信号",
-      "sources": [
-        "dex_x_profile"
-      ],
-      "summary": "@dex_x_profile_aspeye: AspeYeNtymGNq2WAL4rCM3Q1L6H7pEZJf82pQzKfpump the first launchpad where every coin builds i"
     }
   ],
   "x_adapter_status": [
