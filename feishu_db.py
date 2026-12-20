@@ -1,3 +1,4 @@
+# feishu_db.py - V10.0 飞书多维表格统一适配器（支持 V10 双轨字段与向后兼容权重读取）
 import time
 import requests
 from config import (
@@ -19,7 +20,6 @@ _FIELD_TYPES_CACHE = {}
 
 
 def get_tenant_access_token():
-    """获取并缓存飞书 tenant_access_token"""
     now = time.time()
     if _TOKEN_CACHE["token"] and now < _TOKEN_CACHE["expire"]:
         return _TOKEN_CACHE["token"]
@@ -43,7 +43,6 @@ def get_tenant_access_token():
 
 
 def _get_table_field_types(token, table_id):
-    """查询飞书多维表格现有的列及其类型，缓存避免重复请求"""
     if table_id in _FIELD_TYPES_CACHE:
         return _FIELD_TYPES_CACHE[table_id]
 
@@ -63,7 +62,6 @@ def _get_table_field_types(token, table_id):
 
 
 def _ensure_fields_exist(token, table_id, fields_dict):
-    """如果多维表格缺少对应列，自动创建列（根据值的类型推断文本/数字列）"""
     if not token or not FEISHU_APP_TOKEN or not table_id:
         return {}
 
@@ -87,28 +85,21 @@ def _ensure_fields_exist(token, table_id, fields_dict):
 
 
 def _coerce_fields_for_feishu(fields_dict, field_types):
-    """根据多维表格中实际的字段类型，安全转换数据类型，避免 NumberFieldConvFail"""
     cleaned = {}
     for k, v in fields_dict.items():
         if v is None:
             continue
         expected_type = field_types.get(k)
-        if expected_type == 2:  # 数字列
+        if expected_type == 2:
             try:
                 if isinstance(v, str):
-                    v_clean = (
-                        v.replace("%", "")
-                        .replace("$", "")
-                        .replace(",", "")
-                        .replace("+", "")
-                        .strip()
-                    )
+                    v_clean = v.replace("%", "").replace("$", "").replace(",", "").replace("+", "").strip()
                     cleaned[k] = float(v_clean) if v_clean else 0.0
                 else:
                     cleaned[k] = float(v)
             except Exception:
                 cleaned[k] = 0.0
-        elif expected_type == 1:  # 文本列
+        elif expected_type == 1:
             cleaned[k] = str(v)
         else:
             cleaned[k] = v
@@ -116,7 +107,6 @@ def _coerce_fields_for_feishu(fields_dict, field_types):
 
 
 def get_records(table_id, page_size=100, max_pages=5):
-    """读取指定飞书多维表格记录（支持分页）"""
     token = get_tenant_access_token()
     if not token or not FEISHU_APP_TOKEN or not table_id:
         return []
@@ -149,7 +139,6 @@ def get_records(table_id, page_size=100, max_pages=5):
 
 
 def add_record(table_id, fields) -> bool:
-    """向指定飞书多维表格新增一行记录"""
     token = get_tenant_access_token()
     if not token or not FEISHU_APP_TOKEN or not table_id:
         return False
@@ -170,7 +159,6 @@ def add_record(table_id, fields) -> bool:
 
 
 def update_record(table_id, record_id, fields) -> bool:
-    """更新飞书多维表格中的指定记录"""
     token = get_tenant_access_token()
     if not token or not FEISHU_APP_TOKEN or not table_id or not record_id:
         return False
@@ -191,20 +179,21 @@ def update_record(table_id, record_id, fields) -> bool:
 
 
 class FeishuDB:
-    """V6.1 飞书多维表格统一适配器（支持进化权重合并与完整分页）"""
+    """V10.0 飞书多维表格统一适配器（支持双轨权重与候选池来源标记）"""
 
     def __init__(self):
         self.token = get_tenant_access_token()
 
-    def get_strategy_weights(self, local_evo_state: dict = None, *args, **kwargs) -> dict:
-        """
-        优先使用本地高频自进化权重，若未提供或飞书配置表有显式权重则解析并归一化。
-        """
+    def get_strategy_weights(self, local_evo_state: dict = None, lane: str = "", *args, **kwargs) -> dict:
         default_weights = dict(DEFAULT_EVOLUTION_STATE["weights"])
-        if isinstance(local_evo_state, dict) and isinstance(local_evo_state.get("weights"), dict):
-            w = local_evo_state["weights"]
-            if "early_timing" in w:
-                return w
+        if isinstance(local_evo_state, dict):
+            if lane in ("hot", "value"):
+                lw = (((local_evo_state.get("lanes") or {}).get(lane)) or {}).get("weights")
+                if isinstance(lw, dict) and lw:
+                    return dict(lw)
+            w = local_evo_state.get("weights")
+            if isinstance(w, dict) and "early_timing" in w:
+                return dict(w)
 
         if not TABLE_ID_CONFIG:
             return default_weights
@@ -239,7 +228,6 @@ class FeishuDB:
         return default_weights
 
     def get_approved_tracks(self, *args, **kwargs) -> list:
-        """从 TABLE_ID_RADAR 读取近期嗅探到的热门赛道名称列表"""
         if not TABLE_ID_RADAR:
             return []
 
@@ -256,7 +244,6 @@ class FeishuDB:
         return tracks[:10]
 
     def save_alpha_project(self, p_data: dict, *args, **kwargs) -> bool:
-        """将 Job2 挖掘出的早期 Alpha 标的保存到 TABLE_ID_ALPHA 供 Job3 持续跟踪回测"""
         if not TABLE_ID_ALPHA:
             return False
 
@@ -264,21 +251,26 @@ class FeishuDB:
         fields = {
             "代币名称": p["name"],
             "代币符号": p["symbol"],
+            "策略轨道": "价值协议轨" if p["track_lane"] == "value" else "极速热点轨",
             "项目类型": p["project_type"],
             "所属赛道": p["track"],
             "所在公链": p["chain"],
             "合约地址": p["contract"],
             "推荐时价格($)": p["price"],
             "实时价格($)": p["live_price"],
-            "最高涨幅(%)": 0.0,
-            "当前盈亏(%)": p["live_roi_pct"],
+            "最高涨幅(%)": p["peak_roi_pct"],
+            "当前盈亏(%)": p["effective_roi_pct"],
             "最大回撤(%)": p["max_drawdown_pct"],
             "市值($万)": p["mc_wan"],
             "24h交易量($万)": p["vol_wan"],
             "流动性($万)": p["liq_wan"],
+            "5m放量倍数": p["vol_accel_5m"],
             "1h涨跌幅(%)": p["chg_1h"],
             "24h涨跌幅(%)": p["chg_24h"],
+            "1h买盘占比(%)": p["buy_ratio_1h"],
             "24h买盘占比(%)": p["buy_ratio"],
+            "基本面分": p["fundamental_score"],
+            "来源候选池": "是" if p["promoted_from_watchlist"] else "否",
             "池子创建时间(小时)": p["pool_age_hours"],
             "买点所处阶段": p["entry_timing"],
             "AI综合评分": p["score"],

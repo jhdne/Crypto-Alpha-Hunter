@@ -1,13 +1,15 @@
-# memory_store.py - V9.0 结构化情景记忆库、Schema校验Playbook、影子回测与真实记账淘汰
+# memory_store.py - V10.0 情景记忆库、Schema校验Playbook、反事实影子回测与持久化单调递增账本
 from datetime import datetime, timedelta, timezone
 import json
 import math
 import os
+import config
 from logger import get_logger
 from models import project_unique_key
 
 log = get_logger("memory_store")
-MEMORY_PATH = "docs/alpha_memory.json"
+MEMORY_PATH = config.MEMORY_PATH
+LEDGER_PATH = config.LEDGER_PATH
 TZ_BJ = timezone(timedelta(hours=8))
 
 VALID_CONDITION_KEYS = {
@@ -17,6 +19,10 @@ VALID_CONDITION_KEYS = {
     "max_liq_wan",
     "min_buy_ratio",
     "max_buy_ratio",
+    "min_buy_ratio_1h",
+    "max_buy_ratio_1h",
+    "min_vol_accel_5m",
+    "max_vol_accel_5m",
     "min_chg_1h",
     "max_chg_1h",
     "min_chg_6h",
@@ -26,10 +32,12 @@ VALID_CONDITION_KEYS = {
     "min_pool_age_hours",
     "max_pool_age_hours",
     "min_x_mindshare",
+    "min_tvl_wan",
+    "min_fundamental_score",
+    "track_lane",
     "project_type_contains",
 }
 
-# 历史 LLM 幻觉字段名映射（尽量无损修正，无法映射的一律剔除）
 _LEGACY_KEY_ALIASES = {
     "max_24h_gain": "min_chg_24h",
     "max_24h_growth": "min_chg_24h",
@@ -46,23 +54,104 @@ def _now_str() -> str:
 
 def _default_memory() -> dict:
     return {
-        "schema_version": 9,
+        "schema_version": 10,
         "updated_at": "",
-        "cases": [],         # 已结算交易案例（特征 + 结果 + 根因标签 + 教训）
-        "playbooks": [],     # 经 Schema 校验与影子回测的规则库（带真实 hits/wins 记账）
-        "rejections": [],    # 近7天落选标的快照（用于漏网翻倍热点断点溯源）
-        "missed_alpha": [],  # 已复盘的 >24h 币龄翻倍漏网标的记录
+        "cases": [],
+        "playbooks": [],
+        "rejections": [],
+        "missed_alpha": [],
     }
 
 
+def _default_ledger() -> dict:
+    return {
+        "schema_version": 10,
+        "updated_at": "",
+        "total_closed_ever": 0,
+        "lane_counts": {"hot": 0, "value": 0},
+        "trades": [],
+    }
+
+
+def load_ledger(path: str = None) -> dict:
+    target = path or LEDGER_PATH
+    if os.path.exists(target):
+        try:
+            with open(target, "r", encoding="utf-8") as f:
+                data = json.load(f)
+                if isinstance(data, dict) and isinstance(data.get("trades"), list):
+                    data.setdefault("schema_version", 10)
+                    data.setdefault("lane_counts", {"hot": 0, "value": 0})
+                    data["total_closed_ever"] = max(
+                        int(data.get("total_closed_ever") or 0),
+                        len(data["trades"]),
+                    )
+                    return data
+        except Exception as e:
+            log.warning("读取持久化账本 %s 失败: %s", target, e)
+    return _default_ledger()
+
+
+def save_ledger(ledger: dict, path: str = None) -> None:
+    target = path or LEDGER_PATH
+    os.makedirs(os.path.dirname(target) or ".", exist_ok=True)
+    ledger["schema_version"] = 10
+    ledger["updated_at"] = _now_str()
+    # 账本保留最近 1000 笔完整明细用于统计，同时 total_closed_ever 与 lane_counts 永久单调递增不回退
+    if len(ledger.get("trades") or []) > 1000:
+        ledger["trades"] = ledger["trades"][-1000:]
+    with open(target, "w", encoding="utf-8") as f:
+        json.dump(ledger, f, ensure_ascii=False, indent=2)
+
+
+def append_closed_trade(ledger: dict, project: dict) -> bool:
+    """将已平仓标的永久记入单调递增账本（按 trade_id 幂等去重，彻底消除80条截断死锁）"""
+    trade_id = str(project.get("trade_id") or f"{project_unique_key(project)}@{project.get('found_at', '')[:16]}")
+    trades = ledger.setdefault("trades", [])
+    if any(t.get("trade_id") == trade_id for t in trades):
+        return False
+
+    lane = str(project.get("track_lane") or "hot").lower()
+    if lane not in ("hot", "value"):
+        lane = "hot"
+
+    rec = {
+        "trade_id": trade_id,
+        "key": project_unique_key(project),
+        "symbol": project.get("symbol", ""),
+        "chain": project.get("chain", ""),
+        "track_lane": lane,
+        "cohort_version": int(project.get("cohort_version") or 10),
+        "project_type": project.get("project_type", ""),
+        "track": project.get("track", ""),
+        "entry_timing": project.get("entry_timing", ""),
+        "mc_wan": round(float(project.get("mc_wan") or 0.0), 2),
+        "liq_wan": round(float(project.get("liq_wan") or 0.0), 2),
+        "buy_ratio": round(float(project.get("buy_ratio") or 50.0), 1),
+        "buy_ratio_1h": round(float(project.get("buy_ratio_1h") or 50.0), 1),
+        "vol_accel_5m": round(float(project.get("vol_accel_5m") or 0.0), 2),
+        "chg_1h": round(float(project.get("chg_1h") or 0.0), 2),
+        "chg_24h": round(float(project.get("chg_24h") or 0.0), 2),
+        "x_mindshare_score": round(float(project.get("x_mindshare_score") or 0.0), 1),
+        "fundamental_score": round(float(project.get("fundamental_score") or 0.0), 1),
+        "score": round(float(project.get("score") or 0.0), 1),
+        "peak_roi_pct": round(float(project.get("peak_roi_pct") or 0.0), 2),
+        "max_drawdown_pct": round(float(project.get("max_drawdown_pct") or 0.0), 2),
+        "realized_roi_pct": round(float(project.get("closed_roi_pct", project.get("effective_roi_pct", 0.0)) or 0.0), 2),
+        "partial_tp_taken": bool(project.get("partial_tp_taken", False)),
+        "close_reason": str(project.get("close_reason") or ""),
+        "root_cause": str(project.get("failure_root_cause") or ""),
+        "found_at": str(project.get("found_at") or ""),
+        "closed_at": str(project.get("closed_at") or _now_str()),
+    }
+    trades.append(rec)
+    ledger["total_closed_ever"] = int(ledger.get("total_closed_ever") or 0) + 1
+    lc = ledger.setdefault("lane_counts", {"hot": 0, "value": 0})
+    lc[lane] = int(lc.get(lane) or 0) + 1
+    return True
+
+
 def sanitize_playbook(raw: dict, mode: str = "defense") -> dict:
-    """
-    V9.0 严格 Playbook Schema 校验与逻辑反转防护：
-    1. 仅保留白名单条件键；
-    2. 拦截 min > max 的矛盾区间；
-    3. 拦截语义与条件反转（如中文描述“超过/高于/大于”却生成纯 max_* 条件）。
-    返回清洗后的 dict，若无效返回 None。
-    """
     if not isinstance(raw, dict):
         return None
     title = str(raw.get("title") or "").strip()[:60]
@@ -78,7 +167,7 @@ def sanitize_playbook(raw: dict, mode: str = "defense") -> dict:
         mapped_k = k if k in VALID_CONDITION_KEYS else _LEGACY_KEY_ALIASES.get(k)
         if not mapped_k:
             continue
-        if mapped_k == "project_type_contains":
+        if mapped_k in ("project_type_contains", "track_lane"):
             s_val = str(v).strip()
             if s_val:
                 clean_conds[mapped_k] = s_val
@@ -91,13 +180,11 @@ def sanitize_playbook(raw: dict, mode: str = "defense") -> dict:
     if not clean_conds:
         return None
 
-    # 防逻辑反转：若描述明确说“超过/大于/高于”买盘比例，却写了 max_buy_ratio 而无 min_buy_ratio，则自动修正为 min_buy_ratio
     if ("超过" in desc or "高于" in desc or "大于" in desc) and "买盘" in desc:
         if "max_buy_ratio" in clean_conds and "min_buy_ratio" not in clean_conds:
             clean_conds["min_buy_ratio"] = clean_conds.pop("max_buy_ratio")
 
-    # 检查矛盾区间 min > max
-    for base in ("mc_wan", "liq_wan", "buy_ratio", "chg_1h", "chg_6h", "chg_24h", "pool_age_hours"):
+    for base in ("mc_wan", "liq_wan", "buy_ratio", "buy_ratio_1h", "vol_accel_5m", "chg_1h", "chg_6h", "chg_24h", "pool_age_hours"):
         lo_k, hi_k = f"min_{base}", f"max_{base}"
         if lo_k in clean_conds and hi_k in clean_conds and clean_conds[lo_k] > clean_conds[hi_k]:
             return None
@@ -127,7 +214,6 @@ def sanitize_playbook(raw: dict, mode: str = "defense") -> dict:
 
 
 def sanitize_memory(mem: dict) -> dict:
-    """加载旧版 alpha_memory.json 时自动清理幻觉键与矛盾规则，保持向后兼容"""
     cleaned_pbs = []
     seen_titles = set()
     for pb in mem.get("playbooks") or []:
@@ -147,14 +233,15 @@ def sanitize_memory(mem: dict) -> dict:
         merged["active"] = bool(merged.get("active", True))
         cleaned_pbs.append(merged)
     mem["playbooks"] = cleaned_pbs[:30]
-    mem["schema_version"] = 9
+    mem["schema_version"] = 10
     return mem
 
 
-def load_memory(path: str = MEMORY_PATH) -> dict:
-    if os.path.exists(path):
+def load_memory(path: str = None) -> dict:
+    target = path or MEMORY_PATH
+    if os.path.exists(target):
         try:
-            with open(path, "r", encoding="utf-8") as f:
+            with open(target, "r", encoding="utf-8") as f:
                 data = json.load(f)
                 if isinstance(data, dict):
                     base = _default_memory()
@@ -164,26 +251,27 @@ def load_memory(path: str = MEMORY_PATH) -> dict:
                     base["updated_at"] = str(data.get("updated_at") or "")
                     return sanitize_memory(base)
         except Exception as e:
-            log.warning("读取记忆库 %s 失败: %s", path, e)
+            log.warning("读取记忆库 %s 失败: %s", target, e)
     return _default_memory()
 
 
-def save_memory(mem: dict, path: str = MEMORY_PATH) -> None:
-    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
-    mem["schema_version"] = 9
+def save_memory(mem: dict, path: str = None) -> None:
+    target = path or MEMORY_PATH
+    os.makedirs(os.path.dirname(target) or ".", exist_ok=True)
+    mem["schema_version"] = 10
     mem["updated_at"] = _now_str()
     mem["cases"] = (mem.get("cases") or [])[-300:]
     mem["playbooks"] = (mem.get("playbooks") or [])[:30]
     mem["rejections"] = prune_rejections(mem.get("rejections") or [])
     mem["missed_alpha"] = (mem.get("missed_alpha") or [])[-120:]
-    with open(path, "w", encoding="utf-8") as f:
+    with open(target, "w", encoding="utf-8") as f:
         json.dump(mem, f, ensure_ascii=False, indent=2)
 
 
 def _feature_vector(item: dict) -> list:
     mc_wan = max(float(item.get("mc_wan") or 0.0), 0.1)
     liq_wan = max(float(item.get("liq_wan") or 0.0), 0.1)
-    buy_ratio = float(item.get("buy_ratio") or 50.0)
+    buy_ratio = float(item.get("buy_ratio_1h") or item.get("buy_ratio") or 50.0)
     chg_1h = float(item.get("chg_1h") or 0.0)
     chg_6h = float(item.get("chg_6h") or 0.0)
     chg_24h = float(item.get("chg_24h") or 0.0)
@@ -221,7 +309,6 @@ def record_case(
     lesson: str = "",
     root_cause: str = "",
 ) -> None:
-    """记录或更新一条已结算/成熟标的的结构化 Reflexion 情景案例"""
     key = project_unique_key(project)
     cases = mem.setdefault("cases", [])
     rc = root_cause or str(project.get("failure_root_cause") or "").strip()
@@ -229,16 +316,21 @@ def record_case(
         "key": key,
         "symbol": project.get("symbol", ""),
         "chain": project.get("chain", ""),
+        "track_lane": project.get("track_lane", "hot"),
         "project_type": project.get("project_type", ""),
         "track": project.get("track", ""),
         "mc_wan": round(float(project.get("mc_wan") or 0.0), 2),
         "liq_wan": round(float(project.get("liq_wan") or 0.0), 2),
         "buy_ratio": round(float(project.get("buy_ratio") or 50.0), 1),
+        "buy_ratio_1h": round(float(project.get("buy_ratio_1h") or project.get("buy_ratio") or 50.0), 1),
+        "vol_accel_5m": round(float(project.get("vol_accel_5m") or 0.0), 2),
         "chg_1h": round(float(project.get("chg_1h") or 0.0), 2),
         "chg_6h": round(float(project.get("chg_6h") or 0.0), 2),
         "chg_24h": round(float(project.get("chg_24h") or 0.0), 2),
         "pool_age_hours": round(float(project.get("pool_age_hours") or 48.0), 1),
         "x_mindshare_score": round(float(project.get("x_mindshare_score") or 0.0), 1),
+        "tvl_wan": round(float(project.get("tvl_usd") or 0.0) / 10000.0, 2),
+        "fundamental_score": round(float(project.get("fundamental_score") or 0.0), 1),
         "peak_roi_pct": round(float(project.get("peak_roi_pct") or 0.0), 2),
         "roi_pct": round(float(roi_pct), 2),
         "outcome": outcome,
@@ -257,6 +349,12 @@ def record_case(
 def _match_conditions(item: dict, conds: dict) -> bool:
     if not isinstance(conds, dict) or not conds:
         return False
+    tvl_wan = float(item.get("tvl_wan") or (float(item.get("tvl_usd") or 0.0) / 10000.0))
+    enriched = dict(item)
+    enriched["tvl_wan"] = tvl_wan
+    if "buy_ratio_1h" not in enriched:
+        enriched["buy_ratio_1h"] = float(item.get("buy_ratio") or 50.0)
+
     checks = [
         ("min_mc_wan", "mc_wan", lambda a, b: a >= b),
         ("max_mc_wan", "mc_wan", lambda a, b: a <= b),
@@ -264,6 +362,10 @@ def _match_conditions(item: dict, conds: dict) -> bool:
         ("max_liq_wan", "liq_wan", lambda a, b: a <= b),
         ("min_buy_ratio", "buy_ratio", lambda a, b: a >= b),
         ("max_buy_ratio", "buy_ratio", lambda a, b: a <= b),
+        ("min_buy_ratio_1h", "buy_ratio_1h", lambda a, b: a >= b),
+        ("max_buy_ratio_1h", "buy_ratio_1h", lambda a, b: a <= b),
+        ("min_vol_accel_5m", "vol_accel_5m", lambda a, b: a >= b),
+        ("max_vol_accel_5m", "vol_accel_5m", lambda a, b: a <= b),
         ("min_chg_1h", "chg_1h", lambda a, b: a >= b),
         ("max_chg_1h", "chg_1h", lambda a, b: a <= b),
         ("min_chg_6h", "chg_6h", lambda a, b: a >= b),
@@ -273,26 +375,32 @@ def _match_conditions(item: dict, conds: dict) -> bool:
         ("min_pool_age_hours", "pool_age_hours", lambda a, b: a >= b),
         ("max_pool_age_hours", "pool_age_hours", lambda a, b: a <= b),
         ("min_x_mindshare", "x_mindshare_score", lambda a, b: a >= b),
+        ("min_tvl_wan", "tvl_wan", lambda a, b: a >= b),
+        ("min_fundamental_score", "fundamental_score", lambda a, b: a >= b),
     ]
     matched_any = False
     for cond_k, item_k, op in checks:
         if cond_k in conds and conds[cond_k] is not None:
             matched_any = True
-            val = float(item.get(item_k) or 0.0)
+            val = float(enriched.get(item_k) or 0.0)
             if not op(val, float(conds[cond_k])):
                 return False
     if "project_type_contains" in conds and conds["project_type_contains"]:
         matched_any = True
-        if str(conds["project_type_contains"]) not in str(item.get("project_type") or ""):
+        if str(conds["project_type_contains"]) not in str(enriched.get("project_type") or ""):
+            return False
+    if "track_lane" in conds and conds["track_lane"]:
+        matched_any = True
+        if str(conds["track_lane"]).lower() != str(enriched.get("track_lane") or "hot").lower():
             return False
     return matched_any
 
 
 def shadow_backtest_playbook(mem: dict, playbook: dict) -> tuple:
     """
-    V9.0 影子回测门控：新规则激活前，先在历史已结算 cases 上回测验证：
-    - defense 规则若命中 >= 2 笔历史样本，其命中样本平均收益必须 <= 0（不能误杀大赢家）；
-    - offense 规则若命中 >= 3 笔历史样本，其命中样本平均收益不能深度亏损 (< -10%)。
+    V10.0 反事实影子回测：
+    - defense 规则不得误杀历史大赢家（命中样本平均收益 > 5% 或赢家占比 >= 50% 直接拒绝）；
+    - offense 规则不得放大历史大输家（命中样本平均收益 < -10% 直接拒绝）。
     """
     cases = mem.get("cases") or []
     conds = playbook.get("conditions") or {}
@@ -300,19 +408,20 @@ def shadow_backtest_playbook(mem: dict, playbook: dict) -> tuple:
     matched = [c for c in cases if _match_conditions(c, conds)]
 
     if mode == "defense" and len(matched) >= 2:
-        avg_roi = sum(float(c.get("roi_pct") or 0.0) for c in matched) / len(matched)
-        if avg_roi > 5.0:
-            return False, f"影子回测拦截：该防御规则会误杀正期望历史标的(命中{len(matched)}笔, 均益{avg_roi:+.1f}%)"
+        rois = [float(c.get("roi_pct") or 0.0) for c in matched]
+        avg_roi = sum(rois) / len(rois)
+        win_cnt = sum(1 for r in rois if r >= 10.0)
+        if avg_roi > 5.0 or (win_cnt / len(rois)) >= 0.5:
+            return False, f"影子回测拦截：防御规则会误杀赢家(命中{len(matched)}笔, 均益{avg_roi:+.1f}%)"
     elif mode == "offense" and len(matched) >= 3:
         avg_roi = sum(float(c.get("roi_pct") or 0.0) for c in matched) / len(matched)
-        if avg_roi < -12.0:
-            return False, f"影子回测拦截：该进攻规则历史命中表现不佳(命中{len(matched)}笔, 均益{avg_roi:+.1f}%)"
+        if avg_roi < -10.0:
+            return False, f"影子回测拦截：进攻规则历史表现不佳(命中{len(matched)}笔, 均益{avg_roi:+.1f}%)"
 
     return True, f"影子回测通过(历史对照{len(matched)}笔)"
 
 
 def upsert_playbooks(mem: dict, new_playbooks: list, mode: str = "defense", run_shadow_test: bool = True) -> list:
-    """合并新提炼的 Playbook 规则（先经 Schema 校验 + 影子回测，再入库并淘汰低胜率失效规则）"""
     existing = mem.setdefault("playbooks", [])
     by_title = {pb.get("title"): pb for pb in existing if pb.get("title")}
     accepted = []
@@ -368,11 +477,6 @@ def upsert_playbooks(mem: dict, new_playbooks: list, mode: str = "defense", run_
 
 
 def update_playbook_performance(mem: dict, project: dict, roi_pct: float) -> int:
-    """
-    V9.0 真实闭环记账：标平仓结算后，回写命中 Playbook 的 hits/wins 并淘汰失效规则。
-    - offense 规则命中且最终盈利 (>=5%) 记为 win；
-    - defense 规则命中（曾提示降权风险）且最终确实亏损 (<0%) 记为 win（预警有效）。
-    """
     pb_ids = list(project.get("matched_playbook_ids") or [])
     playbooks = mem.get("playbooks") or []
     updated = 0
@@ -383,7 +487,6 @@ def update_playbook_performance(mem: dict, project: dict, roi_pct: float) -> int
             matched = pb.get("id") in pb_ids
         elif pb.get("active", True):
             matched = _match_conditions(project, pb.get("conditions") or {})
-
         if not matched:
             continue
 
@@ -396,15 +499,17 @@ def update_playbook_performance(mem: dict, project: dict, roi_pct: float) -> int
             pb["active"] = False
             log.info("自动停用低胜率 Playbook: %s (hits=%d, win_rate=%.1f%%)", pb.get("title"), pb["hits"], pb["win_rate"] * 100)
         updated += 1
-
     return updated
 
 
 def retrieve_relevant_context(mem: dict, item: dict, top_k_cases: int = 3) -> dict:
-    """检索与当前候选标的相似的历史案例（含根因教训）与命中的 Playbook"""
     vec = _feature_vector(item)
+    lane = str(item.get("track_lane") or "hot").lower()
     scored_cases = []
     for c in mem.get("cases") or []:
+        c_lane = str(c.get("track_lane") or "hot").lower()
+        if c_lane != lane:
+            continue
         c_vec = c.get("vec") or _feature_vector(c)
         sim = _cosine_sim(vec, c_vec)
         if sim >= 0.55:
@@ -432,17 +537,15 @@ def retrieve_relevant_context(mem: dict, item: dict, top_k_cases: int = 3) -> di
             continue
         if _match_conditions(item, pb.get("conditions") or {}):
             matched_playbook_ids.append(pb.get("id"))
-            matched_playbooks.append(
-                {
-                    "id": pb.get("id"),
-                    "mode": pb.get("mode"),
-                    "title": pb.get("title"),
-                    "condition_desc": pb.get("condition_desc"),
-                    "action": pb.get("action"),
-                    "score_delta": pb.get("score_delta", 0.0),
-                    "win_rate": pb.get("win_rate", 0.5),
-                }
-            )
+            matched_playbooks.append({
+                "id": pb.get("id"),
+                "mode": pb.get("mode"),
+                "title": pb.get("title"),
+                "condition_desc": pb.get("condition_desc"),
+                "action": pb.get("action"),
+                "score_delta": pb.get("score_delta", 0.0),
+                "win_rate": pb.get("win_rate", 0.5),
+            })
             score_adjustment += float(pb.get("score_delta") or 0.0)
             if pb.get("action") == "exempt_deadcat":
                 exempt_deadcat = True
@@ -470,7 +573,6 @@ def retrieve_relevant_context(mem: dict, item: dict, top_k_cases: int = 3) -> di
 
 
 def record_rejections(mem: dict, rejected_items: list) -> None:
-    """记录落选标的快照（用于漏网翻倍热点断点溯源）"""
     if not rejected_items:
         return
     rejs = mem.setdefault("rejections", [])
@@ -483,12 +585,15 @@ def record_rejections(mem: dict, rejected_items: list) -> None:
             "symbol": it.get("symbol", ""),
             "chain": it.get("chain", ""),
             "contract": it.get("contract", ""),
+            "track_lane": it.get("track_lane", "hot"),
             "price": float(it.get("price") or 0.0),
             "mc_wan": round(float(it.get("mc_wan") or (float(it.get("mc_usd") or 0.0) / 10000.0)), 2),
             "liq_wan": round(float(it.get("liq_wan") or (float(it.get("liq_usd") or 0.0) / 10000.0)), 2),
             "chg_1h": round(float(it.get("chg_1h") or 0.0), 2),
             "chg_6h": round(float(it.get("chg_6h") or 0.0), 2),
             "chg_24h": round(float(it.get("chg_24h") or 0.0), 2),
+            "vol_accel_5m": round(float(it.get("vol_accel_5m") or 0.0), 2),
+            "buy_ratio_1h": round(float(it.get("buy_ratio_1h") or it.get("buy_ratio") or 50.0), 1),
             "pool_age_hours": round(float(it.get("pool_age_hours") or 0.0), 1),
             "x_mindshare_score": round(float(it.get("x_mindshare_score") or 0.0), 1),
             "quant_score": round(float(it.get("quant_score") or 0.0), 1),

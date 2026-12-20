@@ -1,4 +1,4 @@
-# daemon_runner.py - V8.0 常驻轻量调度器（替代 GitHub Actions 延迟的 10 分钟高频扫描）
+# daemon_runner.py - V10.0 可选常驻轻量调度器（本地/VPS可用，GitHub Actions 模式仍由 run_hunter.yml 驱动）
 import argparse
 import signal
 import time
@@ -35,7 +35,7 @@ def run_forever(once: bool = False):
     last_missed = 0.0
 
     log.info(
-        "🚀 启动 V8.0 常驻调度器 | 扫盘:%dm | 进化:%dm | 赛道:%dm | 漏网复盘:%dm",
+        "🚀 启动 V10.0 双轨常驻调度器 | 扫盘:%dm | 进化:%dm | 赛道:%dm | 漏网复盘:%dm",
         config.SCAN_INTERVAL_MINUTES,
         config.EVOLVE_INTERVAL_MINUTES,
         config.TRACK_INTERVAL_MINUTES,
@@ -63,7 +63,7 @@ def run_forever(once: bool = False):
             try:
                 job2_project_hunter.run_job2()
             except Exception as e:
-                log.warning("Job2 高频狙击异常: %s", e)
+                log.warning("Job2 双轨狙击异常: %s", e)
             last_scan = time.time()
 
         if now - last_missed >= missed_sec:
@@ -79,7 +79,7 @@ def run_forever(once: bool = False):
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Crypto Alpha Hunter V8.0 常驻调度器")
+    parser = argparse.ArgumentParser(description="Crypto Alpha Hunter V10.0 常驻调度器")
     parser.add_argument("--once", action="store_true", help="仅执行一轮完整任务后退出")
     args = parser.parse_args()
     run_forever(once=args.once)
