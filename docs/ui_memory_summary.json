@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-21 18:01",
+  "updated_at": "2026-12-21 18:04",
   "stats": {
     "cases_count": 115,
     "rejections_count": 1500,
@@ -505,54 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "FLOKIMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 115.155,
-      "chg_7d": 0.0,
-      "pool_age_hours": 48.68546190745301,
-      "stage": "mc_liq",
-      "detail": "市值($871.59万)或流动性($23.13万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 02:07"
-    },
-    {
-      "symbol": "ETHER",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 1218.1,
-      "chg_7d": 0.0,
-      "pool_age_hours": 45.36428575760788,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +981.2%, 5m加速 0.0x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 05:18"
-    },
-    {
-      "symbol": "LAMPORT",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 202.621,
-      "chg_7d": 0.0,
-      "pool_age_hours": 1081.638174665504,
-      "stage": "hot_timing",
-      "detail": "缺乏5m/1h资金加速度(5m加速=1.47x < 1.40x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 05:18"
-    },
-    {
-      "symbol": "PEPEMAS",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 185.938,
-      "chg_7d": 0.0,
-      "pool_age_hours": 55.04928581760989,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +301.0%, 5m加速 0.6x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 05:18"
-    },
-    {
       "symbol": "AGI",
       "chain": "base",
       "track_lane": "hot",
@@ -647,6 +599,54 @@
       "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
       "had_x_signal": false,
       "recorded_at": "2026-12-21 12:44"
+    },
+    {
+      "symbol": "ULTIMATE",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 747.358,
+      "chg_7d": 0.0,
+      "pool_age_hours": 26.778146968219016,
+      "stage": "hot_timing",
+      "detail": "1h垂直爆拉过猛(+86.4% > +45%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-21 18:04"
+    },
+    {
+      "symbol": "WORK",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 404.887,
+      "chg_7d": 0.0,
+      "pool_age_hours": 25.491453092429374,
+      "stage": "hot_timing",
+      "detail": "6h深跌崩盘(-20.1%)，拒绝接飞刀",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-21 18:04"
+    },
+    {
+      "symbol": "INIT",
+      "chain": "coingecko",
+      "track_lane": "value",
+      "chg_24h": 9.78,
+      "chg_7d": 150.8,
+      "pool_age_hours": 48.0,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-21 18:04"
+    },
+    {
+      "symbol": "FRAX",
+      "chain": "coingecko",
+      "track_lane": "value",
+      "chg_24h": 36.91,
+      "chg_7d": 140.46,
+      "pool_age_hours": 48.0,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-21 18:04"
     }
   ]
 }
