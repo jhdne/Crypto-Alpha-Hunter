@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-21 12:30",
+  "updated_at": "2026-12-21 12:44",
   "stats": {
     "cases_count": 113,
     "rejections_count": 1500,
@@ -505,18 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "PNUT",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 147.428,
-      "chg_7d": 0.0,
-      "pool_age_hours": 18723.015461947787,
-      "stage": "mc_liq",
-      "detail": "市值($589.53万)或流动性($89.32万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 02:07"
-    },
-    {
       "symbol": "FLOKIMAS",
       "chain": "eth",
       "track_lane": "hot",
@@ -647,6 +635,18 @@
       "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
       "had_x_signal": false,
       "recorded_at": "2026-12-21 12:04"
+    },
+    {
+      "symbol": "INIT",
+      "chain": "coingecko",
+      "track_lane": "value",
+      "chg_24h": 9.11,
+      "chg_7d": 132.89,
+      "pool_age_hours": 48.0,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-21 12:44"
     }
   ]
 }
