@@ -1,10 +1,40 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-21 17:01",
-  "total_closed_ever": 0,
+  "updated_at": "2026-12-21 17:15",
+  "total_closed_ever": 1,
   "lane_counts": {
-    "hot": 0,
+    "hot": 1,
     "value": 0
   },
-  "trades": []
+  "trades": [
+    {
+      "trade_id": "solana:agamrshmrdaj6zdflqirutfidmzal8qufvfadqntpump@2026-12-21 09:15",
+      "key": "solana:agamrshmrdaj6zdflqirutfidmzal8qufvfadqntpump",
+      "symbol": "RATTLE",
+      "chain": "solana",
+      "track_lane": "hot",
+      "cohort_version": 10,
+      "project_type": "⚡ 热点脉冲",
+      "track": "AI应用赛道新秀",
+      "entry_timing": "🟢 首波回踩接力",
+      "mc_wan": 10.36,
+      "liq_wan": 2.27,
+      "buy_ratio": 50.0,
+      "buy_ratio_1h": 61.0,
+      "vol_accel_5m": 2.19,
+      "chg_1h": 0.53,
+      "chg_24h": -54.02,
+      "x_mindshare_score": 0.0,
+      "fundamental_score": 0.0,
+      "score": 76.0,
+      "peak_roi_pct": 41.22,
+      "max_drawdown_pct": -5.04,
+      "realized_roi_pct": 21.81,
+      "partial_tp_taken": true,
+      "close_reason": "breakeven_stop",
+      "root_cause": "partial_and_trail_win",
+      "found_at": "2026-12-21 09:15",
+      "closed_at": "2026-12-21 17:15"
+    }
+  ]
 }
