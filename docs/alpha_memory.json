@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-22 06:01",
+  "updated_at": "2026-12-22 06:03",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -3879,7 +3879,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -31625,50 +31625,6 @@
     {
       "symbol": "PINO",
       "chain": "solana",
-      "chg_24h": 101.737,
-      "chg_7d": 0.0,
-      "pool_age_hours": 1888.6099623762898,
-      "stage": "entry_timing",
-      "detail": "未出现明确早期启动或企稳信号",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-17 20:40"
-    },
-    {
-      "symbol": "SETZ",
-      "chain": "base",
-      "chg_24h": 380.343,
-      "chg_7d": 0.0,
-      "pool_age_hours": 2567.106273867422,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(38.7% < 53.4%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-18 00:02"
-    },
-    {
-      "symbol": "BROK",
-      "chain": "eth",
-      "chg_24h": 216.45,
-      "chg_7d": 0.0,
-      "pool_age_hours": 37.588496062159535,
-      "stage": "mc_liq",
-      "detail": "市值($1735.86万)或流动性($31.81万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-18 00:02"
-    },
-    {
-      "symbol": "JIMMY",
-      "chain": "solana",
-      "chg_24h": 169.182,
-      "chg_7d": 0.0,
-      "pool_age_hours": 570.8618414274852,
-      "stage": "cio_veto",
-      "detail": "AI分 45.0 / 综合分 55.7 低于门槛(68.6)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-18 00:02"
-    },
-    {
-      "symbol": "PINO",
-      "chain": "solana",
       "chg_24h": 116.199,
       "chg_7d": 0.0,
       "pool_age_hours": 1891.990440528459,
@@ -33002,6 +32958,54 @@
       "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
       "had_x_signal": false,
       "recorded_at": "2026-12-22 00:04"
+    },
+    {
+      "symbol": "COOL",
+      "chain": "base",
+      "track_lane": "hot",
+      "chg_24h": 11559.479,
+      "chg_7d": 0.0,
+      "pool_age_hours": 336.48146552999816,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +15827.6%, 5m加速 0.9x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-22 06:03"
+    },
+    {
+      "symbol": "CHEESE",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 11515.141,
+      "chg_7d": 0.0,
+      "pool_age_hours": 27.957021083301967,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +8018.7%, 5m加速 0.5x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-22 06:03"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 122.9,
+      "chg_7d": 112.43,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-22 06:03"
+    },
+    {
+      "symbol": "FRAX",
+      "chain": "coingecko",
+      "track_lane": "value",
+      "chg_24h": 21.09,
+      "chg_7d": 115.79,
+      "pool_age_hours": 48.0,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-22 06:03"
     }
   ]
 }
