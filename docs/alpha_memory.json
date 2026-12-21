@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-21 12:00",
+  "updated_at": "2026-12-21 12:04",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -3771,7 +3771,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -31275,28 +31275,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "SETZ",
-      "chain": "base",
-      "chg_24h": 256.219,
-      "chg_7d": 0.0,
-      "pool_age_hours": 2556.206328750253,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(38.5% < 53.4%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-17 13:08"
-    },
-    {
-      "symbol": "MCU",
-      "chain": "solana",
-      "chg_24h": 133.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 143.63338836299047,
-      "stage": "entry_timing",
-      "detail": "疑似微额刷单(均笔$11.6 < $15)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-17 13:08"
-    },
-    {
       "symbol": "MATRIOSHKA",
       "chain": "solana",
       "chg_24h": 11726.783,
@@ -32642,6 +32620,30 @@
       "detail": "1h真实买盘占比偏弱(50.0% < 54.0%)",
       "had_x_signal": false,
       "recorded_at": "2026-12-21 06:03"
+    },
+    {
+      "symbol": "LAMPORT",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 158.941,
+      "chg_7d": 0.0,
+      "pool_age_hours": 1088.394371462928,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(46.0% < 54.0%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-21 12:04"
+    },
+    {
+      "symbol": "INIT",
+      "chain": "coingecko",
+      "track_lane": "value",
+      "chg_24h": 13.93,
+      "chg_7d": 132.89,
+      "pool_age_hours": 48.0,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-21 12:04"
     }
   ]
 }
