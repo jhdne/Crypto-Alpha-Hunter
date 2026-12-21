@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-21 22:30",
+  "updated_at": "2026-12-21 22:38",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -3843,7 +3843,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -31479,39 +31479,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "PINO",
-      "chain": "solana",
-      "chg_24h": 125.934,
-      "chg_7d": 0.0,
-      "pool_age_hours": 1885.9846901142598,
-      "stage": "entry_timing",
-      "detail": "未出现明确早期启动或企稳信号",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-17 18:02"
-    },
-    {
-      "symbol": "SKYNET",
-      "chain": "solana",
-      "chg_24h": 108.239,
-      "chg_7d": 0.0,
-      "pool_age_hours": 2370.565155380236,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(52.9% < 53.4%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-17 18:02"
-    },
-    {
-      "symbol": "SETZ",
-      "chain": "base",
-      "chg_24h": 308.644,
-      "chg_7d": 0.0,
-      "pool_age_hours": 2563.7258101192447,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(38.7% < 53.4%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-17 20:40"
-    },
-    {
       "symbol": "JIMMY",
       "chain": "solana",
       "chg_24h": 139.122,
@@ -32853,6 +32820,42 @@
       "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
       "had_x_signal": false,
       "recorded_at": "2026-12-21 18:04"
+    },
+    {
+      "symbol": "WORK",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 137.808,
+      "chg_7d": 0.0,
+      "pool_age_hours": 30.062513387931716,
+      "stage": "hot_timing",
+      "detail": "6h深跌崩盘(-20.9%)，拒绝接飞刀",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-21 22:38"
+    },
+    {
+      "symbol": "FRAX",
+      "chain": "coingecko",
+      "track_lane": "value",
+      "chg_24h": 18.07,
+      "chg_7d": 129.69,
+      "pool_age_hours": 48.0,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-21 22:38"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "value",
+      "chg_24h": 129.24,
+      "chg_7d": 128.5,
+      "pool_age_hours": 48.0,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-21 22:38"
     }
   ]
 }

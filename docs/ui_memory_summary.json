@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-21 22:30",
+  "updated_at": "2026-12-21 22:38",
   "stats": {
     "cases_count": 115,
     "rejections_count": 1500,
@@ -505,42 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "AGI",
-      "chain": "base",
-      "track_lane": "hot",
-      "chg_24h": 149.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 596.3069218505091,
-      "stage": "hot_timing",
-      "detail": "1h真实买盘占比偏弱(40.0% < 54.0%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 05:18"
-    },
-    {
-      "symbol": "ETHER",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 232.134,
-      "chg_7d": 0.0,
-      "pool_age_hours": 46.116438010070055,
-      "stage": "hot_timing",
-      "detail": "6h深跌崩盘(-35.8%)，拒绝接飞刀",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 06:03"
-    },
-    {
-      "symbol": "LAMPORT",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 225.642,
-      "chg_7d": 0.0,
-      "pool_age_hours": 1082.3903269167079,
-      "stage": "hot_timing",
-      "detail": "1h真实买盘占比偏弱(52.5% < 54.0%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 06:03"
-    },
-    {
       "symbol": "PEPEMAS",
       "chain": "solana",
       "track_lane": "hot",
@@ -647,6 +611,42 @@
       "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
       "had_x_signal": false,
       "recorded_at": "2026-12-21 18:04"
+    },
+    {
+      "symbol": "WORK",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 137.808,
+      "chg_7d": 0.0,
+      "pool_age_hours": 30.062513387931716,
+      "stage": "hot_timing",
+      "detail": "6h深跌崩盘(-20.9%)，拒绝接飞刀",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-21 22:38"
+    },
+    {
+      "symbol": "FRAX",
+      "chain": "coingecko",
+      "track_lane": "value",
+      "chg_24h": 18.07,
+      "chg_7d": 129.69,
+      "pool_age_hours": 48.0,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-21 22:38"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "value",
+      "chg_24h": 129.24,
+      "chg_7d": 128.5,
+      "pool_age_hours": 48.0,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-21 22:38"
     }
   ]
 }
