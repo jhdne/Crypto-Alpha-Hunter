@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-23 04:31",
-  "total_closed_ever": 13,
+  "updated_at": "2026-12-23 04:45",
+  "total_closed_ever": 14,
   "lane_counts": {
-    "hot": 13,
+    "hot": 14,
     "value": 0
   },
   "trades": [
@@ -383,6 +383,35 @@
       "root_cause": "partial_and_trail_win",
       "found_at": "2026-12-22 19:01",
       "closed_at": "2026-12-23 03:30"
+    },
+    {
+      "trade_id": "eth:0xbf86a14961cb41bd1b98a00b860dda7902cd85fe@2026-12-22 23:15",
+      "key": "eth:0xbf86a14961cb41bd1b98a00b860dda7902cd85fe",
+      "symbol": "ETHC",
+      "chain": "eth",
+      "track_lane": "hot",
+      "cohort_version": 10,
+      "project_type": "⚡ 热点脉冲",
+      "track": "Eth链热点新盘",
+      "entry_timing": "🟢 首波回踩接力",
+      "mc_wan": 209.37,
+      "liq_wan": 11.12,
+      "buy_ratio": 69.8,
+      "buy_ratio_1h": 75.0,
+      "vol_accel_5m": 1.83,
+      "chg_1h": 13.38,
+      "chg_24h": 138083.11,
+      "x_mindshare_score": 0.0,
+      "fundamental_score": 0.0,
+      "score": 85.0,
+      "peak_roi_pct": 29.72,
+      "max_drawdown_pct": -22.82,
+      "realized_roi_pct": -22.82,
+      "partial_tp_taken": false,
+      "close_reason": "stop_loss",
+      "root_cause": "exit_too_late_mfe",
+      "found_at": "2026-12-22 23:15",
+      "closed_at": "2026-12-23 04:45"
     }
   ]
 }
