@@ -873,7 +873,6 @@
       "live_roi_pct": 0.32,
       "max_drawdown_pct": -5.55,
       "roi_history": [
-        -5.3,
         -4.85,
         -3.0,
         -2.36,
@@ -884,9 +883,10 @@
         -2.36,
         -1.08,
         -0.32,
+        0.32,
         0.32
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -1195,13 +1195,12 @@
       "catalyst": "链上资金共振，成熟池动量强",
       "found_at": "2026-12-22 08:30",
       "recommended_price": 0.0025645482978242885,
-      "live_price": 0.002491,
+      "live_price": 0.002425,
       "peak_price": 0.002879,
       "peak_roi_pct": 12.26,
-      "live_roi_pct": -2.87,
+      "live_roi_pct": -5.44,
       "max_drawdown_pct": -5.79,
       "roi_history": [
-        -4.04,
         -5.25,
         -5.79,
         -3.73,
@@ -1212,9 +1211,10 @@
         -5.01,
         -5.17,
         -5.52,
-        -2.87
+        -2.87,
+        -5.44
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -1227,7 +1227,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -2.87,
+      "effective_roi_pct": -5.44,
       "turnover_24h": 26.8,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -1680,7 +1680,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-23 04:45",
+  "updated_at": "2026-12-23 05:01",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -1895,12 +1895,12 @@
   "watchlist_value": [],
   "funnel_stats": {
     "hot": {
-      "raw": 120,
-      "blacklist_or_dup": 13,
-      "mc_liq": 79,
-      "timing": 28,
+      "raw": 138,
+      "blacklist_or_dup": 14,
+      "mc_liq": 96,
+      "timing": 27,
       "security": 0,
-      "ai_veto": 0,
+      "ai_veto": 1,
       "selected": 0
     },
     "value": {
@@ -1913,7 +1913,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-23 04:45"
+    "updated_at": "2026-12-23 05:01"
   },
   "schema_version": 10,
   "hot_tracks": [
