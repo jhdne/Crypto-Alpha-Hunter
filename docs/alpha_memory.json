@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-23 06:01",
+  "updated_at": "2026-12-23 06:03",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -4167,7 +4167,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -32156,50 +32156,6 @@
     {
       "symbol": "PIXEL",
       "chain": "solana",
-      "chg_24h": 1514.699,
-      "chg_7d": 0.0,
-      "pool_age_hours": 27.35253938370281,
-      "stage": "entry_timing",
-      "detail": "6h暴跌崩盘走势(-34.4%)，拒绝接飞刀/死猫跳",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-19 06:03"
-    },
-    {
-      "symbol": "ADAM",
-      "chain": "solana",
-      "chg_24h": 370.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 160.12654171705245,
-      "stage": "entry_timing",
-      "detail": "涨幅过热且买盘衰减(24h+286.0%, 1h-1.1%, 买盘57.4%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-19 06:03"
-    },
-    {
-      "symbol": "LAURA",
-      "chain": "eth",
-      "chg_24h": 602667.626,
-      "chg_7d": 0.0,
-      "pool_age_hours": 57.963884142571025,
-      "stage": "mc_liq",
-      "detail": "市值($826.25万)或流动性($22.55万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-19 12:02"
-    },
-    {
-      "symbol": "CATFI",
-      "chain": "solana",
-      "chg_24h": 3810.444,
-      "chg_7d": 0.0,
-      "pool_age_hours": 16462.68500636677,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(48.9% < 53.4%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-19 12:02"
-    },
-    {
-      "symbol": "PIXEL",
-      "chain": "solana",
       "chg_24h": 1245.589,
       "chg_7d": 0.0,
       "pool_age_hours": 33.33527304271857,
@@ -33557,6 +33513,54 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-23 00:03"
+    },
+    {
+      "symbol": "TOGO",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 21495.82,
+      "chg_7d": 0.0,
+      "pool_age_hours": 25.32030333737532,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +229231.0%, 5m加速 0.3x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-23 06:03"
+    },
+    {
+      "symbol": "PRV",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 230.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 706.9709374031755,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-23 06:03"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 6.66,
+      "chg_7d": 132.59,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-23 06:03"
+    },
+    {
+      "symbol": "PEPEMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 128.306,
+      "chg_7d": 0.0,
+      "pool_age_hours": 43.53696998430623,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +15429.4%, 5m加速 1.2x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-23 06:03"
     }
   ]
 }
