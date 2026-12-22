@@ -233,11 +233,11 @@
       "catalyst": "链上资金共振，相似案例$MEH成功",
       "found_at": "2026-12-22 10:30",
       "recommended_price": 0.0003097,
-      "live_price": 0.0002838,
+      "live_price": 0.0002801,
       "peak_price": 0.0003115,
       "peak_roi_pct": 0.58,
-      "live_roi_pct": -8.36,
-      "max_drawdown_pct": -8.36,
+      "live_roi_pct": -9.56,
+      "max_drawdown_pct": -9.56,
       "roi_history": [
         0.0,
         0.55,
@@ -246,7 +246,8 @@
         -2.87,
         -6.52,
         -8.36,
-        -8.36
+        -8.36,
+        -9.56
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -261,7 +262,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -8.36,
+      "effective_roi_pct": -9.56,
       "turnover_24h": 181.0,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -338,13 +339,12 @@
       "catalyst": "链上资金共振，成熟池动量强",
       "found_at": "2026-12-22 08:30",
       "recommended_price": 0.0025645482978242885,
-      "live_price": 0.00276,
+      "live_price": 0.002713,
       "peak_price": 0.002816,
       "peak_roi_pct": 9.8,
-      "live_roi_pct": 7.62,
+      "live_roi_pct": 5.79,
       "max_drawdown_pct": -2.13,
       "roi_history": [
-        0.25,
         -2.13,
         1.19,
         2.75,
@@ -355,7 +355,8 @@
         8.91,
         7.58,
         9.8,
-        7.62
+        7.62,
+        5.79
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -370,7 +371,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 7.62,
+      "effective_roi_pct": 5.79,
       "turnover_24h": 26.8,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -935,7 +936,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-22 12:15",
+  "updated_at": "2026-12-22 12:30",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -1140,12 +1141,12 @@
   "watchlist_value": [],
   "funnel_stats": {
     "hot": {
-      "raw": 130,
+      "raw": 143,
       "blacklist_or_dup": 13,
-      "mc_liq": 93,
+      "mc_liq": 105,
       "timing": 24,
       "security": 0,
-      "ai_veto": 0,
+      "ai_veto": 1,
       "selected": 0
     },
     "value": {
@@ -1158,7 +1159,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-22 12:15"
+    "updated_at": "2026-12-22 12:30"
   },
   "schema_version": 10,
   "hot_tracks": [
