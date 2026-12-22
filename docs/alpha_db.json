@@ -557,13 +557,12 @@
       "catalyst": "Solana链上热点共振，资金加速度明显",
       "found_at": "2026-12-20 21:31",
       "recommended_price": 0.0020718094111322038,
-      "live_price": 0.002076940063,
+      "live_price": 0.002055458149,
       "peak_price": 0.002598,
       "peak_roi_pct": 25.4,
-      "live_roi_pct": 0.25,
+      "live_roi_pct": -0.79,
       "max_drawdown_pct": -10.97,
       "roi_history": [
-        -9.4,
         -5.14,
         -2.08,
         -3.44,
@@ -574,9 +573,10 @@
         -2.24,
         -1.72,
         -1.01,
-        0.25
+        0.25,
+        -0.79
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -589,7 +589,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 0.25,
+      "effective_roi_pct": -0.79,
       "turnover_24h": 23.9,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -725,7 +725,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-22 08:14:50 (UTC+8)",
+  "updated_at": "2026-12-22 08:15",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -930,10 +930,10 @@
   "watchlist_value": [],
   "funnel_stats": {
     "hot": {
-      "raw": 157,
+      "raw": 146,
       "blacklist_or_dup": 13,
-      "mc_liq": 113,
-      "timing": 31,
+      "mc_liq": 94,
+      "timing": 39,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -948,7 +948,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-22 08:01"
+    "updated_at": "2026-12-22 08:15"
   },
   "schema_version": 10,
   "hot_tracks": [
