@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-22 21:30",
+  "updated_at": "2026-12-22 21:43",
   "stats": {
     "cases_count": 118,
     "rejections_count": 1500,
@@ -505,42 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "NOICE",
-      "chain": "base",
-      "track_lane": "hot",
-      "chg_24h": 137.908,
-      "chg_7d": 0.0,
-      "pool_age_hours": 13902.44410619557,
-      "stage": "hot_timing",
-      "detail": "1h真实买盘占比偏弱(32.6% < 54.0%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-22 08:14"
-    },
-    {
-      "symbol": "FRAX",
-      "chain": "coingecko",
-      "track_lane": "value",
-      "chg_24h": 16.15,
-      "chg_7d": 113.16,
-      "pool_age_hours": 48.0,
-      "stage": "discovery_gap",
-      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-22 08:14"
-    },
-    {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 111.44,
-      "chg_7d": 109.4,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-22 08:14"
-    },
-    {
       "symbol": "CHEESE",
       "chain": "eth",
       "track_lane": "hot",
@@ -647,6 +611,42 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-22 18:03"
+    },
+    {
+      "symbol": "ZOL",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 793.152,
+      "chg_7d": 0.0,
+      "pool_age_hours": 777.6805999055836,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-22 21:43"
+    },
+    {
+      "symbol": "PEPEMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 616.651,
+      "chg_7d": 0.0,
+      "pool_age_hours": 35.19893319560422,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +15429.4%, 5m加速 1.2x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-22 21:43"
+    },
+    {
+      "symbol": "NOICE",
+      "chain": "base",
+      "track_lane": "hot",
+      "chg_24h": 202.493,
+      "chg_7d": 0.0,
+      "pool_age_hours": 13915.925599877768,
+      "stage": "hot_ai_veto",
+      "detail": "AI 45.0 / 总分 67.1 < 67.2",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-22 21:43"
     }
   ]
 }
