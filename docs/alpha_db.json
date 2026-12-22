@@ -233,17 +233,18 @@
       "catalyst": "链上资金共振，成熟池动量强",
       "found_at": "2026-12-22 08:30",
       "recommended_price": 0.0025645482978242885,
-      "live_price": 0.00274,
+      "live_price": 0.002682,
       "peak_price": 0.00274,
       "peak_roi_pct": 6.84,
-      "live_roi_pct": 6.84,
+      "live_roi_pct": 4.58,
       "max_drawdown_pct": 0.0,
       "roi_history": [
         0.0,
         1.93,
-        6.84
+        6.84,
+        4.58
       ],
-      "trend_status": "稳步走强",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -256,7 +257,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 6.84,
+      "effective_roi_pct": 4.58,
       "turnover_24h": 26.8,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -825,7 +826,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-22 09:01",
+  "updated_at": "2026-12-22 09:15",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -1030,10 +1031,10 @@
   "watchlist_value": [],
   "funnel_stats": {
     "hot": {
-      "raw": 127,
-      "blacklist_or_dup": 15,
-      "mc_liq": 84,
-      "timing": 28,
+      "raw": 56,
+      "blacklist_or_dup": 12,
+      "mc_liq": 27,
+      "timing": 17,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -1048,7 +1049,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-22 09:01"
+    "updated_at": "2026-12-22 09:15"
   },
   "schema_version": 10,
   "hot_tracks": [
