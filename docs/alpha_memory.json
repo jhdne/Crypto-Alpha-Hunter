@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-23 00:00",
+  "updated_at": "2026-12-23 00:04",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -4023,7 +4023,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -31950,28 +31950,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "LAURA",
-      "chain": "eth",
-      "chg_24h": 207339.617,
-      "chg_7d": 0.0,
-      "pool_age_hours": 51.981150473687386,
-      "stage": "entry_timing",
-      "detail": "24h极端暴涨(+167328.2%)且市值偏大，防流动性退出",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-19 06:03"
-    },
-    {
-      "symbol": "CATFI",
-      "chain": "solana",
-      "chg_24h": 2973.879,
-      "chg_7d": 0.0,
-      "pool_age_hours": 16456.702265402808,
-      "stage": "mc_liq",
-      "detail": "市值($7.76万)或流动性($2.53万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-19 06:03"
-    },
-    {
       "symbol": "PIXEL",
       "chain": "solana",
       "chg_24h": 1514.699,
@@ -33351,6 +33329,30 @@
       "detail": "AI 45.0 / 总分 67.1 < 67.2",
       "had_x_signal": false,
       "recorded_at": "2026-12-22 21:43"
+    },
+    {
+      "symbol": "PEPEMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 413.301,
+      "chg_7d": 0.0,
+      "pool_age_hours": 37.53627335243755,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +15429.4%, 5m加速 1.2x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-23 00:03"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": -9.21,
+      "chg_7d": 113.53,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-23 00:03"
     }
   ]
 }

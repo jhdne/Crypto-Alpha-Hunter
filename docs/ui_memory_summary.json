@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-23 00:00",
+  "updated_at": "2026-12-23 00:04",
   "stats": {
     "cases_count": 120,
     "rejections_count": 1500,
@@ -505,30 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "CHEESE",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 24353.441,
-      "chg_7d": 0.0,
-      "pool_age_hours": 24.089238659739493,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +243378.9%, 5m加速 0.9x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-22 12:03"
-    },
-    {
-      "symbol": "PEPEMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 5264.673,
-      "chg_7d": 0.0,
-      "pool_age_hours": 25.539238663448227,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +15429.4%, 5m加速 1.2x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-22 12:03"
-    },
-    {
       "symbol": "ZOL",
       "chain": "solana",
       "track_lane": "hot",
@@ -647,6 +623,30 @@
       "detail": "AI 45.0 / 总分 67.1 < 67.2",
       "had_x_signal": false,
       "recorded_at": "2026-12-22 21:43"
+    },
+    {
+      "symbol": "PEPEMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 413.301,
+      "chg_7d": 0.0,
+      "pool_age_hours": 37.53627335243755,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +15429.4%, 5m加速 1.2x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-23 00:03"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": -9.21,
+      "chg_7d": 113.53,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-23 00:03"
     }
   ]
 }
