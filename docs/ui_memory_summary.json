@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-22 12:00",
+  "updated_at": "2026-12-22 12:04",
   "stats": {
     "cases_count": 117,
     "rejections_count": 1500,
@@ -505,78 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 136.18,
-      "chg_7d": 121.45,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-22 00:04"
-    },
-    {
-      "symbol": "FRAX",
-      "chain": "coingecko",
-      "track_lane": "value",
-      "chg_24h": 23.85,
-      "chg_7d": 122.05,
-      "pool_age_hours": 48.0,
-      "stage": "discovery_gap",
-      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-22 00:04"
-    },
-    {
-      "symbol": "COOL",
-      "chain": "base",
-      "track_lane": "hot",
-      "chg_24h": 11559.479,
-      "chg_7d": 0.0,
-      "pool_age_hours": 336.48146552999816,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +15827.6%, 5m加速 0.9x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-22 06:03"
-    },
-    {
-      "symbol": "CHEESE",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 11515.141,
-      "chg_7d": 0.0,
-      "pool_age_hours": 27.957021083301967,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +8018.7%, 5m加速 0.5x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-22 06:03"
-    },
-    {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 122.9,
-      "chg_7d": 112.43,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-22 06:03"
-    },
-    {
-      "symbol": "FRAX",
-      "chain": "coingecko",
-      "track_lane": "value",
-      "chg_24h": 21.09,
-      "chg_7d": 115.79,
-      "pool_age_hours": 48.0,
-      "stage": "discovery_gap",
-      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-22 06:03"
-    },
-    {
       "symbol": "COOL",
       "chain": "base",
       "track_lane": "hot",
@@ -647,6 +575,78 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-22 08:14"
+    },
+    {
+      "symbol": "CHEESE",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 24353.441,
+      "chg_7d": 0.0,
+      "pool_age_hours": 24.089238659739493,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +243378.9%, 5m加速 0.9x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-22 12:03"
+    },
+    {
+      "symbol": "PEPEMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 5264.673,
+      "chg_7d": 0.0,
+      "pool_age_hours": 25.539238663448227,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +15429.4%, 5m加速 1.2x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-22 12:03"
+    },
+    {
+      "symbol": "ZOL",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 882.3,
+      "chg_7d": 0.0,
+      "pool_age_hours": 768.0209536761046,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-22 12:03"
+    },
+    {
+      "symbol": "NOICE",
+      "chain": "base",
+      "track_lane": "hot",
+      "chg_24h": 154.367,
+      "chg_7d": 0.0,
+      "pool_age_hours": 13906.265905340313,
+      "stage": "hot_timing",
+      "detail": "缺乏5m/1h资金加速度(5m加速=0.38x < 1.40x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-22 12:03"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 127.53,
+      "chg_7d": 122.47,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-22 12:03"
+    },
+    {
+      "symbol": "CLANKER",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 102.496,
+      "chg_7d": 0.0,
+      "pool_age_hours": 179.28900922576585,
+      "stage": "hot_ai_veto",
+      "detail": "AI 45.0 / 总分 66.3 < 67.2",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-22 12:03"
     }
   ]
 }
