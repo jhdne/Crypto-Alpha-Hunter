@@ -227,15 +227,16 @@
       "catalyst": "Solana链上资金共振",
       "found_at": "2026-12-23 07:45",
       "recommended_price": 0.0021387722846686595,
-      "live_price": 0.0021387722846686595,
+      "live_price": 0.002104,
       "peak_price": 0.0021387722846686595,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": 0.0,
-      "max_drawdown_pct": 0.0,
+      "live_roi_pct": -1.63,
+      "max_drawdown_pct": -1.63,
       "roi_history": [
-        0.0
+        0.0,
+        -1.63
       ],
-      "trend_status": "新入选",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -248,7 +249,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 0.0,
+      "effective_roi_pct": -1.63,
       "turnover_24h": 256.4,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -859,7 +860,6 @@
       "live_roi_pct": 0.64,
       "max_drawdown_pct": -5.55,
       "roi_history": [
-        0.32,
         0.0,
         -0.83,
         -0.77,
@@ -870,6 +870,7 @@
         1.72,
         1.72,
         1.66,
+        0.64,
         0.64
       ],
       "trend_status": "窄幅震荡",
@@ -1187,7 +1188,6 @@
       "live_roi_pct": -4.93,
       "max_drawdown_pct": -5.79,
       "roi_history": [
-        -5.44,
         -3.41,
         -3.8,
         -3.57,
@@ -1198,6 +1198,7 @@
         -0.8,
         -1.39,
         -2.28,
+        -4.93,
         -4.93
       ],
       "trend_status": "窄幅震荡",
@@ -1654,7 +1655,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-23 07:45",
+  "updated_at": "2026-12-23 07:47",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -1869,25 +1870,25 @@
   "watchlist_value": [],
   "funnel_stats": {
     "hot": {
-      "raw": 148,
-      "blacklist_or_dup": 10,
-      "mc_liq": 112,
-      "timing": 24,
+      "raw": 136,
+      "blacklist_or_dup": 11,
+      "mc_liq": 100,
+      "timing": 25,
       "security": 0,
-      "ai_veto": 1,
-      "selected": 1
+      "ai_veto": 0,
+      "selected": 0
     },
     "value": {
       "watchlist_checked": 0,
       "watchlist_promoted": 0,
-      "raw": 19,
+      "raw": 22,
       "mc_liq_age": 6,
-      "fundamental_fail": 8,
-      "deep_ai_fail": 0,
+      "fundamental_fail": 5,
+      "deep_ai_fail": 2,
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-23 07:45"
+    "updated_at": "2026-12-23 07:47"
   },
   "schema_version": 10,
   "hot_tracks": [
