@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-23 12:01",
+  "updated_at": "2026-12-23 12:04",
   "stats": {
     "cases_count": 124,
     "rejections_count": 1500,
@@ -508,30 +508,6 @@
       "symbol": "PEPEMAS",
       "chain": "eth",
       "track_lane": "hot",
-      "chg_24h": 616.651,
-      "chg_7d": 0.0,
-      "pool_age_hours": 35.19893319560422,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +15429.4%, 5m加速 1.2x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-22 21:43"
-    },
-    {
-      "symbol": "NOICE",
-      "chain": "base",
-      "track_lane": "hot",
-      "chg_24h": 202.493,
-      "chg_7d": 0.0,
-      "pool_age_hours": 13915.925599877768,
-      "stage": "hot_ai_veto",
-      "detail": "AI 45.0 / 总分 67.1 < 67.2",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-22 21:43"
-    },
-    {
-      "symbol": "PEPEMAS",
-      "chain": "eth",
-      "track_lane": "hot",
       "chg_24h": 413.301,
       "chg_7d": 0.0,
       "pool_age_hours": 37.53627335243755,
@@ -647,6 +623,30 @@
       "detail": "24h高热且短线衰减(24h +15429.4%, 5m加速 1.2x)",
       "had_x_signal": false,
       "recorded_at": "2026-12-23 06:52"
+    },
+    {
+      "symbol": "TOGO",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 290.88,
+      "chg_7d": 0.0,
+      "pool_age_hours": 31.327295205195746,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +229231.0%, 5m加速 0.3x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-23 12:04"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": -1.76,
+      "chg_7d": 127.54,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-23 12:04"
     }
   ]
 }
