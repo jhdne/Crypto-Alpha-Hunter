@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-23 21:15",
+  "updated_at": "2026-12-23 21:23",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -4244,7 +4244,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -32396,50 +32396,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "EARTH",
-      "chain": "solana",
-      "chg_24h": 188.459,
-      "chg_7d": 0.0,
-      "pool_age_hours": 36.09424371474319,
-      "stage": "entry_timing",
-      "detail": "6h暴跌崩盘走势(-45.0%)，拒绝接飞刀/死猫跳",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-19 18:02"
-    },
-    {
-      "symbol": "LAURA",
-      "chain": "eth",
-      "chg_24h": 6939.108,
-      "chg_7d": 0.0,
-      "pool_age_hours": 65.6099367575513,
-      "stage": "mc_liq",
-      "detail": "市值($762.91万)或流动性($21.59万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-19 19:41"
-    },
-    {
-      "symbol": "SAKURA",
-      "chain": "eth",
-      "chg_24h": 1842.538,
-      "chg_7d": 0.0,
-      "pool_age_hours": 29.60660342997975,
-      "stage": "mc_liq",
-      "detail": "市值($1194.63万)或流动性($27.04万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-19 19:41"
-    },
-    {
-      "symbol": "THREE",
-      "chain": "solana",
-      "chg_24h": 169.981,
-      "chg_7d": 0.0,
-      "pool_age_hours": 5579.6891157221135,
-      "stage": "cio_veto",
-      "detail": "AI分 45.0 / 综合分 56.7 低于门槛(68.6)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-19 19:41"
-    },
-    {
       "symbol": "ACHI",
       "chain": "solana",
       "chg_24h": 138.0,
@@ -33813,6 +33769,54 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-23 18:04"
+    },
+    {
+      "symbol": "FLOKIMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 1876.054,
+      "chg_7d": 0.0,
+      "pool_age_hours": 26.168093609942332,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +305138.3%, 5m加速 0.9x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-23 21:23"
+    },
+    {
+      "symbol": "GRINCH",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 299.267,
+      "chg_7d": 0.0,
+      "pool_age_hours": 25.28309361610148,
+      "stage": "hot_timing",
+      "detail": "缺乏5m/1h资金加速度(5m加速=1.13x < 1.40x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-23 21:23"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 24.05,
+      "chg_7d": 144.97,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-23 21:23"
+    },
+    {
+      "symbol": "DIA",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 100.5,
+      "chg_7d": 107.35,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +7477.0%, 5m加速 0.5x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-23 21:23"
     }
   ]
 }
