@@ -6,7 +6,7 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (捕获 10 条情报 / 24 个真协议线索)"
+      "msg": "正常 (捕获 10 条情报 / 23 个真协议线索)"
     },
     "llm": {
       "ok": true,
@@ -34,15 +34,15 @@
     }
   ],
   "vc_news": [
-    "[全网热搜飙升] Official Trump($TRUMP), Bitcoin($BTC), Ondo($ONDO), Zcash($ZEC), Solana($SOL), Venice Token($VVV), Bittensor($TAO), XRP($XRP)",
+    "[全网热搜飙升] Zcash($ZEC), Solana($SOL), XRP($XRP), Sui($SUI), Official Trump($TRUMP), Pons($PONS), World Liberty Financial($WLFI), Bitcoin($BTC)",
     "[链上TVL异动] Avalon Finance ($AVL, Lending) TVL 7日 +424.9% 至 $1.4M",
     "[链上TVL异动] Meteora DLMM Pro ($MET, Dexs) TVL 7日 +211.3% 至 $2.0M",
     "[链上TVL异动] Mento V2 ($MENTO, Algo-Stables) TVL 7日 +98.0% 至 $3.8M",
     "[链上TVL异动] Marinade Select ($MNDE, Staking Pool) TVL 7日 +51.2% 至 $80.8M",
     "[协议营收飙升] Sat Rush 24h协议营收 $59,033 (7日增长 +999%+)",
     "[协议营收飙升] wstO Vault 24h协议营收 $21,981 (7日增长 +999%+)",
+    "[协议营收飙升] Gondi V3 24h协议营收 $21,396 (7日增长 +500.5%)",
     "[协议营收飙升] Merkl 24h协议营收 $21,382 (7日增长 +999%+)",
-    "[协议营收飙升] TRUE DEX 24h协议营收 $18,658 (7日增长 +999%+)",
     "[媒体快讯] Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits"
   ],
   "tracks": [
@@ -50,70 +50,56 @@
       "id": "venice-ecosystem",
       "name": "Venice Ecosystem",
       "source": "已爆发热点赛道",
-      "change_24h": 5.92,
-      "reason": "24小时涨幅最高，成交额较大，表明市场关注度较高",
+      "change_24h": 8.21,
+      "reason": "24小时涨幅显著，成交额较高，表明市场关注度与交易活跃度强",
       "status": "已批准",
       "赛道ID": "venice-ecosystem",
       "赛道名称": "Venice Ecosystem",
       "发现来源": "已爆发热点赛道",
-      "24h涨幅(%)": 5.92,
-      "AI赛道简评": "24小时涨幅最高，成交额较大，表明市场关注度较高",
+      "24h涨幅(%)": 8.21,
+      "AI赛道简评": "24小时涨幅显著，成交额较高，表明市场关注度与交易活跃度强",
       "人工状态": "允许深挖"
     },
     {
       "id": "ai-applications",
       "name": "AI Applications",
       "source": "已爆发热点赛道",
-      "change_24h": 5.16,
-      "reason": "AI应用赛道持续增长，市场潜力巨大",
+      "change_24h": 7.03,
+      "reason": "AI应用赛道持续受到市场关注，涨幅和成交额均表现良好",
       "status": "已批准",
       "赛道ID": "ai-applications",
       "赛道名称": "AI Applications",
       "发现来源": "已爆发热点赛道",
-      "24h涨幅(%)": 5.16,
-      "AI赛道简评": "AI应用赛道持续增长，市场潜力巨大",
+      "24h涨幅(%)": 7.03,
+      "AI赛道简评": "AI应用赛道持续受到市场关注，涨幅和成交额均表现良好",
       "人工状态": "允许深挖"
     },
     {
       "id": "ai-agents",
       "name": "AI Agents",
       "source": "已爆发热点赛道",
-      "change_24h": 4.74,
-      "reason": "AI代理技术发展迅速，应用场景广泛",
+      "change_24h": 6.21,
+      "reason": "AI代理赛道近期表现强劲，市场对其未来发展充满期待",
       "status": "已批准",
       "赛道ID": "ai-agents",
       "赛道名称": "AI Agents",
       "发现来源": "已爆发热点赛道",
-      "24h涨幅(%)": 4.74,
-      "AI赛道简评": "AI代理技术发展迅速，应用场景广泛",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "virtuals-protocol-ecosystem",
-      "name": "Virtuals Protocol Ecosystem",
-      "source": "已爆发热点赛道",
-      "change_24h": 3.69,
-      "reason": "虚拟现实赛道持续升温，市场关注度提升",
-      "status": "已批准",
-      "赛道ID": "virtuals-protocol-ecosystem",
-      "赛道名称": "Virtuals Protocol Ecosystem",
-      "发现来源": "已爆发热点赛道",
-      "24h涨幅(%)": 3.69,
-      "AI赛道简评": "虚拟现实赛道持续升温，市场关注度提升",
+      "24h涨幅(%)": 6.21,
+      "AI赛道简评": "AI代理赛道近期表现强劲，市场对其未来发展充满期待",
       "人工状态": "允许深挖"
     },
     {
       "id": "lending",
       "name": "Lending",
       "source": "链上资金潜伏的潜力赛道",
-      "change_24h": 7.7,
-      "reason": "借贷赛道TVL持续增长，市场潜力巨大",
+      "change_24h": 7.6,
+      "reason": "借贷赛道TVL持续增长，市场对去中心化借贷的需求增加",
       "status": "已批准",
       "赛道ID": "lending",
       "赛道名称": "Lending",
       "发现来源": "链上资金潜伏的潜力赛道",
-      "24h涨幅(%)": 7.7,
-      "AI赛道简评": "借贷赛道TVL持续增长，市场潜力巨大",
+      "24h涨幅(%)": 7.6,
+      "AI赛道简评": "借贷赛道TVL持续增长，市场对去中心化借贷的需求增加",
       "人工状态": "允许深挖"
     },
     {
@@ -121,27 +107,13 @@
       "name": "Dexs",
       "source": "链上资金潜伏的潜力赛道",
       "change_24h": 5.0,
-      "reason": "去中心化交易所赛道TVL增长稳定，具备中周期价值埋伏潜力",
+      "reason": "去中心化交易所赛道TVL增长，表明市场对DEX的需求持续上升",
       "status": "已批准",
       "赛道ID": "dexs",
       "赛道名称": "Dexs",
       "发现来源": "链上资金潜伏的潜力赛道",
       "24h涨幅(%)": 5.0,
-      "AI赛道简评": "去中心化交易所赛道TVL增长稳定，具备中周期价值埋伏潜力",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "leveraged-farming",
-      "name": "Leveraged Farming",
-      "source": "链上资金潜伏的潜力赛道",
-      "change_24h": 30.0,
-      "reason": "杠杆农场赛道TVL增长迅速，市场关注度提升",
-      "status": "已批准",
-      "赛道ID": "leveraged-farming",
-      "赛道名称": "Leveraged Farming",
-      "发现来源": "链上资金潜伏的潜力赛道",
-      "24h涨幅(%)": 30.0,
-      "AI赛道简评": "杠杆农场赛道TVL增长迅速，市场关注度提升",
+      "AI赛道简评": "去中心化交易所赛道TVL增长，表明市场对DEX的需求持续上升",
       "人工状态": "允许深挖"
     }
   ],
@@ -2108,13 +2080,13 @@
   ],
   "alert": {
     "title": "V10.1 双轨赛道与真协议线索雷达已更新",
-    "content": "热点赛道 5 个 | 潜力赛道 5 个 | 价值协议线索 24 个",
-    "time": "2026-12-24 06:03"
+    "content": "热点赛道 3 个 | 潜力赛道 3 个 | 价值协议线索 23 个",
+    "time": "2026-12-24 06:42"
   },
   "vc_And_news": [
     {
       "type": "热搜飙升",
-      "title": "全网热搜飙升: Official Trump($TRUMP), Bitcoin($BTC), Ondo($ONDO), Zcash($ZEC), Solana($SOL), Venice Token($VVV), Bittensor($TAO), XRP($XRP)"
+      "title": "全网热搜飙升: Zcash($ZEC), Solana($SOL), XRP($XRP), Sui($SUI), Official Trump($TRUMP), Pons($PONS), World Liberty Financial($WLFI), Bitcoin($BTC)"
     },
     {
       "type": "TVL异动",
@@ -2142,11 +2114,11 @@
     },
     {
       "type": "协议营收",
-      "title": "Merkl 24h协议营收 $21,382 (7日增长 +999%+)"
+      "title": "Gondi V3 24h协议营收 $21,396 (7日增长 +500.5%)"
     },
     {
       "type": "协议营收",
-      "title": "TRUE DEX 24h协议营收 $18,658 (7日增长 +999%+)"
+      "title": "Merkl 24h协议营收 $21,382 (7日增长 +999%+)"
     },
     {
       "type": "媒体快讯",
@@ -2161,7 +2133,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2026-12-24 06:30",
+  "updated_at": "2026-12-24 06:42:53 (UTC+8)",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -2179,7 +2151,7 @@
     "best_pick": "$SOLC (+80.3%)",
     "worst_pick": "$RATTLE (-54.0%)",
     "attribution_summary": "⚡ 热点轨: 22笔, 胜率22.7%, MFE31.8%, 期望-4.9% | 🏛️ 价值轨: 0笔, 胜率0.0%, MFE0.0%, 期望+0.0%",
-    "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: hot_timing:4个） | 错失的标的主要因断点在热点轨币龄、1小时买盘占比和流动性方面，建议加强实时监控和快速响应。",
+    "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: hot_timing:4个） | 错失的标的主要因1小时真实买盘占比偏弱、量能不足或短线衰减，改进方向为加强实时监控和调整买入策略。",
     "best_generation": 1,
     "best_expectancy_pct": 0.0,
     "consecutive_degradations": 0,
@@ -2483,36 +2455,22 @@
       "id": "venice-ecosystem",
       "name": "Venice Ecosystem",
       "source": "已爆发热点赛道",
-      "change_24h": 5.92,
-      "reason": "24小时涨幅最高，成交额较大，表明市场关注度较高"
+      "change_24h": 8.21,
+      "reason": "24小时涨幅显著，成交额较高，表明市场关注度与交易活跃度强"
     },
     {
       "id": "ai-applications",
       "name": "AI Applications",
       "source": "已爆发热点赛道",
-      "change_24h": 5.16,
-      "reason": "AI应用赛道持续增长，市场潜力巨大"
+      "change_24h": 7.03,
+      "reason": "AI应用赛道持续受到市场关注，涨幅和成交额均表现良好"
     },
     {
       "id": "ai-agents",
       "name": "AI Agents",
       "source": "已爆发热点赛道",
-      "change_24h": 4.74,
-      "reason": "AI代理技术发展迅速，应用场景广泛"
-    },
-    {
-      "id": "virtuals-protocol-ecosystem",
-      "name": "Virtuals Protocol Ecosystem",
-      "source": "已爆发热点赛道",
-      "change_24h": 3.69,
-      "reason": "虚拟现实赛道持续升温，市场关注度提升"
-    },
-    {
-      "id": "superchain-ecosystem",
-      "name": "Optimism Superchain Ecosystem",
-      "source": "已爆发热点赛道",
-      "change_24h": 2.79,
-      "reason": "超级链生态系统发展迅速，有望成为未来趋势"
+      "change_24h": 6.21,
+      "reason": "AI代理赛道近期表现强劲，市场对其未来发展充满期待"
     }
   ],
   "potential_tracks": [
@@ -2521,16 +2479,16 @@
       "name": "Liquid Staking",
       "source": "链上资金潜伏的潜力赛道",
       "stage": "资金潜伏",
-      "tvl_change_7d": 10.3,
-      "reason": "TVL增长迅速，资金净流入明显，具备中周期价值埋伏潜力"
+      "tvl_change_7d": 10.1,
+      "reason": "TVL增长迅速，资金净流入表明市场对流动性挖矿的认可"
     },
     {
       "id": "lending",
       "name": "Lending",
       "source": "链上资金潜伏的潜力赛道",
       "stage": "资金潜伏",
-      "tvl_change_7d": 7.7,
-      "reason": "借贷赛道TVL持续增长，市场潜力巨大"
+      "tvl_change_7d": 7.6,
+      "reason": "借贷赛道TVL持续增长，市场对去中心化借贷的需求增加"
     },
     {
       "id": "dexs",
@@ -2538,23 +2496,7 @@
       "source": "链上资金潜伏的潜力赛道",
       "stage": "资金潜伏",
       "tvl_change_7d": 5.0,
-      "reason": "去中心化交易所赛道TVL增长稳定，具备中周期价值埋伏潜力"
-    },
-    {
-      "id": "leveraged-farming",
-      "name": "Leveraged Farming",
-      "source": "链上资金潜伏的潜力赛道",
-      "stage": "资金潜伏",
-      "tvl_change_7d": 30.0,
-      "reason": "杠杆农场赛道TVL增长迅速，市场关注度提升"
-    },
-    {
-      "id": "farm",
-      "name": "Farm",
-      "source": "链上资金潜伏的潜力赛道",
-      "stage": "资金潜伏",
-      "tvl_change_7d": 21.8,
-      "reason": "农场赛道TVL增长稳定，具备中周期价值埋伏潜力"
+      "reason": "去中心化交易所赛道TVL增长，表明市场对DEX的需求持续上升"
     }
   ],
   "archived_projects": [
@@ -11700,16 +11642,16 @@
     }
   ],
   "trending_symbols": [
-    "TRUMP",
-    "BTC",
-    "ONDO",
     "ZEC",
     "SOL",
-    "VVV",
-    "TAO",
     "XRP",
+    "SUI",
+    "TRUMP",
+    "PONS",
     "WLFI",
-    "SURPLUS"
+    "BTC",
+    "HYPE",
+    "PEPE"
   ],
   "vc_entities": [],
   "value_protocol_leads": [
@@ -11808,8 +11750,8 @@
       "symbol": "HTM",
       "gecko_id": "",
       "category": "Lending",
-      "tvl_usd": 5714484.56,
-      "tvl_change_7d": 22.96,
+      "tvl_usd": 5736467.35,
+      "tvl_change_7d": 23.59,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "elrond",
@@ -11838,7 +11780,7 @@
       "category": "Chain",
       "tvl_usd": 10274540.61,
       "tvl_change_7d": 29.47,
-      "mcap_usd": 31577453.43,
+      "mcap_usd": 31480747.7,
       "protocol_fees_24h": 0.0,
       "chain_hint": "",
       "contract": "",
@@ -11849,9 +11791,9 @@
       "symbol": "ZFI",
       "gecko_id": "zyfi",
       "category": "AI Agents",
-      "tvl_usd": 8147153.99,
-      "tvl_change_7d": 25.87,
-      "mcap_usd": 1994585.4,
+      "tvl_usd": 8146949.8,
+      "tvl_change_7d": 25.52,
+      "mcap_usd": 1996966.75,
       "protocol_fees_24h": 0.0,
       "chain_hint": "era",
       "contract": "0x5d0d7bca050e2e98fd4a5e8d3ba823b49f39868d",
@@ -11866,8 +11808,8 @@
       "symbol": "LISTA",
       "gecko_id": "",
       "category": "Dexs",
-      "tvl_usd": 50708699.78,
-      "tvl_change_7d": 24.04,
+      "tvl_usd": 50790161.3,
+      "tvl_change_7d": 24.24,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "bsc",
@@ -11877,12 +11819,25 @@
       ]
     },
     {
+      "name": "Longbow",
+      "symbol": "BOW",
+      "gecko_id": "longbow-2",
+      "category": "Lending",
+      "tvl_usd": 1250941.52,
+      "tvl_change_7d": 23.51,
+      "mcap_usd": 2581823.48,
+      "protocol_fees_24h": 0.0,
+      "chain_hint": "robinhood",
+      "contract": "0x451b42a15100c340ca12f7c66de06fac5ea2d751",
+      "chains": []
+    },
+    {
       "name": "FluidTokens",
       "symbol": "FLDT",
       "gecko_id": "fluidtokens",
       "category": "Lending",
-      "tvl_usd": 2423594.66,
-      "tvl_change_7d": 23.06,
+      "tvl_usd": 2413398.37,
+      "tvl_change_7d": 22.54,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "solana",
@@ -11894,8 +11849,8 @@
       "symbol": "YO",
       "gecko_id": "yo",
       "category": "Yield Aggregator",
-      "tvl_usd": 26564340.29,
-      "tvl_change_7d": 21.69,
+      "tvl_usd": 26560104.12,
+      "tvl_change_7d": 21.68,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "eth",
@@ -11908,42 +11863,16 @@
       ]
     },
     {
-      "name": "Longbow",
-      "symbol": "BOW",
-      "gecko_id": "longbow-2",
-      "category": "Lending",
-      "tvl_usd": 1251000.21,
-      "tvl_change_7d": 21.41,
-      "mcap_usd": 2569076.17,
-      "protocol_fees_24h": 0.0,
-      "chain_hint": "robinhood",
-      "contract": "0x451b42a15100c340ca12f7c66de06fac5ea2d751",
-      "chains": []
-    },
-    {
       "name": "xExchange",
       "symbol": "MEX",
       "gecko_id": "maiar-dex",
       "category": "Dexs",
       "tvl_usd": 2955813.11,
       "tvl_change_7d": 18.96,
-      "mcap_usd": 1160431.63,
+      "mcap_usd": 1160429.19,
       "protocol_fees_24h": 0.0,
       "chain_hint": "elrond",
       "contract": "MEX-455c57",
-      "chains": []
-    },
-    {
-      "name": "nest AVR",
-      "symbol": "NEST",
-      "gecko_id": "",
-      "category": "Dexs",
-      "tvl_usd": 3190973.32,
-      "tvl_change_7d": 18.5,
-      "mcap_usd": 0.0,
-      "protocol_fees_24h": 0.0,
-      "chain_hint": "hyperliquid",
-      "contract": "0x07c57E32a3C29D5659bda1d3EFC2E7BF004E3035",
       "chains": []
     },
     {
@@ -11953,7 +11882,7 @@
       "category": "Leveraged Farming",
       "tvl_usd": 54142396.13,
       "tvl_change_7d": 18.22,
-      "mcap_usd": 18204496.43,
+      "mcap_usd": 18218836.51,
       "protocol_fees_24h": 0.0,
       "chain_hint": "eth",
       "contract": "0x01791f726b4103694969820be083196cc7c045ff",
@@ -11962,47 +11891,30 @@
       ]
     },
     {
-      "name": "Rujira Money Market",
+      "name": "nest AVR",
+      "symbol": "NEST",
+      "gecko_id": "",
+      "category": "Dexs",
+      "tvl_usd": 3164275.68,
+      "tvl_change_7d": 17.57,
+      "mcap_usd": 0.0,
+      "protocol_fees_24h": 0.0,
+      "chain_hint": "hyperliquid",
+      "contract": "0x07c57E32a3C29D5659bda1d3EFC2E7BF004E3035",
+      "chains": []
+    },
+    {
+      "name": "Rujira Staking",
       "symbol": "RUJI",
       "gecko_id": "",
-      "category": "Lending",
-      "tvl_usd": 1007176.75,
-      "tvl_change_7d": 17.51,
+      "category": "Farm",
+      "tvl_usd": 3038085.11,
+      "tvl_change_7d": 16.25,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "thorchain",
       "contract": "x/ruji",
       "chains": []
-    },
-    {
-      "name": "iAero Protocol",
-      "symbol": "LIQ",
-      "gecko_id": "",
-      "category": "Liquid Staking",
-      "tvl_usd": 1888964.21,
-      "tvl_change_7d": 17.3,
-      "mcap_usd": 0.0,
-      "protocol_fees_24h": 0.0,
-      "chain_hint": "base",
-      "contract": "0x7ee8964160126081cebc443a42482e95e393e6a8",
-      "chains": [
-        "base"
-      ]
-    },
-    {
-      "name": "Liquity V2",
-      "symbol": "LQTY",
-      "gecko_id": "",
-      "category": "CDP",
-      "tvl_usd": 46038406.31,
-      "tvl_change_7d": 16.48,
-      "mcap_usd": 0.0,
-      "protocol_fees_24h": 0.0,
-      "chain_hint": "eth",
-      "contract": "0x6DEA81C8171D0bA574754EF6F8b412F2Ed88c54D",
-      "chains": [
-        "ethereum"
-      ]
     },
     {
       "name": "Ekubo",
@@ -12011,7 +11923,7 @@
       "category": "Dexs",
       "tvl_usd": 20365823.27,
       "tvl_change_7d": 16.41,
-      "mcap_usd": 11227060.15,
+      "mcap_usd": 11218792.79,
       "protocol_fees_24h": 0.0,
       "chain_hint": "starknet",
       "contract": "0x75afe6402ad5a5c20dd25e10ec3b3986acaa647b77e4ae24b0cbc9a54a27a87",
@@ -12020,6 +11932,21 @@
         "arbitrum",
         "base",
         "optimism"
+      ]
+    },
+    {
+      "name": "Liquity V2",
+      "symbol": "LQTY",
+      "gecko_id": "",
+      "category": "CDP",
+      "tvl_usd": 46049254.26,
+      "tvl_change_7d": 16.23,
+      "mcap_usd": 0.0,
+      "protocol_fees_24h": 0.0,
+      "chain_hint": "eth",
+      "contract": "0x6DEA81C8171D0bA574754EF6F8b412F2Ed88c54D",
+      "chains": [
+        "ethereum"
       ]
     },
     {
@@ -12038,12 +11965,27 @@
       ]
     },
     {
+      "name": "iAero Protocol",
+      "symbol": "LIQ",
+      "gecko_id": "",
+      "category": "Liquid Staking",
+      "tvl_usd": 1876413.92,
+      "tvl_change_7d": 15.81,
+      "mcap_usd": 0.0,
+      "protocol_fees_24h": 0.0,
+      "chain_hint": "base",
+      "contract": "0x7ee8964160126081cebc443a42482e95e393e6a8",
+      "chains": [
+        "base"
+      ]
+    },
+    {
       "name": "Moonwell Vaults",
       "symbol": "WELL",
       "gecko_id": "",
       "category": "Onchain Capital Allocator",
-      "tvl_usd": 6546439.88,
-      "tvl_change_7d": 15.46,
+      "tvl_usd": 6543167.83,
+      "tvl_change_7d": 15.33,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "base",
@@ -12052,37 +11994,22 @@
         "base",
         "optimism"
       ]
-    },
-    {
-      "name": "StakeStone Berachain Vault",
-      "symbol": "STO",
-      "gecko_id": "",
-      "category": "Onchain Capital Allocator",
-      "tvl_usd": 1923007.77,
-      "tvl_change_7d": 14.98,
-      "mcap_usd": 0.0,
-      "protocol_fees_24h": 0.0,
-      "chain_hint": "eth",
-      "contract": "0x1d88713b483a8e45cff0e5cd7c2e15e5fab4534d",
-      "chains": [
-        "ethereum"
-      ]
     }
   ],
   "allocation_matrix": [
     {
       "track": "AI Applications",
-      "trend_thesis": "AI应用赛道将持续增长，随着技术的成熟和应用的拓展，市场潜力巨大",
-      "leader": "OpenAI",
-      "dark_horse": "DeepMind",
+      "trend_thesis": "AI技术持续发展，应用场景不断拓展，市场潜力巨大",
+      "leader": "头部AI应用平台",
+      "dark_horse": "新兴AI应用初创公司",
       "ratio_hint": "价值协议 60% / 热点弹性 40%"
     },
     {
-      "track": "Lending",
-      "trend_thesis": "借贷赛道将持续增长，随着市场需求的增加，TVL有望进一步增长",
-      "leader": "Aave",
-      "dark_horse": "Compound",
-      "ratio_hint": "价值协议 60% / 热点弹性 40%"
+      "track": "Liquid Staking",
+      "trend_thesis": "流动性挖矿成为市场新趋势，提供额外收益吸引投资者",
+      "leader": "市场领先的流动性挖矿平台",
+      "dark_horse": "具有创新机制的流动性挖矿项目",
+      "ratio_hint": "价值协议 50% / 热点弹性 50%"
     }
   ]
 }
