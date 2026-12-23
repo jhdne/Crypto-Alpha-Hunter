@@ -341,13 +341,12 @@
       "catalyst": "Base链资金共振，早期买点切入",
       "found_at": "2026-12-23 16:15",
       "recommended_price": 139.104215728358,
-      "live_price": 151.031,
+      "live_price": 151.011,
       "peak_price": 151.094,
       "peak_roi_pct": 8.62,
-      "live_roi_pct": 8.57,
+      "live_roi_pct": 8.56,
       "max_drawdown_pct": -0.03,
       "roi_history": [
-        0.46,
         1.75,
         4.2,
         6.77,
@@ -358,7 +357,8 @@
         7.57,
         8.03,
         8.42,
-        8.57
+        8.57,
+        8.56
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -373,7 +373,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 8.57,
+      "effective_roi_pct": 8.56,
       "turnover_24h": 705.5,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -658,13 +658,12 @@
       "catalyst": "Solana链上资金共振",
       "found_at": "2026-12-23 12:45",
       "recommended_price": 0.0019454523907103548,
-      "live_price": 0.001961,
+      "live_price": 0.001906,
       "peak_price": 0.002243,
       "peak_roi_pct": 15.29,
-      "live_roi_pct": 0.8,
+      "live_roi_pct": -2.03,
       "max_drawdown_pct": -15.65,
       "roi_history": [
-        3.27,
         0.75,
         -8.76,
         -8.5,
@@ -675,9 +674,10 @@
         -14.62,
         -11.07,
         -10.51,
-        0.8
+        0.8,
+        -2.03
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 36.0,
@@ -690,7 +690,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 0.8,
+      "effective_roi_pct": -2.03,
       "turnover_24h": 228.9,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -1301,7 +1301,6 @@
       "live_roi_pct": -0.19,
       "max_drawdown_pct": -5.55,
       "roi_history": [
-        -0.45,
         -1.47,
         -1.47,
         -1.47,
@@ -1312,9 +1311,10 @@
         -1.28,
         -1.28,
         -1.28,
+        -0.19,
         -0.19
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -1998,7 +1998,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-24 01:01",
+  "updated_at": "2026-12-24 01:15",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -2287,9 +2287,9 @@
       "entry_signal_label": "",
       "invalidate_reason": "",
       "added_at": "2026-12-23 21:01",
-      "last_checked_at": "2026-12-24 01:01",
+      "last_checked_at": "2026-12-24 01:15",
       "expires_at": "2027-01-06 21:01",
-      "check_count": 17,
+      "check_count": 18,
       "chg_1h": 0.0,
       "chg_6h": -0.63,
       "chg_24h": 1.66,
@@ -2303,12 +2303,12 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 95,
-      "blacklist_or_dup": 16,
-      "mc_liq": 57,
+      "raw": 113,
+      "blacklist_or_dup": 17,
+      "mc_liq": 73,
       "timing": 22,
       "security": 0,
-      "ai_veto": 0,
+      "ai_veto": 1,
       "selected": 0
     },
     "value": {
@@ -2321,7 +2321,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-24 01:01"
+    "updated_at": "2026-12-24 01:15"
   },
   "schema_version": 10,
   "hot_tracks": [
