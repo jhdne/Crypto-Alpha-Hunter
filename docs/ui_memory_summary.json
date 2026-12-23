@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-24 00:01",
+  "updated_at": "2026-12-24 00:04",
   "stats": {
     "cases_count": 126,
     "rejections_count": 1500,
@@ -508,42 +508,6 @@
       "symbol": "HOME",
       "chain": "coingecko",
       "track_lane": "hot",
-      "chg_24h": 9.97,
-      "chg_7d": 132.59,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-23 06:52"
-    },
-    {
-      "symbol": "PEPEMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 107.792,
-      "chg_7d": 0.0,
-      "pool_age_hours": 44.352884501947294,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +15429.4%, 5m加速 1.2x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-23 06:52"
-    },
-    {
-      "symbol": "TOGO",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 290.88,
-      "chg_7d": 0.0,
-      "pool_age_hours": 31.327295205195746,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +229231.0%, 5m加速 0.3x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-23 12:04"
-    },
-    {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
       "chg_24h": -1.76,
       "chg_7d": 127.54,
       "pool_age_hours": 48.0,
@@ -647,6 +611,42 @@
       "detail": "24h高热且短线衰减(24h +7477.0%, 5m加速 0.5x)",
       "had_x_signal": false,
       "recorded_at": "2026-12-23 21:23"
+    },
+    {
+      "symbol": "FLOKIMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 1039.817,
+      "chg_7d": 0.0,
+      "pool_age_hours": 28.852809214062162,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +305138.3%, 5m加速 0.9x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 00:04"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 25.33,
+      "chg_7d": 184.74,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 00:04"
+    },
+    {
+      "symbol": "SAPLING",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 127.871,
+      "chg_7d": 0.0,
+      "pool_age_hours": 2130.4156403140887,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 00:04"
     }
   ]
 }
