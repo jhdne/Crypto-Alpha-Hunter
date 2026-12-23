@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-23 18:01",
+  "updated_at": "2026-12-23 18:04",
   "stats": {
     "cases_count": 126,
     "rejections_count": 1500,
@@ -505,30 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "TOGO",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 21495.82,
-      "chg_7d": 0.0,
-      "pool_age_hours": 25.32030333737532,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +229231.0%, 5m加速 0.3x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-23 06:03"
-    },
-    {
-      "symbol": "PRV",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 230.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 706.9709374031755,
-      "stage": "discovery_gap",
-      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-23 06:03"
-    },
-    {
       "symbol": "HOME",
       "chain": "coingecko",
       "track_lane": "hot",
@@ -647,6 +623,30 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-23 13:21"
+    },
+    {
+      "symbol": "SANTAPEPE",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 3045.532,
+      "chg_7d": 0.0,
+      "pool_age_hours": 28.14682941628827,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +3248.4%, 5m加速 0.7x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-23 18:04"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 10.74,
+      "chg_7d": 150.52,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-23 18:04"
     }
   ]
 }
