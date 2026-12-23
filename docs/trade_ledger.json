@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-23 15:30",
-  "total_closed_ever": 16,
+  "updated_at": "2026-12-23 15:45",
+  "total_closed_ever": 17,
   "lane_counts": {
-    "hot": 16,
+    "hot": 17,
     "value": 0
   },
   "trades": [
@@ -470,6 +470,35 @@
       "root_cause": "chasing_top",
       "found_at": "2026-12-23 11:30",
       "closed_at": "2026-12-23 11:45"
+    },
+    {
+      "trade_id": "bsc:0x4ff46e8b9e221774b111ba87afbb12bca5b97777@2026-12-23 14:15",
+      "key": "bsc:0x4ff46e8b9e221774b111ba87afbb12bca5b97777",
+      "symbol": "QRL",
+      "chain": "bsc",
+      "track_lane": "hot",
+      "cohort_version": 10,
+      "project_type": "⚡ 热点脉冲",
+      "track": "QUANTUM-RESISTANT新贵",
+      "entry_timing": "🟢 首波回踩接力",
+      "mc_wan": 66.98,
+      "liq_wan": 6.72,
+      "buy_ratio": 50.2,
+      "buy_ratio_1h": 62.5,
+      "vol_accel_5m": 2.37,
+      "chg_1h": 0.62,
+      "chg_24h": 5.52,
+      "x_mindshare_score": 0.0,
+      "fundamental_score": 0.0,
+      "score": 83.9,
+      "peak_roi_pct": 0.0,
+      "max_drawdown_pct": -21.47,
+      "realized_roi_pct": -21.47,
+      "partial_tp_taken": false,
+      "close_reason": "stop_loss",
+      "root_cause": "false_breakout",
+      "found_at": "2026-12-23 14:15",
+      "closed_at": "2026-12-23 15:45"
     }
   ]
 }
