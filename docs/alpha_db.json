@@ -170,10 +170,10 @@
       "catalyst": "Eth链资金共振，相似历史案例成功",
       "found_at": "2026-12-24 09:15",
       "recommended_price": 0.00492623356286416,
-      "live_price": 0.007158251978,
+      "live_price": 0.006376959219,
       "peak_price": 0.007158251978,
       "peak_roi_pct": 45.31,
-      "live_roi_pct": 45.31,
+      "live_roi_pct": 29.45,
       "max_drawdown_pct": -11.14,
       "roi_history": [
         0.0,
@@ -185,7 +185,8 @@
         20.19,
         24.09,
         31.78,
-        45.31
+        45.31,
+        29.45
       ],
       "trend_status": "🚀 已止盈半仓·追踪中",
       "status": "open",
@@ -200,7 +201,7 @@
       "close_reason": "",
       "partial_tp_taken": true,
       "partial_tp_roi_pct": 45.31,
-      "effective_roi_pct": 45.31,
+      "effective_roi_pct": 37.38,
       "turnover_24h": 26.4,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -518,13 +519,12 @@
       "catalyst": "Solana链上资金共振",
       "found_at": "2026-12-24 03:30",
       "recommended_price": 0.002157477449847395,
-      "live_price": 0.001884,
+      "live_price": 0.001911,
       "peak_price": 0.002456,
       "peak_roi_pct": 13.84,
-      "live_roi_pct": -12.68,
+      "live_roi_pct": -11.42,
       "max_drawdown_pct": -12.68,
       "roi_history": [
-        -5.4,
         -7.3,
         -8.27,
         -9.2,
@@ -535,7 +535,8 @@
         -8.78,
         -9.15,
         -9.34,
-        -12.68
+        -12.68,
+        -11.42
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -550,7 +551,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -12.68,
+      "effective_roi_pct": -11.42,
       "turnover_24h": 18.3,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -738,13 +739,12 @@
       "catalyst": "Base链资金共振，早期买点切入",
       "found_at": "2026-12-23 16:15",
       "recommended_price": 139.104215728358,
-      "live_price": 153.5,
+      "live_price": 152.96,
       "peak_price": 154.86,
       "peak_roi_pct": 11.33,
-      "live_roi_pct": 10.35,
+      "live_roi_pct": 9.96,
       "max_drawdown_pct": -0.03,
       "roi_history": [
-        10.57,
         10.39,
         10.71,
         10.51,
@@ -755,7 +755,8 @@
         10.12,
         10.46,
         10.31,
-        10.35
+        10.35,
+        9.96
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -770,7 +771,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 10.35,
+      "effective_roi_pct": 9.96,
       "turnover_24h": 705.5,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -2244,7 +2245,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2026-12-24 11:30",
+  "updated_at": "2026-12-24 11:45",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -2550,12 +2551,12 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 152,
+      "raw": 138,
       "blacklist_or_dup": 28,
-      "mc_liq": 98,
+      "mc_liq": 83,
       "timing": 26,
       "security": 0,
-      "ai_veto": 0,
+      "ai_veto": 1,
       "selected": 0
     },
     "value": {
@@ -2568,7 +2569,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-24 11:30"
+    "updated_at": "2026-12-24 11:45"
   },
   "schema_version": 10,
   "hot_tracks": [
