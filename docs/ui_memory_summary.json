@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-24 12:00",
+  "updated_at": "2026-12-24 12:04",
   "stats": {
     "cases_count": 128,
     "rejections_count": 1500,
@@ -505,78 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "DIA",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 100.5,
-      "chg_7d": 107.35,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +7477.0%, 5m加速 0.5x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-23 21:23"
-    },
-    {
-      "symbol": "FLOKIMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 1039.817,
-      "chg_7d": 0.0,
-      "pool_age_hours": 28.852809214062162,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +305138.3%, 5m加速 0.9x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-24 00:04"
-    },
-    {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 25.33,
-      "chg_7d": 184.74,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-24 00:04"
-    },
-    {
-      "symbol": "SAPLING",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 127.871,
-      "chg_7d": 0.0,
-      "pool_age_hours": 2130.4156403140887,
-      "stage": "discovery_gap",
-      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-24 00:04"
-    },
-    {
-      "symbol": "AZL",
-      "chain": "base",
-      "track_lane": "hot",
-      "chg_24h": 685.085,
-      "chg_7d": 0.0,
-      "pool_age_hours": 4871.167448204027,
-      "stage": "hot_timing",
-      "detail": "1h真实买盘占比偏弱(37.0% < 54.0%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-24 06:03"
-    },
-    {
-      "symbol": "QAVVI",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 566.851,
-      "chg_7d": 0.0,
-      "pool_age_hours": 28.223528825640678,
-      "stage": "hot_timing",
-      "detail": "6h深跌崩盘(-26.9%)，拒绝接飞刀",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-24 06:03"
-    },
-    {
       "symbol": "FLOKIMAS",
       "chain": "eth",
       "track_lane": "hot",
@@ -647,6 +575,78 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-24 06:42"
+    },
+    {
+      "symbol": "PEPEMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 2834.282,
+      "chg_7d": 0.0,
+      "pool_age_hours": 25.62399344821771,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +171662.4%, 5m加速 1.3x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 12:03"
+    },
+    {
+      "symbol": "AZL",
+      "chain": "base",
+      "track_lane": "hot",
+      "chg_24h": 481.088,
+      "chg_7d": 0.0,
+      "pool_age_hours": 4877.174008353154,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(35.2% < 54.8%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 12:03"
+    },
+    {
+      "symbol": "QAVVI",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 302.4,
+      "chg_7d": 0.0,
+      "pool_age_hours": 34.23010454965962,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(52.2% < 54.8%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 12:03"
+    },
+    {
+      "symbol": "FLOKIMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 190.41,
+      "chg_7d": 0.0,
+      "pool_age_hours": 40.84732679234611,
+      "stage": "hot_timing",
+      "detail": "6h深跌崩盘(-62.0%)，拒绝接飞刀",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 12:03"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 13.44,
+      "chg_7d": 162.59,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 12:03"
+    },
+    {
+      "symbol": "DIA",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 119.99,
+      "chg_7d": 121.93,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +7477.0%, 5m加速 0.5x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 12:03"
     }
   ]
 }

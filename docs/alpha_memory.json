@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-24 12:00",
+  "updated_at": "2026-12-24 12:04",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -4316,7 +4316,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -32594,72 +32594,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "RATTLE",
-      "chain": "solana",
-      "chg_24h": 11808.858,
-      "chg_7d": 0.0,
-      "pool_age_hours": 26.432263379361896,
-      "stage": "entry_timing",
-      "detail": "涨幅过热且买盘衰减(24h+12617.1%, 1h+25.2%, 买盘54.3%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-20 12:03"
-    },
-    {
-      "symbol": "LAMPORT",
-      "chain": "solana",
-      "chg_24h": 299.248,
-      "chg_7d": 0.0,
-      "pool_age_hours": 1064.385874496301,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(52.9% < 53.4%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-20 12:03"
-    },
-    {
-      "symbol": "SEED",
-      "chain": "base",
-      "chg_24h": 106.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 747.3781708493498,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(53.0% < 53.4%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-20 12:03"
-    },
-    {
-      "symbol": "RATTLE",
-      "chain": "solana",
-      "chg_24h": 10092.803,
-      "chg_7d": 0.0,
-      "pool_age_hours": 26.591648005975618,
-      "stage": "entry_timing",
-      "detail": "涨幅过热且买盘衰减(24h+12617.1%, 1h+25.2%, 买盘54.3%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-20 12:13"
-    },
-    {
-      "symbol": "LAMPORT",
-      "chain": "solana",
-      "chg_24h": 415.419,
-      "chg_7d": 0.0,
-      "pool_age_hours": 1064.5452591237095,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(52.9% < 53.4%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-20 12:13"
-    },
-    {
-      "symbol": "SEED",
-      "chain": "base",
-      "chg_24h": 132.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 747.5375501543283,
-      "stage": "entry_timing",
-      "detail": "买盘占比偏弱(53.0% < 53.4%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-20 12:13"
-    },
-    {
       "symbol": "MEH",
       "chain": "eth",
       "track_lane": "hot",
@@ -34026,6 +33960,78 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-24 06:42"
+    },
+    {
+      "symbol": "PEPEMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 2834.282,
+      "chg_7d": 0.0,
+      "pool_age_hours": 25.62399344821771,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +171662.4%, 5m加速 1.3x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 12:03"
+    },
+    {
+      "symbol": "AZL",
+      "chain": "base",
+      "track_lane": "hot",
+      "chg_24h": 481.088,
+      "chg_7d": 0.0,
+      "pool_age_hours": 4877.174008353154,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(35.2% < 54.8%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 12:03"
+    },
+    {
+      "symbol": "QAVVI",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 302.4,
+      "chg_7d": 0.0,
+      "pool_age_hours": 34.23010454965962,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(52.2% < 54.8%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 12:03"
+    },
+    {
+      "symbol": "FLOKIMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 190.41,
+      "chg_7d": 0.0,
+      "pool_age_hours": 40.84732679234611,
+      "stage": "hot_timing",
+      "detail": "6h深跌崩盘(-62.0%)，拒绝接飞刀",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 12:03"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 13.44,
+      "chg_7d": 162.59,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 12:03"
+    },
+    {
+      "symbol": "DIA",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 119.99,
+      "chg_7d": 121.93,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +7477.0%, 5m加速 0.5x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 12:03"
     }
   ]
 }
