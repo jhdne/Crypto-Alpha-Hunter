@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-25 06:00",
+  "updated_at": "2026-12-25 06:04",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -4424,7 +4424,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -32852,30 +32852,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "PNUT",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 103.915,
-      "chg_7d": 0.0,
-      "pool_age_hours": 18716.732575653128,
-      "stage": "mc_liq",
-      "detail": "市值($589.53万)或流动性($89.32万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-20 19:50"
-    },
-    {
-      "symbol": "ETHER",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 1449.546,
-      "chg_7d": 0.0,
-      "pool_age_hours": 40.11822789331277,
-      "stage": "hot_ai_veto",
-      "detail": "AI 45.0 / 总分 66.7 < 68.0",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 00:03"
-    },
-    {
       "symbol": "LAMPORT",
       "chain": "solana",
       "track_lane": "hot",
@@ -34290,6 +34266,30 @@
       "detail": "1h真实买盘占比偏弱(40.8% < 54.8%)",
       "had_x_signal": false,
       "recorded_at": "2026-12-25 00:04"
+    },
+    {
+      "symbol": "SKYNET",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 4079.137,
+      "chg_7d": 0.0,
+      "pool_age_hours": 27.106234259208044,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +189514.9%, 5m加速 1.1x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 06:03"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 2.93,
+      "chg_7d": 175.13,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 06:03"
     }
   ]
 }
