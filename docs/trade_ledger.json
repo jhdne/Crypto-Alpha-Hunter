@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-24 08:45",
-  "total_closed_ever": 24,
+  "updated_at": "2026-12-24 09:01",
+  "total_closed_ever": 25,
   "lane_counts": {
-    "hot": 24,
+    "hot": 25,
     "value": 0
   },
   "trades": [
@@ -702,6 +702,35 @@
       "root_cause": "partial_and_trail_win",
       "found_at": "2026-12-23 12:45",
       "closed_at": "2026-12-24 07:30"
+    },
+    {
+      "trade_id": "solana:bzfynpeqaew3hwq4dnstvahc1n4zjtgn6jb2nnbbb96w@2026-12-24 04:45",
+      "key": "solana:bzfynpeqaew3hwq4dnstvahc1n4zjtgn6jb2nnbbb96w",
+      "symbol": "SAPLING",
+      "chain": "solana",
+      "track_lane": "hot",
+      "cohort_version": 10,
+      "project_type": "⚡ 热点脉冲",
+      "track": "Solana热点追踪",
+      "entry_timing": "🟢 首波回踩接力",
+      "mc_wan": 73.53,
+      "liq_wan": 15.46,
+      "buy_ratio": 74.3,
+      "buy_ratio_1h": 74.7,
+      "vol_accel_5m": 3.62,
+      "chg_1h": 15.2,
+      "chg_24h": -18.04,
+      "x_mindshare_score": 0.0,
+      "fundamental_score": 0.0,
+      "score": 79.8,
+      "peak_roi_pct": 7.29,
+      "max_drawdown_pct": -18.69,
+      "realized_roi_pct": -18.69,
+      "partial_tp_taken": false,
+      "close_reason": "stop_loss",
+      "root_cause": "false_breakout",
+      "found_at": "2026-12-24 04:45",
+      "closed_at": "2026-12-24 09:00"
     }
   ]
 }
