@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-24 21:15",
+  "updated_at": "2026-12-24 21:32",
   "stats": {
     "cases_count": 129,
     "rejections_count": 1500,
@@ -505,66 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "DIA",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 119.99,
-      "chg_7d": 121.93,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +7477.0%, 5m加速 0.5x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-24 12:03"
-    },
-    {
-      "symbol": "PEPEMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 3163.937,
-      "chg_7d": 0.0,
-      "pool_age_hours": 27.01832328432136,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +171662.4%, 5m加速 1.3x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-24 13:27"
-    },
-    {
-      "symbol": "DOUGH",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 706.82,
-      "chg_7d": 0.0,
-      "pool_age_hours": 25.245545550584794,
-      "stage": "hot_timing",
-      "detail": "6h深跌崩盘(-37.6%)，拒绝接飞刀",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-24 13:27"
-    },
-    {
-      "symbol": "AZL",
-      "chain": "base",
-      "track_lane": "hot",
-      "chg_24h": 642.553,
-      "chg_7d": 0.0,
-      "pool_age_hours": 4878.568323358761,
-      "stage": "hot_timing",
-      "detail": "1h真实买盘占比偏弱(45.5% < 54.8%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-24 13:27"
-    },
-    {
-      "symbol": "QAVVI",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 248.297,
-      "chg_7d": 0.0,
-      "pool_age_hours": 35.62443438357777,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +212.5%, 5m加速 2.1x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-24 13:27"
-    },
-    {
       "symbol": "HOME",
       "chain": "coingecko",
       "track_lane": "hot",
@@ -647,6 +587,66 @@
       "detail": "1h真实买盘占比偏弱(50.4% < 54.8%)",
       "had_x_signal": false,
       "recorded_at": "2026-12-24 18:04"
+    },
+    {
+      "symbol": "PLAY",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 2677.711,
+      "chg_7d": 0.0,
+      "pool_age_hours": 25.730894302990702,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(42.2% < 54.8%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 21:31"
+    },
+    {
+      "symbol": "PEPEMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 492.997,
+      "chg_7d": 0.0,
+      "pool_age_hours": 35.092821343276235,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +171662.4%, 5m加速 1.3x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 21:31"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 7.66,
+      "chg_7d": 160.96,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 21:31"
+    },
+    {
+      "symbol": "DOUGH",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 126.655,
+      "chg_7d": 0.0,
+      "pool_age_hours": 33.32004359324773,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(48.1% < 54.8%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 21:31"
+    },
+    {
+      "symbol": "GUAC",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 108.189,
+      "chg_7d": 0.0,
+      "pool_age_hours": 31937.531727653608,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(51.3% < 54.8%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-24 21:31"
     }
   ]
 }
