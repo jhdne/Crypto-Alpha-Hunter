@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-25 04:00",
-  "total_closed_ever": 28,
+  "updated_at": "2026-12-25 04:15",
+  "total_closed_ever": 29,
   "lane_counts": {
-    "hot": 28,
+    "hot": 29,
     "value": 0
   },
   "trades": [
@@ -818,6 +818,35 @@
       "root_cause": "false_breakout",
       "found_at": "2026-12-24 19:30",
       "closed_at": "2026-12-25 02:00"
+    },
+    {
+      "trade_id": "base:0xb20000000000000000000016e38fd364d271ba28@2026-12-23 16:15",
+      "key": "base:0xb20000000000000000000016e38fd364d271ba28",
+      "symbol": "ANTC",
+      "chain": "base",
+      "track_lane": "hot",
+      "cohort_version": 10,
+      "project_type": "⚡ 热点脉冲",
+      "track": "Base链热点币种",
+      "entry_timing": "🟢 首波回踩接力",
+      "mc_wan": 225.1,
+      "liq_wan": 101.97,
+      "buy_ratio": 49.8,
+      "buy_ratio_1h": 59.8,
+      "vol_accel_5m": 1.75,
+      "chg_1h": 1.02,
+      "chg_24h": -4.04,
+      "x_mindshare_score": 0.0,
+      "fundamental_score": 0.0,
+      "score": 75.8,
+      "peak_roi_pct": 15.73,
+      "max_drawdown_pct": -0.03,
+      "realized_roi_pct": 12.91,
+      "partial_tp_taken": false,
+      "close_reason": "time_expiry",
+      "root_cause": "healthy_runner",
+      "found_at": "2026-12-23 16:15",
+      "closed_at": "2026-12-25 04:15"
     }
   ]
 }
