@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-25 06:30",
+  "updated_at": "2026-12-25 06:38",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -4424,7 +4424,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -32873,54 +32873,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "LAMPORT",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 1313.244,
-      "chg_7d": 0.0,
-      "pool_age_hours": 1076.3921167957121,
-      "stage": "hot_timing",
-      "detail": "6h深跌崩盘(-28.0%)，拒绝接飞刀",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 00:03"
-    },
-    {
-      "symbol": "PEPEMAS",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 1154.91,
-      "chg_7d": 0.0,
-      "pool_age_hours": 49.803227946360906,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +1200.8%, 5m加速 0.6x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 00:03"
-    },
-    {
-      "symbol": "MEH",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 862.778,
-      "chg_7d": 0.0,
-      "pool_age_hours": 43.48822787973616,
-      "stage": "hot_timing",
-      "detail": "6h深跌崩盘(-58.9%)，拒绝接飞刀",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 00:03"
-    },
-    {
-      "symbol": "FLOKIMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 282.973,
-      "chg_7d": 0.0,
-      "pool_age_hours": 46.621561202870474,
-      "stage": "mc_liq",
-      "detail": "市值($871.59万)或流动性($23.13万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 00:03"
-    },
-    {
       "symbol": "AGI",
       "chain": "base",
       "track_lane": "hot",
@@ -34311,6 +34263,54 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-25 06:03"
+    },
+    {
+      "symbol": "SKYNET",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 3037.254,
+      "chg_7d": 0.0,
+      "pool_age_hours": 27.682389901743996,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +189514.9%, 5m加速 1.1x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 06:38"
+    },
+    {
+      "symbol": "KEKIMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 1153.321,
+      "chg_7d": 0.0,
+      "pool_age_hours": 24.49572326514456,
+      "stage": "hot_ai_veto",
+      "detail": "AI 45.0 / 总分 65.7 < 68.0",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 06:38"
+    },
+    {
+      "symbol": "LADDER",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 250.126,
+      "chg_7d": 0.0,
+      "pool_age_hours": 26.661834404733447,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(55.2% < 55.6%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 06:38"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 2.75,
+      "chg_7d": 175.13,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 06:38"
     }
   ]
 }
