@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-25 18:00",
+  "updated_at": "2026-12-25 18:04",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -4460,7 +4460,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -32996,54 +32996,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "PNUT",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 138.896,
-      "chg_7d": 0.0,
-      "pool_age_hours": 18721.93722707775,
-      "stage": "mc_liq",
-      "detail": "市值($589.53万)或流动性($89.32万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 01:03"
-    },
-    {
-      "symbol": "LAMPORT",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 1023.694,
-      "chg_7d": 0.0,
-      "pool_age_hours": 1078.456017483539,
-      "stage": "hot_timing",
-      "detail": "1h真实买盘占比偏弱(49.7% < 54.0%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 02:07"
-    },
-    {
-      "symbol": "PEPEMAS",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 475.814,
-      "chg_7d": 0.0,
-      "pool_age_hours": 51.86712861034605,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +590.0%, 5m加速 0.3x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 02:07"
-    },
-    {
-      "symbol": "ETHER",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 356.917,
-      "chg_7d": 0.0,
-      "pool_age_hours": 42.1821285872327,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +422.3%, 5m加速 0.7x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 02:07"
-    },
-    {
       "symbol": "MEH",
       "chain": "eth",
       "track_lane": "hot",
@@ -34434,6 +34386,54 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-25 13:10"
+    },
+    {
+      "symbol": "AI",
+      "chain": "polygon",
+      "track_lane": "hot",
+      "chg_24h": 3.618411480472938e+26,
+      "chg_7d": 0.0,
+      "pool_age_hours": 352.6470840783252,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 18:04"
+    },
+    {
+      "symbol": "SANTA",
+      "chain": "polygon",
+      "track_lane": "hot",
+      "chg_24h": 1.6809928676626414e+22,
+      "chg_7d": 0.0,
+      "pool_age_hours": 347.39680631273325,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 18:04"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 5.64,
+      "chg_7d": 190.25,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 18:04"
+    },
+    {
+      "symbol": "BEAT",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 130.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 316.8121154254675,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 18:04"
     }
   ]
 }

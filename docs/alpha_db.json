@@ -6,7 +6,7 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (捕获 14 条情报 / 24 个真协议线索)"
+      "msg": "正常 (捕获 10 条情报 / 24 个真协议线索)"
     },
     "llm": {
       "ok": true,
@@ -27,20 +27,20 @@
   },
   "keywords": [
     {
-      "keyword": "SocialFi",
-      "word": "SocialFi",
+      "keyword": "InfoFi",
+      "word": "InfoFi",
       "heat": 92,
       "reason": "板块量能放大，资金净流入"
     },
     {
-      "keyword": "InfoFi",
-      "word": "InfoFi",
+      "keyword": "SocialFi",
+      "word": "SocialFi",
       "heat": 90,
       "reason": "板块量能放大，资金净流入"
     },
     {
-      "keyword": "Bitcoin Sidechains",
-      "word": "Bitcoin Sidechains",
+      "keyword": "Pump.fun Ecosystem",
+      "word": "Pump.fun Ecosystem",
       "heat": 88,
       "reason": "板块量能放大，资金净流入"
     },
@@ -51,74 +51,70 @@
       "reason": "板块量能放大，资金净流入"
     },
     {
-      "keyword": "Privacy Coins",
-      "word": "Privacy Coins",
+      "keyword": "Parallelized EVM",
+      "word": "Parallelized EVM",
       "heat": 84,
       "reason": "板块量能放大，资金净流入"
     },
     {
-      "keyword": "SideChain",
-      "word": "SideChain",
+      "keyword": "Privacy Coins",
+      "word": "Privacy Coins",
       "heat": 82,
       "reason": "板块量能放大，资金净流入"
     }
   ],
   "vc_news": [
-    "[全网热搜飙升] Starknet($STRK), Solana($SOL), Ethena($ENA), ZKsync($ZK), Bitcoin($BTC), GALA($GALA), Lighter($LIT), Pi Network($PI)",
+    "[全网热搜飙升] Bitcoin($BTC), Zcash($ZEC), Hyperliquid($HYPE), Sui($SUI), Ondo($ONDO), Solana($SOL), Monad($MON), Aero($AERO)",
     "[链上TVL异动] Chainflip AMM ($FLIP, Dexs) TVL 7日 +999%+ 至 $2.5M",
-    "[链上TVL异动] Avalon Finance ($AVL, Lending) TVL 7日 +262.8% 至 $1.4M",
-    "[链上TVL异动] Mento V2 ($MENTO, Algo-Stables) TVL 7日 +100.2% 至 $3.9M",
-    "[链上TVL异动] Marinade Select ($MNDE, Staking Pool) TVL 7日 +72.9% 至 $94.9M",
+    "[链上TVL异动] Avalon Finance ($AVL, Lending) TVL 7日 +263.4% 至 $1.4M",
+    "[链上TVL异动] Mento V2 ($MENTO, Algo-Stables) TVL 7日 +100.8% 至 $3.9M",
+    "[链上TVL异动] Marinade Select ($MNDE, Staking Pool) TVL 7日 +73.7% 至 $95.6M",
     "[协议营收飙升] Midas RWA 24h协议营收 $1,589,646 (7日增长 +999%+)",
-    "[协议营收飙升] Rocket Pool 24h协议营收 $93,741 (7日增长 +999%+)",
+    "[协议营收飙升] Rocket Pool 24h协议营收 $125,407 (7日增长 +999%+)",
+    "[协议营收飙升] SoSoValue Indexes 24h协议营收 $39,876 (7日增长 +565.4%)",
     "[协议营收飙升] pump.fun Perps 24h协议营收 $39,201 (7日增长 +999%+)",
-    "[协议营收飙升] Neutral Trade 24h协议营收 $25,472 (7日增长 +999%+)",
-    "[媒体快讯] 美国 SOL 现货 ETF 单日总净流入 410.76 万美元",
-    "[媒体快讯] OpenAI筹建“AI转型学院”，年薪超40万美元招校长",
-    "[媒体快讯] 软银5000亿美元数据中心项目融资承压，据悉旗下SB Energy暂停IPO计划",
-    "[媒体快讯] AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-    "[媒体快讯] Evernode to shut down and relaunch after hack, warns against buying EVR"
+    "[媒体快讯] AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan"
   ],
   "tracks": [
-    {
-      "id": "socialfi",
-      "name": "SocialFi",
-      "source": "热点爆发",
-      "change_24h": 13.55,
-      "reason": "板块量价强势轮动",
-      "status": "已批准",
-      "赛道ID": "socialfi",
-      "赛道名称": "SocialFi",
-      "发现来源": "热点爆发",
-      "24h涨幅(%)": 13.55,
-      "AI赛道简评": "板块量价强势轮动",
-      "人工状态": "允许深挖"
-    },
     {
       "id": "infofi",
       "name": "InfoFi",
       "source": "热点爆发",
-      "change_24h": 13.01,
+      "change_24h": 9.56,
       "reason": "板块量价强势轮动",
       "status": "已批准",
       "赛道ID": "infofi",
       "赛道名称": "InfoFi",
       "发现来源": "热点爆发",
-      "24h涨幅(%)": 13.01,
+      "24h涨幅(%)": 9.56,
       "AI赛道简评": "板块量价强势轮动",
       "人工状态": "允许深挖"
     },
     {
-      "id": "bitcoin-layer-2",
-      "name": "Bitcoin Sidechains",
+      "id": "socialfi",
+      "name": "SocialFi",
       "source": "热点爆发",
-      "change_24h": 12.5,
+      "change_24h": 7.53,
       "reason": "板块量价强势轮动",
       "status": "已批准",
-      "赛道ID": "bitcoin-layer-2",
-      "赛道名称": "Bitcoin Sidechains",
+      "赛道ID": "socialfi",
+      "赛道名称": "SocialFi",
       "发现来源": "热点爆发",
-      "24h涨幅(%)": 12.5,
+      "24h涨幅(%)": 7.53,
+      "AI赛道简评": "板块量价强势轮动",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "pump-fun",
+      "name": "Pump.fun Ecosystem",
+      "source": "热点爆发",
+      "change_24h": 6.61,
+      "reason": "板块量价强势轮动",
+      "status": "已批准",
+      "赛道ID": "pump-fun",
+      "赛道名称": "Pump.fun Ecosystem",
+      "发现来源": "热点爆发",
+      "24h涨幅(%)": 6.61,
       "AI赛道简评": "板块量价强势轮动",
       "人工状态": "允许深挖"
     },
@@ -126,13 +122,13 @@
       "id": "zero-knowledge-zk",
       "name": "Zero Knowledge (ZK)",
       "source": "热点爆发",
-      "change_24h": 11.96,
+      "change_24h": 6.48,
       "reason": "板块量价强势轮动",
       "status": "已批准",
       "赛道ID": "zero-knowledge-zk",
       "赛道名称": "Zero Knowledge (ZK)",
       "发现来源": "热点爆发",
-      "24h涨幅(%)": 11.96,
+      "24h涨幅(%)": 6.48,
       "AI赛道简评": "板块量价强势轮动",
       "人工状态": "允许深挖"
     },
@@ -140,42 +136,42 @@
       "id": "lending",
       "name": "Lending",
       "source": "热点爆发",
-      "change_24h": 7.22,
-      "reason": "TVL $39709M (7d +7.2%) | 18个协议资金净流入 | 近期VC融资0笔",
+      "change_24h": 7.77,
+      "reason": "TVL $40105M (7d +7.8%) | 23个协议资金净流入 | 近期VC融资0笔",
       "status": "已批准",
       "赛道ID": "lending",
       "赛道名称": "Lending",
       "发现来源": "热点爆发",
-      "24h涨幅(%)": 7.22,
-      "AI赛道简评": "TVL $39709M (7d +7.2%) | 18个协议资金净流入 | 近期VC融资0笔",
+      "24h涨幅(%)": 7.77,
+      "AI赛道简评": "TVL $40105M (7d +7.8%) | 23个协议资金净流入 | 近期VC融资0笔",
       "人工状态": "允许深挖"
     },
     {
       "id": "dexs",
       "name": "Dexs",
       "source": "热点爆发",
-      "change_24h": 3.62,
-      "reason": "TVL $9564M (7d +3.6%) | 18个协议资金净流入 | 近期VC融资0笔",
+      "change_24h": 4.68,
+      "reason": "TVL $9611M (7d +4.7%) | 25个协议资金净流入 | 近期VC融资0笔",
       "status": "已批准",
       "赛道ID": "dexs",
       "赛道名称": "Dexs",
       "发现来源": "热点爆发",
-      "24h涨幅(%)": 3.62,
-      "AI赛道简评": "TVL $9564M (7d +3.6%) | 18个协议资金净流入 | 近期VC融资0笔",
+      "24h涨幅(%)": 4.68,
+      "AI赛道简评": "TVL $9611M (7d +4.7%) | 25个协议资金净流入 | 近期VC融资0笔",
       "人工状态": "允许深挖"
     },
     {
       "id": "leveraged-farming",
       "name": "Leveraged Farming",
       "source": "热点爆发",
-      "change_24h": 31.68,
-      "reason": "TVL $167M (7d +31.7%) | 3个协议资金净流入 | 近期VC融资0笔",
+      "change_24h": 31.48,
+      "reason": "TVL $169M (7d +31.5%) | 3个协议资金净流入 | 近期VC融资0笔",
       "status": "已批准",
       "赛道ID": "leveraged-farming",
       "赛道名称": "Leveraged Farming",
       "发现来源": "热点爆发",
-      "24h涨幅(%)": 31.68,
-      "AI赛道简评": "TVL $167M (7d +31.7%) | 3个协议资金净流入 | 近期VC融资0笔",
+      "24h涨幅(%)": 31.48,
+      "AI赛道简评": "TVL $169M (7d +31.5%) | 3个协议资金净流入 | 近期VC融资0笔",
       "人工状态": "允许深挖"
     }
   ],
@@ -2914,12 +2910,12 @@
   "alert": {
     "title": "V10.1 双轨赛道与真协议线索雷达已更新",
     "content": "热点赛道 5 个 | 潜力赛道 8 个 | 价值协议线索 24 个",
-    "time": "2026-12-25 13:10"
+    "time": "2026-12-25 18:04"
   },
   "vc_And_news": [
     {
       "type": "热搜飙升",
-      "title": "全网热搜飙升: Starknet($STRK), Solana($SOL), Ethena($ENA), ZKsync($ZK), Bitcoin($BTC), GALA($GALA), Lighter($LIT), Pi Network($PI)"
+      "title": "全网热搜飙升: Bitcoin($BTC), Zcash($ZEC), Hyperliquid($HYPE), Sui($SUI), Ondo($ONDO), Solana($SOL), Monad($MON), Aero($AERO)"
     },
     {
       "type": "TVL异动",
@@ -2927,15 +2923,15 @@
     },
     {
       "type": "TVL异动",
-      "title": "Avalon Finance ($AVL, Lending) TVL 7日 +262.8% 至 $1.4M"
+      "title": "Avalon Finance ($AVL, Lending) TVL 7日 +263.4% 至 $1.4M"
     },
     {
       "type": "TVL异动",
-      "title": "Mento V2 ($MENTO, Algo-Stables) TVL 7日 +100.2% 至 $3.9M"
+      "title": "Mento V2 ($MENTO, Algo-Stables) TVL 7日 +100.8% 至 $3.9M"
     },
     {
       "type": "TVL异动",
-      "title": "Marinade Select ($MNDE, Staking Pool) TVL 7日 +72.9% 至 $94.9M"
+      "title": "Marinade Select ($MNDE, Staking Pool) TVL 7日 +73.7% 至 $95.6M"
     },
     {
       "type": "协议营收",
@@ -2943,53 +2939,37 @@
     },
     {
       "type": "协议营收",
-      "title": "Rocket Pool 24h协议营收 $93,741 (7日增长 +999%+)"
+      "title": "Rocket Pool 24h协议营收 $125,407 (7日增长 +999%+)"
+    },
+    {
+      "type": "协议营收",
+      "title": "SoSoValue Indexes 24h协议营收 $39,876 (7日增长 +565.4%)"
     },
     {
       "type": "协议营收",
       "title": "pump.fun Perps 24h协议营收 $39,201 (7日增长 +999%+)"
     },
     {
-      "type": "协议营收",
-      "title": "Neutral Trade 24h协议营收 $25,472 (7日增长 +999%+)"
-    },
-    {
-      "type": "媒体快讯",
-      "title": "美国 SOL 现货 ETF 单日总净流入 410.76 万美元"
-    },
-    {
-      "type": "媒体快讯",
-      "title": "OpenAI筹建“AI转型学院”，年薪超40万美元招校长"
-    },
-    {
-      "type": "媒体快讯",
-      "title": "软银5000亿美元数据中心项目融资承压，据悉旗下SB Energy暂停IPO计划"
-    },
-    {
       "type": "媒体快讯",
       "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan"
-    },
-    {
-      "type": "媒体快讯",
-      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR"
     }
   ],
   "hot_keywords": [
     {
-      "keyword": "SocialFi",
-      "word": "SocialFi",
+      "keyword": "InfoFi",
+      "word": "InfoFi",
       "heat": 92,
       "reason": "板块量能放大，资金净流入"
     },
     {
-      "keyword": "InfoFi",
-      "word": "InfoFi",
+      "keyword": "SocialFi",
+      "word": "SocialFi",
       "heat": 90,
       "reason": "板块量能放大，资金净流入"
     },
     {
-      "keyword": "Bitcoin Sidechains",
-      "word": "Bitcoin Sidechains",
+      "keyword": "Pump.fun Ecosystem",
+      "word": "Pump.fun Ecosystem",
       "heat": 88,
       "reason": "板块量能放大，资金净流入"
     },
@@ -3000,19 +2980,19 @@
       "reason": "板块量能放大，资金净流入"
     },
     {
-      "keyword": "Privacy Coins",
-      "word": "Privacy Coins",
+      "keyword": "Parallelized EVM",
+      "word": "Parallelized EVM",
       "heat": 84,
       "reason": "板块量能放大，资金净流入"
     },
     {
-      "keyword": "SideChain",
-      "word": "SideChain",
+      "keyword": "Privacy Coins",
+      "word": "Privacy Coins",
       "heat": 82,
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-25 18:00",
+  "updated_at": "2026-12-25 18:04:14 (UTC+8)",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -3030,7 +3010,7 @@
     "best_pick": "$SOLC (+80.3%)",
     "worst_pick": "$RATTLE (-54.0%)",
     "attribution_summary": "⚡ 热点轨: 33笔, 胜率30.3%, MFE33.3%, 期望-1.1% | 🏛️ 价值轨: 0笔, 胜率0.0%, MFE0.0%, 期望+0.0%",
-    "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: hot_timing:3个） | 错失的标的在24小时或7天内涨幅达到100%以上，但未满足热点轨进攻型策略的条件，如币龄、1小时买盘比例、流动性等。",
+    "missed_alpha_summary": "捕获 4 个>24h币龄翻倍漏网热点（断点分布: hot_timing:4个） | 错失的标的主要因1小时量能不足，建议优化量能监控和买盘比例要求。",
     "best_generation": 1,
     "best_expectancy_pct": 0.0,
     "consecutive_degradations": 0,
@@ -3351,38 +3331,38 @@
   "schema_version": 10,
   "hot_tracks": [
     {
-      "id": "socialfi",
-      "name": "SocialFi",
-      "source": "热点爆发",
-      "change_24h": 13.55,
-      "reason": "板块量价强势轮动"
-    },
-    {
       "id": "infofi",
       "name": "InfoFi",
       "source": "热点爆发",
-      "change_24h": 13.01,
+      "change_24h": 9.56,
       "reason": "板块量价强势轮动"
     },
     {
-      "id": "bitcoin-layer-2",
-      "name": "Bitcoin Sidechains",
+      "id": "socialfi",
+      "name": "SocialFi",
       "source": "热点爆发",
-      "change_24h": 12.5,
+      "change_24h": 7.53,
+      "reason": "板块量价强势轮动"
+    },
+    {
+      "id": "pump-fun",
+      "name": "Pump.fun Ecosystem",
+      "source": "热点爆发",
+      "change_24h": 6.61,
       "reason": "板块量价强势轮动"
     },
     {
       "id": "zero-knowledge-zk",
       "name": "Zero Knowledge (ZK)",
       "source": "热点爆发",
-      "change_24h": 11.96,
+      "change_24h": 6.48,
       "reason": "板块量价强势轮动"
     },
     {
-      "id": "privacy-coins",
-      "name": "Privacy Coins",
+      "id": "parallel-evm",
+      "name": "Parallelized EVM",
       "source": "热点爆发",
-      "change_24h": 10.22,
+      "change_24h": 5.97,
       "reason": "板块量价强势轮动"
     }
   ],
@@ -3391,89 +3371,89 @@
       "id": "liquid-staking",
       "name": "Liquid Staking",
       "stage": "潜伏蓄势",
-      "tvl_m": 27946.1,
-      "tvl_change_7d": 8.9,
-      "rising_protocols": 31,
+      "tvl_m": 28339.0,
+      "tvl_change_7d": 9.94,
+      "rising_protocols": 38,
       "vc_deals_recent": 0,
       "potential_score": 100.0,
-      "reason": "TVL $27946M (7d +8.9%) | 31个协议资金净流入 | 近期VC融资0笔"
+      "reason": "TVL $28339M (7d +9.9%) | 38个协议资金净流入 | 近期VC融资0笔"
     },
     {
       "id": "lending",
       "name": "Lending",
       "stage": "潜伏蓄势",
-      "tvl_m": 39708.7,
-      "tvl_change_7d": 7.22,
-      "rising_protocols": 18,
+      "tvl_m": 40105.0,
+      "tvl_change_7d": 7.77,
+      "rising_protocols": 23,
       "vc_deals_recent": 0,
       "potential_score": 100.0,
-      "reason": "TVL $39709M (7d +7.2%) | 18个协议资金净流入 | 近期VC融资0笔"
+      "reason": "TVL $40105M (7d +7.8%) | 23个协议资金净流入 | 近期VC融资0笔"
     },
     {
       "id": "dexs",
       "name": "Dexs",
       "stage": "潜伏蓄势",
-      "tvl_m": 9564.3,
-      "tvl_change_7d": 3.62,
-      "rising_protocols": 18,
+      "tvl_m": 9611.1,
+      "tvl_change_7d": 4.68,
+      "rising_protocols": 25,
       "vc_deals_recent": 0,
       "potential_score": 100.0,
-      "reason": "TVL $9564M (7d +3.6%) | 18个协议资金净流入 | 近期VC融资0笔"
+      "reason": "TVL $9611M (7d +4.7%) | 25个协议资金净流入 | 近期VC融资0笔"
     },
     {
       "id": "leveraged-farming",
       "name": "Leveraged Farming",
       "stage": "资金加速",
-      "tvl_m": 167.2,
-      "tvl_change_7d": 31.68,
+      "tvl_m": 168.8,
+      "tvl_change_7d": 31.48,
       "rising_protocols": 3,
       "vc_deals_recent": 0,
       "potential_score": 100.0,
-      "reason": "TVL $167M (7d +31.7%) | 3个协议资金净流入 | 近期VC融资0笔"
+      "reason": "TVL $169M (7d +31.5%) | 3个协议资金净流入 | 近期VC融资0笔"
     },
     {
       "id": "algo-stables",
       "name": "Algo-Stables",
       "stage": "资金加速",
-      "tvl_m": 22.6,
-      "tvl_change_7d": 25.51,
+      "tvl_m": 22.7,
+      "tvl_change_7d": 25.65,
       "rising_protocols": 2,
       "vc_deals_recent": 0,
-      "potential_score": 90.7,
-      "reason": "TVL $23M (7d +25.5%) | 2个协议资金净流入 | 近期VC融资0笔"
+      "potential_score": 90.9,
+      "reason": "TVL $23M (7d +25.7%) | 2个协议资金净流入 | 近期VC融资0笔"
     },
     {
       "id": "staking-pool",
       "name": "Staking Pool",
       "stage": "潜伏蓄势",
-      "tvl_m": 9938.2,
-      "tvl_change_7d": 12.24,
+      "tvl_m": 9999.7,
+      "tvl_change_7d": 14.24,
+      "rising_protocols": 7,
+      "vc_deals_recent": 0,
+      "potential_score": 87.4,
+      "reason": "TVL $10000M (7d +14.2%) | 7个协议资金净流入 | 近期VC融资0笔"
+    },
+    {
+      "id": "liquid-restaking",
+      "name": "Liquid Restaking",
+      "stage": "潜伏蓄势",
+      "tvl_m": 586.9,
+      "tvl_change_7d": 10.04,
       "rising_protocols": 8,
       "vc_deals_recent": 0,
-      "potential_score": 87.1,
-      "reason": "TVL $9938M (7d +12.2%) | 8个协议资金净流入 | 近期VC融资0笔"
+      "potential_score": 84.1,
+      "reason": "TVL $587M (7d +10.0%) | 8个协议资金净流入 | 近期VC融资0笔"
     },
     {
-      "id": "anchor-btc",
-      "name": "Anchor BTC",
+      "id": "cdp",
+      "name": "CDP",
       "stage": "潜伏蓄势",
-      "tvl_m": 135.3,
-      "tvl_change_7d": 11.24,
-      "rising_protocols": 4,
+      "tvl_m": 5820.3,
+      "tvl_change_7d": 4.27,
+      "rising_protocols": 9,
       "vc_deals_recent": 0,
-      "potential_score": 75.7,
-      "reason": "TVL $135M (7d +11.2%) | 4个协议资金净流入 | 近期VC融资0笔"
-    },
-    {
-      "id": "basis-trading",
-      "name": "Basis Trading",
-      "stage": "潜伏蓄势",
-      "tvl_m": 7648.3,
-      "tvl_change_7d": 7.15,
-      "rising_protocols": 6,
-      "vc_deals_recent": 0,
-      "potential_score": 75.0,
-      "reason": "TVL $7648M (7d +7.2%) | 6个协议资金净流入 | 近期VC融资0笔"
+      "potential_score": 78.5,
+      "reason": "TVL $5820M (7d +4.3%) | 9个协议资金净流入 | 近期VC融资0笔"
     }
   ],
   "archived_projects": [
@@ -12619,16 +12599,16 @@
     }
   ],
   "trending_symbols": [
-    "STRK",
-    "SOL",
-    "ENA",
-    "ZK",
     "BTC",
-    "GALA",
-    "LIT",
-    "PI",
-    "ETH",
-    "TAO"
+    "ZEC",
+    "HYPE",
+    "SUI",
+    "ONDO",
+    "SOL",
+    "MON",
+    "AERO",
+    "ADA",
+    "ALGO"
   ],
   "vc_entities": [],
   "value_protocol_leads": [
@@ -12637,8 +12617,8 @@
       "symbol": "FLIP",
       "gecko_id": "",
       "category": "Dexs",
-      "tvl_usd": 2455575.36,
-      "tvl_change_7d": 1496.53,
+      "tvl_usd": 2522195.85,
+      "tvl_change_7d": 1551.5,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "eth",
@@ -12652,8 +12632,8 @@
       "symbol": "AVL",
       "gecko_id": "",
       "category": "Lending",
-      "tvl_usd": 1443806.99,
-      "tvl_change_7d": 262.84,
+      "tvl_usd": 1449286.93,
+      "tvl_change_7d": 263.41,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "eth",
@@ -12669,8 +12649,8 @@
       "symbol": "MENTO",
       "gecko_id": "",
       "category": "Algo-Stables",
-      "tvl_usd": 3881651.57,
-      "tvl_change_7d": 100.24,
+      "tvl_usd": 3882839.81,
+      "tvl_change_7d": 100.84,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "celo",
@@ -12684,8 +12664,8 @@
       "symbol": "MNDE",
       "gecko_id": "",
       "category": "Staking Pool",
-      "tvl_usd": 94907003.06,
-      "tvl_change_7d": 72.91,
+      "tvl_usd": 95582787.48,
+      "tvl_change_7d": 73.67,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "solana",
@@ -12699,8 +12679,8 @@
       "symbol": "SDT",
       "gecko_id": "",
       "category": "Risk Curators",
-      "tvl_usd": 2121423.13,
-      "tvl_change_7d": 61.01,
+      "tvl_usd": 2124976.52,
+      "tvl_change_7d": 61.22,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "eth",
@@ -12714,9 +12694,9 @@
       "symbol": "ZFI",
       "gecko_id": "zyfi",
       "category": "AI Agents",
-      "tvl_usd": 8704580.82,
-      "tvl_change_7d": 30.67,
-      "mcap_usd": 1982525.9,
+      "tvl_usd": 8706929.77,
+      "tvl_change_7d": 31.72,
+      "mcap_usd": 2053575.38,
       "protocol_fees_24h": 0.0,
       "chain_hint": "era",
       "contract": "0x5d0d7bca050e2e98fd4a5e8d3ba823b49f39868d",
@@ -12731,21 +12711,36 @@
       "symbol": "ASTR",
       "gecko_id": "astar",
       "category": "Chain",
-      "tvl_usd": 10677648.53,
-      "tvl_change_7d": 30.36,
-      "mcap_usd": 32799228.03,
+      "tvl_usd": 10666337.17,
+      "tvl_change_7d": 29.4,
+      "mcap_usd": 32842294.44,
       "protocol_fees_24h": 0.0,
       "chain_hint": "",
       "contract": "",
       "chains": []
     },
     {
+      "name": "Yield Basis",
+      "symbol": "YB",
+      "gecko_id": "yield-basis",
+      "category": "Leveraged Farming",
+      "tvl_usd": 60654898.63,
+      "tvl_change_7d": 24.18,
+      "mcap_usd": 17522055.45,
+      "protocol_fees_24h": 0.0,
+      "chain_hint": "eth",
+      "contract": "0x01791f726b4103694969820be083196cc7c045ff",
+      "chains": [
+        "ethereum"
+      ]
+    },
+    {
       "name": "Lista DEX",
       "symbol": "LISTA",
       "gecko_id": "",
       "category": "Dexs",
-      "tvl_usd": 50980707.89,
-      "tvl_change_7d": 24.64,
+      "tvl_usd": 50727465.45,
+      "tvl_change_7d": 23.75,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "bsc",
@@ -12759,36 +12754,21 @@
       "symbol": "BOW",
       "gecko_id": "longbow-2",
       "category": "Lending",
-      "tvl_usd": 1285182.89,
-      "tvl_change_7d": 24.62,
-      "mcap_usd": 2584141.96,
+      "tvl_usd": 1268718.91,
+      "tvl_change_7d": 22.11,
+      "mcap_usd": 2638723.82,
       "protocol_fees_24h": 0.0,
       "chain_hint": "robinhood",
       "contract": "0x451b42a15100c340ca12f7c66de06fac5ea2d751",
       "chains": []
     },
     {
-      "name": "Yield Basis",
-      "symbol": "YB",
-      "gecko_id": "yield-basis",
-      "category": "Leveraged Farming",
-      "tvl_usd": 59374941.03,
-      "tvl_change_7d": 23.43,
-      "mcap_usd": 17141949.43,
-      "protocol_fees_24h": 0.0,
-      "chain_hint": "eth",
-      "contract": "0x01791f726b4103694969820be083196cc7c045ff",
-      "chains": [
-        "ethereum"
-      ]
-    },
-    {
       "name": "YO Protocol",
       "symbol": "YO",
       "gecko_id": "yo",
       "category": "Yield Aggregator",
-      "tvl_usd": 26698279.06,
-      "tvl_change_7d": 20.99,
+      "tvl_usd": 26767668.47,
+      "tvl_change_7d": 21.2,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "eth",
@@ -12801,40 +12781,27 @@
       ]
     },
     {
-      "name": "Zama",
-      "symbol": "ZAMA",
-      "gecko_id": "zama",
-      "category": "Privacy",
-      "tvl_usd": 82152154.97,
-      "tvl_change_7d": 17.1,
-      "mcap_usd": 77971928.73,
-      "protocol_fees_24h": 0.0,
-      "chain_hint": "eth",
-      "contract": "0xa12cc123ba206d4031d1c7f6223d1c2ec249f4f3",
-      "chains": [
-        "ethereum"
-      ]
-    },
-    {
-      "name": "nest AVR",
-      "symbol": "NEST",
+      "name": "PumpSwap",
+      "symbol": "PUMP",
       "gecko_id": "",
       "category": "Dexs",
-      "tvl_usd": 3152855.52,
-      "tvl_change_7d": 17.01,
+      "tvl_usd": 220230110.5,
+      "tvl_change_7d": 19.67,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
-      "chain_hint": "hyperliquid",
-      "contract": "0x07c57E32a3C29D5659bda1d3EFC2E7BF004E3035",
-      "chains": []
+      "chain_hint": "solana",
+      "contract": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "chains": [
+        "solana"
+      ]
     },
     {
       "name": "crvUSD",
       "symbol": "CRV",
       "gecko_id": "",
       "category": "CDP",
-      "tvl_usd": 31381772.99,
-      "tvl_change_7d": 17.0,
+      "tvl_usd": 32092941.06,
+      "tvl_change_7d": 18.86,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "eth",
@@ -12844,28 +12811,13 @@
       ]
     },
     {
-      "name": "iAero Protocol",
-      "symbol": "LIQ",
-      "gecko_id": "",
-      "category": "Liquid Staking",
-      "tvl_usd": 2030436.12,
-      "tvl_change_7d": 15.8,
-      "mcap_usd": 0.0,
-      "protocol_fees_24h": 0.0,
-      "chain_hint": "base",
-      "contract": "0x7ee8964160126081cebc443a42482e95e393e6a8",
-      "chains": [
-        "base"
-      ]
-    },
-    {
       "name": "Ekubo",
       "symbol": "EKUBO",
       "gecko_id": "ekubo-protocol",
       "category": "Dexs",
-      "tvl_usd": 21666689.37,
-      "tvl_change_7d": 15.55,
-      "mcap_usd": 11725277.79,
+      "tvl_usd": 21686311.29,
+      "tvl_change_7d": 18.48,
+      "mcap_usd": 11767948.93,
       "protocol_fees_24h": 0.0,
       "chain_hint": "starknet",
       "contract": "0x75afe6402ad5a5c20dd25e10ec3b3986acaa647b77e4ae24b0cbc9a54a27a87",
@@ -12877,12 +12829,42 @@
       ]
     },
     {
+      "name": "iAero Protocol",
+      "symbol": "LIQ",
+      "gecko_id": "",
+      "category": "Liquid Staking",
+      "tvl_usd": 2084812.0,
+      "tvl_change_7d": 18.11,
+      "mcap_usd": 0.0,
+      "protocol_fees_24h": 0.0,
+      "chain_hint": "base",
+      "contract": "0x7ee8964160126081cebc443a42482e95e393e6a8",
+      "chains": [
+        "base"
+      ]
+    },
+    {
+      "name": "Futarchy AMM",
+      "symbol": "META",
+      "gecko_id": "",
+      "category": "Dexs",
+      "tvl_usd": 11343891.45,
+      "tvl_change_7d": 17.14,
+      "mcap_usd": 0.0,
+      "protocol_fees_24h": 0.0,
+      "chain_hint": "solana",
+      "contract": "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta",
+      "chains": [
+        "solana"
+      ]
+    },
+    {
       "name": "Rujira AMM Strategies",
       "symbol": "RUJI",
       "gecko_id": "",
       "category": "Yield",
-      "tvl_usd": 1228287.74,
-      "tvl_change_7d": 13.64,
+      "tvl_usd": 1244484.38,
+      "tvl_change_7d": 14.51,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "thorchain",
@@ -12890,12 +12872,57 @@
       "chains": []
     },
     {
+      "name": "Zama",
+      "symbol": "ZAMA",
+      "gecko_id": "zama",
+      "category": "Privacy",
+      "tvl_usd": 82266224.57,
+      "tvl_change_7d": 16.89,
+      "mcap_usd": 78463752.42,
+      "protocol_fees_24h": 0.0,
+      "chain_hint": "eth",
+      "contract": "0xa12cc123ba206d4031d1c7f6223d1c2ec249f4f3",
+      "chains": [
+        "ethereum"
+      ]
+    },
+    {
+      "name": "Yearn Curating",
+      "symbol": "YFI",
+      "gecko_id": "",
+      "category": "Risk Curators",
+      "tvl_usd": 36517836.73,
+      "tvl_change_7d": 16.3,
+      "mcap_usd": 0.0,
+      "protocol_fees_24h": 0.0,
+      "chain_hint": "eth",
+      "contract": "0x0bc529c00C6401aEF6D220BE8C6Ea1667F6Ad93e",
+      "chains": [
+        "ethereum",
+        "base",
+        "arbitrum"
+      ]
+    },
+    {
+      "name": "LayerBank",
+      "symbol": "LAB",
+      "gecko_id": "lineabank",
+      "category": "Lending",
+      "tvl_usd": 2717954.86,
+      "tvl_change_7d": 16.13,
+      "mcap_usd": 0.0,
+      "protocol_fees_24h": 0.0,
+      "chain_hint": "linea",
+      "contract": "0xB97F21D1f2508fF5c73E7B5AF02847640B1ff75d",
+      "chains": []
+    },
+    {
       "name": "Liquity V2",
       "symbol": "LQTY",
       "gecko_id": "",
       "category": "CDP",
-      "tvl_usd": 47781032.38,
-      "tvl_change_7d": 14.62,
+      "tvl_usd": 48651620.83,
+      "tvl_change_7d": 15.81,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "eth",
@@ -12905,97 +12932,48 @@
       ]
     },
     {
-      "name": "HyperSwap V2",
-      "symbol": "SWAP",
+      "name": "nest AVR",
+      "symbol": "NEST",
       "gecko_id": "",
       "category": "Dexs",
-      "tvl_usd": 5085147.05,
-      "tvl_change_7d": 14.52,
+      "tvl_usd": 3151894.38,
+      "tvl_change_7d": 15.69,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "hyperliquid",
-      "contract": "0x03832767bdf9a8ef007449942125ad605acfadb8",
+      "contract": "0x07c57E32a3C29D5659bda1d3EFC2E7BF004E3035",
       "chains": []
     },
     {
-      "name": "HyperLend Pooled",
-      "symbol": "HPL",
+      "name": "BendDAO APE Staking",
+      "symbol": "BEND",
       "gecko_id": "",
-      "category": "Lending",
-      "tvl_usd": 249295740.31,
-      "tvl_change_7d": 13.68,
-      "mcap_usd": 0.0,
-      "protocol_fees_24h": 0.0,
-      "chain_hint": "hyperliquid",
-      "contract": "0x5e887f0c6c3deec190c36186bf23369f",
-      "chains": []
-    },
-    {
-      "name": "Kinetiq Earn",
-      "symbol": "KNTQ",
-      "gecko_id": "",
-      "category": "Yield Aggregator",
-      "tvl_usd": 27635141.14,
-      "tvl_change_7d": 13.05,
-      "mcap_usd": 0.0,
-      "protocol_fees_24h": 0.0,
-      "chain_hint": "hyperliquid",
-      "contract": "0x000000000000780555bd0bca3791f89f9542c2d6",
-      "chains": []
-    },
-    {
-      "name": "Jupiter Offerbook",
-      "symbol": "JUP",
-      "gecko_id": "",
-      "category": "Lending",
-      "tvl_usd": 3833902.02,
-      "tvl_change_7d": 12.71,
-      "mcap_usd": 0.0,
-      "protocol_fees_24h": 0.0,
-      "chain_hint": "solana",
-      "contract": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
-      "chains": [
-        "solana"
-      ]
-    },
-    {
-      "name": "Looped Hype",
-      "symbol": "LHYPE",
-      "gecko_id": "looped-hype",
       "category": "Yield",
-      "tvl_usd": 4320829.65,
-      "tvl_change_7d": 12.64,
-      "mcap_usd": 4308259.45,
-      "protocol_fees_24h": 0.0,
-      "chain_hint": "hyperliquid",
-      "contract": "0x5748ae796AE46A4F1348a1693de4b50560485562",
-      "chains": []
-    },
-    {
-      "name": "Arcadia V2",
-      "symbol": "AAA",
-      "gecko_id": "",
-      "category": "Liquidity Manager",
-      "tvl_usd": 4025156.82,
-      "tvl_change_7d": 12.22,
+      "tvl_usd": 1050452.19,
+      "tvl_change_7d": 15.0,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "eth",
-      "contract": "0xaaa843fb2916c0b57454270418e121c626402aaa",
+      "contract": "0x0d02755a5700414B26FF040e1dE35D337DF56218",
       "chains": [
-        "base",
-        "optimism"
+        "ethereum"
       ]
+    },
+    {
+      "name": "FluidTokens",
+      "symbol": "FLDT",
+      "gecko_id": "fluidtokens",
+      "category": "Lending",
+      "tvl_usd": 2385860.15,
+      "tvl_change_7d": 13.99,
+      "mcap_usd": 0.0,
+      "protocol_fees_24h": 0.0,
+      "chain_hint": "solana",
+      "contract": "577f0b1342f8f8f4aed3388b80a8535812950c7a892495c0ecdf0f1e",
+      "chains": []
     }
   ],
   "allocation_matrix": [
-    {
-      "track": "SocialFi",
-      "trend_thesis": "板块量价强势轮动",
-      "leader": "SocialFi 真实营收协议",
-      "dark_horse": "低估值高TVL增速链上DEX中小市值协议",
-      "ratio_hint": "价值协议 60% / 热点弹性 40%"
-    },
     {
       "track": "InfoFi",
       "trend_thesis": "板块量价强势轮动",
@@ -13004,15 +12982,22 @@
       "ratio_hint": "价值协议 60% / 热点弹性 40%"
     },
     {
+      "track": "SocialFi",
+      "trend_thesis": "板块量价强势轮动",
+      "leader": "SocialFi 真实营收协议",
+      "dark_horse": "低估值高TVL增速链上DEX中小市值协议",
+      "ratio_hint": "价值协议 60% / 热点弹性 40%"
+    },
+    {
       "track": "Liquid Staking",
-      "trend_thesis": "TVL $27946M (7d +8.9%) | 31个协议资金净流入 | 近期VC融资0笔",
+      "trend_thesis": "TVL $28339M (7d +9.9%) | 38个协议资金净流入 | 近期VC融资0笔",
       "leader": "Liquid Staking 真实营收协议",
       "dark_horse": "低估值高TVL增速链上DEX中小市值协议",
       "ratio_hint": "价值协议 60% / 热点弹性 40%"
     },
     {
       "track": "Lending",
-      "trend_thesis": "TVL $39709M (7d +7.2%) | 18个协议资金净流入 | 近期VC融资0笔",
+      "trend_thesis": "TVL $40105M (7d +7.8%) | 23个协议资金净流入 | 近期VC融资0笔",
       "leader": "Lending 真实营收协议",
       "dark_horse": "低估值高TVL增速链上DEX中小市值协议",
       "ratio_hint": "价值协议 60% / 热点弹性 40%"
