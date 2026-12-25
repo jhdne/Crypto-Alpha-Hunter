@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-25 22:30",
-  "total_closed_ever": 35,
+  "updated_at": "2026-12-25 22:45",
+  "total_closed_ever": 36,
   "lane_counts": {
-    "hot": 35,
+    "hot": 36,
     "value": 0
   },
   "trades": [
@@ -1021,6 +1021,35 @@
       "root_cause": "exit_too_late_mfe",
       "found_at": "2026-12-25 18:45",
       "closed_at": "2026-12-25 21:15"
+    },
+    {
+      "trade_id": "base:0xb200000000000000000000bdb78b7b145fb15d7f@2026-12-25 00:45",
+      "key": "base:0xb200000000000000000000bdb78b7b145fb15d7f",
+      "symbol": "QUADRA",
+      "chain": "base",
+      "track_lane": "hot",
+      "cohort_version": 10,
+      "project_type": "⚡ 热点脉冲",
+      "track": "Base链热点追踪",
+      "entry_timing": "🟢 首波回踩接力",
+      "mc_wan": 164.19,
+      "liq_wan": 23.08,
+      "buy_ratio": 55.2,
+      "buy_ratio_1h": 56.2,
+      "vol_accel_5m": 3.61,
+      "chg_1h": 5.99,
+      "chg_24h": 11.53,
+      "x_mindshare_score": 0.0,
+      "fundamental_score": 0.0,
+      "score": 75.9,
+      "peak_roi_pct": 56.64,
+      "max_drawdown_pct": -2.96,
+      "realized_roi_pct": 37.43,
+      "partial_tp_taken": true,
+      "close_reason": "trailing_take_profit",
+      "root_cause": "partial_and_trail_win",
+      "found_at": "2026-12-25 00:45",
+      "closed_at": "2026-12-25 22:45"
     }
   ]
 }
