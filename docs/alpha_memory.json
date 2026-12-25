@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-26 06:30",
+  "updated_at": "2026-12-26 06:38",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -4640,7 +4640,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -4882,60 +4882,6 @@
       "reject_stage": "mc_liq",
       "reject_reason": "市值($1.54万)或流动性($0.69万)超出当前闸门",
       "rejected_at": "2026-12-19 06:50"
-    },
-    {
-      "key": "solana:2mlewzv2szgw6vashwbqnwn3orzzs8kdaigq16kaemnr",
-      "symbol": "JESUS",
-      "chain": "solana",
-      "contract": "2MLeWzv2SZgw6vaSHwBqnwn3orZZs8KdAigQ16KaEMNr",
-      "price": 2.3416689005977707e-05,
-      "mc_wan": 2.32,
-      "liq_wan": 2.28,
-      "chg_1h": 18.16,
-      "chg_6h": 18.16,
-      "chg_24h": 18.16,
-      "pool_age_hours": 0.2,
-      "x_mindshare_score": 0.0,
-      "quant_score": 0.0,
-      "reject_stage": "mc_liq",
-      "reject_reason": "市值($2.32万)或流动性($2.28万)超出当前闸门",
-      "rejected_at": "2026-12-19 06:31"
-    },
-    {
-      "key": "solana:qsv6jgf6krzpbgwzpx5ehqvn8feva1metcxtrcfdjh9",
-      "symbol": "ATTENTION",
-      "chain": "solana",
-      "contract": "qSv6Jgf6KrzpbgWZPX5EHqvN8feva1meTCxtRCfdJh9",
-      "price": 2.1559028033062513e-05,
-      "mc_wan": 2.16,
-      "liq_wan": 1.88,
-      "chg_1h": 142.2,
-      "chg_6h": 142.2,
-      "chg_24h": 142.2,
-      "pool_age_hours": 0.2,
-      "x_mindshare_score": 0.0,
-      "quant_score": 0.0,
-      "reject_stage": "mc_liq",
-      "reject_reason": "市值($2.16万)或流动性($1.88万)超出当前闸门",
-      "rejected_at": "2026-12-19 06:31"
-    },
-    {
-      "key": "solana:fquvvqak5dpm25u55rn7wq1hzrykzdo3ga35kru5moon",
-      "symbol": "TBLAZE",
-      "chain": "solana",
-      "contract": "FquvVqaK5DPM25U55rn7wq1hzRykZDo3ga35krU5moon",
-      "price": 0.010189502636758361,
-      "mc_wan": 3.98,
-      "liq_wan": 7.29,
-      "chg_1h": 13.44,
-      "chg_6h": 13.44,
-      "chg_24h": 13.44,
-      "pool_age_hours": 0.2,
-      "x_mindshare_score": 0.0,
-      "quant_score": 0.0,
-      "reject_stage": "mc_liq",
-      "reject_reason": "市值($3.98万)或流动性($7.29万)超出当前闸门",
-      "rejected_at": "2026-12-19 06:31"
     },
     {
       "key": "solana:gqt321qgtvtnbusa6mtvthqh6xjysr1kpbvleeyfr1vy",
@@ -33071,54 +33017,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "PEPEMAS",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 222.518,
-      "chg_7d": 0.0,
-      "pool_age_hours": 55.80143804834949,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +208.9%, 5m加速 0.9x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 06:03"
-    },
-    {
-      "symbol": "AGI",
-      "chain": "base",
-      "track_lane": "hot",
-      "chg_24h": 122.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 597.0590215479665,
-      "stage": "hot_timing",
-      "detail": "1h真实买盘占比偏弱(50.0% < 54.0%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 06:03"
-    },
-    {
-      "symbol": "LAMPORT",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 158.941,
-      "chg_7d": 0.0,
-      "pool_age_hours": 1088.394371462928,
-      "stage": "hot_timing",
-      "detail": "1h真实买盘占比偏弱(46.0% < 54.0%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 12:04"
-    },
-    {
-      "symbol": "INIT",
-      "chain": "coingecko",
-      "track_lane": "value",
-      "chg_24h": 13.93,
-      "chg_7d": 132.89,
-      "pool_age_hours": 48.0,
-      "stage": "discovery_gap",
-      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 12:04"
-    },
-    {
       "symbol": "INIT",
       "chain": "coingecko",
       "track_lane": "value",
@@ -34509,6 +34407,54 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-26 06:04"
+    },
+    {
+      "symbol": "ASTERMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 2076.989,
+      "chg_7d": 0.0,
+      "pool_age_hours": 26.881867816183302,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +269588.6%, 5m加速 0.5x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-26 06:38"
+    },
+    {
+      "symbol": "RIZOMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 1140.127,
+      "chg_7d": 0.0,
+      "pool_age_hours": 41.388534458080926,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +1374.7%, 5m加速 0.7x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-26 06:38"
+    },
+    {
+      "symbol": "FLOKIMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 381.096,
+      "chg_7d": 0.0,
+      "pool_age_hours": 37.79853447496891,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +123885.3%, 5m加速 0.3x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-26 06:38"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 6.78,
+      "chg_7d": 185.96,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-26 06:38"
     }
   ]
 }
