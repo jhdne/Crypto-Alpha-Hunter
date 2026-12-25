@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-25 14:45",
-  "total_closed_ever": 32,
+  "updated_at": "2026-12-25 15:00",
+  "total_closed_ever": 33,
   "lane_counts": {
-    "hot": 32,
+    "hot": 33,
     "value": 0
   },
   "trades": [
@@ -934,6 +934,35 @@
       "root_cause": "false_breakout",
       "found_at": "2026-12-24 03:30",
       "closed_at": "2026-12-25 14:30"
+    },
+    {
+      "trade_id": "eth:0xa37887c7b35e5ef39284e9e2cd905602a45dceb4@2026-12-25 12:45",
+      "key": "eth:0xa37887c7b35e5ef39284e9e2cd905602a45dceb4",
+      "symbol": "PEPIUS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "cohort_version": 10,
+      "project_type": "⚡ 热点脉冲",
+      "track": "Eth链热点早期发酵",
+      "entry_timing": "⚡ 5m放量起爆",
+      "mc_wan": 294.68,
+      "liq_wan": 13.37,
+      "buy_ratio": 74.1,
+      "buy_ratio_1h": 69.8,
+      "vol_accel_5m": 2.78,
+      "chg_1h": 5.66,
+      "chg_24h": 1140.42,
+      "x_mindshare_score": 0.0,
+      "fundamental_score": 0.0,
+      "score": 87.0,
+      "peak_roi_pct": 86.02,
+      "max_drawdown_pct": 0.0,
+      "realized_roi_pct": 56.08,
+      "partial_tp_taken": true,
+      "close_reason": "trailing_take_profit",
+      "root_cause": "partial_and_trail_win",
+      "found_at": "2026-12-25 12:45",
+      "closed_at": "2026-12-25 15:00"
     }
   ]
 }
