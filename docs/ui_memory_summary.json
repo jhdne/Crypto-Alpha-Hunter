@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-25 21:15",
+  "updated_at": "2026-12-25 21:21",
   "stats": {
     "cases_count": 134,
     "rejections_count": 1500,
@@ -508,66 +508,6 @@
       "symbol": "GRINCHMAS",
       "chain": "eth",
       "track_lane": "hot",
-      "chg_24h": 3961.22,
-      "chg_7d": 0.0,
-      "pool_age_hours": 27.16994503458341,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +4567.0%, 5m加速 0.8x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 12:03"
-    },
-    {
-      "symbol": "PEPIUS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 966.962,
-      "chg_7d": 0.0,
-      "pool_age_hours": 26.203278374208345,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +865.4%, 5m加速 0.8x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 12:03"
-    },
-    {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 2.81,
-      "chg_7d": 163.56,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 12:03"
-    },
-    {
-      "symbol": "SKYNET",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 144.234,
-      "chg_7d": 0.0,
-      "pool_age_hours": 33.10661169436243,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +189514.9%, 5m加速 1.1x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 12:03"
-    },
-    {
-      "symbol": "KEKIMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 118.388,
-      "chg_7d": 0.0,
-      "pool_age_hours": 29.919945032596587,
-      "stage": "hot_timing",
-      "detail": "6h深跌崩盘(-58.9%)，拒绝接飞刀",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 12:03"
-    },
-    {
-      "symbol": "GRINCHMAS",
-      "chain": "eth",
-      "track_lane": "hot",
       "chg_24h": 5009.302,
       "chg_7d": 0.0,
       "pool_age_hours": 28.278949533171122,
@@ -647,6 +587,66 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-25 18:04"
+    },
+    {
+      "symbol": "FLOKIMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 1515.306,
+      "chg_7d": 0.0,
+      "pool_age_hours": 28.51141309916973,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +123885.3%, 5m加速 0.3x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 21:21"
+    },
+    {
+      "symbol": "KEKIUS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 1370.886,
+      "chg_7d": 0.0,
+      "pool_age_hours": 28.12474645078182,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(52.4% < 54.0%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 21:21"
+    },
+    {
+      "symbol": "RIZOMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 770.174,
+      "chg_7d": 0.0,
+      "pool_age_hours": 32.10141310221619,
+      "stage": "hot_timing",
+      "detail": "1h垂直爆拉过猛(+45.5% > +45%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 21:21"
+    },
+    {
+      "symbol": "GRINCHMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 418.96,
+      "chg_7d": 0.0,
+      "pool_age_hours": 36.4614131051302,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +589.5%, 5m加速 1.0x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 21:21"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 8.1,
+      "chg_7d": 175.75,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 21:21"
     }
   ]
 }

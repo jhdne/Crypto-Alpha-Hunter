@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-25 21:15",
+  "updated_at": "2026-12-25 21:21",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -4532,7 +4532,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -33113,66 +33113,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "MEH",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 322.459,
-      "chg_7d": 0.0,
-      "pool_age_hours": 45.55212858233187,
-      "stage": "hot_timing",
-      "detail": "6h深跌崩盘(-50.8%)，拒绝接飞刀",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 02:07"
-    },
-    {
-      "symbol": "PNUT",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 147.428,
-      "chg_7d": 0.0,
-      "pool_age_hours": 18723.015461947787,
-      "stage": "mc_liq",
-      "detail": "市值($589.53万)或流动性($89.32万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 02:07"
-    },
-    {
-      "symbol": "FLOKIMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 115.155,
-      "chg_7d": 0.0,
-      "pool_age_hours": 48.68546190745301,
-      "stage": "mc_liq",
-      "detail": "市值($871.59万)或流动性($23.13万)超出当前闸门",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 02:07"
-    },
-    {
-      "symbol": "ETHER",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 1218.1,
-      "chg_7d": 0.0,
-      "pool_age_hours": 45.36428575760788,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +981.2%, 5m加速 0.0x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 05:18"
-    },
-    {
-      "symbol": "LAMPORT",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 202.621,
-      "chg_7d": 0.0,
-      "pool_age_hours": 1081.638174665504,
-      "stage": "hot_timing",
-      "detail": "缺乏5m/1h资金加速度(5m加速=1.47x < 1.40x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 05:18"
-    },
-    {
       "symbol": "PEPEMAS",
       "chain": "solana",
       "track_lane": "hot",
@@ -34551,6 +34491,66 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-25 18:04"
+    },
+    {
+      "symbol": "FLOKIMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 1515.306,
+      "chg_7d": 0.0,
+      "pool_age_hours": 28.51141309916973,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +123885.3%, 5m加速 0.3x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 21:21"
+    },
+    {
+      "symbol": "KEKIUS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 1370.886,
+      "chg_7d": 0.0,
+      "pool_age_hours": 28.12474645078182,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(52.4% < 54.0%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 21:21"
+    },
+    {
+      "symbol": "RIZOMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 770.174,
+      "chg_7d": 0.0,
+      "pool_age_hours": 32.10141310221619,
+      "stage": "hot_timing",
+      "detail": "1h垂直爆拉过猛(+45.5% > +45%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 21:21"
+    },
+    {
+      "symbol": "GRINCHMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 418.96,
+      "chg_7d": 0.0,
+      "pool_age_hours": 36.4614131051302,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +589.5%, 5m加速 1.0x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 21:21"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 8.1,
+      "chg_7d": 175.75,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 21:21"
     }
   ]
 }
