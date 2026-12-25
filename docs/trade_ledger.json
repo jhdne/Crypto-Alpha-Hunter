@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-25 21:01",
-  "total_closed_ever": 34,
+  "updated_at": "2026-12-25 21:15",
+  "total_closed_ever": 35,
   "lane_counts": {
-    "hot": 34,
+    "hot": 35,
     "value": 0
   },
   "trades": [
@@ -992,6 +992,35 @@
       "root_cause": "chasing_top",
       "found_at": "2026-12-25 14:45",
       "closed_at": "2026-12-25 18:09"
+    },
+    {
+      "trade_id": "solana:699k4kffvvbn3yfget8ugxlbrrvqt2udut1jlcckpump@2026-12-25 18:45",
+      "key": "solana:699k4kffvvbn3yfget8ugxlbrrvqt2udut1jlcckpump",
+      "symbol": "ZECT",
+      "chain": "solana",
+      "track_lane": "hot",
+      "cohort_version": 10,
+      "project_type": "⚡ 热点脉冲",
+      "track": "Solana热点早期",
+      "entry_timing": "🟢 首波回踩接力",
+      "mc_wan": 46.24,
+      "liq_wan": 6.89,
+      "buy_ratio": 55.4,
+      "buy_ratio_1h": 55.8,
+      "vol_accel_5m": 1.72,
+      "chg_1h": 11.07,
+      "chg_24h": 553.72,
+      "x_mindshare_score": 0.0,
+      "fundamental_score": 0.0,
+      "score": 73.9,
+      "peak_roi_pct": 31.15,
+      "max_drawdown_pct": -30.58,
+      "realized_roi_pct": -30.58,
+      "partial_tp_taken": false,
+      "close_reason": "stop_loss",
+      "root_cause": "exit_too_late_mfe",
+      "found_at": "2026-12-25 18:45",
+      "closed_at": "2026-12-25 21:15"
     }
   ]
 }
