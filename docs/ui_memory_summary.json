@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-25 13:00",
+  "updated_at": "2026-12-25 13:10",
   "stats": {
     "cases_count": 131,
     "rejections_count": 1500,
@@ -505,42 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "PLAY",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 117.115,
-      "chg_7d": 0.0,
-      "pool_age_hours": 28.270040378570556,
-      "stage": "hot_timing",
-      "detail": "1h真实买盘占比偏弱(40.8% < 54.8%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 00:04"
-    },
-    {
-      "symbol": "SKYNET",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 4079.137,
-      "chg_7d": 0.0,
-      "pool_age_hours": 27.106234259208044,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +189514.9%, 5m加速 1.1x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 06:03"
-    },
-    {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 2.93,
-      "chg_7d": 175.13,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 06:03"
-    },
-    {
       "symbol": "SKYNET",
       "chain": "eth",
       "track_lane": "hot",
@@ -647,6 +611,42 @@
       "detail": "6h深跌崩盘(-58.9%)，拒绝接飞刀",
       "had_x_signal": false,
       "recorded_at": "2026-12-25 12:03"
+    },
+    {
+      "symbol": "GRINCHMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 5009.302,
+      "chg_7d": 0.0,
+      "pool_age_hours": 28.278949533171122,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +4164.2%, 5m加速 0.8x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 13:10"
+    },
+    {
+      "symbol": "KM",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 285.873,
+      "chg_7d": 0.0,
+      "pool_age_hours": 17786.14894954999,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +296.4%, 5m加速 1.6x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 13:10"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 1.33,
+      "chg_7d": 159.23,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-25 13:10"
     }
   ]
 }
