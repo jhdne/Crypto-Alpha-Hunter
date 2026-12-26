@@ -379,10 +379,9 @@
       "score": 77.4,
       "found_at": "2026-12-26 09:45",
       "recommended_price": 1482.71,
-      "live_price": 1466.54,
+      "live_price": 1468.18,
       "peak_price": 1482.71,
       "roi_history": [
-        -1.25,
         -1.25,
         -1.25,
         -1.71,
@@ -393,9 +392,10 @@
         -1.1,
         -1.1,
         -1.09,
-        -1.09
+        -1.09,
+        -0.98
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "stop_loss_pct": -25.0,
       "take_profit_pct": 50.0,
@@ -403,7 +403,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "ethereum:0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e@2026-12-26 09:45",
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -1.09,
+      "live_roi_pct": -0.98,
       "max_drawdown_pct": -1.83,
       "closed_at": "",
       "closed_price": 0.0,
@@ -411,7 +411,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -1.09,
+      "effective_roi_pct": -0.98,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -2022,7 +2022,7 @@
         0.55,
         0.55,
         0.55,
-        0.55,
+        -1.1,
         -1.1,
         -1.1,
         -1.1,
@@ -3565,7 +3565,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-26 20:41:44 (UTC+8)",
+  "updated_at": "2026-12-26 20:45",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -3961,12 +3961,12 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 127,
-      "blacklist_or_dup": 9,
-      "mc_liq": 81,
-      "timing": 37,
+      "raw": 111,
+      "blacklist_or_dup": 20,
+      "mc_liq": 63,
+      "timing": 27,
       "security": 0,
-      "ai_veto": 0,
+      "ai_veto": 1,
       "selected": 0
     },
     "value": {
@@ -3979,7 +3979,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-26 20:30"
+    "updated_at": "2026-12-26 20:45"
   },
   "schema_version": 10,
   "hot_tracks": [
