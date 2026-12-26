@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-27 05:00",
-  "total_closed_ever": 44,
+  "updated_at": "2026-12-27 05:15",
+  "total_closed_ever": 45,
   "lane_counts": {
-    "hot": 44,
+    "hot": 45,
     "value": 0
   },
   "trades": [
@@ -1282,6 +1282,35 @@
       "root_cause": "partial_and_trail_win",
       "found_at": "2026-12-26 23:15",
       "closed_at": "2026-12-27 02:30"
+    },
+    {
+      "trade_id": "base:0x9cb41fd9dc6891bae8187029461bfaadf6cc0c69@2026-12-27 02:31",
+      "key": "base:0x9cb41fd9dc6891bae8187029461bfaadf6cc0c69",
+      "symbol": "NOICE",
+      "chain": "base",
+      "track_lane": "hot",
+      "cohort_version": 10,
+      "project_type": "⚡ 热点脉冲",
+      "track": "Base链热点追踪",
+      "entry_timing": "🟢 首波回踩接力",
+      "mc_wan": 165.05,
+      "liq_wan": 26.97,
+      "buy_ratio": 55.1,
+      "buy_ratio_1h": 56.0,
+      "vol_accel_5m": 3.06,
+      "chg_1h": 11.66,
+      "chg_24h": 15.79,
+      "x_mindshare_score": 0.0,
+      "fundamental_score": 0.0,
+      "score": 85.3,
+      "peak_roi_pct": 0.0,
+      "max_drawdown_pct": -20.02,
+      "realized_roi_pct": -20.02,
+      "partial_tp_taken": false,
+      "close_reason": "stop_loss",
+      "root_cause": "false_breakout",
+      "found_at": "2026-12-27 02:31",
+      "closed_at": "2026-12-27 05:15"
     }
   ]
 }
