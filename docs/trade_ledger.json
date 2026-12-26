@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-26 10:30",
-  "total_closed_ever": 40,
+  "updated_at": "2026-12-26 10:45",
+  "total_closed_ever": 41,
   "lane_counts": {
-    "hot": 40,
+    "hot": 41,
     "value": 0
   },
   "trades": [
@@ -1166,6 +1166,35 @@
       "root_cause": "false_breakout",
       "found_at": "2026-12-26 01:00",
       "closed_at": "2026-12-26 05:30"
+    },
+    {
+      "trade_id": "bsc:0x69c98386f337109d5e3afc734a8c07c4251f6666@2026-12-24 22:45",
+      "key": "bsc:0x69c98386f337109d5e3afc734a8c07c4251f6666",
+      "symbol": "RATS",
+      "chain": "bsc",
+      "track_lane": "hot",
+      "cohort_version": 10,
+      "project_type": "⚡ 热点脉冲",
+      "track": "Bsc热点追踪",
+      "entry_timing": "⚡ 5m放量起爆",
+      "mc_wan": 83.35,
+      "liq_wan": 14.61,
+      "buy_ratio": 64.3,
+      "buy_ratio_1h": 54.8,
+      "vol_accel_5m": 3.44,
+      "chg_1h": 1.44,
+      "chg_24h": 16.57,
+      "x_mindshare_score": 0.0,
+      "fundamental_score": 0.0,
+      "score": 84.6,
+      "peak_roi_pct": 4.42,
+      "max_drawdown_pct": -8.25,
+      "realized_roi_pct": -3.45,
+      "partial_tp_taken": false,
+      "close_reason": "time_expiry",
+      "root_cause": "false_breakout",
+      "found_at": "2026-12-24 22:45",
+      "closed_at": "2026-12-26 10:45"
     }
   ]
 }
