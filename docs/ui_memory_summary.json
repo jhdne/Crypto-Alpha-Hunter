@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-27 05:30",
+  "updated_at": "2026-12-27 05:33",
   "stats": {
     "cases_count": 138,
     "rejections_count": 932,
@@ -505,42 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 4.22,
-      "chg_7d": 164.59,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-26 12:04"
-    },
-    {
-      "symbol": "ASTERMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 554.814,
-      "chg_7d": 0.0,
-      "pool_age_hours": 33.38936417731974,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +269588.6%, 5m加速 0.5x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-26 13:09"
-    },
-    {
-      "symbol": "RIZOMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 425.753,
-      "chg_7d": 0.0,
-      "pool_age_hours": 47.896030821137956,
-      "stage": "hot_timing",
-      "detail": "6h深跌崩盘(-34.9%)，拒绝接飞刀",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-26 13:09"
-    },
-    {
       "symbol": "JELLYT",
       "chain": "solana",
       "track_lane": "hot",
@@ -647,6 +611,42 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-27 00:02"
+    },
+    {
+      "symbol": "SAIRI",
+      "chain": "base",
+      "track_lane": "hot",
+      "chg_24h": 268.892,
+      "chg_7d": 0.0,
+      "pool_age_hours": 7827.798932335907,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(33.3% < 55.6%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-27 05:32"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": -14.23,
+      "chg_7d": 144.63,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-27 05:32"
+    },
+    {
+      "symbol": "DEXDATA",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 109.952,
+      "chg_7d": 0.0,
+      "pool_age_hours": 720.1300434675481,
+      "stage": "hot_timing",
+      "detail": "疑似微额机器人刷单(1h均笔$23.0 < $25)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-27 05:32"
     }
   ]
 }
