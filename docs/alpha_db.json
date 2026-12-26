@@ -246,10 +246,10 @@
       "catalyst": "Eth链热点，资金共振",
       "found_at": "2026-12-26 12:30",
       "recommended_price": 0.00294630321179797,
-      "live_price": 0.003180333896,
-      "peak_price": 0.003180333896,
-      "peak_roi_pct": 7.94,
-      "live_roi_pct": 7.94,
+      "live_price": 0.003362599993,
+      "peak_price": 0.003362599993,
+      "peak_roi_pct": 14.13,
+      "live_roi_pct": 14.13,
       "max_drawdown_pct": -17.07,
       "roi_history": [
         0.0,
@@ -261,7 +261,8 @@
         1.56,
         -10.06,
         -6.46,
-        7.94
+        7.94,
+        14.13
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -276,7 +277,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 7.94,
+      "effective_roi_pct": 14.13,
       "turnover_24h": 38.5,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -390,7 +391,7 @@
         -0.39,
         -0.39,
         -0.39,
-        -0.39,
+        -0.97,
         -0.97,
         -0.97
       ],
@@ -1112,13 +1113,12 @@
       "catalyst": "链上资金共振，成熟池动量强",
       "found_at": "2026-12-25 05:30",
       "recommended_price": 0.0021915649152261323,
-      "live_price": 0.0021,
+      "live_price": 0.002122,
       "peak_price": 0.002379,
       "peak_roi_pct": 8.55,
-      "live_roi_pct": -4.18,
+      "live_roi_pct": -3.17,
       "max_drawdown_pct": -7.19,
       "roi_history": [
-        -5.41,
         -6.28,
         -6.28,
         -5.91,
@@ -1129,7 +1129,8 @@
         -3.72,
         -6.23,
         -4.82,
-        -4.18
+        -4.18,
+        -3.17
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -1144,7 +1145,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -4.18,
+      "effective_roi_pct": -3.17,
       "turnover_24h": 18.4,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -2014,8 +2015,8 @@
       "live_price": 0.01832,
       "peak_price": 0.01892,
       "roi_history": [
-        1.54,
         0.49,
+        0.55,
         0.55,
         0.55,
         0.55,
@@ -3568,7 +3569,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-26 14:45",
+  "updated_at": "2026-12-26 15:00",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -3964,12 +3965,12 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 71,
+      "raw": 93,
       "blacklist_or_dup": 15,
-      "mc_liq": 38,
-      "timing": 18,
+      "mc_liq": 60,
+      "timing": 17,
       "security": 0,
-      "ai_veto": 0,
+      "ai_veto": 1,
       "selected": 0
     },
     "value": {
@@ -3982,7 +3983,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-26 14:45"
+    "updated_at": "2026-12-26 15:00"
   },
   "schema_version": 10,
   "hot_tracks": [
