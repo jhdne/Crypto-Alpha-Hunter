@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-26 12:01",
+  "updated_at": "2026-12-26 12:04",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -4645,7 +4645,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -5235,42 +5235,6 @@
       "reject_stage": "mc_liq",
       "reject_reason": "市值($1.87万)或流动性($0.79万)超出当前闸门",
       "rejected_at": "2026-12-19 12:11"
-    },
-    {
-      "key": "solana:zgakjxln32emmrfzfvyrqo317ziuxjyaf1kcvsrpump",
-      "symbol": "WIBWOB",
-      "chain": "solana",
-      "contract": "zGakjxLn32EMmrFzfvYRqo317ziUxjyAf1kcvSRpump",
-      "price": 1.232e-05,
-      "mc_wan": 1.23,
-      "liq_wan": 0.62,
-      "chg_1h": -50.75,
-      "chg_6h": -50.75,
-      "chg_24h": -50.75,
-      "pool_age_hours": 0.4,
-      "x_mindshare_score": 23.4,
-      "quant_score": 0.0,
-      "reject_stage": "mc_liq",
-      "reject_reason": "市值($1.23万)或流动性($0.62万)超出当前闸门",
-      "rejected_at": "2026-12-19 12:03"
-    },
-    {
-      "key": "solana:asgwu54jeadylyptv34zcwv2rrg2jvmg2nwtlsxgzme7",
-      "symbol": "SANTA",
-      "chain": "solana",
-      "contract": "ASGwu54JEadYLyPtV34zCWv2RRg2JVMg2NWTLsXgzMe7",
-      "price": 2.3578983111170363e-05,
-      "mc_wan": 2.36,
-      "liq_wan": 2.34,
-      "chg_1h": 16.65,
-      "chg_6h": 16.65,
-      "chg_24h": 16.65,
-      "pool_age_hours": 0.2,
-      "x_mindshare_score": 0.0,
-      "quant_score": 0.0,
-      "reject_stage": "mc_liq",
-      "reject_reason": "市值($2.36万)或流动性($2.34万)超出当前闸门",
-      "rejected_at": "2026-12-19 12:03"
     },
     {
       "key": "ethereum:0xf3ed488ea4cbe7454349ae8014826c8c445adee7",
@@ -31030,54 +30994,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "INIT",
-      "chain": "coingecko",
-      "track_lane": "value",
-      "chg_24h": 9.11,
-      "chg_7d": 132.89,
-      "pool_age_hours": 48.0,
-      "stage": "discovery_gap",
-      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 12:44"
-    },
-    {
-      "symbol": "ULTIMATE",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 747.358,
-      "chg_7d": 0.0,
-      "pool_age_hours": 26.778146968219016,
-      "stage": "hot_timing",
-      "detail": "1h垂直爆拉过猛(+86.4% > +45%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 18:04"
-    },
-    {
-      "symbol": "WORK",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 404.887,
-      "chg_7d": 0.0,
-      "pool_age_hours": 25.491453092429374,
-      "stage": "hot_timing",
-      "detail": "6h深跌崩盘(-20.1%)，拒绝接飞刀",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 18:04"
-    },
-    {
-      "symbol": "INIT",
-      "chain": "coingecko",
-      "track_lane": "value",
-      "chg_24h": 9.78,
-      "chg_7d": 150.8,
-      "pool_age_hours": 48.0,
-      "stage": "discovery_gap",
-      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-21 18:04"
-    },
-    {
       "symbol": "FRAX",
       "chain": "coingecko",
       "track_lane": "value",
@@ -32468,6 +32384,54 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-26 06:38"
+    },
+    {
+      "symbol": "ASTERMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 560.686,
+      "chg_7d": 0.0,
+      "pool_age_hours": 32.31551278809707,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +269588.6%, 5m加速 0.5x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-26 12:04"
+    },
+    {
+      "symbol": "JELLYT",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 371.911,
+      "chg_7d": 0.0,
+      "pool_age_hours": 24.921346133616236,
+      "stage": "hot_timing",
+      "detail": "6h深跌崩盘(-42.5%)，拒绝接飞刀",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-26 12:04"
+    },
+    {
+      "symbol": "RIZOMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 286.592,
+      "chg_7d": 0.0,
+      "pool_age_hours": 46.82217943959766,
+      "stage": "hot_timing",
+      "detail": "6h深跌崩盘(-24.3%)，拒绝接飞刀",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-26 12:04"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 4.22,
+      "chg_7d": 164.59,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-26 12:04"
     }
   ]
 }
