@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-26 18:45",
-  "total_closed_ever": 42,
+  "updated_at": "2026-12-26 19:00",
+  "total_closed_ever": 43,
   "lane_counts": {
-    "hot": 42,
+    "hot": 43,
     "value": 0
   },
   "trades": [
@@ -1224,6 +1224,35 @@
       "root_cause": "false_breakout",
       "found_at": "2026-12-25 05:30",
       "closed_at": "2026-12-26 17:30"
+    },
+    {
+      "trade_id": "eth:0x34f20855911cc65b3f763bfaa6748207966b423e@2026-12-26 12:30",
+      "key": "eth:0x34f20855911cc65b3f763bfaa6748207966b423e",
+      "symbol": "GRINCHMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "cohort_version": 10,
+      "project_type": "⚡ 热点脉冲",
+      "track": "Eth链热点早期发酵",
+      "entry_timing": "🟢 首波回踩接力",
+      "mc_wan": 293.38,
+      "liq_wan": 13.4,
+      "buy_ratio": 62.4,
+      "buy_ratio_1h": 55.8,
+      "vol_accel_5m": 1.65,
+      "chg_1h": 8.87,
+      "chg_24h": 89.19,
+      "x_mindshare_score": 0.0,
+      "fundamental_score": 0.0,
+      "score": 73.1,
+      "peak_roi_pct": 90.11,
+      "max_drawdown_pct": -17.07,
+      "realized_roi_pct": 54.89,
+      "partial_tp_taken": true,
+      "close_reason": "trailing_take_profit",
+      "root_cause": "partial_and_trail_win",
+      "found_at": "2026-12-26 12:30",
+      "closed_at": "2026-12-26 19:00"
     }
   ]
 }
