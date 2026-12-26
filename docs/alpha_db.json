@@ -132,15 +132,15 @@
       "catalyst": "Base链资金共振，成熟池动量强",
       "found_at": "2026-12-27 02:31",
       "recommended_price": 1.78417621324597e-05,
-      "live_price": 1.659e-05,
+      "live_price": 1.658e-05,
       "peak_price": 1.78417621324597e-05,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -7.02,
-      "max_drawdown_pct": -7.02,
+      "live_roi_pct": -7.07,
+      "max_drawdown_pct": -7.07,
       "roi_history": [
         0.0,
         -7.02,
-        -7.02
+        -7.07
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -155,7 +155,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -7.02,
+      "effective_roi_pct": -7.07,
       "turnover_24h": 109.2,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -341,10 +341,10 @@
       "catalyst": "Base链资金共振",
       "found_at": "2026-12-26 23:15",
       "recommended_price": 0.00834268009344981,
-      "live_price": 0.008739,
+      "live_price": 0.008732,
       "peak_price": 0.008796,
       "peak_roi_pct": 5.43,
-      "live_roi_pct": 4.75,
+      "live_roi_pct": 4.67,
       "max_drawdown_pct": 0.0,
       "roi_history": [
         3.06,
@@ -358,7 +358,7 @@
         2.82,
         2.54,
         3.28,
-        4.75
+        4.67
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -373,7 +373,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 4.75,
+      "effective_roi_pct": 4.67,
       "turnover_24h": 47.4,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -449,10 +449,10 @@
       "catalyst": "Solana链上资金共振",
       "found_at": "2026-12-26 21:30",
       "recommended_price": 0.0013246902611573285,
-      "live_price": 0.00141,
+      "live_price": 0.001404,
       "peak_price": 0.001581,
       "peak_roi_pct": 19.35,
-      "live_roi_pct": 6.44,
+      "live_roi_pct": 5.99,
       "max_drawdown_pct": 0.0,
       "roi_history": [
         14.14,
@@ -466,7 +466,7 @@
         1.46,
         4.63,
         6.14,
-        6.44
+        5.99
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -481,7 +481,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 6.44,
+      "effective_roi_pct": 5.99,
       "turnover_24h": 42.9,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -2221,7 +2221,7 @@
       "score": 77.8,
       "found_at": "2026-12-24 03:30",
       "recommended_price": 0.01822,
-      "live_price": 0.01843,
+      "live_price": 0.01853,
       "peak_price": 0.01892,
       "roi_history": [
         1.15,
@@ -2235,9 +2235,9 @@
         1.15,
         1.15,
         1.15,
-        1.15
+        1.7
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "stop_loss_pct": -25.0,
       "take_profit_pct": 50.0,
@@ -2245,7 +2245,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "solana:mndefzgvmt87ueuhvvu9vctqsap5b3ftgpshuupa5ey@2026-12-24 03:30",
       "peak_roi_pct": 3.84,
-      "live_roi_pct": 1.15,
+      "live_roi_pct": 1.7,
       "max_drawdown_pct": -3.35,
       "closed_at": "",
       "closed_price": 0.0,
@@ -2253,7 +2253,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 1.15,
+      "effective_roi_pct": 1.7,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -3639,7 +3639,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2026-12-27 03:00",
+  "updated_at": "2026-12-27 03:01",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -4035,12 +4035,12 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 113,
-      "blacklist_or_dup": 23,
+      "raw": 122,
+      "blacklist_or_dup": 26,
       "mc_liq": 69,
-      "timing": 21,
+      "timing": 26,
       "security": 0,
-      "ai_veto": 0,
+      "ai_veto": 1,
       "selected": 0
     },
     "value": {
@@ -4053,7 +4053,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-27 03:00"
+    "updated_at": "2026-12-27 03:01"
   },
   "schema_version": 10,
   "hot_tracks": [
