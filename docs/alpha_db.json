@@ -279,6 +279,7 @@
         0.0,
         0.0,
         0.0,
+        -0.03,
         -0.03
       ],
       "trend_status": "窄幅震荡",
@@ -1108,13 +1109,12 @@
       "catalyst": "链上资金共振，成熟池动量强",
       "found_at": "2026-12-25 05:30",
       "recommended_price": 0.0021915649152261323,
-      "live_price": 0.00213,
+      "live_price": 0.002034,
       "peak_price": 0.002379,
       "peak_roi_pct": 8.55,
-      "live_roi_pct": -2.81,
-      "max_drawdown_pct": -2.81,
+      "live_roi_pct": -7.19,
+      "max_drawdown_pct": -7.19,
       "roi_history": [
-        3.53,
         2.53,
         0.84,
         0.93,
@@ -1125,7 +1125,8 @@
         -0.89,
         -1.99,
         -1.08,
-        -2.81
+        -2.81,
+        -7.19
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -1140,7 +1141,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -2.81,
+      "effective_roi_pct": -7.19,
       "turnover_24h": 18.4,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -2010,7 +2011,7 @@
       "live_price": 0.01829,
       "peak_price": 0.01892,
       "roi_history": [
-        2.41,
+        0.38,
         0.38,
         0.38,
         0.38,
@@ -3568,7 +3569,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-26 10:45",
+  "updated_at": "2026-12-26 10:51",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -3964,9 +3965,9 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 115,
+      "raw": 118,
       "blacklist_or_dup": 2,
-      "mc_liq": 79,
+      "mc_liq": 82,
       "timing": 34,
       "security": 0,
       "ai_veto": 0,
@@ -3976,13 +3977,13 @@
       "watchlist_checked": 0,
       "watchlist_promoted": 0,
       "raw": 24,
-      "mc_liq_age": 7,
-      "fundamental_fail": 1,
-      "deep_ai_fail": 3,
-      "added_to_watchlist": 1,
+      "mc_liq_age": 6,
+      "fundamental_fail": 2,
+      "deep_ai_fail": 4,
+      "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-26 10:45"
+    "updated_at": "2026-12-26 10:51"
   },
   "schema_version": 10,
   "hot_tracks": [
