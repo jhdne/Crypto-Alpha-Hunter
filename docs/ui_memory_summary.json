@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-26 20:30",
+  "updated_at": "2026-12-26 20:41",
   "stats": {
     "cases_count": 137,
-    "rejections_count": 1150,
+    "rejections_count": 1140,
     "missed_alpha_count": 120,
     "v10_active_playbooks": 0,
     "legacy_isolated_playbooks": 30
@@ -505,30 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 6.78,
-      "chg_7d": 185.96,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-26 06:38"
-    },
-    {
-      "symbol": "ASTERMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 560.686,
-      "chg_7d": 0.0,
-      "pool_age_hours": 32.31551278809707,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +269588.6%, 5m加速 0.5x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-26 12:04"
-    },
-    {
       "symbol": "JELLYT",
       "chain": "solana",
       "track_lane": "hot",
@@ -647,6 +623,30 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-26 18:04"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": -2.28,
+      "chg_7d": 160.88,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-26 20:41"
+    },
+    {
+      "symbol": "ASTERMAS",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 132.287,
+      "chg_7d": 0.0,
+      "pool_age_hours": 40.9292338959376,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +269588.6%, 5m加速 0.5x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-26 20:41"
     }
   ]
 }
