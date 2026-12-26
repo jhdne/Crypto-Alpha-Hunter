@@ -245,13 +245,12 @@
       "catalyst": "Eth链热点，资金共振",
       "found_at": "2026-12-26 12:30",
       "recommended_price": 0.00294630321179797,
-      "live_price": 0.004879618057,
-      "peak_price": 0.004879618057,
-      "peak_roi_pct": 65.62,
-      "live_roi_pct": 65.62,
+      "live_price": 0.005340259999,
+      "peak_price": 0.005340259999,
+      "peak_roi_pct": 81.25,
+      "live_roi_pct": 81.25,
       "max_drawdown_pct": -17.07,
       "roi_history": [
-        16.31,
         17.05,
         8.23,
         -4.29,
@@ -262,7 +261,8 @@
         45.96,
         48.63,
         45.36,
-        65.62
+        65.62,
+        81.25
       ],
       "trend_status": "🚀 已止盈半仓·追踪中",
       "status": "open",
@@ -277,7 +277,7 @@
       "close_reason": "",
       "partial_tp_taken": true,
       "partial_tp_roi_pct": 45.96,
-      "effective_roi_pct": 55.79,
+      "effective_roi_pct": 63.61,
       "turnover_24h": 38.5,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -384,9 +384,9 @@
       "roi_history": [
         -0.97,
         -0.97,
-        -0.97,
         -1.17,
         -1.17,
+        -1.25,
         -1.25,
         -1.25,
         -1.25,
@@ -3565,7 +3565,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-26 18:04:52 (UTC+8)",
+  "updated_at": "2026-12-26 18:15",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -3961,10 +3961,10 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 89,
-      "blacklist_or_dup": 16,
-      "mc_liq": 54,
-      "timing": 19,
+      "raw": 93,
+      "blacklist_or_dup": 10,
+      "mc_liq": 55,
+      "timing": 28,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -3979,7 +3979,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-26 18:00"
+    "updated_at": "2026-12-26 18:15"
   },
   "schema_version": 10,
   "hot_tracks": [
