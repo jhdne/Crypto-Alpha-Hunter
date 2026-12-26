@@ -383,7 +383,6 @@
       "peak_price": 1482.71,
       "roi_history": [
         -1.25,
-        -1.25,
         -1.71,
         -1.59,
         -1.83,
@@ -393,9 +392,10 @@
         -1.1,
         -1.09,
         -1.09,
+        -0.98,
         -0.98
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "stop_loss_pct": -25.0,
       "take_profit_pct": 50.0,
@@ -2021,7 +2021,7 @@
         0.55,
         0.55,
         0.55,
-        0.55,
+        -1.1,
         -1.1,
         -1.1,
         -1.1,
@@ -3565,7 +3565,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-26 20:45",
+  "updated_at": "2026-12-26 21:01",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -3961,12 +3961,12 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 111,
-      "blacklist_or_dup": 20,
-      "mc_liq": 63,
-      "timing": 27,
-      "security": 0,
-      "ai_veto": 1,
+      "raw": 93,
+      "blacklist_or_dup": 13,
+      "mc_liq": 54,
+      "timing": 25,
+      "security": 1,
+      "ai_veto": 0,
       "selected": 0
     },
     "value": {
@@ -3979,7 +3979,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-26 20:45"
+    "updated_at": "2026-12-26 21:01"
   },
   "schema_version": 10,
   "hot_tracks": [
