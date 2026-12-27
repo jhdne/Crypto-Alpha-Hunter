@@ -6,11 +6,11 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (捕获 14 条情报 / 20 个真协议线索)"
+      "msg": "正常 (捕获 13 条情报 / 20 个真协议线索)"
     },
     "llm": {
       "ok": true,
-      "msg": "正常 (glm/glm-4-flash)"
+      "msg": "正常 (多模型在线)"
     },
     "feishu": {
       "ok": false,
@@ -27,55 +27,24 @@
   },
   "keywords": [
     {
-      "keyword": "TimeFi",
-      "word": "TimeFi",
-      "heat": 92,
-      "reason": "板块量能放大，资金净流入"
-    },
-    {
-      "keyword": "Bittensor Subnets",
-      "word": "Bittensor Subnets",
-      "heat": 90,
-      "reason": "板块量能放大，资金净流入"
-    },
-    {
-      "keyword": "AI Meme",
-      "word": "AI Meme",
-      "heat": 88,
-      "reason": "板块量能放大，资金净流入"
-    },
-    {
-      "keyword": "AI Applications",
-      "word": "AI Applications",
-      "heat": 86,
-      "reason": "板块量能放大，资金净流入"
-    },
-    {
-      "keyword": "Cat-Themed",
-      "word": "Cat-Themed",
-      "heat": 84,
-      "reason": "板块量能放大，资金净流入"
-    },
-    {
-      "keyword": "Entertainment",
-      "word": "Entertainment",
-      "heat": 82,
-      "reason": "板块量能放大，资金净流入"
+      "keyword": "ai agent",
+      "word": "ai agent",
+      "heat": 95,
+      "reason": "具体链上热词与催化方向"
     }
   ],
   "vc_news": [
-    "[全网热搜飙升] Bittensor($TAO), XRP($XRP), Venice Token($VVV), Bitway($BTW), Sui($SUI), Bitcoin($BTC), Injective($INJ), Lighter($LIT)",
+    "[全网热搜飙升] Bittensor($TAO), Ondo($ONDO), Venice Token($VVV), Hyperliquid($HYPE), XRP($XRP), Shiba Inu($SHIB), Solana($SOL), Lighter($LIT)",
     "[链上TVL异动] Chainflip AMM ($FLIP, Dexs) TVL 7日 +171.1% 至 $2.6M",
     "[链上TVL异动] Strike Finance Perpetuals ($STRIKE, Derivatives) TVL 7日 +124.8% 至 $3.4M",
     "[链上TVL异动] Marinade Select ($MNDE, Staking Pool) TVL 7日 +56.4% 至 $92.2M",
     "[链上TVL异动] Zyfai ($ZFI, AI Agents) TVL 7日 +44.7% 至 $8.6M",
     "[协议营收飙升] THORChain DEX 24h协议营收 $194,604 (7日增长 +553.6%)",
     "[协议营收飙升] Frankencoin 24h协议营收 $33,894 (7日增长 +999%+)",
-    "[协议营收飙升] Exactly 24h协议营收 $29,026 (7日增长 +999%+)",
+    "[协议营收飙升] Exactly 24h协议营收 $29,070 (7日增长 +999%+)",
     "[协议营收飙升] pump.fun Perps 24h协议营收 $17,863 (7日增长 +999%+)",
     "[媒体快讯] 韩国央行2027年政策报告首提AI网络攻击风险，转向存款代币",
     "[媒体快讯] 数据：USDC占Solana链上稳定币总市值的48.64%，近30天市值减少3.62亿美元",
-    "[媒体快讯] OpenAI 完成 Plus 用户额度重置，明日将再次重置",
     "[媒体快讯] Lido operator Launchnodes to exit Ethereum validators following security breach",
     "[媒体快讯] Bitcoin went mainstream, but can it stay revolutionary?"
   ],
@@ -83,113 +52,113 @@
     {
       "id": "timefi",
       "name": "TimeFi",
-      "source": "热点爆发",
-      "change_24h": 12.12,
-      "reason": "板块量价强势轮动",
+      "source": "当前已爆发赛道",
+      "change_24h": 11.8,
+      "reason": "24小时涨幅显著，成交额较高，表明市场关注度与交易活跃度强",
       "status": "已批准",
       "赛道ID": "timefi",
       "赛道名称": "TimeFi",
-      "发现来源": "热点爆发",
-      "24h涨幅(%)": 12.12,
-      "AI赛道简评": "板块量价强势轮动",
+      "发现来源": "当前已爆发赛道",
+      "24h涨幅(%)": 11.8,
+      "AI赛道简评": "24小时涨幅显著，成交额较高，表明市场关注度与交易活跃度强",
       "人工状态": "允许深挖"
     },
     {
       "id": "bittensor-subnets",
       "name": "Bittensor Subnets",
-      "source": "热点爆发",
-      "change_24h": 5.7,
-      "reason": "板块量价强势轮动",
+      "source": "当前已爆发赛道",
+      "change_24h": 6.79,
+      "reason": "24小时涨幅较高，成交额较大，显示市场对其有较强兴趣",
       "status": "已批准",
       "赛道ID": "bittensor-subnets",
       "赛道名称": "Bittensor Subnets",
-      "发现来源": "热点爆发",
-      "24h涨幅(%)": 5.7,
-      "AI赛道简评": "板块量价强势轮动",
+      "发现来源": "当前已爆发赛道",
+      "24h涨幅(%)": 6.79,
+      "AI赛道简评": "24小时涨幅较高，成交额较大，显示市场对其有较强兴趣",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "robinhood-chain-meme",
+      "name": "Robinhood Chain Meme",
+      "source": "当前已爆发赛道",
+      "change_24h": 5.03,
+      "reason": "24小时涨幅较高，成交额较大，表明市场情绪积极",
+      "status": "已批准",
+      "赛道ID": "robinhood-chain-meme",
+      "赛道名称": "Robinhood Chain Meme",
+      "发现来源": "当前已爆发赛道",
+      "24h涨幅(%)": 5.03,
+      "AI赛道简评": "24小时涨幅较高，成交额较大，表明市场情绪积极",
       "人工状态": "允许深挖"
     },
     {
       "id": "ai-meme-coins",
       "name": "AI Meme",
-      "source": "热点爆发",
-      "change_24h": 4.78,
-      "reason": "板块量价强势轮动",
+      "source": "当前已爆发赛道",
+      "change_24h": 5.02,
+      "reason": "24小时涨幅较高，成交额较大，显示市场对其有较强兴趣",
       "status": "已批准",
       "赛道ID": "ai-meme-coins",
       "赛道名称": "AI Meme",
-      "发现来源": "热点爆发",
-      "24h涨幅(%)": 4.78,
-      "AI赛道简评": "板块量价强势轮动",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "ai-applications",
-      "name": "AI Applications",
-      "source": "热点爆发",
-      "change_24h": 3.5,
-      "reason": "板块量价强势轮动",
-      "status": "已批准",
-      "赛道ID": "ai-applications",
-      "赛道名称": "AI Applications",
-      "发现来源": "热点爆发",
-      "24h涨幅(%)": 3.5,
-      "AI赛道简评": "板块量价强势轮动",
+      "发现来源": "当前已爆发赛道",
+      "24h涨幅(%)": 5.02,
+      "AI赛道简评": "24小时涨幅较高，成交额较大，显示市场对其有较强兴趣",
       "人工状态": "允许深挖"
     },
     {
       "id": "leveraged-farming",
       "name": "Leveraged Farming",
-      "source": "热点爆发",
-      "change_24h": 24.95,
-      "reason": "TVL $167M (7d +24.9%) | 1个协议资金净流入 | 近期VC融资0笔",
+      "source": "资金潜伏赛道",
+      "change_24h": 25.5,
+      "reason": "TVL增长显著，显示资金流入，具备中周期价值埋伏潜力",
       "status": "已批准",
       "赛道ID": "leveraged-farming",
       "赛道名称": "Leveraged Farming",
-      "发现来源": "热点爆发",
-      "24h涨幅(%)": 24.95,
-      "AI赛道简评": "TVL $167M (7d +24.9%) | 1个协议资金净流入 | 近期VC融资0笔",
+      "发现来源": "资金潜伏赛道",
+      "24h涨幅(%)": 25.5,
+      "AI赛道简评": "TVL增长显著，显示资金流入，具备中周期价值埋伏潜力",
       "人工状态": "允许深挖"
     },
     {
       "id": "algo-stables",
       "name": "Algo-Stables",
-      "source": "热点爆发",
+      "source": "资金潜伏赛道",
       "change_24h": 18.6,
-      "reason": "TVL $23M (7d +18.6%) | 1个协议资金净流入 | 近期VC融资0笔",
+      "reason": "TVL增长显著，显示资金流入，具备中周期价值埋伏潜力",
       "status": "已批准",
       "赛道ID": "algo-stables",
       "赛道名称": "Algo-Stables",
-      "发现来源": "热点爆发",
+      "发现来源": "资金潜伏赛道",
       "24h涨幅(%)": 18.6,
-      "AI赛道简评": "TVL $23M (7d +18.6%) | 1个协议资金净流入 | 近期VC融资0笔",
+      "AI赛道简评": "TVL增长显著，显示资金流入，具备中周期价值埋伏潜力",
       "人工状态": "允许深挖"
     },
     {
       "id": "yield",
       "name": "Yield",
-      "source": "热点爆发",
-      "change_24h": 5.43,
-      "reason": "TVL $3466M (7d +5.4%) | 7个协议资金净流入 | 近期VC融资0笔",
+      "source": "资金潜伏赛道",
+      "change_24h": 5.5,
+      "reason": "TVL增长稳定，显示资金持续流入，具备中周期价值埋伏潜力",
       "status": "已批准",
       "赛道ID": "yield",
       "赛道名称": "Yield",
-      "发现来源": "热点爆发",
-      "24h涨幅(%)": 5.43,
-      "AI赛道简评": "TVL $3466M (7d +5.4%) | 7个协议资金净流入 | 近期VC融资0笔",
+      "发现来源": "资金潜伏赛道",
+      "24h涨幅(%)": 5.5,
+      "AI赛道简评": "TVL增长稳定，显示资金持续流入，具备中周期价值埋伏潜力",
       "人工状态": "允许深挖"
     },
     {
       "id": "rwa",
       "name": "RWA",
-      "source": "热点爆发",
-      "change_24h": 3.31,
-      "reason": "TVL $2255M (7d +3.3%) | 3个协议资金净流入 | 近期VC融资0笔",
+      "source": "资金潜伏赛道",
+      "change_24h": 3.3,
+      "reason": "TVL增长稳定，显示资金持续流入，具备中周期价值埋伏潜力",
       "status": "已批准",
       "赛道ID": "rwa",
       "赛道名称": "RWA",
-      "发现来源": "热点爆发",
-      "24h涨幅(%)": 3.31,
-      "AI赛道简评": "TVL $2255M (7d +3.3%) | 3个协议资金净流入 | 近期VC融资0笔",
+      "发现来源": "资金潜伏赛道",
+      "24h涨幅(%)": 3.3,
+      "AI赛道简评": "TVL增长稳定，显示资金持续流入，具备中周期价值埋伏潜力",
       "人工状态": "允许深挖"
     }
   ],
@@ -3693,13 +3662,13 @@
   ],
   "alert": {
     "title": "V10.1 双轨赛道与真协议线索雷达已更新",
-    "content": "热点赛道 5 个 | 潜力赛道 8 个 | 价值协议线索 20 个",
-    "time": "2026-12-27 12:04"
+    "content": "热点赛道 5 个 | 潜力赛道 5 个 | 价值协议线索 20 个",
+    "time": "2026-12-27 12:56"
   },
   "vc_And_news": [
     {
       "type": "热搜飙升",
-      "title": "全网热搜飙升: Bittensor($TAO), XRP($XRP), Venice Token($VVV), Bitway($BTW), Sui($SUI), Bitcoin($BTC), Injective($INJ), Lighter($LIT)"
+      "title": "全网热搜飙升: Bittensor($TAO), Ondo($ONDO), Venice Token($VVV), Hyperliquid($HYPE), XRP($XRP), Shiba Inu($SHIB), Solana($SOL), Lighter($LIT)"
     },
     {
       "type": "TVL异动",
@@ -3727,7 +3696,7 @@
     },
     {
       "type": "协议营收",
-      "title": "Exactly 24h协议营收 $29,026 (7日增长 +999%+)"
+      "title": "Exactly 24h协议营收 $29,070 (7日增长 +999%+)"
     },
     {
       "type": "协议营收",
@@ -3743,10 +3712,6 @@
     },
     {
       "type": "媒体快讯",
-      "title": "OpenAI 完成 Plus 用户额度重置，明日将再次重置"
-    },
-    {
-      "type": "媒体快讯",
       "title": "Lido operator Launchnodes to exit Ethereum validators following security breach"
     },
     {
@@ -3756,43 +3721,13 @@
   ],
   "hot_keywords": [
     {
-      "keyword": "TimeFi",
-      "word": "TimeFi",
-      "heat": 92,
-      "reason": "板块量能放大，资金净流入"
-    },
-    {
-      "keyword": "Bittensor Subnets",
-      "word": "Bittensor Subnets",
-      "heat": 90,
-      "reason": "板块量能放大，资金净流入"
-    },
-    {
-      "keyword": "AI Meme",
-      "word": "AI Meme",
-      "heat": 88,
-      "reason": "板块量能放大，资金净流入"
-    },
-    {
-      "keyword": "AI Applications",
-      "word": "AI Applications",
-      "heat": 86,
-      "reason": "板块量能放大，资金净流入"
-    },
-    {
-      "keyword": "Cat-Themed",
-      "word": "Cat-Themed",
-      "heat": 84,
-      "reason": "板块量能放大，资金净流入"
-    },
-    {
-      "keyword": "Entertainment",
-      "word": "Entertainment",
-      "heat": 82,
-      "reason": "板块量能放大，资金净流入"
+      "keyword": "ai agent",
+      "word": "ai agent",
+      "heat": 95,
+      "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2026-12-27 12:45",
+  "updated_at": "2026-12-27 12:56:27 (UTC+8)",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -3810,7 +3745,7 @@
     "best_pick": "$SOLC (+80.3%)",
     "worst_pick": "$RATTLE (-54.0%)",
     "attribution_summary": "⚡ 热点轨: 45笔, 胜率22.5%, MFE27.5%, 期望-5.0% | 🏛️ 价值轨: 0笔, 胜率0.0%, MFE0.0%, 期望+0.0%",
-    "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: hot_timing:3个） | 错失标的主要因断点包括量能不足、买盘占比偏弱、微额机器人刷单等，改进方向为加强量能监控和买盘分析。",
+    "missed_alpha_summary": "捕获 3 个>24h币龄翻倍漏网热点（断点分布: hot_timing:3个） | 错失标的主要因断点在1小时真实买盘占比和量能不足，改进方向为关注买盘占比和量能，豁免深洗盘拦截。",
     "best_generation": 1,
     "best_expectancy_pct": 0.0,
     "consecutive_degradations": 0,
@@ -4223,127 +4158,79 @@
     {
       "id": "timefi",
       "name": "TimeFi",
-      "source": "热点爆发",
-      "change_24h": 12.12,
-      "reason": "板块量价强势轮动"
+      "source": "当前已爆发赛道",
+      "change_24h": 11.8,
+      "reason": "24小时涨幅显著，成交额较高，表明市场关注度与交易活跃度强"
     },
     {
       "id": "bittensor-subnets",
       "name": "Bittensor Subnets",
-      "source": "热点爆发",
-      "change_24h": 5.7,
-      "reason": "板块量价强势轮动"
+      "source": "当前已爆发赛道",
+      "change_24h": 6.79,
+      "reason": "24小时涨幅较高，成交额较大，显示市场对其有较强兴趣"
+    },
+    {
+      "id": "robinhood-chain-meme",
+      "name": "Robinhood Chain Meme",
+      "source": "当前已爆发赛道",
+      "change_24h": 5.03,
+      "reason": "24小时涨幅较高，成交额较大，表明市场情绪积极"
     },
     {
       "id": "ai-meme-coins",
       "name": "AI Meme",
-      "source": "热点爆发",
-      "change_24h": 4.78,
-      "reason": "板块量价强势轮动"
+      "source": "当前已爆发赛道",
+      "change_24h": 5.02,
+      "reason": "24小时涨幅较高，成交额较大，显示市场对其有较强兴趣"
     },
     {
       "id": "ai-applications",
       "name": "AI Applications",
-      "source": "热点爆发",
-      "change_24h": 3.5,
-      "reason": "板块量价强势轮动"
-    },
-    {
-      "id": "cat-themed-coins",
-      "name": "Cat-Themed",
-      "source": "热点爆发",
-      "change_24h": 2.61,
-      "reason": "板块量价强势轮动"
+      "source": "当前已爆发赛道",
+      "change_24h": 3.66,
+      "reason": "24小时涨幅较高，成交额较大，表明市场关注度较高"
     }
   ],
   "potential_tracks": [
     {
       "id": "leveraged-farming",
       "name": "Leveraged Farming",
-      "stage": "资金加速",
-      "tvl_m": 167.0,
-      "tvl_change_7d": 24.95,
-      "rising_protocols": 1,
-      "vc_deals_recent": 0,
-      "potential_score": 87.4,
-      "reason": "TVL $167M (7d +24.9%) | 1个协议资金净流入 | 近期VC融资0笔"
+      "source": "资金潜伏赛道",
+      "stage": "资金潜伏",
+      "tvl_change_7d": 25.5,
+      "reason": "TVL增长显著，显示资金流入，具备中周期价值埋伏潜力"
     },
     {
       "id": "algo-stables",
       "name": "Algo-Stables",
-      "stage": "资金加速",
-      "tvl_m": 23.1,
+      "source": "资金潜伏赛道",
+      "stage": "资金潜伏",
       "tvl_change_7d": 18.6,
-      "rising_protocols": 1,
-      "vc_deals_recent": 0,
-      "potential_score": 78.5,
-      "reason": "TVL $23M (7d +18.6%) | 1个协议资金净流入 | 近期VC融资0笔"
+      "reason": "TVL增长显著，显示资金流入，具备中周期价值埋伏潜力"
     },
     {
       "id": "yield",
       "name": "Yield",
-      "stage": "潜伏蓄势",
-      "tvl_m": 3466.2,
-      "tvl_change_7d": 5.43,
-      "rising_protocols": 7,
-      "vc_deals_recent": 0,
-      "potential_score": 75.1,
-      "reason": "TVL $3466M (7d +5.4%) | 7个协议资金净流入 | 近期VC融资0笔"
+      "source": "资金潜伏赛道",
+      "stage": "资金潜伏",
+      "tvl_change_7d": 5.5,
+      "reason": "TVL增长稳定，显示资金持续流入，具备中周期价值埋伏潜力"
     },
     {
       "id": "rwa",
       "name": "RWA",
-      "stage": "潜伏蓄势",
-      "tvl_m": 2255.3,
-      "tvl_change_7d": 3.31,
-      "rising_protocols": 3,
-      "vc_deals_recent": 0,
-      "potential_score": 62.1,
-      "reason": "TVL $2255M (7d +3.3%) | 3个协议资金净流入 | 近期VC融资0笔"
-    },
-    {
-      "id": "cdp",
-      "name": "CDP",
-      "stage": "潜伏蓄势",
-      "tvl_m": 6014.9,
-      "tvl_change_7d": 4.48,
-      "rising_protocols": 2,
-      "vc_deals_recent": 0,
-      "potential_score": 61.3,
-      "reason": "TVL $6015M (7d +4.5%) | 2个协议资金净流入 | 近期VC融资0笔"
+      "source": "资金潜伏赛道",
+      "stage": "资金潜伏",
+      "tvl_change_7d": 3.3,
+      "reason": "TVL增长稳定，显示资金持续流入，具备中周期价值埋伏潜力"
     },
     {
       "id": "crypto-card-issuer",
       "name": "Crypto Card Issuer",
-      "stage": "潜伏蓄势",
-      "tvl_m": 309.8,
-      "tvl_change_7d": 6.29,
-      "rising_protocols": 1,
-      "vc_deals_recent": 0,
-      "potential_score": 61.3,
-      "reason": "TVL $310M (7d +6.3%) | 1个协议资金净流入 | 近期VC融资0笔"
-    },
-    {
-      "id": "basis-trading",
-      "name": "Basis Trading",
-      "stage": "潜伏蓄势",
-      "tvl_m": 7661.9,
-      "tvl_change_7d": 4.44,
-      "rising_protocols": 2,
-      "vc_deals_recent": 0,
-      "potential_score": 61.2,
-      "reason": "TVL $7662M (7d +4.4%) | 2个协议资金净流入 | 近期VC融资0笔"
-    },
-    {
-      "id": "anchor-btc",
-      "name": "Anchor BTC",
-      "stage": "潜伏蓄势",
-      "tvl_m": 133.9,
-      "tvl_change_7d": 5.08,
-      "rising_protocols": 0,
-      "vc_deals_recent": 0,
-      "potential_score": 57.1,
-      "reason": "TVL $134M (7d +5.1%) | 0个协议资金净流入 | 近期VC融资0笔"
+      "source": "资金潜伏赛道",
+      "stage": "资金潜伏",
+      "tvl_change_7d": 6.8,
+      "reason": "TVL增长显著，显示资金流入，具备中周期价值埋伏潜力"
     }
   ],
   "archived_projects": [
@@ -13490,15 +13377,15 @@
   ],
   "trending_symbols": [
     "TAO",
-    "XRP",
-    "VVV",
-    "BTW",
-    "SUI",
-    "BTC",
-    "INJ",
-    "LIT",
     "ONDO",
-    "ANTS"
+    "VVV",
+    "HYPE",
+    "XRP",
+    "SHIB",
+    "SOL",
+    "LIT",
+    "LINK",
+    "BTC"
   ],
   "vc_entities": [],
   "value_protocol_leads": [
@@ -13524,7 +13411,7 @@
       "category": "Derivatives",
       "tvl_usd": 3350495.39,
       "tvl_change_7d": 124.79,
-      "mcap_usd": 7603340.82,
+      "mcap_usd": 7632600.24,
       "protocol_fees_24h": 0.0,
       "chain_hint": "cardano",
       "contract": "f13ac4d66b3ee19a6aa0f2a22298737bd907cc95121662fc971b5275.535452494b45",
@@ -13554,7 +13441,7 @@
       "category": "AI Agents",
       "tvl_usd": 8645235.18,
       "tvl_change_7d": 44.72,
-      "mcap_usd": 2374260.98,
+      "mcap_usd": 2377506.52,
       "protocol_fees_24h": 0.0,
       "chain_hint": "era",
       "contract": "0x5d0d7bca050e2e98fd4a5e8d3ba823b49f39868d",
@@ -13604,7 +13491,7 @@
       "category": "Chain",
       "tvl_usd": 10534618.11,
       "tvl_change_7d": 27.35,
-      "mcap_usd": 32483511.35,
+      "mcap_usd": 32486925.09,
       "protocol_fees_24h": 0.0,
       "chain_hint": "",
       "contract": "",
@@ -13654,6 +13541,24 @@
       ]
     },
     {
+      "name": "YO Protocol",
+      "symbol": "YO",
+      "gecko_id": "yo",
+      "category": "Yield Aggregator",
+      "tvl_usd": 26724462.6,
+      "tvl_change_7d": 14.56,
+      "mcap_usd": 0.0,
+      "protocol_fees_24h": 0.0,
+      "chain_hint": "eth",
+      "contract": "0x1925450f5e5fb974b0aae1f3408cf5286fbd1a72",
+      "chains": [
+        "ethereum",
+        "base",
+        "arbitrum",
+        "solana"
+      ]
+    },
+    {
       "name": "Hyperliquid Spot Orderbook",
       "symbol": "HYPE",
       "gecko_id": "",
@@ -13665,24 +13570,6 @@
       "chain_hint": "hyperliquid",
       "contract": "0x0d01dc56dcaaca66ad901c959b4011ec",
       "chains": []
-    },
-    {
-      "name": "YO Protocol",
-      "symbol": "YO",
-      "gecko_id": "yo",
-      "category": "Yield Aggregator",
-      "tvl_usd": 26719989.17,
-      "tvl_change_7d": 14.35,
-      "mcap_usd": 0.0,
-      "protocol_fees_24h": 0.0,
-      "chain_hint": "eth",
-      "contract": "0x1925450f5e5fb974b0aae1f3408cf5286fbd1a72",
-      "chains": [
-        "ethereum",
-        "base",
-        "arbitrum",
-        "solana"
-      ]
     },
     {
       "name": "Futarchy AMM",
@@ -13735,9 +13622,9 @@
       "symbol": "HUMA",
       "gecko_id": "huma-finance",
       "category": "RWA",
-      "tvl_usd": 427204056.73,
+      "tvl_usd": 427205212.39,
       "tvl_change_7d": 12.58,
-      "mcap_usd": 8895331.94,
+      "mcap_usd": 8996599.16,
       "protocol_fees_24h": 0.0,
       "chain_hint": "solana",
       "contract": "",
@@ -13751,9 +13638,9 @@
       "symbol": "BOW",
       "gecko_id": "longbow-2",
       "category": "Lending",
-      "tvl_usd": 1292150.64,
-      "tvl_change_7d": 12.14,
-      "mcap_usd": 2582619.09,
+      "tvl_usd": 1292310.34,
+      "tvl_change_7d": 12.19,
+      "mcap_usd": 2578970.89,
       "protocol_fees_24h": 0.0,
       "chain_hint": "robinhood",
       "contract": "0x451b42a15100c340ca12f7c66de06fac5ea2d751",
@@ -13781,7 +13668,7 @@
       "category": "Privacy",
       "tvl_usd": 84381780.03,
       "tvl_change_7d": 10.42,
-      "mcap_usd": 73159095.76,
+      "mcap_usd": 73032153.34,
       "protocol_fees_24h": 0.0,
       "chain_hint": "eth",
       "contract": "0xa12cc123ba206d4031d1c7f6223d1c2ec249f4f3",
@@ -13805,32 +13692,18 @@
   ],
   "allocation_matrix": [
     {
-      "track": "TimeFi",
-      "trend_thesis": "板块量价强势轮动",
-      "leader": "TimeFi 真实营收协议",
-      "dark_horse": "低估值高TVL增速链上DEX中小市值协议",
-      "ratio_hint": "价值协议 60% / 热点弹性 40%"
-    },
-    {
-      "track": "Bittensor Subnets",
-      "trend_thesis": "板块量价强势轮动",
-      "leader": "Bittensor Subnets 真实营收协议",
-      "dark_horse": "低估值高TVL增速链上DEX中小市值协议",
+      "track": "AI Applications",
+      "trend_thesis": "随着人工智能技术的不断发展，AI应用赛道有望持续增长",
+      "leader": "OpenAI",
+      "dark_horse": "DeepMind",
       "ratio_hint": "价值协议 60% / 热点弹性 40%"
     },
     {
       "track": "Leveraged Farming",
-      "trend_thesis": "TVL $167M (7d +24.9%) | 1个协议资金净流入 | 近期VC融资0笔",
-      "leader": "Leveraged Farming 真实营收协议",
-      "dark_horse": "低估值高TVL增速链上DEX中小市值协议",
-      "ratio_hint": "价值协议 60% / 热点弹性 40%"
-    },
-    {
-      "track": "Algo-Stables",
-      "trend_thesis": "TVL $23M (7d +18.6%) | 1个协议资金净流入 | 近期VC融资0笔",
-      "leader": "Algo-Stables 真实营收协议",
-      "dark_horse": "低估值高TVL增速链上DEX中小市值协议",
-      "ratio_hint": "价值协议 60% / 热点弹性 40%"
+      "trend_thesis": "在加密货币市场波动性大的背景下，杠杆农场协议提供高收益机会",
+      "leader": "Yearn Finance",
+      "dark_horse": "Compound",
+      "ratio_hint": "价值协议 50% / 热点弹性 50%"
     }
   ]
 }

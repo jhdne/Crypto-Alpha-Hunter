@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-27 12:45",
+  "updated_at": "2026-12-27 12:56",
   "stats": {
     "cases_count": 138,
-    "rejections_count": 755,
+    "rejections_count": 750,
     "missed_alpha_count": 120,
     "v10_active_playbooks": 0,
     "legacy_isolated_playbooks": 30
@@ -505,42 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "ASTERMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 132.287,
-      "chg_7d": 0.0,
-      "pool_age_hours": 40.9292338959376,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +269588.6%, 5m加速 0.5x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-26 20:41"
-    },
-    {
-      "symbol": "CHONK",
-      "chain": "coingecko",
-      "track_lane": "value",
-      "chg_24h": 0.0,
-      "chg_7d": 944232.97,
-      "pool_age_hours": 48.0,
-      "stage": "discovery_gap",
-      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-27 00:02"
-    },
-    {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": -13.73,
-      "chg_7d": 147.1,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-27 00:02"
-    },
-    {
       "symbol": "SAIRI",
       "chain": "base",
       "track_lane": "hot",
@@ -647,6 +611,42 @@
       "detail": "1h真实买盘占比偏弱(25.9% < 55.6%)",
       "had_x_signal": false,
       "recorded_at": "2026-12-27 12:04"
+    },
+    {
+      "symbol": "DEXDATA",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 142.443,
+      "chg_7d": 0.0,
+      "pool_age_hours": 727.5186467122369,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(48.0% < 55.6%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-27 12:56"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": -11.75,
+      "chg_7d": 142.27,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-27 12:56"
+    },
+    {
+      "symbol": "SAIRI",
+      "chain": "base",
+      "track_lane": "hot",
+      "chg_24h": 105.478,
+      "chg_7d": 0.0,
+      "pool_age_hours": 7835.187535579469,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(41.4% < 55.6%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-27 12:56"
     }
   ]
 }
