@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-27 20:45",
+  "updated_at": "2026-12-27 20:54",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -4681,7 +4681,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -16891,54 +16891,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "PEPEMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 616.651,
-      "chg_7d": 0.0,
-      "pool_age_hours": 35.19893319560422,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +15429.4%, 5m加速 1.2x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-22 21:43"
-    },
-    {
-      "symbol": "NOICE",
-      "chain": "base",
-      "track_lane": "hot",
-      "chg_24h": 202.493,
-      "chg_7d": 0.0,
-      "pool_age_hours": 13915.925599877768,
-      "stage": "hot_ai_veto",
-      "detail": "AI 45.0 / 总分 67.1 < 67.2",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-22 21:43"
-    },
-    {
-      "symbol": "PEPEMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 413.301,
-      "chg_7d": 0.0,
-      "pool_age_hours": 37.53627335243755,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +15429.4%, 5m加速 1.2x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-23 00:03"
-    },
-    {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": -9.21,
-      "chg_7d": 113.53,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-23 00:03"
-    },
-    {
       "symbol": "TOGO",
       "chain": "eth",
       "track_lane": "hot",
@@ -18329,6 +18281,54 @@
       "detail": "缺乏5m/1h资金加速度(5m加速=0.48x < 1.70x)",
       "had_x_signal": false,
       "recorded_at": "2026-12-27 18:04"
+    },
+    {
+      "symbol": "486",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 384.064,
+      "chg_7d": 0.0,
+      "pool_age_hours": 2016.154507898291,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(46.2% < 55.6%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-27 20:53"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": -4.86,
+      "chg_7d": 147.94,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-27 20:53"
+    },
+    {
+      "symbol": "MAGMA",
+      "chain": "coingecko",
+      "track_lane": "value",
+      "chg_24h": 91.05,
+      "chg_7d": 126.68,
+      "pool_age_hours": 48.0,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-27 20:53"
+    },
+    {
+      "symbol": "SAIRI",
+      "chain": "base",
+      "track_lane": "hot",
+      "chg_24h": 106.624,
+      "chg_7d": 0.0,
+      "pool_age_hours": 7843.148363879919,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(11.1% < 55.6%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-27 20:53"
     }
   ]
 }
