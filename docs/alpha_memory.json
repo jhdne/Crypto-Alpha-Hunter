@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-28 06:01",
+  "updated_at": "2026-12-28 06:04",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -5360,27 +5360,6 @@
       "rejected_at": "2026-12-28 05:46"
     },
     {
-      "key": "polygon:0x1884cc728574aad4fa06e556e9d9dccf95b4bf02",
-      "symbol": "AIPF",
-      "chain": "polygon",
-      "contract": "0x1884Cc728574AAd4Fa06e556E9d9DCcF95B4BF02",
-      "track_lane": "hot",
-      "price": 0.0001774,
-      "mc_wan": 17.74,
-      "liq_wan": 13.31,
-      "chg_1h": 0.0,
-      "chg_6h": 0.0,
-      "chg_24h": -0.37,
-      "vol_accel_5m": 0.0,
-      "buy_ratio_1h": 50.0,
-      "pool_age_hours": 6367.8,
-      "x_mindshare_score": 0.0,
-      "quant_score": 0.0,
-      "reject_stage": "hot_timing",
-      "reject_reason": "1h量能不足($0.00W < $1.20W)",
-      "rejected_at": "2026-12-21 06:04"
-    },
-    {
       "key": "eth:0xc64f76d5048dd12ac0cb54228b5041e77c8d2586",
       "symbol": "TAC",
       "chain": "eth",
@@ -5967,27 +5946,6 @@
       "reject_stage": "hot_timing",
       "reject_reason": "1h量能不足($0.00W < $1.20W)",
       "rejected_at": "2026-12-25 21:15"
-    },
-    {
-      "key": "base:0x22bd77eb3858b6cc90bf7a282bbb1ca4e9d4a089",
-      "symbol": "ALGO",
-      "chain": "base",
-      "contract": "0x22Bd77Eb3858B6cC90BF7a282BbB1CA4E9D4a089",
-      "track_lane": "hot",
-      "price": 9.05e-05,
-      "mc_wan": 9.05,
-      "liq_wan": 8.96,
-      "chg_1h": 0.0,
-      "chg_6h": 0.0,
-      "chg_24h": -0.1,
-      "vol_accel_5m": 0.0,
-      "buy_ratio_1h": 50.0,
-      "pool_age_hours": 411.8,
-      "x_mindshare_score": 0.0,
-      "quant_score": 0.0,
-      "reject_stage": "hot_timing",
-      "reject_reason": "1h量能不足($0.00W < $1.20W)",
-      "rejected_at": "2026-12-21 06:04"
     },
     {
       "key": "bsc:0x31e0a721f7301ac82197920db3edafcd4bff7777",
@@ -16534,42 +16492,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": -1.76,
-      "chg_7d": 127.54,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-23 12:04"
-    },
-    {
-      "symbol": "TOGO",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 251.803,
-      "chg_7d": 0.0,
-      "pool_age_hours": 32.620106231040424,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +229231.0%, 5m加速 0.3x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-23 13:21"
-    },
-    {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 10.01,
-      "chg_7d": 130.03,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-23 13:21"
-    },
-    {
       "symbol": "SANTAPEPE",
       "chain": "eth",
       "track_lane": "hot",
@@ -17972,6 +17894,42 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-28 06:00"
+    },
+    {
+      "symbol": "CHONK",
+      "chain": "coingecko",
+      "track_lane": "value",
+      "chg_24h": 386230.1,
+      "chg_7d": 1165445.14,
+      "pool_age_hours": 48.0,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-28 06:04"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 20.51,
+      "chg_7d": 199.92,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-28 06:04"
+    },
+    {
+      "symbol": "OPIUMBIRD",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 103.31,
+      "chg_7d": 0.0,
+      "pool_age_hours": 8112.791775595546,
+      "stage": "hot_ai_veto",
+      "detail": "AI 35.0 / 总分 62.2 < 68.0",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-28 06:04"
     }
   ]
 }

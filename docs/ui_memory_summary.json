@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-28 06:01",
+  "updated_at": "2026-12-28 06:04",
   "stats": {
     "cases_count": 138,
-    "rejections_count": 559,
+    "rejections_count": 557,
     "missed_alpha_count": 120,
     "v10_active_playbooks": 0,
     "legacy_isolated_playbooks": 30
@@ -508,42 +508,6 @@
       "symbol": "HOME",
       "chain": "coingecko",
       "track_lane": "hot",
-      "chg_24h": -4.86,
-      "chg_7d": 147.94,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-27 20:53"
-    },
-    {
-      "symbol": "MAGMA",
-      "chain": "coingecko",
-      "track_lane": "value",
-      "chg_24h": 91.05,
-      "chg_7d": 126.68,
-      "pool_age_hours": 48.0,
-      "stage": "discovery_gap",
-      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-27 20:53"
-    },
-    {
-      "symbol": "SAIRI",
-      "chain": "base",
-      "track_lane": "hot",
-      "chg_24h": 106.624,
-      "chg_7d": 0.0,
-      "pool_age_hours": 7843.148363879919,
-      "stage": "hot_timing",
-      "detail": "1h真实买盘占比偏弱(11.1% < 55.6%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-27 20:53"
-    },
-    {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
       "chg_24h": 3.49,
       "chg_7d": 163.02,
       "pool_age_hours": 48.0,
@@ -647,6 +611,42 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-28 06:00"
+    },
+    {
+      "symbol": "CHONK",
+      "chain": "coingecko",
+      "track_lane": "value",
+      "chg_24h": 386230.1,
+      "chg_7d": 1165445.14,
+      "pool_age_hours": 48.0,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-28 06:04"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 20.51,
+      "chg_7d": 199.92,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-28 06:04"
+    },
+    {
+      "symbol": "OPIUMBIRD",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 103.31,
+      "chg_7d": 0.0,
+      "pool_age_hours": 8112.791775595546,
+      "stage": "hot_ai_veto",
+      "detail": "AI 35.0 / 总分 62.2 < 68.0",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-28 06:04"
     }
   ]
 }
