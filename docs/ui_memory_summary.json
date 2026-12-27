@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-27 18:01",
+  "updated_at": "2026-12-27 18:04",
   "stats": {
     "cases_count": 138,
     "rejections_count": 573,
@@ -508,42 +508,6 @@
       "symbol": "SAIRI",
       "chain": "base",
       "track_lane": "hot",
-      "chg_24h": 268.892,
-      "chg_7d": 0.0,
-      "pool_age_hours": 7827.798932335907,
-      "stage": "hot_timing",
-      "detail": "1h真实买盘占比偏弱(33.3% < 55.6%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-27 05:32"
-    },
-    {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": -14.23,
-      "chg_7d": 144.63,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-27 05:32"
-    },
-    {
-      "symbol": "DEXDATA",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 109.952,
-      "chg_7d": 0.0,
-      "pool_age_hours": 720.1300434675481,
-      "stage": "hot_timing",
-      "detail": "疑似微额机器人刷单(1h均笔$23.0 < $25)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-27 05:32"
-    },
-    {
-      "symbol": "SAIRI",
-      "chain": "base",
-      "track_lane": "hot",
       "chg_24h": 279.981,
       "chg_7d": 0.0,
       "pool_age_hours": 7828.319194489585,
@@ -647,6 +611,42 @@
       "detail": "1h真实买盘占比偏弱(41.4% < 55.6%)",
       "had_x_signal": false,
       "recorded_at": "2026-12-27 12:56"
+    },
+    {
+      "symbol": "486",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 369.747,
+      "chg_7d": 0.0,
+      "pool_age_hours": 2013.329295397997,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(54.3% < 55.6%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-27 18:04"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": -10.83,
+      "chg_7d": 140.01,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-27 18:04"
+    },
+    {
+      "symbol": "SAIRI",
+      "chain": "base",
+      "track_lane": "hot",
+      "chg_24h": 117.359,
+      "chg_7d": 0.0,
+      "pool_age_hours": 7840.32315986375,
+      "stage": "hot_timing",
+      "detail": "缺乏5m/1h资金加速度(5m加速=0.48x < 1.70x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-27 18:04"
     }
   ]
 }
