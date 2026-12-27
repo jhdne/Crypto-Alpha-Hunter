@@ -246,13 +246,12 @@
       "catalyst": "Base链热点共振，资金加速度明显",
       "found_at": "2026-12-27 15:15",
       "recommended_price": 0.00116819738719664,
-      "live_price": 0.001123,
+      "live_price": 0.001133,
       "peak_price": 0.001291,
       "peak_roi_pct": 10.51,
-      "live_roi_pct": -3.87,
+      "live_roi_pct": -3.01,
       "max_drawdown_pct": -3.95,
       "roi_history": [
-        8.8,
         10.26,
         10.51,
         5.29,
@@ -263,9 +262,10 @@
         0.33,
         -1.04,
         0.24,
-        -3.87
+        -3.87,
+        -3.01
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -278,7 +278,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -3.87,
+      "effective_roi_pct": -3.01,
       "turnover_24h": 49.4,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -355,13 +355,12 @@
       "catalyst": "Base链热点，资金共振",
       "found_at": "2026-12-27 05:45",
       "recommended_price": 1.6539747191812e-05,
-      "live_price": 1.515e-05,
+      "live_price": 1.505e-05,
       "peak_price": 1.658e-05,
       "peak_roi_pct": 0.24,
-      "live_roi_pct": -8.4,
+      "live_roi_pct": -9.01,
       "max_drawdown_pct": -13.0,
       "roi_history": [
-        -6.04,
         -6.83,
         -7.37,
         -6.17,
@@ -372,7 +371,8 @@
         -9.43,
         -9.01,
         -8.52,
-        -8.4
+        -8.4,
+        -9.01
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -387,7 +387,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -8.4,
+      "effective_roi_pct": -9.01,
       "turnover_24h": 105.7,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -579,7 +579,6 @@
       "live_roi_pct": -0.28,
       "max_drawdown_pct": -2.6,
       "roi_history": [
-        1.27,
         2.38,
         2.57,
         2.2,
@@ -590,9 +589,10 @@
         -2.29,
         -1.29,
         -1.33,
+        -0.28,
         -0.28
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -681,13 +681,12 @@
       "catalyst": "Solana链上资金共振",
       "found_at": "2026-12-26 21:30",
       "recommended_price": 0.0013246902611573285,
-      "live_price": 0.001394,
+      "live_price": 0.001475,
       "peak_price": 0.001581,
       "peak_roi_pct": 19.35,
-      "live_roi_pct": 5.23,
+      "live_roi_pct": 11.35,
       "max_drawdown_pct": -15.98,
       "roi_history": [
-        -7.98,
         -4.05,
         -5.64,
         -7.75,
@@ -698,7 +697,8 @@
         3.04,
         2.82,
         6.67,
-        5.23
+        5.23,
+        11.35
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -713,7 +713,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 5.23,
+      "effective_roi_pct": 11.35,
       "turnover_24h": 42.9,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -928,7 +928,7 @@
       "live_price": 1463.87,
       "peak_price": 1482.71,
       "roi_history": [
-        -0.98,
+        -1.27,
         -1.27,
         -1.27,
         -1.27,
@@ -3901,7 +3901,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-27 21:02",
+  "updated_at": "2026-12-27 21:15",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -4307,10 +4307,10 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 97,
-      "blacklist_or_dup": 13,
-      "mc_liq": 64,
-      "timing": 20,
+      "raw": 77,
+      "blacklist_or_dup": 11,
+      "mc_liq": 50,
+      "timing": 16,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -4325,7 +4325,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-27 21:02"
+    "updated_at": "2026-12-27 21:15"
   },
   "schema_version": 10,
   "hot_tracks": [
