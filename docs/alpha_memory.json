@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-28 12:01",
+  "updated_at": "2026-12-28 12:04",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -4789,7 +4789,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -16327,54 +16327,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "SANTAPEPE",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 3045.532,
-      "chg_7d": 0.0,
-      "pool_age_hours": 28.14682941628827,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +3248.4%, 5m加速 0.7x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-23 18:04"
-    },
-    {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 10.74,
-      "chg_7d": 150.52,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-23 18:04"
-    },
-    {
-      "symbol": "FLOKIMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 1876.054,
-      "chg_7d": 0.0,
-      "pool_age_hours": 26.168093609942332,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +305138.3%, 5m加速 0.9x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-23 21:23"
-    },
-    {
-      "symbol": "GRINCH",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 299.267,
-      "chg_7d": 0.0,
-      "pool_age_hours": 25.28309361610148,
-      "stage": "hot_timing",
-      "detail": "缺乏5m/1h资金加速度(5m加速=1.13x < 1.40x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-23 21:23"
-    },
-    {
       "symbol": "HOME",
       "chain": "coingecko",
       "track_lane": "hot",
@@ -17765,6 +17717,54 @@
       "detail": "AI 35.0 / 总分 62.2 < 68.0",
       "had_x_signal": false,
       "recorded_at": "2026-12-28 06:04"
+    },
+    {
+      "symbol": "PEPEX",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 698.429,
+      "chg_7d": 0.0,
+      "pool_age_hours": 26.912326405379506,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +558.8%, 5m加速 0.9x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-28 12:04"
+    },
+    {
+      "symbol": "HEDWIG",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 481.955,
+      "chg_7d": 0.0,
+      "pool_age_hours": 24.03760419110457,
+      "stage": "hot_timing",
+      "detail": "6h深跌崩盘(-21.7%)，拒绝接飞刀",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-28 12:04"
+    },
+    {
+      "symbol": "P3P3",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 266.691,
+      "chg_7d": 0.0,
+      "pool_age_hours": 26.53899307674832,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +242.1%, 5m加速 0.7x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-28 12:04"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 27.09,
+      "chg_7d": 213.02,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-28 12:04"
     }
   ]
 }
