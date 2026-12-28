@@ -511,7 +511,6 @@
       "live_roi_pct": 1.61,
       "max_drawdown_pct": -6.2,
       "roi_history": [
-        0.31,
         2.66,
         3.18,
         1.61,
@@ -522,6 +521,7 @@
         2.05,
         2.05,
         1.88,
+        1.61,
         1.61
       ],
       "trend_status": "窄幅震荡",
@@ -1287,7 +1287,7 @@
       "live_price": 1392.97,
       "peak_price": 1482.71,
       "roi_history": [
-        -5.66,
+        -6.05,
         -6.05,
         -6.05,
         -6.05,
@@ -4218,7 +4218,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2026-12-29 06:30",
+  "updated_at": "2026-12-29 06:45",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -4594,11 +4594,11 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 117,
-      "blacklist_or_dup": 10,
-      "mc_liq": 80,
-      "timing": 27,
-      "security": 0,
+      "raw": 103,
+      "blacklist_or_dup": 9,
+      "mc_liq": 69,
+      "timing": 24,
+      "security": 1,
       "ai_veto": 0,
       "selected": 0
     },
@@ -4612,7 +4612,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-29 06:30"
+    "updated_at": "2026-12-29 06:45"
   },
   "schema_version": 10,
   "hot_tracks": [
