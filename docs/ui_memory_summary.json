@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-28 23:45",
+  "updated_at": "2026-12-28 23:55",
   "stats": {
     "cases_count": 143,
     "rejections_count": 529,
@@ -508,30 +508,6 @@
       "symbol": "HOME",
       "chain": "coingecko",
       "track_lane": "hot",
-      "chg_24h": 19.76,
-      "chg_7d": 201.24,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-28 06:00"
-    },
-    {
-      "symbol": "CHONK",
-      "chain": "coingecko",
-      "track_lane": "value",
-      "chg_24h": 386230.1,
-      "chg_7d": 1165445.14,
-      "pool_age_hours": 48.0,
-      "stage": "discovery_gap",
-      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-28 06:04"
-    },
-    {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
       "chg_24h": 20.51,
       "chg_7d": 199.92,
       "pool_age_hours": 48.0,
@@ -647,6 +623,30 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-28 18:03"
+    },
+    {
+      "symbol": "P3P3",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 155.077,
+      "chg_7d": 0.0,
+      "pool_age_hours": 38.39613401744101,
+      "stage": "hot_timing",
+      "detail": "缺乏5m/1h资金加速度(5m加速=0.52x < 1.55x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-28 23:55"
+    },
+    {
+      "symbol": "DOGEOLO",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 125.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 1970.6001111154424,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-28 23:55"
     }
   ]
 }
