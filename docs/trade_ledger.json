@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-28 17:15",
-  "total_closed_ever": 51,
+  "updated_at": "2026-12-28 17:30",
+  "total_closed_ever": 52,
   "lane_counts": {
-    "hot": 51,
+    "hot": 52,
     "value": 0
   },
   "trades": [
@@ -1485,6 +1485,35 @@
       "root_cause": "false_breakout",
       "found_at": "2026-12-26 23:15",
       "closed_at": "2026-12-28 11:15"
+    },
+    {
+      "trade_id": "base:0x8c0d3adcf8ce094e1ae437557ec90a6374dc9bdd@2026-12-27 15:15",
+      "key": "base:0x8c0d3adcf8ce094e1ae437557ec90a6374dc9bdd",
+      "symbol": "OVPP",
+      "chain": "base",
+      "track_lane": "hot",
+      "cohort_version": 10,
+      "project_type": "⚡ 热点脉冲",
+      "track": "Base链热点追踪",
+      "entry_timing": "🟢 首波回踩接力",
+      "mc_wan": 95.72,
+      "liq_wan": 19.75,
+      "buy_ratio": 52.8,
+      "buy_ratio_1h": 66.0,
+      "vol_accel_5m": 2.03,
+      "chg_1h": 4.0,
+      "chg_24h": 24.47,
+      "x_mindshare_score": 0.0,
+      "fundamental_score": 0.0,
+      "score": 83.6,
+      "peak_roi_pct": 10.51,
+      "max_drawdown_pct": -24.14,
+      "realized_roi_pct": -24.14,
+      "partial_tp_taken": false,
+      "close_reason": "stop_loss",
+      "root_cause": "false_breakout",
+      "found_at": "2026-12-27 15:15",
+      "closed_at": "2026-12-28 17:30"
     }
   ]
 }
