@@ -511,7 +511,6 @@
       "live_roi_pct": 1.61,
       "max_drawdown_pct": -6.2,
       "roi_history": [
-        3.18,
         1.61,
         1.61,
         1.53,
@@ -520,6 +519,7 @@
         2.05,
         2.05,
         1.88,
+        1.61,
         1.61,
         1.61,
         1.61
@@ -4218,7 +4218,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2026-12-29 07:01",
+  "updated_at": "2026-12-29 07:15",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -4594,10 +4594,10 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 116,
-      "blacklist_or_dup": 9,
-      "mc_liq": 81,
-      "timing": 26,
+      "raw": 114,
+      "blacklist_or_dup": 10,
+      "mc_liq": 77,
+      "timing": 27,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -4612,7 +4612,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-29 07:01"
+    "updated_at": "2026-12-29 07:15"
   },
   "schema_version": 10,
   "hot_tracks": [
