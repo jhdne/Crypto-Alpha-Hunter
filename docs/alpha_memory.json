@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-28 18:01",
+  "updated_at": "2026-12-28 18:04",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -4861,7 +4861,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -16294,18 +16294,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 25.33,
-      "chg_7d": 184.74,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-24 00:04"
-    },
-    {
       "symbol": "SAPLING",
       "chain": "solana",
       "track_lane": "hot",
@@ -17732,6 +17720,18 @@
       "detail": "5m突发大阴砸盘(-8.5%)",
       "had_x_signal": false,
       "recorded_at": "2026-12-28 13:25"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 31.78,
+      "chg_7d": 226.7,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-28 18:03"
     }
   ]
 }

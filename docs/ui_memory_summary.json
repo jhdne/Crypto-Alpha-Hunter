@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-28 18:01",
+  "updated_at": "2026-12-28 18:04",
   "stats": {
     "cases_count": 143,
     "rejections_count": 539,
@@ -505,18 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "CHONK",
-      "chain": "coingecko",
-      "track_lane": "value",
-      "chg_24h": 391015.0,
-      "chg_7d": 1182503.47,
-      "pool_age_hours": 48.0,
-      "stage": "discovery_gap",
-      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-28 06:00"
-    },
-    {
       "symbol": "HOME",
       "chain": "coingecko",
       "track_lane": "hot",
@@ -647,6 +635,18 @@
       "detail": "5m突发大阴砸盘(-8.5%)",
       "had_x_signal": false,
       "recorded_at": "2026-12-28 13:25"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 31.78,
+      "chg_7d": 226.7,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-28 18:03"
     }
   ]
 }
