@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-28 17:45",
-  "total_closed_ever": 52,
+  "updated_at": "2026-12-28 18:01",
+  "total_closed_ever": 53,
   "lane_counts": {
-    "hot": 52,
+    "hot": 53,
     "value": 0
   },
   "trades": [
@@ -1514,6 +1514,35 @@
       "root_cause": "false_breakout",
       "found_at": "2026-12-27 15:15",
       "closed_at": "2026-12-28 17:30"
+    },
+    {
+      "trade_id": "eth:0x527466a950b89585a3cde35f79b01a29312fb9ff@2026-12-28 15:30",
+      "key": "eth:0x527466a950b89585a3cde35f79b01a29312fb9ff",
+      "symbol": "PEPEX",
+      "chain": "eth",
+      "track_lane": "hot",
+      "cohort_version": 10,
+      "project_type": "⚡ 热点脉冲",
+      "track": "Eth链热点早期发酵",
+      "entry_timing": "🟢 首波回踩接力",
+      "mc_wan": 387.29,
+      "liq_wan": 15.1,
+      "buy_ratio": 62.2,
+      "buy_ratio_1h": 73.1,
+      "vol_accel_5m": 2.53,
+      "chg_1h": 9.29,
+      "chg_24h": 220.31,
+      "x_mindshare_score": 0.0,
+      "fundamental_score": 0.0,
+      "score": 75.6,
+      "peak_roi_pct": 9.83,
+      "max_drawdown_pct": -22.69,
+      "realized_roi_pct": -22.69,
+      "partial_tp_taken": false,
+      "close_reason": "stop_loss",
+      "root_cause": "chasing_top",
+      "found_at": "2026-12-28 15:30",
+      "closed_at": "2026-12-28 18:01"
     }
   ]
 }
