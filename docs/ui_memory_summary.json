@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-29 09:30",
+  "updated_at": "2026-12-29 09:39",
   "stats": {
     "cases_count": 143,
-    "rejections_count": 529,
+    "rejections_count": 528,
     "missed_alpha_count": 120,
     "v10_active_playbooks": 0,
     "legacy_isolated_playbooks": 30
@@ -505,42 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 27.09,
-      "chg_7d": 213.02,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-28 12:04"
-    },
-    {
-      "symbol": "PEPEX",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 433.347,
-      "chg_7d": 0.0,
-      "pool_age_hours": 28.27239570584562,
-      "stage": "hot_timing",
-      "detail": "6h深跌崩盘(-19.1%)，拒绝接飞刀",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-28 13:25"
-    },
-    {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 26.9,
-      "chg_7d": 214.67,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-28 13:25"
-    },
-    {
       "symbol": "P3P3",
       "chain": "eth",
       "track_lane": "hot",
@@ -647,6 +611,42 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-29 06:03"
+    },
+    {
+      "symbol": "VCAT",
+      "chain": "base",
+      "track_lane": "hot",
+      "chg_24h": 164.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 2429.051134582758,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.29W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-29 09:38"
+    },
+    {
+      "symbol": "CHERRY",
+      "chain": "ton",
+      "track_lane": "hot",
+      "chg_24h": 139.199,
+      "chg_7d": 0.0,
+      "pool_age_hours": 23529.758835463592,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(53.8% < 55.6%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-29 09:38"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 47.0,
+      "chg_7d": 113.19,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-29 09:38"
     }
   ]
 }

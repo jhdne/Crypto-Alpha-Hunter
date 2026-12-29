@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-29 09:30",
+  "updated_at": "2026-12-29 09:39",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -4861,7 +4861,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -6399,27 +6399,6 @@
       "reject_stage": "hot_timing",
       "reject_reason": "1h量能不足($0.00W < $1.20W)",
       "rejected_at": "2026-12-23 21:15"
-    },
-    {
-      "key": "base:0xe43c723fbd26228667315cb7f43723cdfe2e743c",
-      "symbol": "USRP",
-      "chain": "base",
-      "contract": "0xe43c723Fbd26228667315cb7F43723cdFE2E743c",
-      "track_lane": "hot",
-      "price": 0.0001252,
-      "mc_wan": 12.53,
-      "liq_wan": 12.4,
-      "chg_1h": 0.0,
-      "chg_6h": 0.0,
-      "chg_24h": 0.0,
-      "vol_accel_5m": 0.0,
-      "buy_ratio_1h": 50.0,
-      "pool_age_hours": 1090.9,
-      "x_mindshare_score": 0.0,
-      "quant_score": 0.0,
-      "reject_stage": "hot_timing",
-      "reject_reason": "1h量能不足($0.00W < $1.20W)",
-      "rejected_at": "2026-12-22 09:31"
     },
     {
       "key": "base:0x22271ad6ac65a1f181b465d482884105899f5aad",
@@ -16084,42 +16063,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "QAVVI",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 403.991,
-      "chg_7d": 0.0,
-      "pool_age_hours": 28.87785294002957,
-      "stage": "hot_timing",
-      "detail": "1h真实买盘占比偏弱(51.5% < 54.0%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-24 06:42"
-    },
-    {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 11.66,
-      "chg_7d": 181.34,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-24 06:42"
-    },
-    {
-      "symbol": "PEPEMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 2834.282,
-      "chg_7d": 0.0,
-      "pool_age_hours": 25.62399344821771,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +171662.4%, 5m加速 1.3x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-24 12:03"
-    },
-    {
       "symbol": "AZL",
       "chain": "base",
       "track_lane": "hot",
@@ -17522,6 +17465,42 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-29 06:03"
+    },
+    {
+      "symbol": "VCAT",
+      "chain": "base",
+      "track_lane": "hot",
+      "chg_24h": 164.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 2429.051134582758,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.29W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-29 09:38"
+    },
+    {
+      "symbol": "CHERRY",
+      "chain": "ton",
+      "track_lane": "hot",
+      "chg_24h": 139.199,
+      "chg_7d": 0.0,
+      "pool_age_hours": 23529.758835463592,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(53.8% < 55.6%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-29 09:38"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 47.0,
+      "chg_7d": 113.19,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-29 09:38"
     }
   ]
 }
