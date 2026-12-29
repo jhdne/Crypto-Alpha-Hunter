@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-29 12:01",
+  "updated_at": "2026-12-29 12:04",
   "stats": {
     "cases_count": 143,
     "rejections_count": 522,
@@ -505,42 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "P3P3",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 148.166,
-      "chg_7d": 0.0,
-      "pool_age_hours": 27.899062376949523,
-      "stage": "hot_timing",
-      "detail": "5m突发大阴砸盘(-8.5%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-28 13:25"
-    },
-    {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 31.78,
-      "chg_7d": 226.7,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-28 18:03"
-    },
-    {
-      "symbol": "P3P3",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 155.077,
-      "chg_7d": 0.0,
-      "pool_age_hours": 38.39613401744101,
-      "stage": "hot_timing",
-      "detail": "缺乏5m/1h资金加速度(5m加速=0.52x < 1.55x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-28 23:55"
-    },
-    {
       "symbol": "DOGEOLO",
       "chain": "solana",
       "track_lane": "hot",
@@ -647,6 +611,42 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-29 09:38"
+    },
+    {
+      "symbol": "2027",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 4831.181,
+      "chg_7d": 0.0,
+      "pool_age_hours": 24.343481043047376,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +4562.5%, 5m加速 0.8x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-29 12:04"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 42.33,
+      "chg_7d": 111.64,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-29 12:04"
+    },
+    {
+      "symbol": "VCAT",
+      "chain": "base",
+      "track_lane": "hot",
+      "chg_24h": 107.0,
+      "chg_7d": 0.0,
+      "pool_age_hours": 2431.476591428982,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.05W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-29 12:04"
     }
   ]
 }
