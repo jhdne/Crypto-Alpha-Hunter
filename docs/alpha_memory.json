@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-29 22:30",
+  "updated_at": "2026-12-29 22:47",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -4897,7 +4897,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -6729,27 +6729,6 @@
       "reject_stage": "hot_timing",
       "reject_reason": "缺乏5m/1h资金加速度(5m加速=0.32x < 1.55x)",
       "rejected_at": "2026-12-23 20:01"
-    },
-    {
-      "key": "solana:4tyzgqrlg3vchtgmclbopumqyitmvojxinamkl8xpump",
-      "symbol": "TESTICLE",
-      "chain": "solana",
-      "contract": "4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump",
-      "track_lane": "hot",
-      "price": 0.0004408214442816528,
-      "mc_wan": 43.67,
-      "liq_wan": 13.66,
-      "chg_1h": -6.58,
-      "chg_6h": -12.44,
-      "chg_24h": 11.23,
-      "vol_accel_5m": 0.22,
-      "buy_ratio_1h": 67.6,
-      "pool_age_hours": 8786.9,
-      "x_mindshare_score": 0.0,
-      "quant_score": 0.0,
-      "reject_stage": "hot_timing",
-      "reject_reason": "疑似微额机器人刷单(1h均笔$20.5 < $25)",
-      "rejected_at": "2026-12-22 22:45"
     },
     {
       "key": "base:0x4339e60cd4725e9b5b4c93d01d5d50004dbe0686",
@@ -15784,42 +15763,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "DOUGH",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 706.82,
-      "chg_7d": 0.0,
-      "pool_age_hours": 25.245545550584794,
-      "stage": "hot_timing",
-      "detail": "6h深跌崩盘(-37.6%)，拒绝接飞刀",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-24 13:27"
-    },
-    {
-      "symbol": "AZL",
-      "chain": "base",
-      "track_lane": "hot",
-      "chg_24h": 642.553,
-      "chg_7d": 0.0,
-      "pool_age_hours": 4878.568323358761,
-      "stage": "hot_timing",
-      "detail": "1h真实买盘占比偏弱(45.5% < 54.8%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-24 13:27"
-    },
-    {
-      "symbol": "QAVVI",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 248.297,
-      "chg_7d": 0.0,
-      "pool_age_hours": 35.62443438357777,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +212.5%, 5m加速 2.1x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-24 13:27"
-    },
-    {
       "symbol": "HOME",
       "chain": "coingecko",
       "track_lane": "hot",
@@ -17222,6 +17165,42 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-29 18:03"
+    },
+    {
+      "symbol": "WW3",
+      "chain": "eth",
+      "track_lane": "hot",
+      "chg_24h": 838.897,
+      "chg_7d": 0.0,
+      "pool_age_hours": 25.875154020852513,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +935.4%, 5m加速 0.6x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-29 22:47"
+    },
+    {
+      "symbol": "2027",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 384.942,
+      "chg_7d": 0.0,
+      "pool_age_hours": 35.05487624771065,
+      "stage": "hot_ai_veto",
+      "detail": "AI 45.0 / 总分 68.7 < 68.0",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-29 22:47"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 19.88,
+      "chg_7d": 149.34,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-29 22:47"
     }
   ]
 }
