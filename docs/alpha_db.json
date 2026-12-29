@@ -505,13 +505,12 @@
       "catalyst": "Base链热点共振，历史案例相似度0.99",
       "found_at": "2026-12-28 08:30",
       "recommended_price": 0.00115140821628653,
-      "live_price": 0.001193,
+      "live_price": 0.001196,
       "peak_price": 0.001199,
       "peak_roi_pct": 4.13,
-      "live_roi_pct": 3.61,
+      "live_roi_pct": 3.87,
       "max_drawdown_pct": -6.2,
       "roi_history": [
-        1.61,
         1.61,
         1.61,
         2.14,
@@ -522,9 +521,10 @@
         3.61,
         3.61,
         3.61,
-        3.61
+        3.61,
+        3.87
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -537,7 +537,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 3.61,
+      "effective_roi_pct": 3.87,
       "turnover_24h": 17.7,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -1284,7 +1284,7 @@
       "score": 77.4,
       "found_at": "2026-12-26 09:45",
       "recommended_price": 1482.71,
-      "live_price": 1424.91,
+      "live_price": 1415.56,
       "peak_price": 1482.71,
       "roi_history": [
         -6.05,
@@ -1292,13 +1292,13 @@
         -6.05,
         -6.05,
         -6.05,
-        -6.05,
         -3.9,
         -3.9,
         -3.9,
         -3.9,
         -3.9,
-        -3.9
+        -3.9,
+        -4.53
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -1308,7 +1308,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "ethereum:0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e@2026-12-26 09:45",
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -3.9,
+      "live_roi_pct": -4.53,
       "max_drawdown_pct": -6.05,
       "closed_at": "",
       "closed_price": 0.0,
@@ -1316,7 +1316,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -3.9,
+      "effective_roi_pct": -4.53,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -4218,7 +4218,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2026-12-29 09:15",
+  "updated_at": "2026-12-29 09:30",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -4594,12 +4594,12 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 117,
+      "raw": 105,
       "blacklist_or_dup": 9,
-      "mc_liq": 82,
-      "timing": 25,
+      "mc_liq": 70,
+      "timing": 26,
       "security": 0,
-      "ai_veto": 1,
+      "ai_veto": 0,
       "selected": 0
     },
     "value": {
@@ -4612,7 +4612,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-29 09:15"
+    "updated_at": "2026-12-29 09:30"
   },
   "schema_version": 10,
   "hot_tracks": [
