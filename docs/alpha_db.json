@@ -512,7 +512,6 @@
       "max_drawdown_pct": -6.2,
       "roi_history": [
         1.53,
-        1.53,
         2.05,
         2.05,
         2.05,
@@ -522,9 +521,10 @@
         1.61,
         1.61,
         2.14,
+        2.57,
         2.57
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -4218,7 +4218,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2026-12-29 07:45",
+  "updated_at": "2026-12-29 08:01",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -4594,10 +4594,10 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 97,
+      "raw": 112,
       "blacklist_or_dup": 9,
-      "mc_liq": 62,
-      "timing": 26,
+      "mc_liq": 78,
+      "timing": 25,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -4612,7 +4612,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-29 07:45"
+    "updated_at": "2026-12-29 08:01"
   },
   "schema_version": 10,
   "hot_tracks": [
