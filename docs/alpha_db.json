@@ -570,7 +570,6 @@
       "max_drawdown_pct": -6.2,
       "roi_history": [
         1.61,
-        1.61,
         2.14,
         2.57,
         2.57,
@@ -580,9 +579,10 @@
         3.61,
         3.61,
         3.61,
+        3.87,
         3.87
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -1342,21 +1342,21 @@
       "score": 77.4,
       "found_at": "2026-12-26 09:45",
       "recommended_price": 1482.71,
-      "live_price": 1415.56,
+      "live_price": 1406.76,
       "peak_price": 1482.71,
       "roi_history": [
         -6.05,
         -6.05,
         -6.05,
         -6.05,
-        -6.05,
         -3.9,
         -3.9,
         -3.9,
         -3.9,
         -3.9,
         -3.9,
-        -4.53
+        -4.53,
+        -5.12
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -1366,7 +1366,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "ethereum:0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e@2026-12-26 09:45",
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -4.53,
+      "live_roi_pct": -5.12,
       "max_drawdown_pct": -6.05,
       "closed_at": "",
       "closed_price": 0.0,
@@ -1374,7 +1374,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -4.53,
+      "effective_roi_pct": -5.12,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -4306,7 +4306,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-29 09:39:05 (UTC+8)",
+  "updated_at": "2026-12-29 09:46",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -4684,8 +4684,8 @@
     "hot": {
       "raw": 105,
       "blacklist_or_dup": 9,
-      "mc_liq": 70,
-      "timing": 26,
+      "mc_liq": 72,
+      "timing": 24,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -4700,7 +4700,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-29 09:30"
+    "updated_at": "2026-12-29 09:46"
   },
   "schema_version": 10,
   "hot_tracks": [
