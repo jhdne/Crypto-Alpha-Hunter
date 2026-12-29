@@ -242,13 +242,12 @@
       "catalyst": "Ton链上热点，链上资金共振",
       "found_at": "2026-12-29 10:15",
       "recommended_price": 3.07380984880782e-05,
-      "live_price": 3.868e-05,
+      "live_price": 3.833e-05,
       "peak_price": 4.386e-05,
       "peak_roi_pct": 42.69,
-      "live_roi_pct": 25.84,
+      "live_roi_pct": 24.7,
       "max_drawdown_pct": -12.52,
       "roi_history": [
-        29.48,
         36.61,
         36.25,
         36.02,
@@ -259,7 +258,8 @@
         18.68,
         23.23,
         25.15,
-        25.84
+        25.84,
+        24.7
       ],
       "trend_status": "🚀 已止盈半仓·追踪中",
       "status": "open",
@@ -274,7 +274,7 @@
       "close_reason": "",
       "partial_tp_taken": true,
       "partial_tp_roi_pct": 42.69,
-      "effective_roi_pct": 34.27,
+      "effective_roi_pct": 33.7,
       "turnover_24h": 6.9,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -1454,9 +1454,9 @@
       "live_price": 1412.51,
       "peak_price": 1482.71,
       "roi_history": [
-        -4.66,
         -4.85,
         -4.85,
+        -4.73,
         -4.73,
         -4.73,
         -4.73,
@@ -2988,7 +2988,7 @@
         -1.81,
         -1.81,
         -1.81,
-        -1.81,
+        -2.03,
         -2.03,
         -2.03,
         -2.03,
@@ -4415,7 +4415,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-29 23:15",
+  "updated_at": "2026-12-29 23:30",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -4791,12 +4791,12 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 121,
+      "raw": 113,
       "blacklist_or_dup": 8,
-      "mc_liq": 85,
-      "timing": 25,
-      "security": 1,
-      "ai_veto": 2,
+      "mc_liq": 75,
+      "timing": 30,
+      "security": 0,
+      "ai_veto": 0,
       "selected": 0
     },
     "value": {
@@ -4809,7 +4809,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-29 23:15"
+    "updated_at": "2026-12-29 23:30"
   },
   "schema_version": 10,
   "hot_tracks": [
