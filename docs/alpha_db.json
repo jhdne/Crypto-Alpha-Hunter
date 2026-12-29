@@ -10,7 +10,7 @@
     },
     "llm": {
       "ok": true,
-      "msg": "正常 (多模型在线)"
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": false,
@@ -512,7 +512,6 @@
       "max_drawdown_pct": -6.2,
       "roi_history": [
         2.05,
-        2.05,
         1.88,
         1.61,
         1.61,
@@ -522,9 +521,10 @@
         2.57,
         2.57,
         2.74,
+        3.61,
         3.61
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -1296,7 +1296,7 @@
         -6.05,
         -6.05,
         -6.05,
-        -6.05,
+        -3.9,
         -3.9,
         -3.9
       ],
@@ -4218,7 +4218,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2026-12-29 08:30",
+  "updated_at": "2026-12-29 08:46",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -4594,12 +4594,12 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 95,
-      "blacklist_or_dup": 10,
-      "mc_liq": 57,
-      "timing": 28,
+      "raw": 122,
+      "blacklist_or_dup": 9,
+      "mc_liq": 91,
+      "timing": 21,
       "security": 0,
-      "ai_veto": 0,
+      "ai_veto": 1,
       "selected": 0
     },
     "value": {
@@ -4612,7 +4612,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-29 08:30"
+    "updated_at": "2026-12-29 08:46"
   },
   "schema_version": 10,
   "hot_tracks": [
