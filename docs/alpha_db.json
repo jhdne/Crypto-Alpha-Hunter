@@ -228,13 +228,12 @@
       "catalyst": "Ton链上热点，链上资金共振",
       "found_at": "2026-12-29 10:15",
       "recommended_price": 3.07380984880782e-05,
-      "live_price": 3.047e-05,
+      "live_price": 2.715e-05,
       "peak_price": 3.493e-05,
       "peak_roi_pct": 13.64,
-      "live_roi_pct": -0.87,
-      "max_drawdown_pct": -8.71,
+      "live_roi_pct": -11.67,
+      "max_drawdown_pct": -11.67,
       "roi_history": [
-        -6.63,
         13.64,
         9.77,
         6.84,
@@ -245,9 +244,10 @@
         -1.59,
         -3.25,
         -3.44,
-        -0.87
+        -0.87,
+        -11.67
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "破位回撤",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -260,7 +260,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -0.87,
+      "effective_roi_pct": -11.67,
       "turnover_24h": 6.9,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -664,7 +664,6 @@
       "live_roi_pct": -0.21,
       "max_drawdown_pct": -6.2,
       "roi_history": [
-        3.09,
         3.44,
         2.31,
         2.31,
@@ -674,6 +673,7 @@
         2.31,
         2.22,
         0.31,
+        -0.21,
         -0.21,
         -0.21
       ],
@@ -1440,7 +1440,6 @@
       "live_price": 1429.94,
       "peak_price": 1482.71,
       "roi_history": [
-        -4.13,
         -3.76,
         -3.48,
         -3.48,
@@ -1449,6 +1448,7 @@
         -3.48,
         -3.03,
         -3.03,
+        -3.56,
         -3.56,
         -3.56,
         -3.56
@@ -4401,7 +4401,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-29 14:45",
+  "updated_at": "2026-12-29 15:01",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -4788,14 +4788,14 @@
     "value": {
       "watchlist_checked": 0,
       "watchlist_promoted": 0,
-      "raw": 19,
-      "mc_liq_age": 3,
-      "fundamental_fail": 5,
-      "deep_ai_fail": 2,
+      "raw": 31,
+      "mc_liq_age": 8,
+      "fundamental_fail": 4,
+      "deep_ai_fail": 3,
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-29 14:45"
+    "updated_at": "2026-12-29 15:01"
   },
   "schema_version": 10,
   "hot_tracks": [
