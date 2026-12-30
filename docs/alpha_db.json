@@ -1529,10 +1529,9 @@
       "score": 77.4,
       "found_at": "2026-12-26 09:45",
       "recommended_price": 1482.71,
-      "live_price": 1434.53,
+      "live_price": 1442.62,
       "peak_price": 1482.71,
       "roi_history": [
-        -3.82,
         -3.82,
         -3.82,
         -3.82,
@@ -1543,9 +1542,10 @@
         -3.66,
         -3.46,
         -3.24,
-        -3.25
+        -3.25,
+        -2.7
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "stop_loss_pct": -25.0,
       "take_profit_pct": 50.0,
@@ -1553,7 +1553,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "ethereum:0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e@2026-12-26 09:45",
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -3.25,
+      "live_roi_pct": -2.7,
       "max_drawdown_pct": -6.22,
       "closed_at": "",
       "closed_price": 0.0,
@@ -1561,7 +1561,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -3.25,
+      "effective_roi_pct": -2.7,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -4467,7 +4467,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2026-12-30 17:30",
+  "updated_at": "2026-12-30 17:45",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -4782,10 +4782,10 @@
   "watchlist_value": [],
   "funnel_stats": {
     "hot": {
-      "raw": 135,
+      "raw": 130,
       "blacklist_or_dup": 11,
-      "mc_liq": 88,
-      "timing": 36,
+      "mc_liq": 84,
+      "timing": 35,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -4800,7 +4800,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-30 17:30"
+    "updated_at": "2026-12-30 17:45"
   },
   "schema_version": 10,
   "hot_tracks": [
