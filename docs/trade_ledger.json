@@ -1,9 +1,9 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-31 03:45",
-  "total_closed_ever": 60,
+  "updated_at": "2026-12-31 04:00",
+  "total_closed_ever": 61,
   "lane_counts": {
-    "hot": 60,
+    "hot": 61,
     "value": 0
   },
   "trades": [
@@ -1746,6 +1746,35 @@
       "root_cause": "false_breakout",
       "found_at": "2026-12-30 20:15",
       "closed_at": "2026-12-30 22:01"
+    },
+    {
+      "trade_id": "solana:6n4ev4euft4e782kjm4kg4d1envjmpczwsa9wiqagrhh@2026-12-31 02:15",
+      "key": "solana:6n4ev4euft4e782kjm4kg4d1envjmpczwsa9wiqagrhh",
+      "symbol": "MAX",
+      "chain": "solana",
+      "track_lane": "hot",
+      "cohort_version": 10,
+      "project_type": "⚡ 热点脉冲",
+      "track": "Solana热点早期",
+      "entry_timing": "🟢 首波回踩接力",
+      "mc_wan": 403.08,
+      "liq_wan": 17.47,
+      "buy_ratio": 58.3,
+      "buy_ratio_1h": 55.0,
+      "vol_accel_5m": 1.78,
+      "chg_1h": 4.58,
+      "chg_24h": 331.55,
+      "x_mindshare_score": 0.0,
+      "fundamental_score": 0.0,
+      "score": 75.7,
+      "peak_roi_pct": 5.1,
+      "max_drawdown_pct": -21.31,
+      "realized_roi_pct": -21.31,
+      "partial_tp_taken": false,
+      "close_reason": "stop_loss",
+      "root_cause": "chasing_top",
+      "found_at": "2026-12-31 02:15",
+      "closed_at": "2026-12-31 04:00"
     }
   ]
 }
