@@ -320,13 +320,12 @@
       "catalyst": "Ton链上热点，链上资金共振",
       "found_at": "2026-12-29 10:15",
       "recommended_price": 3.07380984880782e-05,
-      "live_price": 3.34e-05,
+      "live_price": 3.184e-05,
       "peak_price": 4.386e-05,
       "peak_roi_pct": 42.69,
-      "live_roi_pct": 8.66,
+      "live_roi_pct": 3.58,
       "max_drawdown_pct": -12.52,
       "roi_history": [
-        23.23,
         22.75,
         22.42,
         24.11,
@@ -337,7 +336,8 @@
         13.77,
         15.56,
         8.73,
-        8.66
+        8.66,
+        3.58
       ],
       "trend_status": "🚀 已止盈半仓·追踪中",
       "status": "open",
@@ -352,7 +352,7 @@
       "close_reason": "",
       "partial_tp_taken": true,
       "partial_tp_roi_pct": 42.69,
-      "effective_roi_pct": 25.67,
+      "effective_roi_pct": 23.13,
       "turnover_24h": 6.9,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -1532,7 +1532,6 @@
       "live_price": 1421.58,
       "peak_price": 1482.71,
       "roi_history": [
-        -6.04,
         -5.97,
         -6.16,
         -6.16,
@@ -1543,6 +1542,7 @@
         -3.94,
         -3.94,
         -3.94,
+        -4.12,
         -4.12
       ],
       "trend_status": "窄幅震荡",
@@ -3063,11 +3063,11 @@
         0.11,
         0.11,
         0.11,
-        0.11,
         -2.2,
         -2.2,
         -2.2,
         -1.76,
+        -2.03,
         -2.03,
         -2.03,
         -2.03,
@@ -4467,7 +4467,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2026-12-30 14:15",
+  "updated_at": "2026-12-30 14:30",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -4782,10 +4782,10 @@
   "watchlist_value": [],
   "funnel_stats": {
     "hot": {
-      "raw": 116,
+      "raw": 115,
       "blacklist_or_dup": 12,
-      "mc_liq": 69,
-      "timing": 35,
+      "mc_liq": 74,
+      "timing": 29,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -4800,7 +4800,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-30 14:15"
+    "updated_at": "2026-12-30 14:30"
   },
   "schema_version": 10,
   "hot_tracks": [
