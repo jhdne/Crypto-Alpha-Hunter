@@ -334,13 +334,12 @@
       "catalyst": "Solana链上热点，资金共振",
       "found_at": "2026-12-30 18:30",
       "recommended_price": 0.0011655993523686857,
-      "live_price": 0.001196,
+      "live_price": 0.00119,
       "peak_price": 0.001366,
       "peak_roi_pct": 17.19,
-      "live_roi_pct": 2.61,
+      "live_roi_pct": 2.09,
       "max_drawdown_pct": -6.31,
       "roi_history": [
-        12.82,
         8.01,
         10.67,
         16.16,
@@ -351,7 +350,8 @@
         12.56,
         1.41,
         4.67,
-        2.61
+        2.61,
+        2.09
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -366,7 +366,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 2.61,
+      "effective_roi_pct": 2.09,
       "turnover_24h": 59.1,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -1543,10 +1543,9 @@
       "score": 77.4,
       "found_at": "2026-12-26 09:45",
       "recommended_price": 1482.71,
-      "live_price": 1434.038,
+      "live_price": 1437.077,
       "peak_price": 1482.71,
       "roi_history": [
-        -1.58,
         -1.92,
         -1.76,
         -1.86,
@@ -1557,9 +1556,10 @@
         -1.86,
         -1.86,
         -1.86,
-        -3.28
+        -3.28,
+        -3.08
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "stop_loss_pct": -25.0,
       "take_profit_pct": 50.0,
@@ -1567,7 +1567,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "ethereum:0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e@2026-12-26 09:45",
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -3.28,
+      "live_roi_pct": -3.08,
       "max_drawdown_pct": -6.22,
       "closed_at": "",
       "closed_price": 0.0,
@@ -1575,7 +1575,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -3.28,
+      "effective_roi_pct": -3.08,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -4511,7 +4511,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-31 00:45",
+  "updated_at": "2026-12-31 01:01",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -4836,10 +4836,10 @@
   "watchlist_value": [],
   "funnel_stats": {
     "hot": {
-      "raw": 107,
-      "blacklist_or_dup": 8,
-      "mc_liq": 73,
-      "timing": 26,
+      "raw": 115,
+      "blacklist_or_dup": 9,
+      "mc_liq": 74,
+      "timing": 32,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -4854,7 +4854,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-31 00:45"
+    "updated_at": "2026-12-31 01:01"
   },
   "schema_version": 10,
   "hot_tracks": [
