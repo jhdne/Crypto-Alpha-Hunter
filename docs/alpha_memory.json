@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-30 13:30",
+  "updated_at": "2026-12-30 13:35",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -4933,7 +4933,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -6954,48 +6954,6 @@
       "reject_stage": "hot_timing",
       "reject_reason": "1h量能不足($0.00W < $1.20W)",
       "rejected_at": "2026-12-25 14:30"
-    },
-    {
-      "key": "bsc:0x3fc52102b9c95ee9222bb8ee6050313bca577777",
-      "symbol": "猫神",
-      "chain": "bsc",
-      "contract": "0x3fc52102b9c95ee9222bb8ee6050313bca577777",
-      "track_lane": "hot",
-      "price": 0.000130002802612917,
-      "mc_wan": 12.72,
-      "liq_wan": 3.53,
-      "chg_1h": 104.86,
-      "chg_6h": 104.86,
-      "chg_24h": 104.86,
-      "vol_accel_5m": 12.0,
-      "buy_ratio_1h": 53.8,
-      "pool_age_hours": 0.2,
-      "x_mindshare_score": 0.0,
-      "quant_score": 0.0,
-      "reject_stage": "hot_timing",
-      "reject_reason": "1h真实买盘占比偏弱(53.8% < 54.8%)",
-      "rejected_at": "2026-12-23 13:31"
-    },
-    {
-      "key": "base:0x489e92d701279c94e2e5c73e2b1f1baad830bae9",
-      "symbol": "SOLG",
-      "chain": "base",
-      "contract": "0x489e92d701279c94e2e5c73e2b1f1baad830bae9",
-      "track_lane": "hot",
-      "price": 0.000154273558385976,
-      "mc_wan": 15.41,
-      "liq_wan": 3.57,
-      "chg_1h": 167.79,
-      "chg_6h": 167.79,
-      "chg_24h": 167.79,
-      "vol_accel_5m": 12.0,
-      "buy_ratio_1h": 56.8,
-      "pool_age_hours": 0.2,
-      "x_mindshare_score": 0.0,
-      "quant_score": 0.0,
-      "reject_stage": "hot_timing",
-      "reject_reason": "1h垂直爆拉过猛(+167.8% > +45%)",
-      "rejected_at": "2026-12-23 13:31"
     },
     {
       "key": "solana:ctgiazuk12kccb8sosn4nt2nztzlgtpqdwyqyr2syatc",
@@ -15505,42 +15463,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "SKYNET",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 4079.137,
-      "chg_7d": 0.0,
-      "pool_age_hours": 27.106234259208044,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +189514.9%, 5m加速 1.1x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 06:03"
-    },
-    {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 2.93,
-      "chg_7d": 175.13,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 06:03"
-    },
-    {
-      "symbol": "SKYNET",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 3037.254,
-      "chg_7d": 0.0,
-      "pool_age_hours": 27.682389901743996,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +189514.9%, 5m加速 1.1x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 06:38"
-    },
-    {
       "symbol": "KEKIMAS",
       "chain": "eth",
       "track_lane": "hot",
@@ -16943,6 +16865,42 @@
       "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
       "had_x_signal": false,
       "recorded_at": "2026-12-30 12:04"
+    },
+    {
+      "symbol": "MAX",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 1288.41,
+      "chg_7d": 0.0,
+      "pool_age_hours": 57.28884288827578,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +1390.1%, 5m加速 0.6x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-30 13:34"
+    },
+    {
+      "symbol": "BANANA",
+      "chain": "coingecko",
+      "track_lane": "value",
+      "chg_24h": 124.51,
+      "chg_7d": 143.36,
+      "pool_age_hours": 48.0,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-30 13:34"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 14.53,
+      "chg_7d": 130.89,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-30 13:34"
     }
   ]
 }
