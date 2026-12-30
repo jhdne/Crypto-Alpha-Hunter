@@ -314,13 +314,12 @@
       "catalyst": "Ton链上热点，链上资金共振",
       "found_at": "2026-12-29 10:15",
       "recommended_price": 3.07380984880782e-05,
-      "live_price": 3.822e-05,
+      "live_price": 3.734e-05,
       "peak_price": 4.386e-05,
       "peak_roi_pct": 42.69,
-      "live_roi_pct": 24.34,
+      "live_roi_pct": 21.48,
       "max_drawdown_pct": -12.52,
       "roi_history": [
-        23.36,
         22.26,
         20.5,
         21.32,
@@ -331,7 +330,8 @@
         23.01,
         23.59,
         23.27,
-        24.34
+        24.34,
+        21.48
       ],
       "trend_status": "🚀 已止盈半仓·追踪中",
       "status": "open",
@@ -346,7 +346,7 @@
       "close_reason": "",
       "partial_tp_taken": true,
       "partial_tp_roi_pct": 42.69,
-      "effective_roi_pct": 33.52,
+      "effective_roi_pct": 32.09,
       "turnover_24h": 6.9,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -1526,13 +1526,13 @@
       "live_price": 1402.83,
       "peak_price": 1482.71,
       "roi_history": [
-        -5.9,
         -5.41,
         -5.41,
         -5.91,
         -5.92,
         -5.92,
         -5.3,
+        -5.39,
         -5.39,
         -5.39,
         -5.39,
@@ -4457,7 +4457,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2026-12-30 08:01",
+  "updated_at": "2026-12-30 08:15",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -4833,12 +4833,12 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 104,
-      "blacklist_or_dup": 2,
-      "mc_liq": 72,
-      "timing": 29,
+      "raw": 123,
+      "blacklist_or_dup": 1,
+      "mc_liq": 91,
+      "timing": 31,
       "security": 0,
-      "ai_veto": 1,
+      "ai_veto": 0,
       "selected": 0
     },
     "value": {
@@ -4851,7 +4851,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-30 08:01"
+    "updated_at": "2026-12-30 08:15"
   },
   "schema_version": 10,
   "hot_tracks": [
