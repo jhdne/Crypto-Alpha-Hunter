@@ -319,13 +319,12 @@
       "catalyst": "Ton链上热点，链上资金共振",
       "found_at": "2026-12-29 10:15",
       "recommended_price": 3.07380984880782e-05,
-      "live_price": 3.773e-05,
+      "live_price": 3.763e-05,
       "peak_price": 4.386e-05,
       "peak_roi_pct": 42.69,
-      "live_roi_pct": 22.75,
+      "live_roi_pct": 22.42,
       "max_drawdown_pct": -12.52,
       "roi_history": [
-        16.73,
         15.69,
         20.96,
         20.99,
@@ -336,7 +335,8 @@
         22.58,
         23.23,
         23.23,
-        22.75
+        22.75,
+        22.42
       ],
       "trend_status": "🚀 已止盈半仓·追踪中",
       "status": "open",
@@ -351,7 +351,7 @@
       "close_reason": "",
       "partial_tp_taken": true,
       "partial_tp_roi_pct": 42.69,
-      "effective_roi_pct": 32.72,
+      "effective_roi_pct": 32.55,
       "turnover_24h": 6.9,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -1528,10 +1528,9 @@
       "score": 77.4,
       "found_at": "2026-12-26 09:45",
       "recommended_price": 1482.71,
-      "live_price": 1394.26,
+      "live_price": 1391.43,
       "peak_price": 1482.71,
       "roi_history": [
-        -5.39,
         -5.39,
         -5.39,
         -5.46,
@@ -1542,9 +1541,10 @@
         -6.04,
         -6.04,
         -6.04,
-        -5.97
+        -5.97,
+        -6.16
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "stop_loss_pct": -25.0,
       "take_profit_pct": 50.0,
@@ -1552,7 +1552,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "ethereum:0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e@2026-12-26 09:45",
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -5.97,
+      "live_roi_pct": -6.16,
       "max_drawdown_pct": -6.22,
       "closed_at": "",
       "closed_price": 0.0,
@@ -1560,7 +1560,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -5.97,
+      "effective_roi_pct": -6.16,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -3066,7 +3066,7 @@
         -1.7,
         -1.7,
         -1.7,
-        -1.7,
+        0.11,
         0.11,
         0.11,
         0.11,
@@ -4462,7 +4462,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2026-12-30 11:45",
+  "updated_at": "2026-12-30 12:00",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -4788,14 +4788,14 @@
     "value": {
       "watchlist_checked": 0,
       "watchlist_promoted": 0,
-      "raw": 29,
+      "raw": 28,
       "mc_liq_age": 7,
       "fundamental_fail": 3,
       "deep_ai_fail": 4,
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-30 11:45"
+    "updated_at": "2026-12-30 12:00"
   },
   "schema_version": 10,
   "hot_tracks": [
