@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-31 00:01",
+  "updated_at": "2026-12-31 00:04",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -4969,7 +4969,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -15100,18 +15100,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "GRINCHMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 3961.22,
-      "chg_7d": 0.0,
-      "pool_age_hours": 27.16994503458341,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +4567.0%, 5m加速 0.8x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 12:03"
-    },
-    {
       "symbol": "PEPIUS",
       "chain": "eth",
       "track_lane": "hot",
@@ -16538,6 +16526,18 @@
       "detail": "24h高热且短线衰减(24h +337.4%, 5m加速 0.5x)",
       "had_x_signal": false,
       "recorded_at": "2026-12-30 21:54"
+    },
+    {
+      "symbol": "MAX",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 699.446,
+      "chg_7d": 0.0,
+      "pool_age_hours": 67.78093434684807,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +694.2%, 5m加速 0.9x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-31 00:04"
     }
   ]
 }
