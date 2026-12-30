@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-30 21:45",
+  "updated_at": "2026-12-30 21:54",
   "stats": {
     "cases_count": 146,
     "rejections_count": 477,
@@ -506,18 +506,6 @@
   "recent_missed_alpha": [
     {
       "symbol": "CLO",
-      "chain": "coingecko",
-      "track_lane": "value",
-      "chg_24h": 129.24,
-      "chg_7d": 131.52,
-      "pool_age_hours": 48.0,
-      "stage": "discovery_gap",
-      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-30 07:17"
-    },
-    {
-      "symbol": "CLO",
       "chain": "bsc",
       "track_lane": "value",
       "chg_24h": 127.928,
@@ -647,6 +635,18 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-30 18:03"
+    },
+    {
+      "symbol": "MAX",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 429.813,
+      "chg_7d": 0.0,
+      "pool_age_hours": 65.61039525866508,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +337.4%, 5m加速 0.5x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-30 21:54"
     }
   ]
 }
