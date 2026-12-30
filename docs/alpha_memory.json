@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-30 18:00",
+  "updated_at": "2026-12-30 18:04",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -4969,7 +4969,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -6152,27 +6152,6 @@
       "rejected_at": "2026-12-30 18:00"
     },
     {
-      "key": "eth:0x0d223c6794047c1dedd92c57bf67ea3283880d7b",
-      "symbol": "PEPEMAS",
-      "chain": "eth",
-      "contract": "0x0d223c6794047c1dedd92c57bf67ea3283880d7b",
-      "track_lane": "hot",
-      "price": 0.00243721609305475,
-      "mc_wan": 243.23,
-      "liq_wan": 11.99,
-      "chg_1h": -7.31,
-      "chg_6h": 23.77,
-      "chg_24h": -72.33,
-      "vol_accel_5m": 0.32,
-      "buy_ratio_1h": 56.2,
-      "pool_age_hours": 55.5,
-      "x_mindshare_score": 0.0,
-      "quant_score": 0.0,
-      "reject_stage": "hot_timing",
-      "reject_reason": "缺乏5m/1h资金加速度(5m加速=0.32x < 1.55x)",
-      "rejected_at": "2026-12-23 18:01"
-    },
-    {
       "key": "solana:9dhqtqn6cbmobnbcezvdd6munjjsxdx4rnrtkwausolc",
       "symbol": "SOLC",
       "chain": "solana",
@@ -6381,27 +6360,6 @@
       "reject_stage": "hot_timing",
       "reject_reason": "1h真实买盘占比偏弱(46.2% < 55.6%)",
       "rejected_at": "2026-12-30 18:00"
-    },
-    {
-      "key": "base:0xe103f172387c19f515e605d4fb64da1dbe0dcccc",
-      "symbol": "RATTLE",
-      "chain": "base",
-      "contract": "0xe103f172387c19f515e605d4fb64da1dbe0dcccc",
-      "track_lane": "hot",
-      "price": 0.000442850590654056,
-      "mc_wan": 44.29,
-      "liq_wan": 9.48,
-      "chg_1h": -0.06,
-      "chg_6h": 6.96,
-      "chg_24h": 110.51,
-      "vol_accel_5m": 1.08,
-      "buy_ratio_1h": 63.9,
-      "pool_age_hours": 41.0,
-      "x_mindshare_score": 0.0,
-      "quant_score": 0.0,
-      "reject_stage": "hot_timing",
-      "reject_reason": "缺乏5m/1h资金加速度(5m加速=1.08x < 1.55x)",
-      "rejected_at": "2026-12-23 18:01"
     },
     {
       "key": "base:0x1f9f7d7246ae827752fca390da95cd53b479c7a5",
@@ -15394,30 +15352,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "KEKIMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 1153.321,
-      "chg_7d": 0.0,
-      "pool_age_hours": 24.49572326514456,
-      "stage": "hot_ai_veto",
-      "detail": "AI 45.0 / 总分 65.7 < 68.0",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 06:38"
-    },
-    {
-      "symbol": "LADDER",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 250.126,
-      "chg_7d": 0.0,
-      "pool_age_hours": 26.661834404733447,
-      "stage": "hot_timing",
-      "detail": "1h真实买盘占比偏弱(55.2% < 55.6%)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 06:38"
-    },
-    {
       "symbol": "HOME",
       "chain": "coingecko",
       "track_lane": "hot",
@@ -16832,6 +16766,30 @@
       "detail": "1h量能不足($0.00W < $1.20W)",
       "had_x_signal": false,
       "recorded_at": "2026-12-30 13:34"
+    },
+    {
+      "symbol": "MAX",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 965.357,
+      "chg_7d": 0.0,
+      "pool_age_hours": 61.77254626380073,
+      "stage": "hot_timing",
+      "detail": "24h高热且短线衰减(24h +815.9%, 5m加速 1.2x)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-30 18:03"
+    },
+    {
+      "symbol": "HOME",
+      "chain": "coingecko",
+      "track_lane": "hot",
+      "chg_24h": 15.29,
+      "chg_7d": 109.42,
+      "pool_age_hours": 48.0,
+      "stage": "hot_timing",
+      "detail": "1h量能不足($0.00W < $1.20W)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-30 18:03"
     }
   ]
 }
