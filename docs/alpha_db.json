@@ -245,18 +245,19 @@
       "catalyst": "Solana链上热点，资金共振",
       "found_at": "2026-12-30 18:30",
       "recommended_price": 0.0011655993523686857,
-      "live_price": 0.001092,
+      "live_price": 0.001102,
       "peak_price": 0.0011655993523686857,
       "peak_roi_pct": 0.0,
-      "live_roi_pct": -6.31,
+      "live_roi_pct": -5.46,
       "max_drawdown_pct": -6.31,
       "roi_history": [
         0.0,
         -2.11,
         -4.26,
-        -6.31
+        -6.31,
+        -5.46
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -269,7 +270,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -6.31,
+      "effective_roi_pct": -5.46,
       "turnover_24h": 59.1,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -1556,11 +1557,11 @@
       "live_price": 1442.62,
       "peak_price": 1482.71,
       "roi_history": [
-        -3.82,
         -3.66,
         -3.46,
         -3.24,
         -3.25,
+        -2.7,
         -2.7,
         -2.7,
         -2.7,
@@ -3089,7 +3090,7 @@
         -2.03,
         -2.03,
         -2.03,
-        -2.03,
+        0.33,
         0.33,
         0.33,
         0.33,
@@ -4529,7 +4530,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-30 19:15",
+  "updated_at": "2026-12-30 19:30",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -4844,10 +4845,10 @@
   "watchlist_value": [],
   "funnel_stats": {
     "hot": {
-      "raw": 112,
-      "blacklist_or_dup": 22,
-      "mc_liq": 64,
-      "timing": 26,
+      "raw": 118,
+      "blacklist_or_dup": 23,
+      "mc_liq": 70,
+      "timing": 25,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -4862,7 +4863,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-30 19:15"
+    "updated_at": "2026-12-30 19:30"
   },
   "schema_version": 10,
   "hot_tracks": [
