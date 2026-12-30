@@ -212,18 +212,19 @@
       "catalyst": "Solana链上热点共振，早期发酵",
       "found_at": "2026-12-30 08:46",
       "recommended_price": 0.002393927984892406,
-      "live_price": 0.00234,
-      "peak_price": 0.002393927984892406,
-      "peak_roi_pct": 0.0,
-      "live_roi_pct": -2.25,
+      "live_price": 0.002473,
+      "peak_price": 0.002473,
+      "peak_roi_pct": 3.3,
+      "live_roi_pct": 3.3,
       "max_drawdown_pct": -8.85,
       "roi_history": [
         0.0,
         -8.85,
         -2.04,
-        -2.25
+        -2.25,
+        3.3
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -236,7 +237,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -2.25,
+      "effective_roi_pct": 3.3,
       "turnover_24h": 394.4,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -313,13 +314,12 @@
       "catalyst": "Ton链上热点，链上资金共振",
       "found_at": "2026-12-29 10:15",
       "recommended_price": 3.07380984880782e-05,
-      "live_price": 3.556e-05,
+      "live_price": 3.718e-05,
       "peak_price": 4.386e-05,
       "peak_roi_pct": 42.69,
-      "live_roi_pct": 15.69,
+      "live_roi_pct": 20.96,
       "max_drawdown_pct": -12.52,
       "roi_history": [
-        24.34,
         24.96,
         23.01,
         23.59,
@@ -330,7 +330,8 @@
         23.04,
         20.08,
         16.73,
-        15.69
+        15.69,
+        20.96
       ],
       "trend_status": "🚀 已止盈半仓·追踪中",
       "status": "open",
@@ -345,7 +346,7 @@
       "close_reason": "",
       "partial_tp_taken": true,
       "partial_tp_roi_pct": 42.69,
-      "effective_roi_pct": 29.19,
+      "effective_roi_pct": 31.82,
       "turnover_24h": 6.9,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -1525,7 +1526,7 @@
       "live_price": 1402.83,
       "peak_price": 1482.71,
       "roi_history": [
-        -5.3,
+        -5.39,
         -5.39,
         -5.39,
         -5.39,
@@ -3061,7 +3062,7 @@
         -2.31,
         -2.31,
         -2.31,
-        -2.31,
+        -1.7,
         -1.7,
         -1.7,
         -1.7
@@ -4456,7 +4457,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2026-12-30 09:31",
+  "updated_at": "2026-12-30 09:45",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -4768,73 +4769,12 @@
       }
     }
   },
-  "watchlist_value": [
-    {
-      "key": "ethereum:0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e",
-      "name": "yearn.finance",
-      "symbol": "YFI",
-      "chain": "ethereum",
-      "contract": "0x0bc529c00C6401aEF6D220BE8C6Ea1667F6Ad93e",
-      "pool_address": "0xC26b89A667578ec7b3f11b2F98d6Fd15C07C54ba",
-      "coingecko_id": "yearn-finance",
-      "track": "价值协议",
-      "dex_url": "https://dexscreener.com/ethereum/0xc26b89a667578ec7b3f11b2f98d6fd15c07c54ba",
-      "state": "ENTRY_READY",
-      "price": 1482.71,
-      "added_price": 1472.73,
-      "mc_usd": 54365278.0,
-      "mc_wan": 5436.53,
-      "liq_usd": 378346.13,
-      "liq_wan": 37.83,
-      "vol_24h": 20685.79,
-      "vol_wan": 2.07,
-      "pool_age_hours": 43212.99958891253,
-      "tvl_usd": 40013660.19,
-      "tvl_change_7d": 31.17,
-      "protocol_fees_24h": 0.0,
-      "mc_to_tvl": 1.35,
-      "ps_ratio": 0.0,
-      "mc_fdv_ratio": 97.8,
-      "ath_drop": -98.4,
-      "commits_4w": 0,
-      "vc_hits": [],
-      "fundamental_score": 81.0,
-      "ai_score": 70.0,
-      "deep_eval": {
-        "verdict": "潜力观察标的",
-        "moat_summary": "高TVL增长，DeFi赛道扩张潜力",
-        "valuation_comment": "合理估值，FDV解锁风险高，TVL虚增疑虑",
-        "risk_flags": [
-          "高FDV解锁抛压",
-          "TVL虚增疑虑",
-          "开发停滞"
-        ],
-        "bull_view": "Yearn.finance ($YFI)凭借高TVL增长和合理估值，中周期内有望受益于DeFi赛道扩张，关注其基本面改善与机构布局。",
-        "bear_view": "YFI：高FDV解锁抛压风险，TVL虚增，无实质性营收，开发停滞，机构参与度低，价值捕获存疑。"
-      },
-      "catalyst": "DeFi赛道扩张，机构布局",
-      "report": "Yearn.finance ($YFI)虽TVL增长，但估值合理，存在FDV解锁风险和开发停滞问题，需关注DeFi赛道发展和机构布局。",
-      "target_entry_zone": {
-        "pullback_low": 1304.7848,
-        "pullback_high": 1408.5745,
-        "breakout_above": 1571.6726,
-        "invalidation_below": 1156.5138
-      },
-      "kline_snapshot": {},
-      "wait_reason": "等待4H技术结构回踩或放量突破",
-      "entry_signal_label": "价值温和企稳启动(DEX)",
-      "invalidate_reason": "",
-      "added_at": "2026-12-26 09:01",
-      "last_checked_at": "2026-12-26 09:45",
-      "expires_at": "2027-01-09 09:01",
-      "check_count": 4
-    }
-  ],
+  "watchlist_value": [],
   "funnel_stats": {
     "hot": {
-      "raw": 124,
-      "blacklist_or_dup": 5,
-      "mc_liq": 90,
+      "raw": 102,
+      "blacklist_or_dup": 2,
+      "mc_liq": 71,
       "timing": 29,
       "security": 0,
       "ai_veto": 0,
@@ -4850,7 +4790,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-30 09:31"
+    "updated_at": "2026-12-30 09:45"
   },
   "schema_version": 10,
   "hot_tracks": [
