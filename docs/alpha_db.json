@@ -229,17 +229,18 @@
       "catalyst": "链上资金共振，历史案例相似度高",
       "found_at": "2026-12-31 11:30",
       "recommended_price": 0.0010467182924277546,
-      "live_price": 0.001189,
-      "peak_price": 0.001189,
-      "peak_roi_pct": 13.59,
-      "live_roi_pct": 13.59,
+      "live_price": 0.001222,
+      "peak_price": 0.001222,
+      "peak_roi_pct": 16.75,
+      "live_roi_pct": 16.75,
       "max_drawdown_pct": 0.0,
       "roi_history": [
         0.0,
         1.65,
         9.77,
         10.92,
-        13.59
+        13.59,
+        16.75
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -254,7 +255,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 13.59,
+      "effective_roi_pct": 16.75,
       "turnover_24h": 17.0,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -1751,10 +1752,9 @@
       "score": 77.4,
       "found_at": "2026-12-26 09:45",
       "recommended_price": 1482.71,
-      "live_price": 1492.63,
+      "live_price": 1493.46,
       "peak_price": 1499.28,
       "roi_history": [
-        0.79,
         -0.33,
         -0.33,
         0.14,
@@ -1765,7 +1765,8 @@
         0.01,
         0.01,
         0.01,
-        0.67
+        0.67,
+        0.73
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -1775,7 +1776,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "ethereum:0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e@2026-12-26 09:45",
       "peak_roi_pct": 1.12,
-      "live_roi_pct": 0.67,
+      "live_roi_pct": 0.73,
       "max_drawdown_pct": -6.22,
       "closed_at": "",
       "closed_price": 0.0,
@@ -1783,7 +1784,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 0.67,
+      "effective_roi_pct": 0.73,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -4719,7 +4720,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2026-12-31 12:30",
+  "updated_at": "2026-12-31 12:45",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5044,9 +5045,9 @@
   "watchlist_value": [],
   "funnel_stats": {
     "hot": {
-      "raw": 104,
+      "raw": 110,
       "blacklist_or_dup": 18,
-      "mc_liq": 67,
+      "mc_liq": 73,
       "timing": 19,
       "security": 0,
       "ai_veto": 0,
@@ -5062,7 +5063,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2026-12-31 12:30"
+    "updated_at": "2026-12-31 12:45"
   },
   "schema_version": 10,
   "hot_tracks": [
