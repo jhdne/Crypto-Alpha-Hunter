@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2027-01-01 07:15",
+  "updated_at": "2027-01-01 07:18",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -5113,7 +5113,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -7365,48 +7365,6 @@
       "reject_stage": "hot_timing",
       "reject_reason": "1h量能不足($0.00W < $1.20W)",
       "rejected_at": "2026-12-25 12:00"
-    },
-    {
-      "key": "solana:4ny1vdrmdekclwfpo3atedhd9pi4lgeqwxcqcbeb2q35",
-      "symbol": "JELLYJEL",
-      "chain": "solana",
-      "contract": "4Ny1VDRMDEKCLWFpo3aTEdhD9Pi4LgEqWXcqCBeb2q35",
-      "track_lane": "hot",
-      "price": 0.0002600732115318984,
-      "mc_wan": 26.01,
-      "liq_wan": 26.01,
-      "chg_1h": 0.01,
-      "chg_6h": 0.01,
-      "chg_24h": 0.01,
-      "vol_accel_5m": 0.53,
-      "buy_ratio_1h": 100.0,
-      "pool_age_hours": 0.2,
-      "x_mindshare_score": 0.0,
-      "quant_score": 0.0,
-      "reject_stage": "hot_timing",
-      "reject_reason": "1h量能不足($0.00W < $1.20W)",
-      "rejected_at": "2026-12-25 07:16"
-    },
-    {
-      "key": "base:0x0f805b98e3bd10a8691834a3ac456210b53d0a94",
-      "symbol": "JA",
-      "chain": "base",
-      "contract": "0x0f805b98e3bd10a8691834a3ac456210b53d0a94",
-      "track_lane": "hot",
-      "price": 0.000132448322878714,
-      "mc_wan": 11.44,
-      "liq_wan": 2.99,
-      "chg_1h": 93.33,
-      "chg_6h": 93.33,
-      "chg_24h": 93.33,
-      "vol_accel_5m": 12.0,
-      "buy_ratio_1h": 62.9,
-      "pool_age_hours": 0.2,
-      "x_mindshare_score": 0.0,
-      "quant_score": 0.0,
-      "reject_stage": "hot_timing",
-      "reject_reason": "1h量能不足($0.92W < $1.20W)",
-      "rejected_at": "2026-12-25 07:16"
     },
     {
       "key": "solana:699k4kffvvbn3yfget8ugxlbrrvqt2udut1jlcckpump",
@@ -14446,18 +14404,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "KM",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 285.873,
-      "chg_7d": 0.0,
-      "pool_age_hours": 17786.14894954999,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +296.4%, 5m加速 1.6x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 13:10"
-    },
-    {
       "symbol": "HOME",
       "chain": "coingecko",
       "track_lane": "hot",
@@ -15884,6 +15830,18 @@
       "detail": "疑似微额机器人刷单(1h均笔$21.6 < $25)",
       "had_x_signal": false,
       "recorded_at": "2027-01-01 06:02"
+    },
+    {
+      "symbol": "SIR",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 6033.01,
+      "chg_7d": 0.0,
+      "pool_age_hours": 46.83235970622963,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(38.7% < 54.8%)",
+      "had_x_signal": false,
+      "recorded_at": "2027-01-01 07:18"
     }
   ]
 }
