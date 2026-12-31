@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2026-12-31 13:30",
+  "updated_at": "2026-12-31 13:37",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -5005,7 +5005,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -14884,18 +14884,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 2.81,
-      "chg_7d": 163.56,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 12:03"
-    },
-    {
       "symbol": "SKYNET",
       "chain": "eth",
       "track_lane": "hot",
@@ -16322,6 +16310,18 @@
       "detail": "疑似微额机器人刷单(1h均笔$17.6 < $25)",
       "had_x_signal": false,
       "recorded_at": "2026-12-31 12:04"
+    },
+    {
+      "symbol": "AINN",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 247.173,
+      "chg_7d": 0.0,
+      "pool_age_hours": 24.857119655609132,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(51.6% < 54.0%)",
+      "had_x_signal": false,
+      "recorded_at": "2026-12-31 13:37"
     }
   ]
 }
