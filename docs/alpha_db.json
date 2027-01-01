@@ -245,10 +245,10 @@
       "catalyst": "链上资金共振，成熟池动量强",
       "found_at": "2027-01-01 08:16",
       "recommended_price": 0.002301265257718596,
-      "live_price": 0.002507,
+      "live_price": 0.00253,
       "peak_price": 0.002629,
       "peak_roi_pct": 14.24,
-      "live_roi_pct": 8.94,
+      "live_roi_pct": 9.94,
       "max_drawdown_pct": -17.0,
       "roi_history": [
         -10.05,
@@ -262,7 +262,7 @@
         -4.4,
         -4.05,
         14.24,
-        8.94
+        9.94
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -277,7 +277,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 8.94,
+      "effective_roi_pct": 9.94,
       "turnover_24h": 11.6,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -5078,7 +5078,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2027-01-01 21:00",
+  "updated_at": "2027-01-01 21:01",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5463,20 +5463,20 @@
         "invalidation_below": 0.199134
       },
       "kline_snapshot": {},
-      "wait_reason": "短线回落未企稳(6h -2.4%, 1h -0.6%)，等待买盘回流(>53%)",
+      "wait_reason": "交投偏平(1h +0.0%, 1h买盘 42.9%)，继续观察突破或低吸窗口",
       "entry_signal_label": "",
       "invalidate_reason": "",
       "added_at": "2027-01-01 15:02",
-      "last_checked_at": "2027-01-01 21:00",
+      "last_checked_at": "2027-01-01 21:01",
       "expires_at": "2027-01-15 15:02",
       "check_count": 26,
-      "chg_1h": -0.57,
+      "chg_1h": 0.04,
       "chg_6h": -2.38,
       "chg_24h": 2.82,
-      "buy_ratio_1h": 37.5,
+      "buy_ratio_1h": 42.9,
       "buy_ratio": 52.2,
       "buys_1h": 3,
-      "sells_1h": 5,
+      "sells_1h": 4,
       "buys_24h": 369,
       "sells_24h": 338
     }
@@ -5494,14 +5494,14 @@
     "value": {
       "watchlist_checked": 1,
       "watchlist_promoted": 0,
-      "raw": 26,
+      "raw": 25,
       "mc_liq_age": 7,
-      "fundamental_fail": 6,
-      "deep_ai_fail": 2,
+      "fundamental_fail": 7,
+      "deep_ai_fail": 1,
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2027-01-01 21:00"
+    "updated_at": "2027-01-01 21:01"
   },
   "schema_version": 10,
   "hot_tracks": [
