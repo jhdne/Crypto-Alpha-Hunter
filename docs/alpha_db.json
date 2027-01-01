@@ -242,7 +242,7 @@
       "score": 79.8,
       "found_at": "2027-01-01 23:15",
       "recommended_price": 0.2567,
-      "live_price": 0.2589,
+      "live_price": 0.2596,
       "peak_price": 0.2632,
       "roi_history": [
         0.0,
@@ -255,7 +255,8 @@
         0.39,
         0.39,
         0.39,
-        0.86
+        0.86,
+        1.13
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -265,7 +266,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "ethereum:0x3432b6a60d23ca0dfca7761b7ab56459d9c964d0@2027-01-01 23:15",
       "peak_roi_pct": 2.53,
-      "live_roi_pct": 0.86,
+      "live_roi_pct": 1.13,
       "max_drawdown_pct": 0.0,
       "closed_at": "",
       "closed_price": 0.0,
@@ -273,7 +274,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 0.86,
+      "effective_roi_pct": 1.13,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -348,13 +349,12 @@
       "catalyst": "链上资金共振，成熟池动量强",
       "found_at": "2027-01-01 08:16",
       "recommended_price": 0.002301265257718596,
-      "live_price": 0.002317,
+      "live_price": 0.002311,
       "peak_price": 0.002754,
       "peak_roi_pct": 19.67,
-      "live_roi_pct": 0.68,
+      "live_roi_pct": 0.42,
       "max_drawdown_pct": -17.0,
       "roi_history": [
-        8.51,
         8.85,
         9.37,
         10.24,
@@ -365,9 +365,10 @@
         -0.75,
         -0.27,
         -0.05,
-        0.68
+        0.68,
+        0.42
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -380,7 +381,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 0.68,
+      "effective_roi_pct": 0.42,
       "turnover_24h": 11.6,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -457,13 +458,12 @@
       "catalyst": "链上资金共振，成熟池动量回升",
       "found_at": "2027-01-01 02:31",
       "recommended_price": 4.3724093545765e-05,
-      "live_price": 4.687e-05,
+      "live_price": 4.661e-05,
       "peak_price": 5.167e-05,
       "peak_roi_pct": 18.17,
-      "live_roi_pct": 7.19,
+      "live_roi_pct": 6.6,
       "max_drawdown_pct": -11.06,
       "roi_history": [
-        4.18,
         5.0,
         5.91,
         5.91,
@@ -474,7 +474,8 @@
         8.0,
         9.25,
         11.86,
-        7.19
+        7.19,
+        6.6
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -489,7 +490,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 7.19,
+      "effective_roi_pct": 6.6,
       "turnover_24h": 4.2,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -2326,7 +2327,7 @@
         -1.77,
         -1.77,
         -1.77,
-        -1.77,
+        -2.27,
         -2.27,
         -2.27
       ],
@@ -3733,7 +3734,7 @@
       "score": 77.8,
       "found_at": "2026-12-24 03:30",
       "recommended_price": 0.01822,
-      "live_price": 0.01713,
+      "live_price": 0.01761,
       "peak_price": 0.01892,
       "roi_history": [
         -5.98,
@@ -3747,9 +3748,9 @@
         -5.98,
         -5.98,
         -5.98,
-        -5.98
+        -3.35
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "stop_loss_pct": -25.0,
       "take_profit_pct": 50.0,
@@ -3757,7 +3758,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "solana:mndefzgvmt87ueuhvvu9vctqsap5b3ftgpshuupa5ey@2026-12-24 03:30",
       "peak_roi_pct": 3.84,
-      "live_roi_pct": -5.98,
+      "live_roi_pct": -3.35,
       "max_drawdown_pct": -5.98,
       "closed_at": "",
       "closed_price": 0.0,
@@ -3765,7 +3766,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -5.98,
+      "effective_roi_pct": -3.35,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -5155,7 +5156,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2027-01-02 01:45",
+  "updated_at": "2027-01-02 02:01",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5551,12 +5552,12 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 99,
-      "blacklist_or_dup": 14,
-      "mc_liq": 53,
-      "timing": 30,
+      "raw": 98,
+      "blacklist_or_dup": 13,
+      "mc_liq": 51,
+      "timing": 34,
       "security": 0,
-      "ai_veto": 2,
+      "ai_veto": 0,
       "selected": 0
     },
     "value": {
@@ -5569,7 +5570,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2027-01-02 01:45"
+    "updated_at": "2027-01-02 02:01"
   },
   "schema_version": 10,
   "hot_tracks": [
