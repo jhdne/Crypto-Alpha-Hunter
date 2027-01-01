@@ -245,13 +245,12 @@
       "catalyst": "链上资金共振，成熟池动量强",
       "found_at": "2027-01-01 08:16",
       "recommended_price": 0.002301265257718596,
-      "live_price": 0.002274,
+      "live_price": 0.002211,
       "peak_price": 0.002384,
       "peak_roi_pct": 3.6,
-      "live_roi_pct": -1.18,
-      "max_drawdown_pct": -1.18,
+      "live_roi_pct": -3.92,
+      "max_drawdown_pct": -3.92,
       "roi_history": [
-        2.25,
         3.6,
         3.46,
         1.86,
@@ -262,7 +261,8 @@
         1.25,
         -0.88,
         -0.4,
-        -1.18
+        -1.18,
+        -3.92
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -277,7 +277,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -1.18,
+      "effective_roi_pct": -3.92,
       "turnover_24h": 11.6,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -354,13 +354,12 @@
       "catalyst": "链上资金共振，成熟池动量回升",
       "found_at": "2027-01-01 02:31",
       "recommended_price": 4.3724093545765e-05,
-      "live_price": 4.59e-05,
+      "live_price": 4.531e-05,
       "peak_price": 5.167e-05,
       "peak_roi_pct": 18.17,
-      "live_roi_pct": 4.98,
+      "live_roi_pct": 3.63,
       "max_drawdown_pct": -11.06,
       "roi_history": [
-        8.89,
         8.89,
         7.49,
         7.97,
@@ -371,7 +370,8 @@
         4.36,
         5.14,
         5.14,
-        4.98
+        4.98,
+        3.63
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -386,7 +386,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 4.98,
+      "effective_roi_pct": 3.63,
       "turnover_24h": 4.2,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -2219,11 +2219,11 @@
         -2.88,
         -2.88,
         -2.88,
-        -2.88,
         -3.79,
         -3.79,
         -3.6,
         -3.6,
+        -3.17,
         -3.17,
         -3.17
       ],
@@ -5078,7 +5078,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2027-01-01 14:15",
+  "updated_at": "2027-01-01 14:30",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5413,10 +5413,10 @@
   "watchlist_value": [],
   "funnel_stats": {
     "hot": {
-      "raw": 112,
+      "raw": 109,
       "blacklist_or_dup": 8,
-      "mc_liq": 75,
-      "timing": 29,
+      "mc_liq": 76,
+      "timing": 25,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -5431,7 +5431,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2027-01-01 14:15"
+    "updated_at": "2027-01-01 14:30"
   },
   "schema_version": 10,
   "hot_tracks": [
