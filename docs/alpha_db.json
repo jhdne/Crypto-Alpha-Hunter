@@ -245,13 +245,12 @@
       "catalyst": "链上资金共振，成熟池动量强",
       "found_at": "2027-01-01 08:16",
       "recommended_price": 0.002301265257718596,
-      "live_price": 0.002218,
+      "live_price": 0.00225,
       "peak_price": 0.002384,
       "peak_roi_pct": 3.6,
-      "live_roi_pct": -3.62,
+      "live_roi_pct": -2.23,
       "max_drawdown_pct": -3.92,
       "roi_history": [
-        1.86,
         1.73,
         1.38,
         1.25,
@@ -262,9 +261,10 @@
         -3.36,
         -3.36,
         -2.44,
-        -3.62
+        -3.62,
+        -2.23
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -277,7 +277,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -3.62,
+      "effective_roi_pct": -2.23,
       "turnover_24h": 11.6,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -360,7 +360,6 @@
       "live_roi_pct": 5.78,
       "max_drawdown_pct": -11.06,
       "roi_history": [
-        6.39,
         4.04,
         4.34,
         4.36,
@@ -370,6 +369,7 @@
         3.63,
         5.3,
         5.62,
+        5.78,
         5.78,
         5.78
       ],
@@ -2214,7 +2214,6 @@
       "live_price": 1444.052,
       "peak_price": 1499.28,
       "roi_history": [
-        -2.88,
         -3.79,
         -3.79,
         -3.6,
@@ -2223,6 +2222,7 @@
         -3.17,
         -3.17,
         -3.25,
+        -2.61,
         -2.61,
         -2.61,
         -2.61
@@ -5078,7 +5078,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2027-01-01 15:30",
+  "updated_at": "2027-01-01 15:45",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5424,11 +5424,11 @@
       "state": "WATCHING",
       "price": 0.2615,
       "added_price": 0.2662,
-      "mc_usd": 4632629.0,
+      "mc_usd": 4632623.0,
       "mc_wan": 463.26,
-      "liq_usd": 268561.48,
+      "liq_usd": 268561.24,
       "liq_wan": 26.86,
-      "vol_24h": 230436.23,
+      "vol_24h": 230419.05,
       "vol_wan": 23.04,
       "pool_age_hours": 38288.622562527526,
       "tvl_usd": 21324722.19,
@@ -5463,32 +5463,32 @@
         "invalidation_below": 0.20397
       },
       "kline_snapshot": {},
-      "wait_reason": "交投偏平(1h +0.0%, 1h买盘 84.6%)，继续观察突破或低吸窗口",
+      "wait_reason": "交投偏平(1h +0.0%, 1h买盘 80.0%)，继续观察突破或低吸窗口",
       "entry_signal_label": "",
       "invalidate_reason": "",
       "added_at": "2027-01-01 15:02",
-      "last_checked_at": "2027-01-01 15:30",
+      "last_checked_at": "2027-01-01 15:45",
       "expires_at": "2027-01-15 15:02",
-      "check_count": 3,
+      "check_count": 4,
       "chg_1h": 0.02,
-      "chg_6h": -2.07,
-      "chg_24h": 7.13,
-      "buy_ratio_1h": 84.6,
+      "chg_6h": -2.08,
+      "chg_24h": 7.44,
+      "buy_ratio_1h": 80.0,
       "buy_ratio": 55.5,
-      "buys_1h": 11,
-      "sells_1h": 2,
-      "buys_24h": 380,
+      "buys_1h": 12,
+      "sells_1h": 3,
+      "buys_24h": 381,
       "sells_24h": 305
     }
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 117,
+      "raw": 118,
       "blacklist_or_dup": 8,
-      "mc_liq": 78,
-      "timing": 31,
+      "mc_liq": 84,
+      "timing": 25,
       "security": 0,
-      "ai_veto": 0,
+      "ai_veto": 1,
       "selected": 0
     },
     "value": {
@@ -5501,7 +5501,7 @@
       "added_to_watchlist": 1,
       "direct_entry_ready": 0
     },
-    "updated_at": "2027-01-01 15:30"
+    "updated_at": "2027-01-01 15:45"
   },
   "schema_version": 10,
   "hot_tracks": [
