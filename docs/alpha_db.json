@@ -245,13 +245,12 @@
       "catalyst": "链上资金共振，成熟池动量强",
       "found_at": "2027-01-01 08:16",
       "recommended_price": 0.002301265257718596,
-      "live_price": 0.002591,
-      "peak_price": 0.00267,
-      "peak_roi_pct": 16.02,
-      "live_roi_pct": 12.59,
+      "live_price": 0.002754,
+      "peak_price": 0.002754,
+      "peak_roi_pct": 19.67,
+      "live_roi_pct": 19.67,
       "max_drawdown_pct": -17.0,
       "roi_history": [
-        -15.92,
         -13.48,
         -13.79,
         -4.4,
@@ -262,7 +261,8 @@
         15.2,
         15.28,
         11.11,
-        12.59
+        12.59,
+        19.67
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -277,7 +277,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 12.59,
+      "effective_roi_pct": 19.67,
       "turnover_24h": 11.6,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -354,13 +354,12 @@
       "catalyst": "链上资金共振，成熟池动量回升",
       "found_at": "2027-01-01 02:31",
       "recommended_price": 4.3724093545765e-05,
-      "live_price": 4.561e-05,
+      "live_price": 4.44e-05,
       "peak_price": 5.167e-05,
       "peak_roi_pct": 18.17,
-      "live_roi_pct": 4.31,
+      "live_roi_pct": 1.55,
       "max_drawdown_pct": -11.06,
       "roi_history": [
-        1.84,
         1.89,
         2.21,
         2.28,
@@ -371,7 +370,8 @@
         4.31,
         4.77,
         4.66,
-        4.31
+        4.31,
+        1.55
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -386,7 +386,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 4.31,
+      "effective_roi_pct": 1.55,
       "turnover_24h": 4.2,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -2215,7 +2215,6 @@
       "peak_price": 1499.28,
       "roi_history": [
         -1.97,
-        -1.97,
         -2.2,
         -2.2,
         -2.2,
@@ -2223,6 +2222,7 @@
         -2.16,
         -2.16,
         -2.16,
+        -1.77,
         -1.77,
         -1.77,
         -1.77
@@ -5078,7 +5078,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2027-01-01 22:15",
+  "updated_at": "2027-01-01 22:30",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5424,12 +5424,12 @@
       "state": "WATCHING",
       "price": 0.2553,
       "added_price": 0.2662,
-      "mc_usd": 4522380.0,
-      "mc_wan": 452.24,
-      "liq_usd": 262237.75,
+      "mc_usd": 4522531.0,
+      "mc_wan": 452.25,
+      "liq_usd": 262244.89,
       "liq_wan": 26.22,
-      "vol_24h": 218547.18,
-      "vol_wan": 21.85,
+      "vol_24h": 218717.54,
+      "vol_wan": 21.87,
       "pool_age_hours": 38288.622562527526,
       "tvl_usd": 21324722.19,
       "tvl_change_7d": 13.65,
@@ -5463,30 +5463,30 @@
         "invalidation_below": 0.199134
       },
       "kline_snapshot": {},
-      "wait_reason": "交投偏平(1h +0.0%, 1h买盘 50.0%)，继续观察突破或低吸窗口",
+      "wait_reason": "交投偏平(1h +0.0%, 1h买盘 25.0%)，继续观察突破或低吸窗口",
       "entry_signal_label": "",
       "invalidate_reason": "",
       "added_at": "2027-01-01 15:02",
-      "last_checked_at": "2027-01-01 22:15",
+      "last_checked_at": "2027-01-01 22:30",
       "expires_at": "2027-01-15 15:02",
-      "check_count": 31,
-      "chg_1h": 0.01,
-      "chg_6h": -2.43,
+      "check_count": 32,
+      "chg_1h": 0.0,
+      "chg_6h": -2.42,
       "chg_24h": 2.81,
-      "buy_ratio_1h": 50.0,
+      "buy_ratio_1h": 25.0,
       "buy_ratio": 51.8,
-      "buys_1h": 7,
-      "sells_1h": 7,
+      "buys_1h": 3,
+      "sells_1h": 9,
       "buys_24h": 369,
-      "sells_24h": 343
+      "sells_24h": 344
     }
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 82,
+      "raw": 118,
       "blacklist_or_dup": 15,
-      "mc_liq": 47,
-      "timing": 20,
+      "mc_liq": 78,
+      "timing": 25,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -5501,7 +5501,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2027-01-01 22:15"
+    "updated_at": "2027-01-01 22:30"
   },
   "schema_version": 10,
   "hot_tracks": [
