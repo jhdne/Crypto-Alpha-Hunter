@@ -242,13 +242,12 @@
       "score": 79.8,
       "found_at": "2027-01-01 23:15",
       "recommended_price": 0.2567,
-      "live_price": 0.2548,
+      "live_price": 0.2557,
       "peak_price": 0.2632,
       "roi_history": [
         1.21,
         1.21,
         1.21,
-        1.21,
         0.62,
         0.62,
         0.62,
@@ -256,9 +255,10 @@
         0.62,
         -0.74,
         -0.74,
-        -0.74
+        -0.74,
+        -0.39
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "stop_loss_pct": -25.0,
       "take_profit_pct": 50.0,
@@ -266,7 +266,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "ethereum:0x3432b6a60d23ca0dfca7761b7ab56459d9c964d0@2027-01-01 23:15",
       "peak_roi_pct": 2.53,
-      "live_roi_pct": -0.74,
+      "live_roi_pct": -0.39,
       "max_drawdown_pct": -0.74,
       "closed_at": "",
       "closed_price": 0.0,
@@ -274,7 +274,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -0.74,
+      "effective_roi_pct": -0.39,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -349,13 +349,12 @@
       "catalyst": "链上资金共振，成熟池动量强",
       "found_at": "2027-01-01 08:16",
       "recommended_price": 0.002301265257718596,
-      "live_price": 0.001994,
+      "live_price": 0.001934,
       "peak_price": 0.002754,
       "peak_roi_pct": 19.67,
-      "live_roi_pct": -13.35,
+      "live_roi_pct": -15.96,
       "max_drawdown_pct": -17.0,
       "roi_history": [
-        0.12,
         -0.49,
         -1.01,
         1.42,
@@ -366,7 +365,8 @@
         -9.75,
         -12.22,
         -11.09,
-        -13.35
+        -13.35,
+        -15.96
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -381,7 +381,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -13.35,
+      "effective_roi_pct": -15.96,
       "turnover_24h": 11.6,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -458,13 +458,12 @@
       "catalyst": "链上资金共振，成熟池动量回升",
       "found_at": "2027-01-01 02:31",
       "recommended_price": 4.3724093545765e-05,
-      "live_price": 4.118e-05,
+      "live_price": 4.008e-05,
       "peak_price": 5.167e-05,
       "peak_roi_pct": 18.17,
-      "live_roi_pct": -5.82,
+      "live_roi_pct": -8.33,
       "max_drawdown_pct": -11.06,
       "roi_history": [
-        -1.15,
         -3.76,
         -3.71,
         -3.78,
@@ -475,9 +474,10 @@
         -1.88,
         -3.55,
         -5.27,
-        -5.82
+        -5.82,
+        -8.33
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "破位回撤",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -490,7 +490,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -5.82,
+      "effective_roi_pct": -8.33,
       "turnover_24h": 4.2,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -2321,13 +2321,13 @@
         -2.81,
         -2.81,
         -2.81,
-        -2.81,
         -3.0,
         -3.0,
         -4.12,
         -4.12,
         -4.12,
         -4.12,
+        -6.01,
         -6.01,
         -6.01
       ],
@@ -5156,7 +5156,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2027-01-02 07:24:51 (UTC+8)",
+  "updated_at": "2027-01-02 07:30",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5552,10 +5552,10 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 110,
-      "blacklist_or_dup": 4,
-      "mc_liq": 72,
-      "timing": 34,
+      "raw": 108,
+      "blacklist_or_dup": 19,
+      "mc_liq": 57,
+      "timing": 32,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -5570,7 +5570,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2027-01-02 07:15"
+    "updated_at": "2027-01-02 07:30"
   },
   "schema_version": 10,
   "hot_tracks": [
@@ -14989,7 +14989,7 @@
     {
       "name": "tavily_x",
       "ok": true,
-      "count": 18
+      "count": 12
     },
     {
       "name": "public_x_rss",
