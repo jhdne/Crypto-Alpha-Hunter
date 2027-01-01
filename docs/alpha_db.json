@@ -242,7 +242,7 @@
       "score": 79.8,
       "found_at": "2027-01-01 23:15",
       "recommended_price": 0.2567,
-      "live_price": 0.2583,
+      "live_price": 0.2548,
       "peak_price": 0.2632,
       "roi_history": [
         1.21,
@@ -251,12 +251,12 @@
         1.21,
         1.21,
         1.21,
-        1.21,
         0.62,
         0.62,
         0.62,
         0.62,
-        0.62
+        0.62,
+        -0.74
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -266,15 +266,15 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "ethereum:0x3432b6a60d23ca0dfca7761b7ab56459d9c964d0@2027-01-01 23:15",
       "peak_roi_pct": 2.53,
-      "live_roi_pct": 0.62,
-      "max_drawdown_pct": 0.0,
+      "live_roi_pct": -0.74,
+      "max_drawdown_pct": -0.74,
       "closed_at": "",
       "closed_price": 0.0,
       "closed_roi_pct": 0.0,
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 0.62,
+      "effective_roi_pct": -0.74,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -349,13 +349,12 @@
       "catalyst": "链上资金共振，成熟池动量强",
       "found_at": "2027-01-01 08:16",
       "recommended_price": 0.002301265257718596,
-      "live_price": 0.002077,
+      "live_price": 0.00202,
       "peak_price": 0.002754,
       "peak_roi_pct": 19.67,
-      "live_roi_pct": -9.75,
+      "live_roi_pct": -12.22,
       "max_drawdown_pct": -17.0,
       "roi_history": [
-        1.21,
         2.12,
         0.77,
         0.12,
@@ -366,7 +365,8 @@
         4.59,
         -4.23,
         -8.96,
-        -9.75
+        -9.75,
+        -12.22
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -381,7 +381,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -9.75,
+      "effective_roi_pct": -12.22,
       "turnover_24h": 11.6,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -458,13 +458,12 @@
       "catalyst": "链上资金共振，成熟池动量回升",
       "found_at": "2027-01-01 02:31",
       "recommended_price": 4.3724093545765e-05,
-      "live_price": 4.29e-05,
+      "live_price": 4.217e-05,
       "peak_price": 5.167e-05,
       "peak_roi_pct": 18.17,
-      "live_roi_pct": -1.88,
+      "live_roi_pct": -3.55,
       "max_drawdown_pct": -11.06,
       "roi_history": [
-        3.56,
         -3.37,
         -3.01,
         -1.15,
@@ -475,9 +474,10 @@
         -3.23,
         -2.53,
         -2.04,
-        -1.88
+        -1.88,
+        -3.55
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -490,7 +490,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -1.88,
+      "effective_roi_pct": -3.55,
       "turnover_24h": 4.2,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -2318,7 +2318,6 @@
       "live_price": 1421.66,
       "peak_price": 1499.28,
       "roi_history": [
-        -1.69,
         -2.81,
         -2.81,
         -2.81,
@@ -2327,6 +2326,7 @@
         -2.81,
         -3.0,
         -3.0,
+        -4.12,
         -4.12,
         -4.12,
         -4.12
@@ -5156,7 +5156,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2027-01-02 06:30",
+  "updated_at": "2027-01-02 06:45",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5552,10 +5552,10 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 125,
-      "blacklist_or_dup": 4,
-      "mc_liq": 88,
-      "timing": 33,
+      "raw": 119,
+      "blacklist_or_dup": 6,
+      "mc_liq": 79,
+      "timing": 34,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -5570,7 +5570,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2027-01-02 06:30"
+    "updated_at": "2027-01-02 06:45"
   },
   "schema_version": 10,
   "hot_tracks": [
@@ -14913,20 +14913,20 @@
       "summary": "@thedefiangel: THE ANGEL on X: \"$AURA just pumped over 3,500% in 24 hours… but it might be one big setup "
     },
     {
-      "symbol": "",
-      "contract": "5tFRno9GXBP5gt2Kjx2MeEaFL8zGBMw4cujTLGerpump",
+      "symbol": "DREAMS",
+      "contract": "",
       "chain_hint": "solana",
-      "mindshare_score": 24.0,
+      "mindshare_score": 25.3,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 单源社交线索",
       "sources": [
-        "tavily_alpha"
+        "tavily_x"
       ],
-      "summary": "@tavily_src_1: Solana Agent (@my_solana_agent) # Solana Agent (@my_solana_agent) ## Posts ### @my_solana_"
+      "summary": "@daydreamsagents: Daydreams: Taskmarket on X: \"Daydreams Systems are omnichain Agents operate on Arbitrum, S"
     },
     {
-      "symbol": "AGENT",
+      "symbol": "AIXBT",
       "contract": "",
       "chain_hint": "solana",
       "mindshare_score": 24.0,
@@ -14936,7 +14936,33 @@
       "sources": [
         "tavily_alpha"
       ],
-      "summary": "@tavily_src_1: Solana Agent (@my_solana_agent) # Solana Agent (@my_solana_agent) ## Posts ### @my_solana_"
+      "summary": "@tavily_src_1: SaintAI Bot (@SaintAI_Bot) # SaintAI Bot (@SaintAI_Bot) ## Posts ### @SaintAI_Bot (SaintAI"
+    },
+    {
+      "symbol": "SAINT",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 24.0,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 单源社交线索",
+      "sources": [
+        "tavily_alpha"
+      ],
+      "summary": "@tavily_src_1: SaintAI Bot (@SaintAI_Bot) # SaintAI Bot (@SaintAI_Bot) ## Posts ### @SaintAI_Bot (SaintAI"
+    },
+    {
+      "symbol": "VIRTUAL",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 24.0,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 单源社交线索",
+      "sources": [
+        "tavily_alpha"
+      ],
+      "summary": "@tavily_src_1: SaintAI Bot (@SaintAI_Bot) # SaintAI Bot (@SaintAI_Bot) ## Posts ### @SaintAI_Bot (SaintAI"
     }
   ],
   "x_narratives": [
