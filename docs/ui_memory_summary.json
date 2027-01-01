@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2027-01-01 13:45",
+  "updated_at": "2027-01-01 13:56",
   "stats": {
     "cases_count": 151,
     "rejections_count": 438,
@@ -508,30 +508,6 @@
       "symbol": "MAX",
       "chain": "solana",
       "track_lane": "hot",
-      "chg_24h": 965.357,
-      "chg_7d": 0.0,
-      "pool_age_hours": 61.77254626380073,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +815.9%, 5m加速 1.2x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-30 18:03"
-    },
-    {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 15.29,
-      "chg_7d": 109.42,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-30 18:03"
-    },
-    {
-      "symbol": "MAX",
-      "chain": "solana",
-      "track_lane": "hot",
       "chg_24h": 429.813,
       "chg_7d": 0.0,
       "pool_age_hours": 65.61039525866508,
@@ -647,6 +623,30 @@
       "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
       "had_x_signal": false,
       "recorded_at": "2027-01-01 12:02"
+    },
+    {
+      "symbol": "SIR",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 5543.368,
+      "chg_7d": 0.0,
+      "pool_age_hours": 53.46834396170245,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(42.6% < 54.8%)",
+      "had_x_signal": false,
+      "recorded_at": "2027-01-01 13:56"
+    },
+    {
+      "symbol": "BANANA",
+      "chain": "coingecko",
+      "track_lane": "value",
+      "chg_24h": 17.26,
+      "chg_7d": 105.91,
+      "pool_age_hours": 48.0,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2027-01-01 13:56"
     }
   ]
 }
