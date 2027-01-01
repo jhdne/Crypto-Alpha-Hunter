@@ -245,13 +245,12 @@
       "catalyst": "链上资金共振，成熟池动量强",
       "found_at": "2027-01-01 08:16",
       "recommended_price": 0.002301265257718596,
-      "live_price": 0.002111,
+      "live_price": 0.00209,
       "peak_price": 0.002384,
       "peak_roi_pct": 3.6,
-      "live_roi_pct": -8.27,
+      "live_roi_pct": -9.18,
       "max_drawdown_pct": -11.09,
       "roi_history": [
-        -2.44,
         -3.62,
         -2.23,
         -2.44,
@@ -262,7 +261,8 @@
         -9.57,
         -7.7,
         -8.88,
-        -8.27
+        -8.27,
+        -9.18
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -277,7 +277,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -8.27,
+      "effective_roi_pct": -9.18,
       "turnover_24h": 11.6,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -354,13 +354,12 @@
       "catalyst": "链上资金共振，成熟池动量回升",
       "found_at": "2027-01-01 02:31",
       "recommended_price": 4.3724093545765e-05,
-      "live_price": 4.585e-05,
+      "live_price": 4.594e-05,
       "peak_price": 5.167e-05,
       "peak_roi_pct": 18.17,
-      "live_roi_pct": 4.86,
+      "live_roi_pct": 5.07,
       "max_drawdown_pct": -11.06,
       "roi_history": [
-        5.78,
         5.78,
         5.78,
         5.89,
@@ -371,9 +370,10 @@
         6.37,
         5.18,
         4.86,
-        4.86
+        4.86,
+        5.07
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "稳步走强",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -386,7 +386,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 4.86,
+      "effective_roi_pct": 5.07,
       "turnover_24h": 4.2,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -2211,7 +2211,7 @@
       "score": 77.4,
       "found_at": "2026-12-26 09:45",
       "recommended_price": 1482.71,
-      "live_price": 1438.63,
+      "live_price": 1439.68,
       "peak_price": 1499.28,
       "roi_history": [
         -2.61,
@@ -2222,12 +2222,12 @@
         -2.61,
         -2.61,
         -2.61,
-        -2.61,
         -2.87,
         -2.87,
-        -2.97
+        -2.97,
+        -2.9
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "stop_loss_pct": -25.0,
       "take_profit_pct": 50.0,
@@ -2235,7 +2235,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "ethereum:0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e@2026-12-26 09:45",
       "peak_roi_pct": 1.12,
-      "live_roi_pct": -2.97,
+      "live_roi_pct": -2.9,
       "max_drawdown_pct": -6.22,
       "closed_at": "",
       "closed_price": 0.0,
@@ -2243,7 +2243,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -2.97,
+      "effective_roi_pct": -2.9,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -5078,7 +5078,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2027-01-01 18:03:11 (UTC+8)",
+  "updated_at": "2027-01-01 18:15",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5424,12 +5424,12 @@
       "state": "WATCHING",
       "price": 0.2581,
       "added_price": 0.2662,
-      "mc_usd": 4571335.0,
-      "mc_wan": 457.13,
-      "liq_usd": 265069.7,
+      "mc_usd": 4571834.0,
+      "mc_wan": 457.18,
+      "liq_usd": 265093.22,
       "liq_wan": 26.51,
-      "vol_24h": 222284.02,
-      "vol_wan": 22.23,
+      "vol_24h": 221991.65,
+      "vol_wan": 22.2,
       "pool_age_hours": 38288.622562527526,
       "tvl_usd": 21324722.19,
       "tvl_change_7d": 13.65,
@@ -5463,30 +5463,30 @@
         "invalidation_below": 0.201318
       },
       "kline_snapshot": {},
-      "wait_reason": "短线回落未企稳(6h -4.8%, 1h -1.4%)，等待买盘回流(>53%)",
+      "wait_reason": "短线回落未企稳(6h -3.9%, 1h -1.4%)，等待买盘回流(>53%)",
       "entry_signal_label": "",
       "invalidate_reason": "",
       "added_at": "2027-01-01 15:02",
-      "last_checked_at": "2027-01-01 18:01",
+      "last_checked_at": "2027-01-01 18:15",
       "expires_at": "2027-01-15 15:02",
-      "check_count": 13,
-      "chg_1h": -1.37,
-      "chg_6h": -4.82,
-      "chg_24h": 5.76,
-      "buy_ratio_1h": 6.7,
-      "buy_ratio": 53.4,
-      "buys_1h": 2,
-      "sells_1h": 28,
-      "buys_24h": 380,
-      "sells_24h": 331
+      "check_count": 14,
+      "chg_1h": -1.35,
+      "chg_6h": -3.9,
+      "chg_24h": 5.96,
+      "buy_ratio_1h": 17.2,
+      "buy_ratio": 53.9,
+      "buys_1h": 5,
+      "sells_1h": 24,
+      "buys_24h": 383,
+      "sells_24h": 328
     }
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 106,
-      "blacklist_or_dup": 9,
+      "raw": 113,
+      "blacklist_or_dup": 15,
       "mc_liq": 71,
-      "timing": 26,
+      "timing": 27,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -5501,7 +5501,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2027-01-01 18:01"
+    "updated_at": "2027-01-01 18:15"
   },
   "schema_version": 10,
   "hot_tracks": [
@@ -14870,7 +14870,7 @@
       "summary": "@thedefiangel: THE ANGEL on X: \"$AURA just pumped over 3,500% in 24 hours… but it might be one big setup "
     },
     {
-      "symbol": "JAAA",
+      "symbol": "CC",
       "contract": "",
       "chain_hint": "solana",
       "mindshare_score": 25.3,
@@ -14880,46 +14880,7 @@
       "sources": [
         "tavily_x"
       ],
-      "summary": "@centrifuge: Centrifuge on X: \"Tokenized AAA CLOs are now reserve collateral for a synthetic dollar. $J"
-    },
-    {
-      "symbol": "AERO",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 25.3,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 单源社交线索",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@gigiz_eth: Gigiz.eth 🤍 G⁺ ⚡️MemeMax .edge🦭 on X: \"Base发币预期可能长期利好哪些币？ $AERO 自家的 #DeFI，只要有钱进 #Base，AERO"
-    },
-    {
-      "symbol": "ZORA",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 25.3,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 单源社交线索",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@gigiz_eth: Gigiz.eth 🤍 G⁺ ⚡️MemeMax .edge🦭 on X: \"Base发币预期可能长期利好哪些币？ $AERO 自家的 #DeFI，只要有钱进 #Base，AERO"
-    },
-    {
-      "symbol": "NOICE",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 25.3,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 单源社交线索",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@gigiz_eth: Gigiz.eth 🤍 G⁺ ⚡️MemeMax .edge🦭 on X: \"Base发币预期可能长期利好哪些币？ $AERO 自家的 #DeFI，只要有钱进 #Base，AERO"
+      "summary": "@tanaka_l2: Tanaka on X: \"➥ One of the ecosystems getting more of my attention lately is @CantonNetwor"
     }
   ],
   "x_narratives": [
@@ -14946,7 +14907,7 @@
     {
       "name": "tavily_x",
       "ok": true,
-      "count": 18
+      "count": 12
     },
     {
       "name": "public_x_rss",
