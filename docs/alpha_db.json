@@ -10,7 +10,7 @@
     },
     "llm": {
       "ok": true,
-      "msg": "正常 (多模型在线)"
+      "msg": "正常 (glm/glm-4-flash)"
     },
     "feishu": {
       "ok": false,
@@ -217,13 +217,12 @@
       "catalyst": "链上资金共振，成熟池动量强",
       "found_at": "2027-01-01 08:16",
       "recommended_price": 0.002301265257718596,
-      "live_price": 0.002677,
+      "live_price": 0.002497,
       "peak_price": 0.002754,
       "peak_roi_pct": 19.67,
-      "live_roi_pct": 16.33,
+      "live_roi_pct": 8.51,
       "max_drawdown_pct": -17.0,
       "roi_history": [
-        -13.79,
         -4.4,
         -4.05,
         14.24,
@@ -234,7 +233,8 @@
         11.11,
         12.59,
         19.67,
-        16.33
+        16.33,
+        8.51
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -249,7 +249,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 16.33,
+      "effective_roi_pct": 8.51,
       "turnover_24h": 11.6,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -326,13 +326,12 @@
       "catalyst": "链上资金共振，成熟池动量回升",
       "found_at": "2027-01-01 02:31",
       "recommended_price": 4.3724093545765e-05,
-      "live_price": 4.515e-05,
+      "live_price": 4.555e-05,
       "peak_price": 5.167e-05,
       "peak_roi_pct": 18.17,
-      "live_roi_pct": 3.26,
+      "live_roi_pct": 4.18,
       "max_drawdown_pct": -11.06,
       "roi_history": [
-        2.21,
         2.28,
         2.28,
         4.13,
@@ -343,7 +342,8 @@
         4.66,
         4.31,
         1.55,
-        3.26
+        3.26,
+        4.18
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -358,7 +358,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 3.26,
+      "effective_roi_pct": 4.18,
       "turnover_24h": 4.2,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -2188,11 +2188,11 @@
       "roi_history": [
         -2.2,
         -2.2,
-        -2.2,
         -2.16,
         -2.16,
         -2.16,
         -2.16,
+        -1.77,
         -1.77,
         -1.77,
         -1.77,
@@ -5028,7 +5028,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2027-01-01 22:45",
+  "updated_at": "2027-01-01 23:01",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5372,14 +5372,14 @@
       "track": "价值协议赛道",
       "dex_url": "https://dexscreener.com/ethereum/0x03b59bd1c8b9f6c265ba0c3421923b93f15036fa",
       "state": "WATCHING",
-      "price": 0.2555,
+      "price": 0.2549,
       "added_price": 0.2662,
-      "mc_usd": 4525996.0,
-      "mc_wan": 452.6,
-      "liq_usd": 262441.12,
-      "liq_wan": 26.24,
-      "vol_24h": 216324.18,
-      "vol_wan": 21.63,
+      "mc_usd": 4515860.0,
+      "mc_wan": 451.59,
+      "liq_usd": 261844.34,
+      "liq_wan": 26.18,
+      "vol_24h": 212497.72,
+      "vol_wan": 21.25,
       "pool_age_hours": 38288.622562527526,
       "tvl_usd": 21324722.19,
       "tvl_change_7d": 13.65,
@@ -5407,38 +5407,38 @@
       "catalyst": "TVL增长与代币经济模型优化",
       "report": "Frax Share凭借高TVL和稳健估值，具有增长潜力。尽管存在FDV解锁风险和TVL数据真实性疑虑，其代币经济模型和持续增长潜力使其成为观察标的。",
       "target_entry_zone": {
-        "pullback_low": 0.22484,
-        "pullback_high": 0.242725,
-        "breakout_above": 0.27083,
-        "invalidation_below": 0.19929
+        "pullback_low": 0.224312,
+        "pullback_high": 0.242155,
+        "breakout_above": 0.270194,
+        "invalidation_below": 0.198822
       },
       "kline_snapshot": {},
-      "wait_reason": "交投偏平(1h +0.1%, 1h买盘 52.9%)，继续观察突破或低吸窗口",
+      "wait_reason": "短线回落未企稳(6h -2.6%, 1h -0.1%)，等待买盘回流(>53%)",
       "entry_signal_label": "",
       "invalidate_reason": "",
       "added_at": "2027-01-01 15:02",
-      "last_checked_at": "2027-01-01 22:45",
+      "last_checked_at": "2027-01-01 23:01",
       "expires_at": "2027-01-15 15:02",
-      "check_count": 33,
-      "chg_1h": 0.08,
-      "chg_6h": -2.34,
-      "chg_24h": 1.46,
-      "buy_ratio_1h": 52.9,
-      "buy_ratio": 51.5,
-      "buys_1h": 9,
+      "check_count": 34,
+      "chg_1h": -0.14,
+      "chg_6h": -2.56,
+      "chg_24h": 0.15,
+      "buy_ratio_1h": 63.6,
+      "buy_ratio": 51.1,
+      "buys_1h": 14,
       "sells_1h": 8,
-      "buys_24h": 365,
+      "buys_24h": 359,
       "sells_24h": 344
     }
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 121,
-      "blacklist_or_dup": 17,
-      "mc_liq": 68,
-      "timing": 36,
+      "raw": 127,
+      "blacklist_or_dup": 18,
+      "mc_liq": 73,
+      "timing": 34,
       "security": 0,
-      "ai_veto": 0,
+      "ai_veto": 2,
       "selected": 0
     },
     "value": {
@@ -5451,7 +5451,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2027-01-01 22:45"
+    "updated_at": "2027-01-01 23:01"
   },
   "schema_version": 10,
   "hot_tracks": [
