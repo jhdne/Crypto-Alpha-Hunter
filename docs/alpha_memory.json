@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2027-01-01 18:01",
+  "updated_at": "2027-01-01 18:03",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -5149,7 +5149,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -14503,30 +14503,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "BEAT",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 130.0,
-      "chg_7d": 0.0,
-      "pool_age_hours": 316.8121154254675,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 18:04"
-    },
-    {
-      "symbol": "FLOKIMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 1515.306,
-      "chg_7d": 0.0,
-      "pool_age_hours": 28.51141309916973,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +123885.3%, 5m加速 0.3x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 21:21"
-    },
-    {
       "symbol": "KEKIUS",
       "chain": "eth",
       "track_lane": "hot",
@@ -15941,6 +15917,30 @@
       "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
       "had_x_signal": false,
       "recorded_at": "2027-01-01 13:56"
+    },
+    {
+      "symbol": "KINS",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 236.843,
+      "chg_7d": 0.0,
+      "pool_age_hours": 5368.259606708685,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(48.9% < 54.8%)",
+      "had_x_signal": false,
+      "recorded_at": "2027-01-01 18:02"
+    },
+    {
+      "symbol": "BANANA",
+      "chain": "coingecko",
+      "track_lane": "value",
+      "chg_24h": 28.6,
+      "chg_7d": 107.06,
+      "pool_age_hours": 48.0,
+      "stage": "discovery_gap",
+      "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
+      "had_x_signal": false,
+      "recorded_at": "2027-01-01 18:02"
     }
   ]
 }
