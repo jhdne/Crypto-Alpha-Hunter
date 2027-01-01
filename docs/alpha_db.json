@@ -217,13 +217,12 @@
       "catalyst": "链上资金共振，成熟池动量强",
       "found_at": "2027-01-01 08:16",
       "recommended_price": 0.002301265257718596,
-      "live_price": 0.002754,
+      "live_price": 0.002677,
       "peak_price": 0.002754,
       "peak_roi_pct": 19.67,
-      "live_roi_pct": 19.67,
+      "live_roi_pct": 16.33,
       "max_drawdown_pct": -17.0,
       "roi_history": [
-        -13.48,
         -13.79,
         -4.4,
         -4.05,
@@ -234,7 +233,8 @@
         15.28,
         11.11,
         12.59,
-        19.67
+        19.67,
+        16.33
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -249,7 +249,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 19.67,
+      "effective_roi_pct": 16.33,
       "turnover_24h": 11.6,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -326,13 +326,12 @@
       "catalyst": "链上资金共振，成熟池动量回升",
       "found_at": "2027-01-01 02:31",
       "recommended_price": 4.3724093545765e-05,
-      "live_price": 4.44e-05,
+      "live_price": 4.515e-05,
       "peak_price": 5.167e-05,
       "peak_roi_pct": 18.17,
-      "live_roi_pct": 1.55,
+      "live_roi_pct": 3.26,
       "max_drawdown_pct": -11.06,
       "roi_history": [
-        1.89,
         2.21,
         2.28,
         2.28,
@@ -343,9 +342,10 @@
         4.77,
         4.66,
         4.31,
-        1.55
+        1.55,
+        3.26
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -358,7 +358,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 1.55,
+      "effective_roi_pct": 3.26,
       "turnover_24h": 4.2,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -2186,7 +2186,6 @@
       "live_price": 1456.46,
       "peak_price": 1499.28,
       "roi_history": [
-        -1.97,
         -2.2,
         -2.2,
         -2.2,
@@ -2194,6 +2193,7 @@
         -2.16,
         -2.16,
         -2.16,
+        -1.77,
         -1.77,
         -1.77,
         -1.77,
@@ -5028,7 +5028,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2027-01-01 22:43:32 (UTC+8)",
+  "updated_at": "2027-01-01 22:45",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5372,14 +5372,14 @@
       "track": "价值协议赛道",
       "dex_url": "https://dexscreener.com/ethereum/0x03b59bd1c8b9f6c265ba0c3421923b93f15036fa",
       "state": "WATCHING",
-      "price": 0.2553,
+      "price": 0.2555,
       "added_price": 0.2662,
-      "mc_usd": 4522531.0,
-      "mc_wan": 452.25,
-      "liq_usd": 262244.89,
-      "liq_wan": 26.22,
-      "vol_24h": 218717.54,
-      "vol_wan": 21.87,
+      "mc_usd": 4525996.0,
+      "mc_wan": 452.6,
+      "liq_usd": 262441.12,
+      "liq_wan": 26.24,
+      "vol_24h": 216324.18,
+      "vol_wan": 21.63,
       "pool_age_hours": 38288.622562527526,
       "tvl_usd": 21324722.19,
       "tvl_change_7d": 13.65,
@@ -5407,36 +5407,36 @@
       "catalyst": "TVL增长与代币经济模型优化",
       "report": "Frax Share凭借高TVL和稳健估值，具有增长潜力。尽管存在FDV解锁风险和TVL数据真实性疑虑，其代币经济模型和持续增长潜力使其成为观察标的。",
       "target_entry_zone": {
-        "pullback_low": 0.224664,
-        "pullback_high": 0.242535,
-        "breakout_above": 0.270618,
-        "invalidation_below": 0.199134
+        "pullback_low": 0.22484,
+        "pullback_high": 0.242725,
+        "breakout_above": 0.27083,
+        "invalidation_below": 0.19929
       },
       "kline_snapshot": {},
-      "wait_reason": "交投偏平(1h +0.0%, 1h买盘 25.0%)，继续观察突破或低吸窗口",
+      "wait_reason": "交投偏平(1h +0.1%, 1h买盘 52.9%)，继续观察突破或低吸窗口",
       "entry_signal_label": "",
       "invalidate_reason": "",
       "added_at": "2027-01-01 15:02",
-      "last_checked_at": "2027-01-01 22:30",
+      "last_checked_at": "2027-01-01 22:45",
       "expires_at": "2027-01-15 15:02",
-      "check_count": 32,
-      "chg_1h": 0.0,
-      "chg_6h": -2.42,
-      "chg_24h": 2.81,
-      "buy_ratio_1h": 25.0,
-      "buy_ratio": 51.8,
-      "buys_1h": 3,
-      "sells_1h": 9,
-      "buys_24h": 369,
+      "check_count": 33,
+      "chg_1h": 0.08,
+      "chg_6h": -2.34,
+      "chg_24h": 1.46,
+      "buy_ratio_1h": 52.9,
+      "buy_ratio": 51.5,
+      "buys_1h": 9,
+      "sells_1h": 8,
+      "buys_24h": 365,
       "sells_24h": 344
     }
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 118,
-      "blacklist_or_dup": 15,
-      "mc_liq": 78,
-      "timing": 25,
+      "raw": 121,
+      "blacklist_or_dup": 17,
+      "mc_liq": 68,
+      "timing": 36,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -5451,7 +5451,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2027-01-01 22:30"
+    "updated_at": "2027-01-01 22:45"
   },
   "schema_version": 10,
   "hot_tracks": [
@@ -14794,7 +14794,7 @@
       "summary": "@thedefiangel: THE ANGEL on X: \"$AURA just pumped over 3,500% in 24 hours… but it might be one big setup "
     },
     {
-      "symbol": "CC",
+      "symbol": "DREAMS",
       "contract": "",
       "chain_hint": "solana",
       "mindshare_score": 25.3,
@@ -14804,7 +14804,46 @@
       "sources": [
         "tavily_x"
       ],
-      "summary": "@tanaka_l2: Tanaka on X: \"➥ One of the ecosystems getting more of my attention lately is @CantonNetwor"
+      "summary": "@daydreamsagents: Daydreams: Taskmarket on X: \"Daydreams Systems are omnichain Agents operate on Arbitrum, S"
+    },
+    {
+      "symbol": "AIXBT",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 24.0,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 单源社交线索",
+      "sources": [
+        "tavily_alpha"
+      ],
+      "summary": "@tavily_src_1: SaintAI Bot (@SaintAI_Bot) # SaintAI Bot (@SaintAI_Bot) ## Posts ### @SaintAI_Bot (SaintAI"
+    },
+    {
+      "symbol": "SAINT",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 24.0,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 单源社交线索",
+      "sources": [
+        "tavily_alpha"
+      ],
+      "summary": "@tavily_src_1: SaintAI Bot (@SaintAI_Bot) # SaintAI Bot (@SaintAI_Bot) ## Posts ### @SaintAI_Bot (SaintAI"
+    },
+    {
+      "symbol": "VIRTUAL",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 24.0,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 单源社交线索",
+      "sources": [
+        "tavily_alpha"
+      ],
+      "summary": "@tavily_src_1: SaintAI Bot (@SaintAI_Bot) # SaintAI Bot (@SaintAI_Bot) ## Posts ### @SaintAI_Bot (SaintAI"
     }
   ],
   "x_narratives": [
@@ -14831,7 +14870,7 @@
     {
       "name": "tavily_x",
       "ok": true,
-      "count": 18
+      "count": 12
     },
     {
       "name": "public_x_rss",
