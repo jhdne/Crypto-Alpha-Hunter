@@ -246,7 +246,6 @@
       "peak_price": 0.2632,
       "roi_history": [
         0.78,
-        0.78,
         1.21,
         1.21,
         1.21,
@@ -255,6 +254,7 @@
         1.21,
         1.21,
         1.21,
+        0.62,
         0.62,
         0.62
       ],
@@ -349,13 +349,12 @@
       "catalyst": "链上资金共振，成熟池动量强",
       "found_at": "2027-01-01 08:16",
       "recommended_price": 0.002301265257718596,
-      "live_price": 0.002407,
+      "live_price": 0.002204,
       "peak_price": 0.002754,
       "peak_roi_pct": 19.67,
-      "live_roi_pct": 4.59,
+      "live_roi_pct": -4.23,
       "max_drawdown_pct": -17.0,
       "roi_history": [
-        0.81,
         0.03,
         1.34,
         1.21,
@@ -366,9 +365,10 @@
         -1.01,
         1.42,
         3.12,
-        4.59
+        4.59,
+        -4.23
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -381,7 +381,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 4.59,
+      "effective_roi_pct": -4.23,
       "turnover_24h": 11.6,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -458,13 +458,12 @@
       "catalyst": "链上资金共振，成熟池动量回升",
       "found_at": "2027-01-01 02:31",
       "recommended_price": 4.3724093545765e-05,
-      "live_price": 4.231e-05,
+      "live_price": 4.262e-05,
       "peak_price": 5.167e-05,
       "peak_roi_pct": 18.17,
-      "live_roi_pct": -3.23,
+      "live_roi_pct": -2.53,
       "max_drawdown_pct": -11.06,
       "roi_history": [
-        8.91,
         7.68,
         8.16,
         3.56,
@@ -475,9 +474,10 @@
         -3.71,
         -3.78,
         -3.1,
-        -3.23
+        -3.23,
+        -2.53
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "stop_loss_pct": -18.0,
       "take_profit_pct": 40.0,
@@ -490,7 +490,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -3.23,
+      "effective_roi_pct": -2.53,
       "turnover_24h": 4.2,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -2315,10 +2315,9 @@
       "score": 77.4,
       "found_at": "2026-12-26 09:45",
       "recommended_price": 1482.71,
-      "live_price": 1438.28,
+      "live_price": 1421.66,
       "peak_price": 1499.28,
       "roi_history": [
-        -1.69,
         -1.69,
         -1.69,
         -1.69,
@@ -2329,7 +2328,8 @@
         -2.81,
         -2.81,
         -3.0,
-        -3.0
+        -3.0,
+        -4.12
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -2339,7 +2339,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "ethereum:0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e@2026-12-26 09:45",
       "peak_roi_pct": 1.12,
-      "live_roi_pct": -3.0,
+      "live_roi_pct": -4.12,
       "max_drawdown_pct": -6.22,
       "closed_at": "",
       "closed_price": 0.0,
@@ -2347,7 +2347,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -3.0,
+      "effective_roi_pct": -4.12,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -5156,7 +5156,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2027-01-02 05:45",
+  "updated_at": "2027-01-02 06:01",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5552,10 +5552,10 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 97,
+      "raw": 117,
       "blacklist_or_dup": 14,
-      "mc_liq": 52,
-      "timing": 31,
+      "mc_liq": 73,
+      "timing": 30,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -5570,7 +5570,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2027-01-02 05:45"
+    "updated_at": "2027-01-02 06:01"
   },
   "schema_version": 10,
   "hot_tracks": [
@@ -14913,20 +14913,20 @@
       "summary": "@thedefiangel: THE ANGEL on X: \"$AURA just pumped over 3,500% in 24 hours… but it might be one big setup "
     },
     {
-      "symbol": "DREAMS",
-      "contract": "",
+      "symbol": "",
+      "contract": "5tFRno9GXBP5gt2Kjx2MeEaFL8zGBMw4cujTLGerpump",
       "chain_hint": "solana",
-      "mindshare_score": 25.3,
+      "mindshare_score": 24.0,
       "unique_authors": 1,
       "mentions": 1,
       "velocity_tag": "📡 单源社交线索",
       "sources": [
-        "tavily_x"
+        "tavily_alpha"
       ],
-      "summary": "@daydreamsagents: Daydreams: Taskmarket on X: \"Daydreams Systems are omnichain Agents operate on Arbitrum, S"
+      "summary": "@tavily_src_1: Solana Agent (@my_solana_agent) # Solana Agent (@my_solana_agent) ## Posts ### @my_solana_"
     },
     {
-      "symbol": "AIXBT",
+      "symbol": "AGENT",
       "contract": "",
       "chain_hint": "solana",
       "mindshare_score": 24.0,
@@ -14936,33 +14936,7 @@
       "sources": [
         "tavily_alpha"
       ],
-      "summary": "@tavily_src_1: SaintAI Bot (@SaintAI_Bot) # SaintAI Bot (@SaintAI_Bot) ## Posts ### @SaintAI_Bot (SaintAI"
-    },
-    {
-      "symbol": "SAINT",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 24.0,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 单源社交线索",
-      "sources": [
-        "tavily_alpha"
-      ],
-      "summary": "@tavily_src_1: SaintAI Bot (@SaintAI_Bot) # SaintAI Bot (@SaintAI_Bot) ## Posts ### @SaintAI_Bot (SaintAI"
-    },
-    {
-      "symbol": "VIRTUAL",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 24.0,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 单源社交线索",
-      "sources": [
-        "tavily_alpha"
-      ],
-      "summary": "@tavily_src_1: SaintAI Bot (@SaintAI_Bot) # SaintAI Bot (@SaintAI_Bot) ## Posts ### @SaintAI_Bot (SaintAI"
+      "summary": "@tavily_src_1: Solana Agent (@my_solana_agent) # Solana Agent (@my_solana_agent) ## Posts ### @my_solana_"
     }
   ],
   "x_narratives": [
