@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2027-01-02 00:01",
+  "updated_at": "2027-01-02 00:03",
   "cases": [
     {
       "key": "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
@@ -5149,7 +5149,7 @@
       "score_delta": -6.0,
       "hits": 2,
       "wins": 0,
-      "win_rate": 0.5,
+      "win_rate": 0.0,
       "active": false,
       "updated_at": "2026-12-06 02:10",
       "legacy": true
@@ -14335,42 +14335,6 @@
   ],
   "missed_alpha": [
     {
-      "symbol": "HOME",
-      "chain": "coingecko",
-      "track_lane": "hot",
-      "chg_24h": 8.1,
-      "chg_7d": 175.75,
-      "pool_age_hours": 48.0,
-      "stage": "hot_timing",
-      "detail": "1h量能不足($0.00W < $1.20W)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-25 21:21"
-    },
-    {
-      "symbol": "ASTERMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 2017.875,
-      "chg_7d": 0.0,
-      "pool_age_hours": 26.312048860324754,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +269588.6%, 5m加速 0.5x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-26 06:04"
-    },
-    {
-      "symbol": "RIZOMAS",
-      "chain": "eth",
-      "track_lane": "hot",
-      "chg_24h": 1321.898,
-      "chg_7d": 0.0,
-      "pool_age_hours": 40.81871550487148,
-      "stage": "hot_timing",
-      "detail": "24h高热且短线衰减(24h +1374.7%, 5m加速 0.7x)",
-      "had_x_signal": false,
-      "recorded_at": "2026-12-26 06:04"
-    },
-    {
       "symbol": "FLOKIMAS",
       "chain": "eth",
       "track_lane": "hot",
@@ -15773,6 +15737,42 @@
       "detail": "疑似微额机器人刷单(1h均笔$16.0 < $25)",
       "had_x_signal": false,
       "recorded_at": "2027-01-01 22:43"
+    },
+    {
+      "symbol": "SIR",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 244.274,
+      "chg_7d": 0.0,
+      "pool_age_hours": 63.584915634195006,
+      "stage": "hot_timing",
+      "detail": "疑似微额机器人刷单(1h均笔$21.0 < $25)",
+      "had_x_signal": false,
+      "recorded_at": "2027-01-02 00:03"
+    },
+    {
+      "symbol": "KINS",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 221.139,
+      "chg_7d": 0.0,
+      "pool_age_hours": 5374.264637873305,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(54.5% < 54.8%)",
+      "had_x_signal": false,
+      "recorded_at": "2027-01-02 00:03"
+    },
+    {
+      "symbol": "$LEANBOY",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 163.065,
+      "chg_7d": 0.0,
+      "pool_age_hours": 24.70241562936041,
+      "stage": "hot_timing",
+      "detail": "疑似微额机器人刷单(1h均笔$12.6 < $25)",
+      "had_x_signal": false,
+      "recorded_at": "2027-01-02 00:03"
     }
   ]
 }
