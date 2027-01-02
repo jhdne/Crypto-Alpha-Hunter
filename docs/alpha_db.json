@@ -275,12 +275,12 @@
       "live_price": 0.2563,
       "peak_price": 0.2657,
       "roi_history": [
-        1.83,
         1.21,
         0.7,
         0.19,
         -0.7,
         -0.7,
+        -0.16,
         -0.16,
         -0.16,
         -0.16,
@@ -2349,13 +2349,13 @@
       "peak_price": 1499.28,
       "roi_history": [
         -6.81,
-        -6.81,
         -6.71,
         -6.71,
         -6.71,
         -6.71,
         -6.71,
         -6.71,
+        -7.16,
         -7.16,
         -7.16,
         -7.16,
@@ -3764,13 +3764,12 @@
       "score": 77.8,
       "found_at": "2026-12-24 03:30",
       "recommended_price": 0.01822,
-      "live_price": 0.01709,
+      "live_price": 0.0171,
       "peak_price": 0.01892,
       "roi_history": [
         -5.1,
         -5.1,
         -5.1,
-        -5.1,
         -5.21,
         -5.21,
         -5.21,
@@ -3778,7 +3777,8 @@
         -5.21,
         -5.87,
         -5.87,
-        -6.2
+        -6.2,
+        -6.15
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -3788,7 +3788,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "solana:mndefzgvmt87ueuhvvu9vctqsap5b3ftgpshuupa5ey@2026-12-24 03:30",
       "peak_roi_pct": 3.84,
-      "live_roi_pct": -6.2,
+      "live_roi_pct": -6.15,
       "max_drawdown_pct": -6.2,
       "closed_at": "",
       "closed_price": 0.0,
@@ -3796,7 +3796,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -6.2,
+      "effective_roi_pct": -6.15,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -5216,7 +5216,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2027-01-02 14:01",
+  "updated_at": "2027-01-02 14:16",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5622,10 +5622,10 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 132,
-      "blacklist_or_dup": 9,
-      "mc_liq": 90,
-      "timing": 33,
+      "raw": 112,
+      "blacklist_or_dup": 8,
+      "mc_liq": 72,
+      "timing": 32,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -5640,7 +5640,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2027-01-02 14:01"
+    "updated_at": "2027-01-02 14:16"
   },
   "schema_version": 10,
   "hot_tracks": [
