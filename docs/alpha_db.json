@@ -242,10 +242,9 @@
       "score": 79.8,
       "found_at": "2027-01-01 23:15",
       "recommended_price": 0.2567,
-      "live_price": 0.2601,
+      "live_price": 0.2592,
       "peak_price": 0.2632,
       "roi_history": [
-        0.62,
         0.62,
         0.62,
         0.62,
@@ -256,7 +255,8 @@
         0.08,
         0.08,
         1.64,
-        1.32
+        1.32,
+        0.97
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -266,7 +266,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "ethereum:0x3432b6a60d23ca0dfca7761b7ab56459d9c964d0@2027-01-01 23:15",
       "peak_roi_pct": 2.53,
-      "live_roi_pct": 1.32,
+      "live_roi_pct": 0.97,
       "max_drawdown_pct": -0.74,
       "closed_at": "",
       "closed_price": 0.0,
@@ -274,7 +274,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 1.32,
+      "effective_roi_pct": 0.97,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -458,13 +458,12 @@
       "catalyst": "链上资金共振，成熟池动量回升",
       "found_at": "2027-01-01 02:31",
       "recommended_price": 4.3724093545765e-05,
-      "live_price": 3.872e-05,
+      "live_price": 3.661e-05,
       "peak_price": 5.167e-05,
       "peak_roi_pct": 18.17,
-      "live_roi_pct": -11.44,
-      "max_drawdown_pct": -11.44,
+      "live_roi_pct": -16.27,
+      "max_drawdown_pct": -16.27,
       "roi_history": [
-        -3.23,
         -2.53,
         -2.04,
         -1.88,
@@ -475,7 +474,8 @@
         -9.48,
         -10.16,
         -10.26,
-        -11.44
+        -11.44,
+        -16.27
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -490,7 +490,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -11.44,
+      "effective_roi_pct": -16.27,
       "turnover_24h": 4.2,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -2318,7 +2318,6 @@
       "live_price": 1382.94,
       "peak_price": 1499.28,
       "roi_history": [
-        -3.0,
         -4.12,
         -4.12,
         -4.12,
@@ -2329,6 +2328,7 @@
         -5.67,
         -5.97,
         -5.97,
+        -6.73,
         -6.73
       ],
       "trend_status": "窄幅震荡",
@@ -5156,7 +5156,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2027-01-02 08:30",
+  "updated_at": "2027-01-02 08:45",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5562,10 +5562,10 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 129,
+      "raw": 119,
       "blacklist_or_dup": 17,
-      "mc_liq": 77,
-      "timing": 35,
+      "mc_liq": 66,
+      "timing": 36,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -5580,7 +5580,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2027-01-02 08:30"
+    "updated_at": "2027-01-02 08:45"
   },
   "schema_version": 10,
   "hot_tracks": [
