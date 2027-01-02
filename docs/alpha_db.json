@@ -275,7 +275,6 @@
       "live_price": 0.2601,
       "peak_price": 0.2657,
       "roi_history": [
-        -0.7,
         -0.16,
         -0.16,
         -0.16,
@@ -286,9 +285,10 @@
         -0.16,
         0.39,
         1.01,
+        1.32,
         1.32
       ],
-      "trend_status": "企稳反弹",
+      "trend_status": "窄幅震荡",
       "status": "open",
       "stop_loss_pct": -25.0,
       "take_profit_pct": 50.0,
@@ -2350,7 +2350,7 @@
       "roi_history": [
         -6.71,
         -6.71,
-        -6.71,
+        -7.16,
         -7.16,
         -7.16,
         -7.16,
@@ -3770,13 +3770,13 @@
         -5.21,
         -5.21,
         -5.21,
-        -5.21,
         -5.87,
         -5.87,
         -6.2,
         -6.15,
         -6.15,
         -6.15,
+        -6.04,
         -6.04,
         -6.04
       ],
@@ -5216,7 +5216,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2027-01-02 15:15",
+  "updated_at": "2027-01-02 15:30",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5622,9 +5622,9 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 115,
-      "blacklist_or_dup": 10,
-      "mc_liq": 71,
+      "raw": 121,
+      "blacklist_or_dup": 9,
+      "mc_liq": 78,
       "timing": 34,
       "security": 0,
       "ai_veto": 0,
@@ -5640,7 +5640,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2027-01-02 15:15"
+    "updated_at": "2027-01-02 15:30"
   },
   "schema_version": 10,
   "hot_tracks": [
