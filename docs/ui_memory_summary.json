@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "updated_at": "2027-01-02 12:00",
+  "updated_at": "2027-01-02 12:02",
   "stats": {
     "cases_count": 151,
     "rejections_count": 421,
@@ -505,18 +505,6 @@
   ],
   "recent_missed_alpha": [
     {
-      "symbol": "SIR",
-      "chain": "solana",
-      "track_lane": "hot",
-      "chg_24h": 344.722,
-      "chg_7d": 0.0,
-      "pool_age_hours": 62.25255439725187,
-      "stage": "hot_timing",
-      "detail": "1h真实买盘占比偏弱(53.4% < 54.8%)",
-      "had_x_signal": false,
-      "recorded_at": "2027-01-01 22:43"
-    },
-    {
       "symbol": "KINS",
       "chain": "solana",
       "track_lane": "hot",
@@ -647,6 +635,18 @@
       "detail": "未出现在当前链上扫描浅层分页、社交检索或DeFiLlama线索中",
       "had_x_signal": false,
       "recorded_at": "2027-01-02 07:24"
+    },
+    {
+      "symbol": "SIR",
+      "chain": "solana",
+      "track_lane": "hot",
+      "chg_24h": 111.13,
+      "chg_7d": 0.0,
+      "pool_age_hours": 75.57009844885933,
+      "stage": "hot_timing",
+      "detail": "1h真实买盘占比偏弱(47.1% < 55.6%)",
+      "had_x_signal": false,
+      "recorded_at": "2027-01-02 12:02"
     }
   ]
 }
