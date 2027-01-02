@@ -273,10 +273,9 @@
       "score": 79.8,
       "found_at": "2027-01-01 23:15",
       "recommended_price": 0.2567,
-      "live_price": 0.2745,
+      "live_price": 0.2739,
       "peak_price": 0.2745,
       "roi_history": [
-        2.42,
         1.99,
         2.42,
         2.92,
@@ -287,7 +286,8 @@
         6.47,
         6.04,
         6.47,
-        6.93
+        6.93,
+        6.7
       ],
       "trend_status": "稳步走强",
       "status": "open",
@@ -297,7 +297,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "ethereum:0x3432b6a60d23ca0dfca7761b7ab56459d9c964d0@2027-01-01 23:15",
       "peak_roi_pct": 6.93,
-      "live_roi_pct": 6.93,
+      "live_roi_pct": 6.7,
       "max_drawdown_pct": -0.74,
       "closed_at": "",
       "closed_price": 0.0,
@@ -305,7 +305,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 6.93,
+      "effective_roi_pct": 6.7,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -2355,7 +2355,7 @@
         -7.16,
         -7.16,
         -7.16,
-        -7.16,
+        -7.23,
         -7.23,
         -7.23,
         -7.23,
@@ -3776,9 +3776,9 @@
         -6.26,
         -6.26,
         -6.26,
-        -6.26,
         -5.54,
         -5.54,
+        -5.82,
         -5.82
       ],
       "trend_status": "窄幅震荡",
@@ -5221,7 +5221,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2027-01-02 20:01",
+  "updated_at": "2027-01-02 20:15",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5627,10 +5627,10 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 100,
-      "blacklist_or_dup": 14,
-      "mc_liq": 60,
-      "timing": 26,
+      "raw": 120,
+      "blacklist_or_dup": 13,
+      "mc_liq": 83,
+      "timing": 24,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -5645,7 +5645,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2027-01-02 20:01"
+    "updated_at": "2027-01-02 20:15"
   },
   "schema_version": 10,
   "hot_tracks": [
