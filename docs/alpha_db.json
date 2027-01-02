@@ -273,10 +273,9 @@
       "score": 79.8,
       "found_at": "2027-01-01 23:15",
       "recommended_price": 0.2567,
-      "live_price": 0.2642,
-      "peak_price": 0.2657,
+      "live_price": 0.268,
+      "peak_price": 0.268,
       "roi_history": [
-        1.32,
         1.32,
         1.09,
         0.66,
@@ -287,7 +286,8 @@
         2.42,
         1.99,
         2.42,
-        2.92
+        2.92,
+        4.4
       ],
       "trend_status": "企稳反弹",
       "status": "open",
@@ -296,8 +296,8 @@
       "partial_tp_portion": 0.4,
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "ethereum:0x3432b6a60d23ca0dfca7761b7ab56459d9c964d0@2027-01-01 23:15",
-      "peak_roi_pct": 3.51,
-      "live_roi_pct": 2.92,
+      "peak_roi_pct": 4.4,
+      "live_roi_pct": 4.4,
       "max_drawdown_pct": -0.74,
       "closed_at": "",
       "closed_price": 0.0,
@@ -305,7 +305,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 2.92,
+      "effective_roi_pct": 4.4,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -3769,7 +3769,7 @@
       "peak_price": 0.01892,
       "roi_history": [
         -6.04,
-        -6.04,
+        -6.26,
         -6.26,
         -6.26,
         -6.26,
@@ -5221,7 +5221,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2027-01-02 18:03:16 (UTC+8)",
+  "updated_at": "2027-01-02 18:15",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5627,10 +5627,10 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 129,
-      "blacklist_or_dup": 9,
-      "mc_liq": 83,
-      "timing": 37,
+      "raw": 121,
+      "blacklist_or_dup": 13,
+      "mc_liq": 84,
+      "timing": 24,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -5645,7 +5645,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2027-01-02 18:00"
+    "updated_at": "2027-01-02 18:15"
   },
   "schema_version": 10,
   "hot_tracks": [
@@ -14860,20 +14860,6 @@
   },
   "x_hot_tokens": [
     {
-      "symbol": "PUMP",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 84.7,
-      "unique_authors": 3,
-      "mentions": 3,
-      "velocity_tag": "🔥 多KOL共振",
-      "sources": [
-        "tavily_alpha",
-        "tavily_x"
-      ],
-      "summary": "@0xbeinginvested: BeingInvested🕯️ on X: \"Bullish Momentum Alert: Why You Need to Lock In These Tokens NOW! T | @kholov23: Mr Chart Norris on"
-    },
-    {
       "symbol": "PAXG",
       "contract": "",
       "chain_hint": "solana",
@@ -14965,6 +14951,19 @@
       "summary": "@0xbeinginvested: BeingInvested🕯️ on X: \"Bullish Momentum Alert: Why You Need to Lock In These Tokens NOW! T"
     },
     {
+      "symbol": "PUMP",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 25.3,
+      "unique_authors": 1,
+      "mentions": 1,
+      "velocity_tag": "📡 单源社交线索",
+      "sources": [
+        "tavily_x"
+      ],
+      "summary": "@0xbeinginvested: BeingInvested🕯️ on X: \"Bullish Momentum Alert: Why You Need to Lock In These Tokens NOW! T"
+    },
+    {
       "symbol": "WHITEWHALE",
       "contract": "",
       "chain_hint": "solana",
@@ -15002,19 +15001,6 @@
         "tavily_x"
       ],
       "summary": "@thedefiangel: THE ANGEL on X: \"$AURA just pumped over 3,500% in 24 hours… but it might be one big setup "
-    },
-    {
-      "symbol": "",
-      "contract": "0x01d79077A383ac2E6e4164A680Ca02D53F838E37",
-      "chain_hint": "eth",
-      "mindshare_score": 24.0,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 单源社交线索",
-      "sources": [
-        "tavily_alpha"
-      ],
-      "summary": "@tavily_src_1: PUMP FUN-$PUMP (@pumpfunxyz) / X # PUMP FUN-$PUMP PUMP FUN-$PUMP @pumpfunxyz Oct 16, 2025 "
     }
   ],
   "x_narratives": [
@@ -15041,7 +15027,7 @@
     {
       "name": "tavily_x",
       "ok": true,
-      "count": 18
+      "count": 12
     },
     {
       "name": "public_x_rss",
