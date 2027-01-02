@@ -276,7 +276,6 @@
       "peak_price": 0.2657,
       "roi_history": [
         3.51,
-        3.51,
         1.83,
         1.83,
         1.21,
@@ -284,6 +283,7 @@
         0.19,
         -0.7,
         -0.7,
+        -0.16,
         -0.16,
         -0.16,
         -0.16
@@ -2352,13 +2352,13 @@
         -6.81,
         -6.81,
         -6.81,
-        -6.81,
         -6.71,
         -6.71,
         -6.71,
         -6.71,
         -6.71,
         -6.71,
+        -7.16,
         -7.16
       ],
       "trend_status": "窄幅震荡",
@@ -3764,12 +3764,11 @@
       "score": 77.8,
       "found_at": "2026-12-24 03:30",
       "recommended_price": 0.01822,
-      "live_price": 0.01727,
+      "live_price": 0.01715,
       "peak_price": 0.01892,
       "roi_history": [
         -5.87,
         -5.87,
-        -5.87,
         -5.1,
         -5.1,
         -5.1,
@@ -3778,7 +3777,8 @@
         -5.21,
         -5.21,
         -5.21,
-        -5.21
+        -5.21,
+        -5.87
       ],
       "trend_status": "窄幅震荡",
       "status": "open",
@@ -3788,7 +3788,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "solana:mndefzgvmt87ueuhvvu9vctqsap5b3ftgpshuupa5ey@2026-12-24 03:30",
       "peak_roi_pct": 3.84,
-      "live_roi_pct": -5.21,
+      "live_roi_pct": -5.87,
       "max_drawdown_pct": -5.98,
       "closed_at": "",
       "closed_price": 0.0,
@@ -3796,7 +3796,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -5.21,
+      "effective_roi_pct": -5.87,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -5216,7 +5216,7 @@
       "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2027-01-02 13:25:36 (UTC+8)",
+  "updated_at": "2027-01-02 13:30",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5622,10 +5622,10 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 129,
-      "blacklist_or_dup": 21,
-      "mc_liq": 79,
-      "timing": 29,
+      "raw": 130,
+      "blacklist_or_dup": 8,
+      "mc_liq": 90,
+      "timing": 32,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -5640,7 +5640,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2027-01-02 13:15"
+    "updated_at": "2027-01-02 13:30"
   },
   "schema_version": 10,
   "hot_tracks": [
@@ -14848,6 +14848,20 @@
   },
   "x_hot_tokens": [
     {
+      "symbol": "PUMP",
+      "contract": "",
+      "chain_hint": "solana",
+      "mindshare_score": 84.7,
+      "unique_authors": 3,
+      "mentions": 3,
+      "velocity_tag": "🔥 多KOL共振",
+      "sources": [
+        "tavily_alpha",
+        "tavily_x"
+      ],
+      "summary": "@0xbeinginvested: BeingInvested🕯️ on X: \"Bullish Momentum Alert: Why You Need to Lock In These Tokens NOW! T | @kholov23: Mr Chart Norris on"
+    },
+    {
       "symbol": "PAXG",
       "contract": "",
       "chain_hint": "solana",
@@ -14939,19 +14953,6 @@
       "summary": "@0xbeinginvested: BeingInvested🕯️ on X: \"Bullish Momentum Alert: Why You Need to Lock In These Tokens NOW! T"
     },
     {
-      "symbol": "PUMP",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 25.3,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 单源社交线索",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@0xbeinginvested: BeingInvested🕯️ on X: \"Bullish Momentum Alert: Why You Need to Lock In These Tokens NOW! T"
-    },
-    {
       "symbol": "WHITEWHALE",
       "contract": "",
       "chain_hint": "solana",
@@ -14991,22 +14992,9 @@
       "summary": "@thedefiangel: THE ANGEL on X: \"$AURA just pumped over 3,500% in 24 hours… but it might be one big setup "
     },
     {
-      "symbol": "DREAMS",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 25.3,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 单源社交线索",
-      "sources": [
-        "tavily_x"
-      ],
-      "summary": "@daydreamsagents: Daydreams: Taskmarket on X: \"Daydreams Systems are omnichain Agents operate on Arbitrum, S"
-    },
-    {
-      "symbol": "AIXBT",
-      "contract": "",
-      "chain_hint": "solana",
+      "symbol": "",
+      "contract": "0x01d79077A383ac2E6e4164A680Ca02D53F838E37",
+      "chain_hint": "eth",
       "mindshare_score": 24.0,
       "unique_authors": 1,
       "mentions": 1,
@@ -15014,33 +15002,7 @@
       "sources": [
         "tavily_alpha"
       ],
-      "summary": "@tavily_src_1: SaintAI Bot (@SaintAI_Bot) # SaintAI Bot (@SaintAI_Bot) ## Posts ### @SaintAI_Bot (SaintAI"
-    },
-    {
-      "symbol": "SAINT",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 24.0,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 单源社交线索",
-      "sources": [
-        "tavily_alpha"
-      ],
-      "summary": "@tavily_src_1: SaintAI Bot (@SaintAI_Bot) # SaintAI Bot (@SaintAI_Bot) ## Posts ### @SaintAI_Bot (SaintAI"
-    },
-    {
-      "symbol": "VIRTUAL",
-      "contract": "",
-      "chain_hint": "solana",
-      "mindshare_score": 24.0,
-      "unique_authors": 1,
-      "mentions": 1,
-      "velocity_tag": "📡 单源社交线索",
-      "sources": [
-        "tavily_alpha"
-      ],
-      "summary": "@tavily_src_1: SaintAI Bot (@SaintAI_Bot) # SaintAI Bot (@SaintAI_Bot) ## Posts ### @SaintAI_Bot (SaintAI"
+      "summary": "@tavily_src_1: PUMP FUN-$PUMP (@pumpfunxyz) / X # PUMP FUN-$PUMP PUMP FUN-$PUMP @pumpfunxyz Oct 16, 2025 "
     }
   ],
   "x_narratives": [
@@ -15067,7 +15029,7 @@
     {
       "name": "tavily_x",
       "ok": true,
-      "count": 18
+      "count": 12
     },
     {
       "name": "public_x_rss",
