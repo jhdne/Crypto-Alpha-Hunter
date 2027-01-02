@@ -6,7 +6,7 @@
     },
     "vc_media": {
       "ok": true,
-      "msg": "正常 (捕获 16 条情报 / 10 个真协议线索)"
+      "msg": "正常 (捕获 15 条情报 / 10 个真协议线索)"
     },
     "llm": {
       "ok": true,
@@ -27,10 +27,40 @@
   },
   "keywords": [
     {
-      "keyword": "ai agent",
-      "word": "ai agent",
-      "heat": 95,
-      "reason": "具体链上热词与催化方向"
+      "keyword": "Pump.fun Ecosystem",
+      "word": "Pump.fun Ecosystem",
+      "heat": 92,
+      "reason": "板块量能放大，资金净流入"
+    },
+    {
+      "keyword": "TimeFi",
+      "word": "TimeFi",
+      "heat": 90,
+      "reason": "板块量能放大，资金净流入"
+    },
+    {
+      "keyword": "Venice Ecosystem",
+      "word": "Venice Ecosystem",
+      "heat": 88,
+      "reason": "板块量能放大，资金净流入"
+    },
+    {
+      "keyword": "AI Applications",
+      "word": "AI Applications",
+      "heat": 86,
+      "reason": "板块量能放大，资金净流入"
+    },
+    {
+      "keyword": "Binance Alpha Spot",
+      "word": "Binance Alpha Spot",
+      "heat": 84,
+      "reason": "板块量能放大，资金净流入"
+    },
+    {
+      "keyword": "Real World Assets ",
+      "word": "Real World Assets ",
+      "heat": 82,
+      "reason": "板块量能放大，资金净流入"
     }
   ],
   "vc_news": [
@@ -38,130 +68,129 @@
     "[热点叙事] Stacy Muur on X: \"New trends in smart money flows. 10 tokens to gain attent",
     "[热点叙事] BeingInvested🕯️ on X: \"Bullish Momentum Alert: Why You Need to Lock In Thes",
     "[热点叙事] Sonar Tracker on X: \"Sonar | Colosseum Frontier Hackathon | Week 1 Update W",
-    "[全网热搜飙升] Bitcoin($BTC), Venice Token($VVV), Magma Finance($MAGMA), Bittensor($TAO), Solana($SOL), Pump.fun($PUMP), Zcash($ZEC), Starknet($STRK)",
-    "[链上TVL异动] Unitus ($UTS, Lending) TVL 7日 +27.3% 至 $4.4M",
+    "[全网热搜飙升] Magma Finance($MAGMA), Bitcoin($BTC), Veranta($AVNT), Starknet($STRK), Ondo($ONDO), Zcash($ZEC), SkyAI($SKYAI), NEAR Protocol($NEAR)",
+    "[链上TVL异动] Unitus ($UTS, Lending) TVL 7日 +27.5% 至 $4.4M",
     "[链上TVL异动] Jupiter Vaults ($JUP, Onchain Capital Allocator) TVL 7日 +21.2% 至 $4.7M",
-    "[链上TVL异动] SushiSwap ($SUSHI, Dexs) TVL 7日 +17.2% 至 $26.2M",
-    "[链上TVL异动] SUNSwap V3 ($SUN, Dexs) TVL 7日 +14.3% 至 $79.7M",
+    "[链上TVL异动] SushiSwap ($SUSHI, Dexs) TVL 7日 +17.1% 至 $26.2M",
+    "[链上TVL异动] SUNSwap V3 ($SUN, Dexs) TVL 7日 +14.3% 至 $79.6M",
     "[协议营收飙升] ADEN 24h协议营收 $140,435 (7日增长 +999%+)",
     "[协议营收飙升] Sanctum Validator LSTs 24h协议营收 $126,733 (7日增长 +999%+)",
     "[协议营收飙升] Lighter LLP 24h协议营收 $65,683 (7日增长 +862.2%)",
     "[协议营收飙升] Jupiter Staked SOL 24h协议营收 $46,547 (7日增长 +999%+)",
-    "[媒体快讯] API3：将关闭DeFi业务，预言机服务将于2027年2月28日停止",
     "[媒体快讯] Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
     "[媒体快讯] Crypto’s New Year’s resolutions: What industry leaders want to see in 2027"
   ],
   "tracks": [
     {
-      "id": "venice-ecosystem",
-      "name": "Venice Ecosystem",
-      "source": "CoinGecko",
-      "change_24h": 3.79,
-      "reason": "24小时涨幅最高，成交额较大，表明市场关注度较高。",
-      "status": "已批准",
-      "赛道ID": "venice-ecosystem",
-      "赛道名称": "Venice Ecosystem",
-      "发现来源": "CoinGecko",
-      "24h涨幅(%)": 3.79,
-      "AI赛道简评": "24小时涨幅最高，成交额较大，表明市场关注度较高。",
-      "人工状态": "允许深挖"
-    },
-    {
       "id": "pump-fun",
       "name": "Pump.fun Ecosystem",
-      "source": "CoinGecko",
-      "change_24h": 2.21,
-      "reason": "24小时涨幅较高，成交额较大，表明市场活跃。",
+      "source": "热点爆发",
+      "change_24h": 3.25,
+      "reason": "板块量价强势轮动",
       "status": "已批准",
       "赛道ID": "pump-fun",
       "赛道名称": "Pump.fun Ecosystem",
-      "发现来源": "CoinGecko",
-      "24h涨幅(%)": 2.21,
-      "AI赛道简评": "24小时涨幅较高，成交额较大，表明市场活跃。",
-      "人工状态": "允许深挖"
-    },
-    {
-      "id": "data-availability",
-      "name": "Data Availability",
-      "source": "CoinGecko",
-      "change_24h": 1.81,
-      "reason": "24小时涨幅较高，成交额较大，表明市场关注度较高。",
-      "status": "已批准",
-      "赛道ID": "data-availability",
-      "赛道名称": "Data Availability",
-      "发现来源": "CoinGecko",
-      "24h涨幅(%)": 1.81,
-      "AI赛道简评": "24小时涨幅较高，成交额较大，表明市场关注度较高。",
+      "发现来源": "热点爆发",
+      "24h涨幅(%)": 3.25,
+      "AI赛道简评": "板块量价强势轮动",
       "人工状态": "允许深挖"
     },
     {
       "id": "timefi",
       "name": "TimeFi",
-      "source": "CoinGecko",
-      "change_24h": 1.7,
-      "reason": "24小时涨幅较高，成交额较小，表明市场潜力较大。",
+      "source": "热点爆发",
+      "change_24h": 3.09,
+      "reason": "板块量价强势轮动",
       "status": "已批准",
       "赛道ID": "timefi",
       "赛道名称": "TimeFi",
-      "发现来源": "CoinGecko",
-      "24h涨幅(%)": 1.7,
-      "AI赛道简评": "24小时涨幅较高，成交额较小，表明市场潜力较大。",
+      "发现来源": "热点爆发",
+      "24h涨幅(%)": 3.09,
+      "AI赛道简评": "板块量价强势轮动",
       "人工状态": "允许深挖"
     },
     {
-      "id": "leveraged-farming",
-      "name": "Leveraged Farming",
-      "source": "DeFiLlama TVL净流入+VC聚集",
-      "change_24h": 11.3,
-      "reason": "TVL 7日增长显著，表明资金流入活跃，具备中周期价值埋伏潜力。",
+      "id": "venice-ecosystem",
+      "name": "Venice Ecosystem",
+      "source": "热点爆发",
+      "change_24h": 2.03,
+      "reason": "板块量价强势轮动",
       "status": "已批准",
-      "赛道ID": "leveraged-farming",
-      "赛道名称": "Leveraged Farming",
-      "发现来源": "DeFiLlama TVL净流入+VC聚集",
-      "24h涨幅(%)": 11.3,
-      "AI赛道简评": "TVL 7日增长显著，表明资金流入活跃，具备中周期价值埋伏潜力。",
+      "赛道ID": "venice-ecosystem",
+      "赛道名称": "Venice Ecosystem",
+      "发现来源": "热点爆发",
+      "24h涨幅(%)": 2.03,
+      "AI赛道简评": "板块量价强势轮动",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "ai-applications",
+      "name": "AI Applications",
+      "source": "热点爆发",
+      "change_24h": 1.15,
+      "reason": "板块量价强势轮动",
+      "status": "已批准",
+      "赛道ID": "ai-applications",
+      "赛道名称": "AI Applications",
+      "发现来源": "热点爆发",
+      "24h涨幅(%)": 1.15,
+      "AI赛道简评": "板块量价强势轮动",
       "人工状态": "允许深挖"
     },
     {
       "id": "options-vault",
       "name": "Options Vault",
-      "source": "DeFiLlama TVL净流入+VC聚集",
-      "change_24h": 10.3,
-      "reason": "TVL 7日增长显著，表明资金流入活跃，具备中周期价值埋伏潜力。",
+      "source": "热点爆发",
+      "change_24h": 12.52,
+      "reason": "TVL $36M (7d +12.5%) | 1个协议资金净流入 | 近期VC融资0笔",
       "status": "已批准",
       "赛道ID": "options-vault",
       "赛道名称": "Options Vault",
-      "发现来源": "DeFiLlama TVL净流入+VC聚集",
-      "24h涨幅(%)": 10.3,
-      "AI赛道简评": "TVL 7日增长显著，表明资金流入活跃，具备中周期价值埋伏潜力。",
+      "发现来源": "热点爆发",
+      "24h涨幅(%)": 12.52,
+      "AI赛道简评": "TVL $36M (7d +12.5%) | 1个协议资金净流入 | 近期VC融资0笔",
+      "人工状态": "允许深挖"
+    },
+    {
+      "id": "leveraged-farming",
+      "name": "Leveraged Farming",
+      "source": "热点爆发",
+      "change_24h": 12.05,
+      "reason": "TVL $179M (7d +12.0%) | 1个协议资金净流入 | 近期VC融资0笔",
+      "status": "已批准",
+      "赛道ID": "leveraged-farming",
+      "赛道名称": "Leveraged Farming",
+      "发现来源": "热点爆发",
+      "24h涨幅(%)": 12.05,
+      "AI赛道简评": "TVL $179M (7d +12.0%) | 1个协议资金净流入 | 近期VC融资0笔",
       "人工状态": "允许深挖"
     },
     {
       "id": "crypto-card-issuer",
       "name": "Crypto Card Issuer",
-      "source": "DeFiLlama TVL净流入+VC聚集",
-      "change_24h": 8.8,
-      "reason": "TVL 7日增长显著，表明资金流入活跃，具备中周期价值埋伏潜力。",
+      "source": "热点爆发",
+      "change_24h": 9.19,
+      "reason": "TVL $338M (7d +9.2%) | 1个协议资金净流入 | 近期VC融资0笔",
       "status": "已批准",
       "赛道ID": "crypto-card-issuer",
       "赛道名称": "Crypto Card Issuer",
-      "发现来源": "DeFiLlama TVL净流入+VC聚集",
-      "24h涨幅(%)": 8.8,
-      "AI赛道简评": "TVL 7日增长显著，表明资金流入活跃，具备中周期价值埋伏潜力。",
+      "发现来源": "热点爆发",
+      "24h涨幅(%)": 9.19,
+      "AI赛道简评": "TVL $338M (7d +9.2%) | 1个协议资金净流入 | 近期VC融资0笔",
       "人工状态": "允许深挖"
     },
     {
       "id": "onchain-capital-allocator",
       "name": "Onchain Capital Allocator",
-      "source": "DeFiLlama TVL净流入+VC聚集",
-      "change_24h": 3.4,
-      "reason": "TVL 7日增长显著，表明资金流入活跃，具备中周期价值埋伏潜力。",
+      "source": "热点爆发",
+      "change_24h": 3.53,
+      "reason": "TVL $8057M (7d +3.5%) | 3个协议资金净流入 | 近期VC融资0笔",
       "status": "已批准",
       "赛道ID": "onchain-capital-allocator",
       "赛道名称": "Onchain Capital Allocator",
-      "发现来源": "DeFiLlama TVL净流入+VC聚集",
-      "24h涨幅(%)": 3.4,
-      "AI赛道简评": "TVL 7日增长显著，表明资金流入活跃，具备中周期价值埋伏潜力。",
+      "发现来源": "热点爆发",
+      "24h涨幅(%)": 3.53,
+      "AI赛道简评": "TVL $8057M (7d +3.5%) | 3个协议资金净流入 | 近期VC融资0笔",
       "人工状态": "允许深挖"
     }
   ],
@@ -5084,8 +5113,8 @@
   ],
   "alert": {
     "title": "V10.1 双轨赛道与真协议线索雷达已更新",
-    "content": "热点赛道 5 个 | 潜力赛道 4 个 | 价值协议线索 10 个",
-    "time": "2027-01-02 12:02"
+    "content": "热点赛道 4 个 | 潜力赛道 5 个 | 价值协议线索 10 个",
+    "time": "2027-01-02 13:25"
   },
   "vc_And_news": [
     {
@@ -5106,11 +5135,11 @@
     },
     {
       "type": "热搜飙升",
-      "title": "全网热搜飙升: Bitcoin($BTC), Venice Token($VVV), Magma Finance($MAGMA), Bittensor($TAO), Solana($SOL), Pump.fun($PUMP), Zcash($ZEC), Starknet($STRK)"
+      "title": "全网热搜飙升: Magma Finance($MAGMA), Bitcoin($BTC), Veranta($AVNT), Starknet($STRK), Ondo($ONDO), Zcash($ZEC), SkyAI($SKYAI), NEAR Protocol($NEAR)"
     },
     {
       "type": "TVL异动",
-      "title": "Unitus ($UTS, Lending) TVL 7日 +27.3% 至 $4.4M"
+      "title": "Unitus ($UTS, Lending) TVL 7日 +27.5% 至 $4.4M"
     },
     {
       "type": "TVL异动",
@@ -5118,11 +5147,11 @@
     },
     {
       "type": "TVL异动",
-      "title": "SushiSwap ($SUSHI, Dexs) TVL 7日 +17.2% 至 $26.2M"
+      "title": "SushiSwap ($SUSHI, Dexs) TVL 7日 +17.1% 至 $26.2M"
     },
     {
       "type": "TVL异动",
-      "title": "SUNSwap V3 ($SUN, Dexs) TVL 7日 +14.3% 至 $79.7M"
+      "title": "SUNSwap V3 ($SUN, Dexs) TVL 7日 +14.3% 至 $79.6M"
     },
     {
       "type": "协议营收",
@@ -5142,10 +5171,6 @@
     },
     {
       "type": "媒体快讯",
-      "title": "API3：将关闭DeFi业务，预言机服务将于2027年2月28日停止"
-    },
-    {
-      "type": "媒体快讯",
       "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry"
     },
     {
@@ -5155,13 +5180,43 @@
   ],
   "hot_keywords": [
     {
-      "keyword": "ai agent",
-      "word": "ai agent",
-      "heat": 95,
-      "reason": "具体链上热词与催化方向"
+      "keyword": "Pump.fun Ecosystem",
+      "word": "Pump.fun Ecosystem",
+      "heat": 92,
+      "reason": "板块量能放大，资金净流入"
+    },
+    {
+      "keyword": "TimeFi",
+      "word": "TimeFi",
+      "heat": 90,
+      "reason": "板块量能放大，资金净流入"
+    },
+    {
+      "keyword": "Venice Ecosystem",
+      "word": "Venice Ecosystem",
+      "heat": 88,
+      "reason": "板块量能放大，资金净流入"
+    },
+    {
+      "keyword": "AI Applications",
+      "word": "AI Applications",
+      "heat": 86,
+      "reason": "板块量能放大，资金净流入"
+    },
+    {
+      "keyword": "Binance Alpha Spot",
+      "word": "Binance Alpha Spot",
+      "heat": 84,
+      "reason": "板块量能放大，资金净流入"
+    },
+    {
+      "keyword": "Real World Assets ",
+      "word": "Real World Assets ",
+      "heat": 82,
+      "reason": "板块量能放大，资金净流入"
     }
   ],
-  "updated_at": "2027-01-02 13:15",
+  "updated_at": "2027-01-02 13:25:36 (UTC+8)",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5179,7 +5234,7 @@
     "best_pick": "$SOLC (+80.3%)",
     "worst_pick": "$RATTLE (-54.0%)",
     "attribution_summary": "⚡ 热点轨: 71笔, 胜率17.5%, MFE20.0%, 期望-7.7% | 🏛️ 价值轨: 0笔, 胜率0.0%, MFE0.0%, 期望+0.0%",
-    "missed_alpha_summary": "捕获 1 个>24h币龄翻倍漏网热点（断点分布: hot_timing:1个） | 错失$SIR主要因1h真实买盘占比偏弱，建议优化买盘占比阈值及豁免深洗盘拦截策略。",
+    "missed_alpha_summary": "捕获 2 个>24h币龄翻倍漏网热点（断点分布: hot_timing:2个） | 错失$KINS和$SIR主要因1小时真实买盘占比偏弱，建议优化买盘比例和响应速度。",
     "best_generation": 1,
     "best_expectancy_pct": 0.0,
     "consecutive_degradations": 0,
@@ -5590,73 +5645,89 @@
   "schema_version": 10,
   "hot_tracks": [
     {
-      "id": "venice-ecosystem",
-      "name": "Venice Ecosystem",
-      "source": "CoinGecko",
-      "change_24h": 3.79,
-      "reason": "24小时涨幅最高，成交额较大，表明市场关注度较高。"
-    },
-    {
       "id": "pump-fun",
       "name": "Pump.fun Ecosystem",
-      "source": "CoinGecko",
-      "change_24h": 2.21,
-      "reason": "24小时涨幅较高，成交额较大，表明市场活跃。"
-    },
-    {
-      "id": "data-availability",
-      "name": "Data Availability",
-      "source": "CoinGecko",
-      "change_24h": 1.81,
-      "reason": "24小时涨幅较高，成交额较大，表明市场关注度较高。"
+      "source": "热点爆发",
+      "change_24h": 3.25,
+      "reason": "板块量价强势轮动"
     },
     {
       "id": "timefi",
       "name": "TimeFi",
-      "source": "CoinGecko",
-      "change_24h": 1.7,
-      "reason": "24小时涨幅较高，成交额较小，表明市场潜力较大。"
+      "source": "热点爆发",
+      "change_24h": 3.09,
+      "reason": "板块量价强势轮动"
+    },
+    {
+      "id": "venice-ecosystem",
+      "name": "Venice Ecosystem",
+      "source": "热点爆发",
+      "change_24h": 2.03,
+      "reason": "板块量价强势轮动"
     },
     {
       "id": "ai-applications",
       "name": "AI Applications",
-      "source": "CoinGecko",
-      "change_24h": 1.64,
-      "reason": "24小时涨幅较高，成交额较大，表明市场关注度较高。"
+      "source": "热点爆发",
+      "change_24h": 1.15,
+      "reason": "板块量价强势轮动"
     }
   ],
   "potential_tracks": [
     {
-      "id": "leveraged-farming",
-      "name": "Leveraged Farming",
-      "source": "DeFiLlama TVL净流入+VC聚集",
-      "stage": "资金潜伏",
-      "tvl_change_7d": 11.3,
-      "reason": "TVL 7日增长显著，表明资金流入活跃，具备中周期价值埋伏潜力。"
-    },
-    {
       "id": "options-vault",
       "name": "Options Vault",
-      "source": "DeFiLlama TVL净流入+VC聚集",
-      "stage": "资金潜伏",
-      "tvl_change_7d": 10.3,
-      "reason": "TVL 7日增长显著，表明资金流入活跃，具备中周期价值埋伏潜力。"
+      "stage": "潜伏蓄势",
+      "tvl_m": 36.4,
+      "tvl_change_7d": 12.52,
+      "rising_protocols": 1,
+      "vc_deals_recent": 0,
+      "potential_score": 70.0,
+      "reason": "TVL $36M (7d +12.5%) | 1个协议资金净流入 | 近期VC融资0笔"
+    },
+    {
+      "id": "leveraged-farming",
+      "name": "Leveraged Farming",
+      "stage": "潜伏蓄势",
+      "tvl_m": 179.2,
+      "tvl_change_7d": 12.05,
+      "rising_protocols": 1,
+      "vc_deals_recent": 0,
+      "potential_score": 69.4,
+      "reason": "TVL $179M (7d +12.0%) | 1个协议资金净流入 | 近期VC融资0笔"
     },
     {
       "id": "crypto-card-issuer",
       "name": "Crypto Card Issuer",
-      "source": "DeFiLlama TVL净流入+VC聚集",
-      "stage": "资金潜伏",
-      "tvl_change_7d": 8.8,
-      "reason": "TVL 7日增长显著，表明资金流入活跃，具备中周期价值埋伏潜力。"
+      "stage": "潜伏蓄势",
+      "tvl_m": 337.6,
+      "tvl_change_7d": 9.19,
+      "rising_protocols": 1,
+      "vc_deals_recent": 0,
+      "potential_score": 65.4,
+      "reason": "TVL $338M (7d +9.2%) | 1个协议资金净流入 | 近期VC融资0笔"
     },
     {
       "id": "onchain-capital-allocator",
       "name": "Onchain Capital Allocator",
-      "source": "DeFiLlama TVL净流入+VC聚集",
-      "stage": "资金潜伏",
-      "tvl_change_7d": 3.4,
-      "reason": "TVL 7日增长显著，表明资金流入活跃，具备中周期价值埋伏潜力。"
+      "stage": "潜伏蓄势",
+      "tvl_m": 8056.7,
+      "tvl_change_7d": 3.53,
+      "rising_protocols": 3,
+      "vc_deals_recent": 0,
+      "potential_score": 62.4,
+      "reason": "TVL $8057M (7d +3.5%) | 3个协议资金净流入 | 近期VC融资0笔"
+    },
+    {
+      "id": "farm",
+      "name": "Farm",
+      "stage": "潜伏蓄势",
+      "tvl_m": 337.5,
+      "tvl_change_7d": 3.02,
+      "rising_protocols": 0,
+      "vc_deals_recent": 0,
+      "potential_score": 54.2,
+      "reason": "TVL $338M (7d +3.0%) | 0个协议资金净流入 | 近期VC融资0笔"
     }
   ],
   "archived_projects": [
@@ -14996,7 +15067,7 @@
     {
       "name": "tavily_x",
       "ok": true,
-      "count": 12
+      "count": 18
     },
     {
       "name": "public_x_rss",
@@ -15005,16 +15076,16 @@
     }
   ],
   "trending_symbols": [
-    "BTC",
-    "VVV",
     "MAGMA",
-    "TAO",
-    "SOL",
-    "PUMP",
-    "ZEC",
+    "BTC",
+    "AVNT",
     "STRK",
-    "PI",
-    "PEARL"
+    "ONDO",
+    "ZEC",
+    "SKYAI",
+    "NEAR",
+    "PEARL",
+    "PI"
   ],
   "vc_entities": [],
   "value_protocol_leads": [
@@ -15023,8 +15094,8 @@
       "symbol": "UTS",
       "gecko_id": "unitus-2",
       "category": "Lending",
-      "tvl_usd": 4420928.32,
-      "tvl_change_7d": 27.27,
+      "tvl_usd": 4419493.48,
+      "tvl_change_7d": 27.51,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "eth",
@@ -15041,7 +15112,7 @@
       "symbol": "JUP",
       "gecko_id": "",
       "category": "Onchain Capital Allocator",
-      "tvl_usd": 4685932.8,
+      "tvl_usd": 4685984.21,
       "tvl_change_7d": 21.19,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
@@ -15056,9 +15127,9 @@
       "symbol": "SUSHI",
       "gecko_id": "sushi",
       "category": "Dexs",
-      "tvl_usd": 26229694.91,
-      "tvl_change_7d": 17.22,
-      "mcap_usd": 35328764.75,
+      "tvl_usd": 26195921.11,
+      "tvl_change_7d": 17.07,
+      "mcap_usd": 35368513.66,
       "protocol_fees_24h": 0.0,
       "chain_hint": "eth",
       "contract": "0x6b3595068778dd592e39a122f4f5a5cf09c90fe2",
@@ -15074,8 +15145,8 @@
       "symbol": "SUN",
       "gecko_id": "",
       "category": "Dexs",
-      "tvl_usd": 79680713.22,
-      "tvl_change_7d": 14.33,
+      "tvl_usd": 79625635.34,
+      "tvl_change_7d": 14.27,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "tron",
@@ -15087,8 +15158,8 @@
       "symbol": "LNR",
       "gecko_id": "linear-protocol-lnr",
       "category": "Liquid Staking",
-      "tvl_usd": 31114306.48,
-      "tvl_change_7d": 12.95,
+      "tvl_usd": 31089430.15,
+      "tvl_change_7d": 13.43,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "near",
@@ -15096,25 +15167,12 @@
       "chains": []
     },
     {
-      "name": "Rhea Lend",
-      "symbol": "RHEA",
-      "gecko_id": "",
-      "category": "Lending",
-      "tvl_usd": 102437480.87,
-      "tvl_change_7d": 11.8,
-      "mcap_usd": 0.0,
-      "protocol_fees_24h": 0.0,
-      "chain_hint": "near",
-      "contract": "token.rhealab.near",
-      "chains": []
-    },
-    {
       "name": "Meta Pool Near",
       "symbol": "MPDAO",
       "gecko_id": "",
       "category": "Liquid Staking",
-      "tvl_usd": 53931885.23,
-      "tvl_change_7d": 11.78,
+      "tvl_usd": 54194076.13,
+      "tvl_change_7d": 12.32,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "near",
@@ -15122,11 +15180,24 @@
       "chains": []
     },
     {
+      "name": "Rhea Lend",
+      "symbol": "RHEA",
+      "gecko_id": "",
+      "category": "Lending",
+      "tvl_usd": 101985472.89,
+      "tvl_change_7d": 11.84,
+      "mcap_usd": 0.0,
+      "protocol_fees_24h": 0.0,
+      "chain_hint": "near",
+      "contract": "token.rhealab.near",
+      "chains": []
+    },
+    {
       "name": "Lista CDP",
       "symbol": "LISTA",
       "gecko_id": "",
       "category": "CDP",
-      "tvl_usd": 1997013.22,
+      "tvl_usd": 1997046.36,
       "tvl_change_7d": 11.1,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
@@ -15139,9 +15210,9 @@
       "symbol": "FCS",
       "gecko_id": "frankencoin-shares",
       "category": "CDP",
-      "tvl_usd": 57571124.89,
-      "tvl_change_7d": 10.96,
-      "mcap_usd": 6827311.56,
+      "tvl_usd": 57579680.75,
+      "tvl_change_7d": 10.98,
+      "mcap_usd": 6827528.97,
       "protocol_fees_24h": 0.0,
       "chain_hint": "eth",
       "contract": "0xdb861830d9ae2d1fcf99fa0cfd3973de382b0b5b",
@@ -15154,8 +15225,8 @@
       "symbol": "ETHFI",
       "gecko_id": "",
       "category": "Crypto Card Issuer",
-      "tvl_usd": 265242260.9,
-      "tvl_change_7d": 10.38,
+      "tvl_usd": 264983305.46,
+      "tvl_change_7d": 10.77,
       "mcap_usd": 0.0,
       "protocol_fees_24h": 0.0,
       "chain_hint": "eth",
@@ -15167,17 +15238,31 @@
   ],
   "allocation_matrix": [
     {
-      "track": "Automated Market Maker (AMM)",
-      "trend_thesis": "AMM赛道持续增长，市场流动性增强。",
-      "leader": "Curve Finance",
-      "dark_horse": "1inch",
+      "track": "Pump.fun Ecosystem",
+      "trend_thesis": "板块量价强势轮动",
+      "leader": "Pump.fun Ecosystem 真实营收协议",
+      "dark_horse": "低估值高TVL增速链上DEX中小市值协议",
       "ratio_hint": "价值协议 60% / 热点弹性 40%"
     },
     {
-      "track": "Real World Assets (RWA)",
-      "trend_thesis": "RWA赛道逐渐受到市场关注，实物资产与区块链的结合有望带来新机遇。",
-      "leader": "Rarible",
-      "dark_horse": "OpenSea",
+      "track": "TimeFi",
+      "trend_thesis": "板块量价强势轮动",
+      "leader": "TimeFi 真实营收协议",
+      "dark_horse": "低估值高TVL增速链上DEX中小市值协议",
+      "ratio_hint": "价值协议 60% / 热点弹性 40%"
+    },
+    {
+      "track": "Options Vault",
+      "trend_thesis": "TVL $36M (7d +12.5%) | 1个协议资金净流入 | 近期VC融资0笔",
+      "leader": "Options Vault 真实营收协议",
+      "dark_horse": "低估值高TVL增速链上DEX中小市值协议",
+      "ratio_hint": "价值协议 60% / 热点弹性 40%"
+    },
+    {
+      "track": "Leveraged Farming",
+      "trend_thesis": "TVL $179M (7d +12.0%) | 1个协议资金净流入 | 近期VC融资0笔",
+      "leader": "Leveraged Farming 真实营收协议",
+      "dark_horse": "低估值高TVL增速链上DEX中小市值协议",
       "ratio_hint": "价值协议 60% / 热点弹性 40%"
     }
   ]
