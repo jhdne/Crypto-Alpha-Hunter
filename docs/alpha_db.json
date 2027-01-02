@@ -242,10 +242,9 @@
       "score": 79.8,
       "found_at": "2027-01-01 23:15",
       "recommended_price": 0.2567,
-      "live_price": 0.2569,
+      "live_price": 0.2609,
       "peak_price": 0.2632,
       "roi_history": [
-        1.21,
         0.62,
         0.62,
         0.62,
@@ -256,9 +255,10 @@
         -0.74,
         -0.39,
         0.08,
-        0.08
+        0.08,
+        1.64
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "stop_loss_pct": -25.0,
       "take_profit_pct": 50.0,
@@ -266,7 +266,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "ethereum:0x3432b6a60d23ca0dfca7761b7ab56459d9c964d0@2027-01-01 23:15",
       "peak_roi_pct": 2.53,
-      "live_roi_pct": 0.08,
+      "live_roi_pct": 1.64,
       "max_drawdown_pct": -0.74,
       "closed_at": "",
       "closed_price": 0.0,
@@ -274,7 +274,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 0.08,
+      "effective_roi_pct": 1.64,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -458,13 +458,12 @@
       "catalyst": "链上资金共振，成熟池动量回升",
       "found_at": "2027-01-01 02:31",
       "recommended_price": 4.3724093545765e-05,
-      "live_price": 3.928e-05,
+      "live_price": 3.924e-05,
       "peak_price": 5.167e-05,
       "peak_roi_pct": 18.17,
-      "live_roi_pct": -10.16,
+      "live_roi_pct": -10.26,
       "max_drawdown_pct": -11.06,
       "roi_history": [
-        -3.78,
         -3.1,
         -3.23,
         -2.53,
@@ -475,7 +474,8 @@
         -5.82,
         -8.33,
         -9.48,
-        -10.16
+        -10.16,
+        -10.26
       ],
       "trend_status": "破位回撤",
       "status": "open",
@@ -490,7 +490,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": -10.16,
+      "effective_roi_pct": -10.26,
       "turnover_24h": 4.2,
       "chg_7d": 0.0,
       "cv_score": 65.0,
@@ -2318,7 +2318,6 @@
       "live_price": 1394.15,
       "peak_price": 1499.28,
       "roi_history": [
-        -2.81,
         -3.0,
         -3.0,
         -4.12,
@@ -2329,6 +2328,7 @@
         -6.01,
         -6.01,
         -5.67,
+        -5.97,
         -5.97
       ],
       "trend_status": "窄幅震荡",
@@ -5156,7 +5156,7 @@
       "reason": "具体链上热词与催化方向"
     }
   ],
-  "updated_at": "2027-01-02 08:01",
+  "updated_at": "2027-01-02 08:15",
   "evolution_state": {
     "schema_version": 10,
     "cohort_version": 10,
@@ -5200,8 +5200,7 @@
     "evolution_reason": "[HOT Gen#16] 即刻打损率偏高，优化入场策略，收紧hot轨入场条件。 ([hot入场收紧] 即刻打损率35.0%偏高，提升5m加速至1.7x、1h买盘至55.6%; [hot防追高] 24h高涨标的均值亏损，收紧max_24h_pump_limit至+145.8%)",
     "tactical_rules": [
       "【热点轨硬闸门】市值$8W~$500W，5m放量>=1.70x，1h买盘>=55.6%，均笔>=$25；+40%止盈半仓并保本，+50%起15%移动回撤。",
-      "【价值轨+候选池】仅链上DEX协议($50W~$8000W)，基本面>=65且深评>=68；未到买点入候选池等4H回踩/突破；+50%止盈4成，止损-25%。",
-      "【影子验证Playbook】hot轨入场收紧（即刻打损率偏高，提升5m加速至1.7x、1h买盘至55.6%，收紧max_24h_pump_limit。，动作=penalize，历史胜率50%）。"
+      "【价值轨+候选池】仅链上DEX协议($50W~$8000W)，基本面>=65且深评>=68；未到买点入候选池等4H回踩/突破；+50%止盈4成，止损-25%。"
     ],
     "lanes": {
       "hot": {
@@ -5563,10 +5562,10 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 129,
+      "raw": 106,
       "blacklist_or_dup": 18,
-      "mc_liq": 79,
-      "timing": 32,
+      "mc_liq": 62,
+      "timing": 26,
       "security": 0,
       "ai_veto": 0,
       "selected": 0
@@ -5581,7 +5580,7 @@
       "added_to_watchlist": 0,
       "direct_entry_ready": 0
     },
-    "updated_at": "2027-01-02 08:01"
+    "updated_at": "2027-01-02 08:15"
   },
   "schema_version": 10,
   "hot_tracks": [
