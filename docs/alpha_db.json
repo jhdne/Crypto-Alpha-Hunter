@@ -273,7 +273,7 @@
       "score": 79.8,
       "found_at": "2027-01-01 23:15",
       "recommended_price": 0.2567,
-      "live_price": 0.2645,
+      "live_price": 0.2655,
       "peak_price": 0.2745,
       "roi_history": [
         4.4,
@@ -287,9 +287,9 @@
         6.7,
         4.48,
         3.19,
-        3.04
+        3.43
       ],
-      "trend_status": "窄幅震荡",
+      "trend_status": "企稳反弹",
       "status": "open",
       "stop_loss_pct": -25.0,
       "take_profit_pct": 50.0,
@@ -297,7 +297,7 @@
       "position_tier": "标准建仓(3-5%)",
       "trade_id": "ethereum:0x3432b6a60d23ca0dfca7761b7ab56459d9c964d0@2027-01-01 23:15",
       "peak_roi_pct": 6.93,
-      "live_roi_pct": 3.04,
+      "live_roi_pct": 3.43,
       "max_drawdown_pct": -0.74,
       "closed_at": "",
       "closed_price": 0.0,
@@ -305,7 +305,7 @@
       "close_reason": "",
       "partial_tp_taken": false,
       "partial_tp_roi_pct": 0.0,
-      "effective_roi_pct": 3.04,
+      "effective_roi_pct": 3.43,
       "vol_1h": 0.0,
       "vol_5m": 0.0,
       "vol_accel_5m": 0.0,
@@ -5627,12 +5627,12 @@
   ],
   "funnel_stats": {
     "hot": {
-      "raw": 120,
-      "blacklist_or_dup": 15,
-      "mc_liq": 84,
-      "timing": 21,
+      "raw": 115,
+      "blacklist_or_dup": 14,
+      "mc_liq": 76,
+      "timing": 24,
       "security": 0,
-      "ai_veto": 0,
+      "ai_veto": 1,
       "selected": 0
     },
     "value": {
